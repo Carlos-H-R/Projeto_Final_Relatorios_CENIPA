@@ -1,0 +1,1436 @@
+COMANDO DA AERONÁUTICA
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE
+ACIDENTES AERONÁUTICOS
+QBm?b
+RELATÓRIO FINAL
+A-089/CENIPA/2017
+OCORRÊNCIA:
+AERONAVE:
+MODELO:
+DATA:
+ACIDENTE
+PR-MFR
+210M
+03JUL2017
+
+A-089/CENIPA/2017
+ADVERTÊNCIA
+Em consonância com a Lei n° 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos - SIPAER - planejar, orientar,
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes
+aeronáuticos.
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que
+contribuíram ouque podem tercontribuídopara desencadear esta ocorrência.
+Não éfoco do mesmo quantificar ograu de contribuição dosfatores contribuintes, incluindo
+as variáveis que condicionam o desempenho humano, sejam elas individuais, psicossociais ou
+organizacionais, eque possam ter interagido, propiciando ocenáriofavorável ao acidente.
+Oobjetivo único deste trabalho érecomendar oestudo eoestabelecimento de providências
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na
+hierarquia da organizaçãopara a qualsão dirigidos.
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o
+Appendix 2do Anexo 13 "Protection ofAccident andIncident Investigation Records " daConvenção
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n °
+21.713, de 27 de agosto de 1946.
+Outrossim, deve-se salientar a importância de resguardar as pessoas responsáveis pelo
+fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista que
+toda colaboração decorre da voluntariedade e é baseada noprincípio da confiança. Por essarazão,
+a utilização deste Relatórioparafins punitivos, em relação aos seus colaboradores, além de macular
+o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de
+informação imprescindívelpara o SIPAER.
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de
+futuros acidentes, poderá induzir a interpretações e a conclusões errôneas.
+2 de 22
+
+A-089/CENIPA/2017
+PR-MFR
+03JUL2017
+SINOPSE
+O presente Relatório Finai refere-se ao acidente com a aeronave PR-MFR, modelo
+21OM, ocorrido em 03JUL2017, classificado como "[SCF-PP] Falha ou mau funcionamento
+do motor | Falha do motor em voo".
+Durante a decolagem, a aeronave não conseguiu manter a subida, colidindo contra as
+árvores e, em seguida, contra o solo. Flouve fogo após o impacto final.
+A aeronave ficou destruída.
+O piloto e três passageiros faleceram no local do acidente. Um passageiro sofreu
+lesões graves.
+Flouve a designação de Representante Acreditado do National Transportation Safety
+Board (NTSB) - Estados Unidos, Estado de projeto da aeronave e do motor.
+3 de 22
+
+,
+1 PR-MFR
+03JUL2017
+1
+A-089/CENIPA/2017 J
+f
+«
+ÍNDICE
+GLOSSÁRIO DE TERMOS TÉCNICOS EABREVIATURAS
+5
+1. INFORMAÇÕES FACTUAIS
+®
+1.1. Histórico do voo
+®
+O
+1.2.Lesões às pessoas
+°
+O
+1.3. Danos à aeronave
+°Çi
+1.4. Outros danos
+1.5. Informações acerca do pessoal envolvido
+6
+1.5.1.Experiência de voo dos tripulantes
+®
+1.5.2.Formação
+^
+1.5.3.Categorias das licenças evalidade dos certificados e habilitações
+7
+1.5.4.Qualificação e experiência no tipo de voo
+7
+1.5.5.Validade da inspeção de saúde
+^
+1.6. Informações acerca da aeronave
+^
+1.7. Informações meteorológicas
+^
+1.8.Auxílios à navegação
+^
+1.9.Comunicações
+^
+1.10. Informações acerca do aeródromo
+®
+1.11. Gravadores de voo
+®
+1.12. Informações acerca do impacto e dos destroços
+8
+1.13. Informações médicas, ergonômicas e psicológicas
+10
+1.13.1.Aspectos médicos
+1.13.2.Informações ergonômicas
+1.13.3.Aspectos Psicológicos
+1.14. Informações acerca de fogo
+1®
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave
+10
+1.16. Exames, testes e pesquisas
+'•O
+1.17. Informações organizacionais e de gerenciamento
+14
+1.18. Informações operacionais
+1.19. Informações adicionais
+1.20. Utilização ou efetivação de outras técnicas de investigação
+19
+2. ANÁLISE
+3. CONCLUSÕES
+20
+3.1. Fatos
+20
+91
+3.2. Fatores contribuintes
+'
+4. RECOMENDAÇÕES DE SEGURANÇA
+21
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS
+22
+4 de 22
+
+CA-089/CENIPA/2017
+II
+PR-MFR
+03JUL2017
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS
+ANAC
+Agência Nacional de Aviação Civil
+^|vjp
+Agência Nacional de Petróleo, Gás Natural e Biocombustíveis
+APP
+Approach Contrai - Controle de Aproximação
+APP-BV
+Controle de Aproximação de Boa Vista
+CA
+Certificado de Aeronavegabilidade
+CENIPA
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos
+CG
+Centro de Gravidade
+CM
+Certificado de Matrícula
+CMA
+Certificado Médico Aeronáutico
+EQ
+Especificações Operativas
+IAE
+Instituto de Aeronáutica e Espaço
+iam
+Inspeção Anual de Manutenção
+METAR
+Aviation Routine Weather Report - Informe Meteorológico Aeronáutico
+Regular
+MGO
+Manual Geral de Operações
+MNTE
+Habilitação de ClasseAvião Monomotor Terrestre
+NTSB
+National Transportation Safety Board
+Pb
+Chumbo
+PI_A
+Licença de Piloto de Linha Aérea - Avião
+POH
+Pilofs Operating Handbook
+PPR
+Licença de Piloto Privado - Avião
+RBAC
+Regulamento Brasileiro da Aviação Civil
+RBHA
+Regulamento Brasileiro de Homologação Aeronáutica
+SN
+Serial Number- Número de Série
+SWAE
+Designativo de localidade -Aeródromo de Uaicas, Alto Alegre, RR
+SWPD
+Designativo de localidade -Aeródromo de Pouso da Águia, Cantá, RR
+jpX
+Categoria de Registro de Aeronave de Transporte Aéreo Público Não
+Regular
+UTC
+Universal Time Coordinated -Tempo Universal Coordenado
+VFR
+Visual Flight Ruies - Regras de Voo Visual
+5 de 22
+
+A-089/CENIPA/2017 "~j
+1. INFORMAÇÕES FACTUAIS.
+[
+PR-MFR
+Aeronave
+Modelo:
+21OM
+Matricula:
+PR-MFR
+Fabricante:
+Cessna Aircraft
+Operador:
+Paramazônia Táxi Aéreo Ltda.
+1Ocorrência
+Data/hora:
+03JUL2017 -15:10 (UTC)
+Local: Aeródromo de Pouso da Águia
+(SWPD)
+Lat. 02°47'30"N
+Long. 060°35'24"W
+1Município -UF: Cantà -RR
+Tipo(s):
+[SCF-PP] Falha ou mau
+funcionamento do motor
+Subtipo(s):
+Falha do motor em voo
+1.1. Histórico do voo.
+Aaeronave decolou do Aeródromo de Pouso da Águia (SWPD), Cantà, RR. c™"
+destino ao Aeródromo de Uaioas (SWAE), Alto Alegre, RR, por volta das 15h10min (UTC),
+afim de transportar pessoal, com um piloto e quatro passageiros a bordo.
+Após adecolagem, aaeronave apresentou perda de potência enão conseguiu manter
+uma razão de subida positiva. Na seqüência, colidiu o profundor esquerdo contra uma
+árvore e caiu.
+Houve fogo após o impacto contra o solo. Somente um passageiro conseguiu
+abandonar a aeronave.
+A aeronave ficou destruída.
+Um passageiro sofreu lesões graves.
+Opiloto e três passageiros faleceram no local.
+Lesões
+Tripulantes
+Passageiros
+Terceiros
+1
+Fatais
+1
+3
+11
+Graves
+-
+1
+1
+Leves
+-
+-
+1
+Ilesos
+-
+:
+J
+1.3. Danos à aeronave.
+A aeronave ficou destruída.
+1.4. Outros danos.
+Não houve.
+1.5.Informações acerca do pessoal envolvido.
+1
+Horas Voadas
+1
+Discriminação
+Piloto
+1
+Totais
+10.336:60
+Totais, nos últimos 30 dias
+32:20
+Totais, nas últimas 24 horas
+00:00
+Neste tipo de aeronave
+100:00
+Neste tipo, nos últimos 30 dias
+12:55
+Neste tipo, nas últimas 24 horas
+00:00
+da aeronave.
+6 de 22
+
+A-089/CEN1PA/2017
+1.5.2. Formação.
+Opiloto roalizou ocurso de Piloto Privado -Avião (PPR) no Aeroclube de São Carlos,
+SP, em 1987.
+1.5.3. Categorias das licenças e validade dos certificados e habilitações.
+Opiloto possuía a licença de Piloto de Linha Aérea - Avião (PLA) e estava com a
+habilitação de Avião Monomotor Terrestre (MNTE) válida.
+1.5.4. Qualificação e experiência no tipo de voo.
+Opiloto estava qualificado e possuía experiência no tipo de voo.
+1.5.5. Validade da inspeção de saúde.
+Opiloto estava com oCertificado Médico Aeronáutico (CMA) válido.
+1.6. Informações acerca da aeronave.
+Aaeronave, de número de série 21061795, foi fabricada pela Cessna A/rcr^ em
+1977, eestava registrada na categoria de Transporte Aéreo Público Não Regular (TPX).
+OCertificado deAeronavegabilidade (CA) estava válido.
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas.
+Aúltima inspeção da aeronave, do tipo "200 tioras", foi realizada em 28JUN2017 pela
+Organização de Manutenção Paramazônia Táxi Aéreo, em Canta, RR, estando com
+horas e 50 minutos voados após a inspeção.
+Aúltima revisão da aeronave, do tipo "IAM", foi realizada em 28MAR2017 pela
+Organização de Manutenção Paramazônia Táxi Aereo, em Canta, RR, estando com
+horas e 40 minutos voados apôs a revisão.
+1.7.Informações meteorológicas.
+o Informe Meteorológico Aeronáutico Regular (METAR) do Aeròdromo de Boa Vista
+(SBBV), distante 7,2 milhas náuticas do local do acidente trazia aseguinte informação.
+METAR SBBV 031500Z 13005KT 9999 VCSH BKN02Q FEW025TCU 30/24 Q1015-
+Verificou-se que as condições eram favoráveis ao voo visual com visibilidade acima
+de lOkm, pancadas de chuva nas vizinhanças, 5a7oitavos de
+epoucas nuvens a2.500ft do tipo towering cumulus. Ovento tinha intensidade de 5kt.
+1.8.Auxílios à navegação.
+Nada a relatar.
+1.9. Comunicações.
+De acordo com as transcrições dos áudios de comunicação entre o
+®
+órgãos de controle, verificou-se que atripulação manteve contato tadio corn oCont de de
+Aproximação de Boa Vista (APP-BV) e que não houve anormalidade técnica de
+equipamentos de comunicação.
+Com a finalidade de fundamentar as análises acerca da seqüência de eventos que
+antecederam a queda da aeronave, a Comissão de Investigação destacou algumas
+transmissões que podem auxiliar no entendimento da dinâmica do acidente. Para oregistro
+dos hórIriS descritos neste campo, utilizou-se, como referência, oTempo Universal
+Coordenado (UTC).
+Às 15h05min33s, oPR-MFR informou ao APP-BV que estava com omotor acionado
+em SWPD, com cinco pessoas a bordo, cinco horas de autonomia, que seguiria na radial
+302 e subiria para o FL065.
+7 de 22
+
+PR-MFR
+ÜD
+03JUL2017
+Em seguida, o APP-BV informou o código transponder que a aeronave deveria
+selecionar e solicitou que informasse ao controle quando estivesse fora do solo, ou seja,
+após a decolagem.
+Às 15h13min55s, o PR-NYA questionou o controle se este já havia acionado os
+bombeiros, pois a aeronave PR-MFR havia caído após a decolagem. Solicitou que os
+bombeiros fossem enviados com urgência para o aeródromo.
+O controle informou que iria acionar os bombeiros do município, porque acreditava
+que o Aeródromo de Cantá estava fora do alcance dos bombeiros do Aeroporto
+Internacional de Boa Vista.
+1.10. Informações acerca do aeródromo.
+O aeródromo era privado, administrado pela Paramazônia Táxi Aéreo e operava sob
+regras de voo visual (VFR) em período diurno.
+A pista era de asfalto, com cabeceiras 06/24, dimensões de 750m x 18m, com
+elevação de 86 pés.
+1.11. Gravadores de voo.
+Não requeridos e não instalados.
+1.12. Informações acerca do impacto e dos destroços.
+O impacto ocorreu a, aproximadamente, 100m da cabeceira 24 de SWPD, cabeceira
+oposta à de decolagem, havendo evidência de impacto anterior do estabilizador horizontal
+esquerdo com uma árvore. Adistribuição dos destroços foi do tipo concentrada.
+Oprimeiro impacto ocorreu em atitude cabrada, provocando a colisão do estabilizador
+horizontal esquerdo contra a copa de uma árvore (Figura 1), o que ocasionou o
+desprendimento do profundor esquerdo (Figuras 2 e 3).
+M
+Figura 1 - Vista do ponto de primeiro impacto.
+8 de 22
+
+A-089/CEN1PA/2017
+PR-MFR
+03JUL2017
+Figura 2-Profundor esquerdo encontrado próximo ao local do primeiro impacto.
+Figura 3-Estabilizador horizontal esquerdo sem profundor.
+Após os impactos contra a vegetação, conforme as evidências dos destroços, a
+aeronave colidiu contra osolo e teve sua parada total ao lado de uma arvore.
+Ofogo iniciou apôsa parada total da aeronave.
+Otrem de pouso, do tipo retrátil, e os flapes encontravam-se recolhidos (Figura 4).
+Não foi possivel determinar a posição dos compensadores.
+Trem de pouso
+'K
+Figura 4-Aeronave destruída pelo fogo. Trem de pouso eflapes recolhidos.
+9 de 22
+
+o grau de destruição e de carbonização da aeronave Impediu a verificação de
+equipamentos e instrumentos.
+1.13. Informações médicas, ergonômicas e psicológicas.
+1.13.1. Aspectos médicos.
+Não pesquisados.
+1.13.2. Informações ergonômicas.
+Nada a relatar.
+1.13.3. Aspectos Psicológicos.
+De acordo com informações coletadas, opiloto era considerado, pelos entrevistados,
+um profissional experiente eque possuía ohábito de inspecionar as aeronaves com critério
+e freqüência.
+No dia do acidente, inspecionou a aeronave, como de costume, preparou-se e
+convocou os passageiros para o embarque.
+Orelacionamento entre opiloto, opessoal de solo, oadministrativo eosuporte técnico
+era muito amistoso e de respeito mútuo, O relacionamento com os proprietários era
+baseado em confiança e amizade.
+AOrganização havia experimentado dois acidentes em um intervalo de um mês.
+1.14. informações acerca de fogo.
+Ofogo iniciou logo após oimpacto da aeronave contra osolo, devido ao contato das
+partes quentes e cabos elétricos com ocombustível das asas. Ofogo consumiu toda a
+cabine do avião e parte das asas.
+1.15. informações acerca desobrevivência e/ou de abandono da aeronave.
+Aqueda da aeronave foi visualizada por um funcionário da empresa que se deslocou
+para olocal do impacto na tentativa de prestar socorro, porém, foi impedido pela intensidade
+do calor irradiado pelo fogo.
+Osobrevivente relatou que, após o impacto contra o solo, ouviu o piloto comandar a
+saída imediata da aeronave, porém, somente ele, que estava na última cadeira na parte
+traseira da cabine, conseguiu proceder o abandono.
+Asaída foi pela porta de carga. Opassageiro estava com suas roupas em chamas e
+foi levado ao hospital por um veículo que havia chegado ao local.
+O piloto e os outros três passageiros não conseguiram abandonar a aeronave e
+faleceram no local.
+1.16. Exames, testes e pesquisas.
+Durante a desmontagem do motor IO-520-L-12B, Serial Number (SN) 1002430, foi
+observado que todas as válvulas de escapamento dos cilindros estavam com coloração
+avermelhada (Figura 5).
+10 de 22
+
+•
+«
+PR-MFR
+03JUL2017
+Figura 5-Interior dos ciiindros. Válvulas de exaustão com coloração avermelhada.
+Tal condição é conseqüência da operação do motor com mistura de combustível
+Dobre ou seja ajuste da manete da mistura para uma relação de combustível e ar no
+cilindro com menos combustível. Esse procedimento permite que o avião tenha maior
+autonomia.
+Adiminuição do combustível além do recomendado em manual (mistura muito pobre),
+quando utilizado rotineiramente, causa maior desgaste do motor.
+As sedes das válvulas dos cilindros 1, 3, e6estavam com coloração escura, resultante
+de mau assentamento (Figura 6).
+i.4:
+Figura 6 - Sede da válvula com coloração escura.
+As guias de válvula dos cilindros 1 e 4 apresentaram discrepâncias ao serem
+verificadas conforme o Overhaul Manual (X30039), cujo resultado indica seocomponente
+está apto (GO) ou não (A/O GO) para ser utilizado (Figura 7).
+11 de 22
+
+r
+A-089/CENIPA/2017
+Cilindros
+Sede da válvula
+Gula da válvula
+1
+Vazamento
+Válvula presa
+2
+Normal
+Ok
+3
+Oxidação
+Ok
+4
+Vazamento
+Folga excessiva
+5
+Vazamento e Oxidação
+Ok
+6
+Vazamento
+Ok
+Figura 7 - Análise dos cilindros.
+Afolga na guia da válvula é característica de funcionamento do motor quente, causado
+por utilização de combustível com mistura pobre.
+O conjunto de acionamento do comando de válvulas apresentou desgaste em um
+came do eixo de acionamento do comando de válvulas (Figura 8) e em três tuchos (Figura
+9).
+Figura 8- Desgaste no came do eixo deacionamento do comando de válvulas.
+Figura 9 - Tuchos desgastados.
+O desgaste observado nos tuchos hidráulicos poderia gerar micropartículas e estas
+não serem retidas pelos filtros de óleo primário e principal.
+Foram observadas marcas compatíveis com tais micropartículas. Elas seguiram o
+fluxo normal de lubrificação do motor, provocando riscos nos mancais de apoio do eixo de
+comando de válvulas (Figura 10), no mancai traseiro do eixo de manivelas (Figura 11) e na
+parte interior do corpo da bomba de óleo. Também foi observada limalha fina no óleo
+residual no cárter.
+12 de 22
+
+I
+A-089/CENIPA/2017
+Figura 10 - Mancais de apoio do eixo de oomando de válvulas.
+Figura 11 - Mancai traseiro do eixo de manivela.
+Foi encontrado um pó branco na tela do filtro do distribuidor de combustível e na parte
+inferior do diafragma do distribuidor (Figura 12). Após análise realizada em laboratório, foi
+constatado que a presença do resíduo estava bloqueando parcialmente a tela do filtro de
+combustível.
+Figura 12 - Filtro do distribuidor de combustível com chumbo em pó.
+Ainda foi possível confirmar a presença de chumbo (Pb), resultante da degradação do
+combustível. Isto ocorre quando o combustível é armazenado ou transportado em recipiente
+13 de 22
+
+PR-MFR
+03JUL2017
+claro, permitindo o contato com a luz do sol. Este contato promove a precipitação, naforma
+de pó, do chumbo tetraetila do combustível.
+Na última inspeção realizada (de 200 horas), havia uma tarefa de verificação do
+distribuidor de combustível (aranha) somente quanto a vazamentos. Não havia previsão de
+inspeção da tela do distribuidor.
+Apesarde não estar previsto na inspeção citada, caso o motor estivesse funcionando
+com dificuldade, o Trouble Shooting do Service Manual produzido pelo fabricante da
+aeronave dedicado á solução de problemas no motor IO-520-L-12B considerava que uma
+das causas prováveis do problema poderia ser uma restrição no sistema de injeção de
+combustível. Neste caso, recomendava que fosse feita a limpeza do sistema de combustível
+e que todas as unidades defeituosas fossem substituídas.
+Ofiltro principal do sistema de combustível, no qual a gasolina de aviação passa antes
+de chegar no distribuidor, não foi encontrado nos destroços, pois, provavelmente, foi
+consumido pelo fogo.
+O conjunto de hélice estava com as pás amassadas para trás e com riscos
+transversais em suas extremidades (Figura 13). Isso denotou que, no momento do impacto
+contra o solo, o motor desenvolvia pouca potência, porém, na ação inicial, foi observado
+que a válvula dosadora estava na posição de potência máxima.
+Figura 13 - Riscos e amassamento das pás da hélice.
+Duas amostras contendo I.OOOmI de gasolina de aviação foram coletadas do tanque
+de combustível na sede da empresa proprietária da aeronave, no dia 04JUL2017. Elas
+foram enviadas ao Instituto de Aeronáutica e Espaço (lEA) para ensaios físico-químicos, a
+fim de verificar a conformidade com as especificações da Resolução da Agência Nacional
+de
+Petróleo,
+Gás
+Natural
+e
+Biocombustíveis
+(ANP)
+e/ou
+presença
+de
+agentes
+contaminantes.
+Os resultados apresentados concluíram que as amostras estavam de acordo com as
+suas especificações e não apresentavam indícios de contaminação.
+1.17. Informações organizacionais e de gerenciamento.
+A empresa Paramazônia Táxi Aéreo operava segundo o Regulamento Brasileiro da
+Aviação Civil (RBAC) 135. Tinha sede em Cantá, RR, onde operava a partirde pista própria.
+Tinha um inventário de dezoito aeronaves, sendo dois helicópteros.
+Possuía,
+há época,
+aproximadamente,
+25
+pilotos. A segurança de
+voo era
+responsabilidade do Gerente de Segurança Operacional. A empresa teve dois acidentes
+em um mês, os quais, segundo entrevistados, geraram um clima de fragilidade.
+Segundo os profissionaisentrevistados, a empresa zelava pela segurança dos voos e
+buscava cumprir as exigências feitas pelos órgãos reguladores.
+Houve reportes de que a aeronave acidentada já havia apresentado problema em
+voos anteriores e que o setor de manutenção tinha ciência.
+14 de 22
+
+PR-MFR
+i017 I
+03JUL2017
+O Manual Geral de Operações (MGO), de 20JUN2013, em seu item 4.6.7,
+Responsabilidades e Obrigações do Coordenador de Voo, previa:
+"1 - Planejar, organizar e controlar os voos, programando os horários de saída, e o
+de chegadas, relação dos passageiros com identidadee número de telefone de um
+parente e arquivar por um prazo mínimo de 120 dias."
+Já o item 6.4.1, Critérios para Planejamento de Voo, subitem "f, previa:
+"Verificar se a lista de passageiros consta o nome, RG e o telefone de um parente
+dos passageiros."
+A relação de passageiros não foi fornecida pela empresa.
+O item 6.9.4.2, Inspeções e Manutenções Autorizadas, estabelecia:
+"A Paramazônia Táxi Aéreo, conforme item III das especificações operativas, está
+autorizada a executar os serviços de inspeção e manutenção, abaixo relacionados,
+nas aeronaves de sua frota." (Figura 14)
+EOtlP.4.MENTO
+LBnT.4CÔES
+BASE
+FBRICA.^TE
+MODELO/PK
+CESNNA
+IGOÔD
+Inspeções cie até 100 horas e L4M.cumprirAD/DA de
+complexidade
+equivalente
+e
+M-WUTENÇÕES
+PREVENTIVAS, citadas no .APÊNDICE -A" parte C
+doRBH.A43.
+SWPD
+CESSNA
+U206E
+U206F
+Injeções de até 100 horas e IAM. cumprir AD.D.A
+(somente inspeção visual) de complexidade equivalente
+e
+MANUTENÇÕES
+PREVENTIVAS,
+citadas no
+APÈNTJICE "A"parteC do RBH.A 43 e Manutenção de
+Linlia
+conforme
+I.AC 119-lOOlB
+(somente
+tarefas
+descritas no MGM)
+SWPD
+CESSNA
+C201L
+Inspeçõesde até 100 horas e LAM. cumprir AD.'DA de
+comple.xidade
+equivalente
+e
+MANUTENÇÕES
+PREVENTI\'"AS. citadas no .APÊNTJICE "A" parte C
+do RBHA 43 e Manutenção de Linha conforme lAC
+119-lOOiB (somente tarefes descritas no MGM)
+SWPD
+NETVA
+EMB720D
+Inspeções de até 100 horas e LAM. cumprir ADD.A de
+complexidade
+equisttlente
+e
+MANUTENÇÕES
+PREVENTTtLAS. citadas, no APÊNDICE "A" parte C
+do RBH.A 43 e Manutenção de Linha conforme lAC
+119-lOOlB (somente tarefes descritas no MGM)
+SWPD
+Figura 14 - Tabela de aeronaves e inspeções.
+O modelo 210M não constava na tabela, porém as inspeções de 50, 100, 200 horas e
+IAM eram realizadas pela Paramazônia.
+O item 8.2.3 do MGO estabelecia o procedimento para pesagem de passageiros,
+cargas e bagagens:
+"Para efeito de cálculo de pesagem, a Paramazônia Táxi Aéreo estabelece que
+todos os passageiros, cargas e bagagens, inclusive bagagens de mão, serão
+pesados antes do embarque na aeronave da Empresa."
+O sobrevivente informou que ele e os demais passageiros não foram pesados.
+1.18. Informações operacionais.
+As cinco horas de autonomia, informadas pelo piloto ao controle no início do táxi,
+necessitariam de 4001b de combustível.
+O peso estimado de cada passageiro foi informado pelo sobrevivente. O peso básico
+do avião foi retirado da ficha de peso e balanceamento da aeronave, datada de
+17MAR2017.
+15 de 22
+
+A-089/CENIPA/2017
+}
+Com estes dados foi possível estimar que a aeronave estava com o peso máximo de
+decolagem, de 1.723kg, conforme previsto no Pilofs Operating Handbook (POH), portanto,
+a aeronave foi considerada dentro dos limites de peso e balanceamento especificados pelo
+fabricante.
+O item 6.9.3 do MGO, Relato e Registro de Irregularidades de Funcionamento,
+estabelecia:
+"A Paramazônia Táxi Aéreo estabelece que os pilotos em comando da Empresa,
+deverão registrar no Diário de Bordo, todas as discrepâncias encontradas antes,
+durante e após o voo, relativas às irregularidades de funcionamento na aeronave.
+Deverá fazer o relato de forma sucinta, porém clara e objetiva, e ainda esclarecer
+diretamente aos mecânicos os reportes registrados."
+Durante as entrevistas, alguns pilotos informaram que a aeronave estava com motor
+"fraco", que a corrida nosolo era maiorque o normal e que ela apresentava dificuldade para
+subir, porém, não foram encontrados registros de mau funcionamento do motor. Foi
+percebido, ainda, que alguns pilotos estavam insatisfeitos com a manutenção e que não
+confiavam nos serviços realizados.
+O MGO em seu item 6.10.3, Instruções Verbais aos Passageiros, previa:
+"Uso dos cintos de segurança: dar instruções de como colocá-los, ajustá-los e
+removê-los;"
+"Encostos dos assentos na posição vertical: instruir sobre a colocação dos encostos
+dos assentos na posição vertical antes de cada decolagem e pouso;"
+"Portas de entrada e saídas de emergência: instruir quanto á localização e maneira
+de abrir."
+"Equipamentos de sobrevivência: instruir quanto á localização na aeronave;"
+"Pouso na água: instruir sobre os procedimentos a serem seguidos em caso de
+pouso na água."
+"Extintores de
+incêndio: dar instruções sobre a localização e operação dos
+extintores de incêndio; e
+"Equipamentos eletrônicos portáteis: instruirsobre as restrições de uso a bordo da
+aeronave e no trajeto entre o embarque e desembarque."
+"Antes de cada decolagem o comandante deverá assegurar-se, ou instruir, quais os
+procedimentos para pessoas que necessitem ajuda de outras para mover-se, se
+ocorrer uma emergência, e para o assistente dessa pessoa, se houver, em caso de
+uma evacuação de emergência."
+"As bolsas localizadas atrás dos assentos para passageiros contêm Cartões de
+Informações ao Passageiro, com orientação sobre os procedimentos a bordo. O
+comandante deverá informar aos passageiros sobre a sua localização e leitura."
+O sobrevivente reportou que os procedimentos de emergência não foram explicados.
+O item 6.10.14 do MGO, Embarque e desembarque de passageiros com o(s)
+motor(es) em funcionamento, estabelecia:
+A
+Paramazônia
+Táxi
+Aéreo
+não
+permitirá
+as
+operações
+de
+embarque
+e
+desembarque de passageiros com o motor da aeronave em funcionamento.
+O próprio MGO referenciava o Regulamento Brasileiro de Flomologação Aeronáutica
+(RBHA) 91.102:
+"(e) Nenhum piloto em comando de uma aeronave pode permitirque passageiros
+embarquem ou desembarquem de sua aeronave com o(s) motor(es) da mesma em
+funcionamento, a menos que:
+(1) para um avião, a geometria do mesmo permita que os passageiros possam
+utilizaruma porta normal de embarque e desembarque sem passar á frente ou atrás
+de motor(es) em funcionamento;
+16 de 22
+
+PR-MFR
+03JUL2017
+(3) o piloto em comando assuma a responsabilidade da operação e tome as
+providências cabíveis para assegurar a segurança da mesma."
+O embarque foi feito com o motor acionado.
+A escala de voo, sobreaviso, tempo de voo máximo e descanso previsto estavam
+regulamentados pelo MGO. O piloto tinha voado, no modelo, 12 horas nos últimos 30 dias,
+sendo o último voo na aeronave dia 24JUN2017. Não havia registro de voo dentro das
+últimas 48 horas antes do acidente.
+O sobrevivente informou que percebeu a aeronave em atitude cabrada momentos
+antes do primeiro impacto.
+1.19. Informações adicionais.
+As Especificações Operativas (EO) aprovadas pela Agência Nacional de Aviação Civil
+(ANAC), datadas de 05ABR2016, continham informações conflitantes.
+No item 11.6 - Transporte de Carga (Figura 15) não constava a matrícula do PR-MFR,
+porém, na tabela apresentada na Figura 16, das mesmas EO, a aeronave estava autorizada
+a transportar carga.
+II.6 - Traatporte de Cmm
+Autorizadas somente as aeronaves PT-DNT, PT-FBO, PT-KKN PT-KLT PT-
+, RVW, PT-KAG, PT-KGC ePR-GPG, FT-DCS, PT-OJD ePR.GPl'<jue pos^
+configuração cargueira aprovada.
+Figura 15 - Extrato das EO.
+TABELA I - AERONAVES AUTORIZADAS
+Of>craol>e$Antoriiadis
+fM
+i
+u
+-i
+iMcm
+MHKAinr
+W
+4MDDDÜ0
+• 'V .
+r *
+r
+s
+c
+c
+K
+G
+A
+•
+r
+A
+C
+M
+1
+C
+8
+L
+A
+t
+O
+r
+s
+E
+T
+O
+T
+S
+8
+K
+N
+A
+V
+íl;
+íf!»
+C
+2
+C
+P
+8
+c,
+c
+A
+1.
+PR-HYA
+CBSSKA
+C3ieL
+21068165
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+H
+N
+N
+N
+S(dBeo)
+2.
+PT-DNT
+CSSSNA
+U306e
+IQ0601S6S
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+S
+5(cisoo)
+1
+n-F80
+CES^A
+U2Q6F
+U2D6D2S79
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+S
+5(0004
+4.
+rr-KKH
+.
+CSSSNA
+U2Ó6F
+U2060»15'
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+s
+5(ci«a>)
+5.
+PT-fOT
+<2SSHA
+U206F
+100602493
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+5
+S(dBeo)
+6.
+PT-KVW
+CXSSHA
+U2Q6F
+i;2060»19
+s
+s
+s
+N
+N
+N
+N
+K
+N
+N
+N
+N
+N
+N
+S
+5 (d»)
+7.
+JT-RXS
+HBiVA
+BMB-7M'
+720183
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+6(>ek)
+8.
+PT-KAO
+CSSSNA
+U206F
+Lr206a24X
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+S
+5(eno>)
+9.
+rr-KOC
+CSSSNA
+U206F
+U20à02494
+s
+s
+s
+N
+H
+N
+N
+N
+N
+N
+N
+N
+N
+N
+s
+5(cíflOo)
+18
+ni4a«
+OESHA
+aiQM
+21W179S
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+5(cíaoB)
+11
+PR-QPO
+CZSSNA
+C2I0L
+21061183
+s
+s
+5
+N
+N
+N
+N
+N
+N
+N
+H
+N
+N
+N
+S
+<5(doso)
+U
+ff-KS
+cessNA
+C210L
+21060984
+s
+s
+s
+H
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+K
+5(do£o)
+13
+FT-VKS
+NQVA
+£MB730D
+72025S
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+K
+14
+Pr-E8Z
+NBVA
+EMB730C
+720021
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+S(d«oo)
+15
+PT-HRM
+BBLL
+206B
+4J27
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+H
+N
+H
+N
+4{ob«o)
+16
+pT-as
+CSSSNA
+U306P
+U2O0O813O
+s
+s
+s
+H
+N
+N
+N
+Ji
+N
+N
+N
+N
+H
+N
+S
+5(dm)
+1?
+PR-GPl
+OESSNA
+U206F
+020603150
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+s
+4(4000)
+18
+pT-oni
+CESSNA
+U206P
+ir20«02884
+s
+s
+s
+N
+N
+N
+N
+N
+N
+N
+N
+K
+N
+N
+s
+5(doeD)
+19
+PT-YDO
+BELL
+206B
+4457
+s
+N
+s
+H
+N
+N
+N
+N
+N
+N
+N
+N
+K
+N
+4(4oUfo)
+Figura 16 - Tabela de operações autorizadas pelas EO.
+17 Hp 77
+
+d
+A-089/CENIPA/2017
+PR-MFR
+03JUL2017
+O manifesto de carga e a lista de passageiros, não foram apresentados, descumprindo
+o previsto no MGO e no RBAC 135, subparte 135.63, item "o" e "d" (Figura 17).
+(c) Cada detentor de certificado é responsável pela preparação e precisão de um manifesto de
+carga em duplicata contendo informações concernentes ao carregamento da aeronave. O manifesto
+deve ser preparado antes de cada decolagem e deve incluir:
+(1)0 número de passageiros;
+(2) o peso total da aeronave carregada:
+(3) o peso máximo de decolagem permitido para o voe;
+(4) os limitesdo centrode gravidade;
+(5) o centro de gravidade da aeronave carregada, exceto que o centro de gravidadereal não
+precisa ser calculado se a aeronave for carregadade acordo com um planejamentode carregamento
+ou outro método aprovado que garanta que o centro de gravidade da aeronave carregada está dentro
+dos limites aprovados. Nesses casos deve ser feita uma anotação no manifesto indicando que o
+centro de gravidade está dentro dos limites conforme um planejamentode carregamentoou outro
+méttxlo aprovado:
+(6) a matricula de registro da aeronave ou o número do voo;
+(7) a origem e o destino; e
+(8) identificação dos tripulantes e as suas designações.
+(d) O piloto em comandode uma aeronavedeve ter consigo, até o destino do voo, mua cópia
+desse manifesto. O operador deve conservaruma cópia do mesmo,em sua sede operacional, por,
+pelo menos, 90 dias após a realizaçãodo voo.
+Figura 17 - Extrato do RBAC 135.
+O item 6.5 do MGO, Cálculo de posição do CG, Elaboração e distribuição do Relatório
+de Peso e Centragem (Manifesto de Carga), estabelecia:
+"A Paramazônia Táxi Aéreo estabelece que os pilotos em comando, da Empresa,
+são os responsáveis pela preparação e precisão de um manifesto de carga em
+duplicata contendo informações concernentes ao carregamento da aeronave..."
+"...a Paramazônia Táxi Aéreo estabelece que os pilotos em comando da Empresa,
+após a confecção do manifesto de carga, em duas vias, deverão:
+1 - Deixar na origem do voo, uma via do manifesto.
+2 - Manter consigo até o destino do voo, a outra via do manifesto..."
+"...a Paramazônia Táxi Aéreo conservará uma cópia do mesmo, em setor de
+Operações, por, no mínimo, 90 dias após a realização do voo.
+O manual de manutenção Standard Practice for Spark Ignited Engines, Publication M-
+0, Change 1, Continental Motors, de maio de 2016, referente ao motor da aeronave,
+descrevia, no capítulo 6, Engine inspection and Service, página 6-8, um procedimento de
+análise de óleo por meio de uma amostra coletada, de acordo com as instruções na Seção
+6-4.8.4 (Coleta de amostras de óleo) e Seção 6-4.8.5 (Monitoramento de Tendências e
+Análise Espectral de Óleo):
+"6-4.3. 50-Hour Engine Inspection, Procedure, item 3, "Establish an oi! analysis
+profile by collecting an oil sampie according to the instructions in Section 6-4.8.4,
+"Oil Sampie
+Collection"
+and
+Section
+6-4.8.5,
+"Oil Trend
+Monitoring
+and
+Spectrographic OilAnalysis."
+Este procedimento também era previsto para as inspeções de lOOh do motor, no 6-
+4.4. 100-Hour (Annuai) Engine Inspection, Procedure, item 3.
+Apesar de constar nas cadernetas da aeronave que a inspeção de 50h foi realizada, não
+foram encontrados registros de monitoramento de tendências e nem de análise espectral do
+óleo do motor.
+A última revisão geral do motor e do distribuidor de combustível foi realizada no dia
+23JUN2016.
+18 de 22
+
+A-089/CENIPA/2017
+j
+PR-MFR
+03JUL2017
+1.20. Utilização ou efetivação de outras técnicas de investigação.
+Não houve.
+2. ANÁLISE.
+Tratava-se de um voo de transporte de passageiros entre os municípios de Cantá, RR
+e Alto Alegre, RR.
+De acordo com informações, o relacionamento entre os funcionários da empresa era
+bom. O clima organizacional, entretanto, se mostrava frágil devido a dois acidentes
+ocorridos em intervalo de um mês. Não foram, porém, encontrados indícios de que tal fato
+tenha influenciado o acidente em tela.
+A aeronave tinha suas inspeções de 50, 100, 200 horas e IAM feitas pela organização
+de manutenção de mesma propriedade do operador. Alguns pilotos reportaram que não
+estavam satisfeitos com a manutenção e que não confiavam no serviço, no entanto, toda a
+documentação estava atualizada.
+Antes do avião iniciar a inspeção de 200 horas, houve pelo menos dois reportes
+verbais de que o motor da aeronave estava "fraco" e tinha pouca tração para decolagem.
+Pilotos informaram que a corrida no solo era maior que o normal e a aeronave
+apresentava dificuldades para subir. A manutenção era notificada verbalmente, entretanto,
+nenhum registro no diário de bordo foi encontrado.
+Os mecânicos confirmaram que
+recebiam as informações verbais e faziam
+a
+verificação de taxa de compressão do motor, sistema de combustível e filtro de óleo. Os
+resultados, segundo eles, estavam dentro do estabelecido no manual do fabricante.
+Entretanto, nenhum registro formal dessas intervenções/verificações de manutenção foi
+encontrado.
+Analisando a tabela do Service Manual produzido pelo fabricante da aeronave
+dedicada à solução de problemas no motor IO-520-L-12B, a qual é chamada de Trouble
+Shooting, foi observado que, caso o motor estivesse funcionando com dificuldade (com
+aspereza), uma das causas prováveis do problema poderia ser uma restrição no sistema
+de injeção de combustível.
+Neste caso, era recomendado que fosse feita a limpeza deste sistema e que todas as
+unidades defeituosas fossem substituídas. Tendo em vista a condição em que foi
+encontrada
+a
+tela
+do
+distribuidor de
+combustível,
+pôde-se
+inferir que
+a
+limpeza
+recomendada não foi realizada adequadamente.
+Os mecânicos não informaram como eram realizadas as verificações e não foram
+encontrados registros no diário de bordo acerca das verificações da baixa potência do
+motor. Verificou-se, ainda, que alguns itens importantes previstos no MGO não estavam
+sendo cumpridos.
+Destarte, foi possível observar a existência de práticas informais na organização, tanto
+no âmbito da operação quanto da manutenção, que fragilizavam a segurança de voo, cujos
+reflexos puderam ser observados nesta ocorrência.
+O sobrevivente informou que percebeu a aeronave em atitude cabrada, sinalizando
+uma possível tentativa do piloto de passar por cima das árvores, porém o estabilizador
+horizontal colidiu contra a copa de uma árvore e se desprendeu da aeronave, causando a
+perda parcial de comando de arfagem. Com isso, ocorreu a perda de controle da aeronave
+que caiu na seqüência.
+A falta de potência do motor pode estar relacionada com vazamento nas válvulas dos
+cilindros 1, 4, 5 e 6, permitindo a fuga da mistura ar/combustível durante o tempo de
+19 de 22
+
+I
+A-089/CENIPA/2017
+compressão e provocando baixa eficiência na queima dentro da câmara de combustão. Os
+cilindros 1 e 4 não passaram no teste GO/NO GO.
+O chumbo encontrado na tela do filtro de distribuição de combustível obstruiu
+parcialmente a passagem de combustível para os bicos, reduzindo o fornecimento de
+gasolina para os cilindros.
+A inspeção de 200 horas prevista no manual da aeronave previa a verificação do
+distribuidorde combustível (aranha), somente quando da ocorrência de vazamento, ou seja,
+caso ocorresse entupimento, sem vazamento, não havia inspeção in loco na tela.
+Com isso, verifica-se que problemas no motor tiveram influência no acidente. O motor
+encontrava-se com desgastes característicos de operação quente, relacionada com
+utilização de mistura de combustível pobre, ou seja, mais ar e menos combustível.
+Adecolagem é uma fase que exige o máximo de potênciado motor para o avião atingir
+a velocidade para sair do solo e, em seguida, a velocidadede subida até o nível de cruzeiro.
+Com a aeronave no seu peso máximo de decolagem e com as discrepâncias
+relacionadas acima, o motor não conseguiu atingir a potência necessária e, como
+conseqüência, não atingiu a velocidade de subida, perdendo altura, o que levou à colisão
+contra a vegetação e posteriormente contra o solo.
+Após a ocorrência, houve uma mudança no nome da empresa que operava a
+aeronave. De acordo com a Portaria n° 2.408/SAS, de 03AG02018, o nome Paramazônia
+Táxi Aéreo LIDA. foi alterado para Voare Táxi Aéreo LTDA. Novos gestores assumiram a
+direção da empresa e substituíram os diretores de operações, de manutenção e o Gerente
+da Segurança Operacional. Aorganizaçãode manutençãotambémteve seu nomealterado
+para Voare, de acordo com o Certificado de Organização de Manutenção (COM) n° 1506-
+61/ANAC, datado de 19OUT2018.
+3. CONCLUSÕES.
+3.1. Fatos.
+a) o piloto estava com o Certificado Médico Aeronáutico (CMA) válido;
+b) o piloto estava com a habilitação de Avião Monomotor Terrestre (MNTE) válida;
+c) o piloto estava qualificado e possuía experiência no tipo de voo;
+d) a aeronave estava com o Certificado de Aeronavegabilidade (CA) válido;
+e) a aeronave estava dentro dos limites de peso e balanceamento;
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas;
+g) os serviços de manutenção foram considerados periódicos, porém não adequados;
+h) as condições meteorológicas eram propícias à realização do voo;
+i) o relato das discrepâncias da aeronave era feito verbalmente;
+j) o embarque dos passageiros foi realizado com o motor em funcionamento;
+k) não houve instruções aos passageiros quanto aos procedimentos de emergência;
+I) a aeronave decolou para realizar transporte de pessoal;
+m)logo após a decolagem, a aeronave colidiu o estabilizador esquerdo contra uma
+árvore;
+n) houve desprendimento do profundor esquerdo;
+o) as pás da hélice estavam amassadas para trás;
+—
+_ _ _ _ _
+
+A-089/CENIPA/2017
+j PR-MFR
+03JUL2017
+p) a tela do filtro do distribuidor de combustível estava parcialmente bloqueada por pó
+de chumbo;
+q) as válvulas de exaustão dos cilindros 1, 4, 5 e 6 estavam com vazamento;
+r) três tuchos hidráulicos apresentavam desgaste excessivo;
+s) não havia manifesto de carga e relação de passageiros;
+t) a aeronave ficou destruída;
+u) um passageiro sofreu lesões graves; e
+v) o piloto e três passageiros sofreram lesões fatais.
+3.2. Fatores contribuintes.
+-
+Cultura organizacional - contribuiu.
+As práticas informais adotadas na organização, tanto notocanteà operaçãoquanto à
+manutenção, demonstraram fragilidades existentes na cultura organizacional, que
+favoreceram a redução dos níveis de segurança da operação.
+-
+Manutenção da aeronave - contribuiu.
+Asverificações dos relatos verbais eramfeitas baseadas em confiança, pois não havia
+registro escrito no Diário de Bordo. Além disso, o motor apresentava desgaste excessivo
+de peças, comprometendo seu funcionamento.
+-
+Processos Organizacionais - contribuiu.
+A ausência de uma adequada gestão dos processos organizacionais, referentes à
+operação e à manutenção de aeronaves, permitiu a adoção de condutas inseguras e ações
+informais, que comprometeram a realização do voo com segurança.
+-
+Supervisão gerencial - contribuiu.
+Houve inadequada supervisão dos procedimentos, tais como a falta de monitoramento
+de tendências e de análise espectral de óleo, relatos verbais aos mecânicos, em vez de
+lançamento das discrepâncias no diário de bordo.
+Afalta de supervisão adequada possibilitou que as falhas na manutenção da aeronave
+passassem despercebidas.
+4. RECOMENDAÇÕES DE SEGURANÇA
+Proposta de uma autoridade de investigação de acidentes com base em informações
+derivadas de uma investigação,feita com a intenção deprevenir ocorrências aeronáuticas e que
+em nenhumcasotem como objetivo criar umapresunção deculpaou responsabilidade. Além das
+recomendações de segurança decorrentes de investigações de ocorrências aeronáuticas,
+recomendaçõesdesegurançapodem resultar dediversasfontes, incluindo atividadesdeprevenção.
+Em consonância com a Lei n" 7.565/1986, as recomendações são emitidas unicamente em
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13
+"Protocolos deInvestigação deOcorrênciasAeronáuticas daAviação Civil conduzidaspeloEstado
+Brasileiro".
+Recomendações emitidas no ato da publicação deste relatório.
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se:
+71 Hp 77
+
+L2017
+I
+III IIII 1'Htis^BaJ
+PR-MFR
+03JUL2017
+A-089/CENIPA/2017 -01
+Emitida em:
+idê. Ip^/9
+Divulgar os ensinamentos colhidos na presente investigação, a fim de alertar operadores e
+organizações de manutenção sobre a importância de se verificar, durante os procedimentos
+de manutenção corretiva as condições do sistema de combustível dos motores IO-520-L-
+12B não somente quanto a vazamentos, mas também quanto à possibilidade deste sistema
+estar contaminado por material estranho.
+A-089/CENIPA/2017 -02
+Emitida em: OJí !cE Ic^J^
+Atuar junto à VOARE Táxi Aéreo Ltda., a fim de que aquela organização demonstre que
+possui e aplica todos os recursos necessários à adequada prestação de serviços de
+manutenção nas aeronaves CESSNA, modelo 21OM, e nos motores Continental, modelo
+IO-520-L-12B, conforme preconiza a legislação em vigor, os respectivos manuais técnicos
+e a Lista de Capacidades da empresa.
+A-089/CENIPA/2017 - 03
+Emitida em: Of> 1 (£ lc2o/9
+Atuar junto à VOARE Táxi Aéreo Ltda., a fim de que aquele operador aperfeiçoe seus
+mecanismos administrativos e
+operacionais de reportes de anormalidade em suas
+aeronaves, realizados pelos tripulantes aos profissionais de manutenção, e de escrituração
+dos serviços executados, como forma de prevenir ocorrências aeronáuticas.
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS.
+A ANAC realizou duas auditorias na empresa, uma em julho de 2017 e outra em
+outubro de 2017.
+Em,
+i
+Brig Ar FREDERIÇO ALBERTQlVIARGGNDES FELIPE
+^Chefedo GENIPA
+Aprovo o Relatório Final de Investigação
+Ten Brig Ar ANTONIO CARLOS MORETTI BERMUDEZ
+Comandante da Aeronáutica
+22 de 22

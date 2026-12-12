@@ -1,0 +1,451 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+01ABR2021 
+- 
+12:45 (UTC) 
+ 
+SERIPA III 
+ 
+A-053/CENIPA/2021 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+PLANURA 
+ 
+PLANURA 
+ 
+MG 
+ 
+20°07’57”S 
+048°42’03”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-WQY 
+ 
+AIR TRACTOR 
+ 
+AT-401B 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+PARTICULAR 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+1 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+2 de 9 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Brigadeiro Fábio Pereira da Silveira (SJIL), 
+Tupaciguara, MG, com destino ao Aeródromo Chafei Amsei (SNBA), Barretos, SP, por volta 
+das 11h45min (UTC), a fim de realizar um voo privado, com um piloto a bordo. 
+Durante o voo, ocorreu falha do motor e a aeronave realizou um pouso de emergência 
+em campo não preparado. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto da aeronave. 
+ 
+Figura 1 – Registro da situação dos destroços do PT-WQY. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com as habilitações de Avião Monomotor Terrestre (MNTE) e de 
+Piloto Agrícola – Avião (PAGA) em vigor. O seu Certificado Médico Aeronáutico (CMA) 
+também estava válido. 
+O PIC relatou dispor de cerca de 3.000 horas totais de voo. Os últimos voos, antes da 
+ocorrência e lançados no diário de bordo da aeronave acidentada, ocorreram em 
+31MAR2021, tendo sido registrados três pousos e um total de 3 horas e 30 minutos nas 
+últimas 24 horas.  
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-WQY era um AIR TRACTOR AT-401B, de Serial Number (SN – 
+número de série) 401B1110, fabricada em 1999, e estava inscrita na Categoria de Registro 
+de Serviços Aéreos Privados (TPP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice estavam com as escriturações desatualizadas. 
+O motor que equipava a aeronave era um Pratt & Whitney Wasp R-1340-AN-1 de SN 
+PC-513964. Com relação a tal modelo, estavam previstos, na respectiva especificação de 
+tipo aprovada, potência máxima contínua de 550 HP e 2.200 RPM.  
+A última inspeção, do tipo “100 horas”, foi realizada em 30OUT2020 pela Organização 
+de Manutenção (OM) MANAV Manutenção de Aeronaves Ltda., tendo a aeronave voado 3 
+horas e 30 minutos desde a inspeção.
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+3 de 9 
+Por ocasião dessa inspeção, constava instalado o carburador Part Number (PN – 
+número de peça) NAY9E1, SN 5885385, no sistema de alimentação de combustível, 
+segundo o Mapa Informativo de Controle de Componentes datado de 30OUT2020 e emitido 
+pela OM acima referida. 
+O manual de manutenção do motor Pratt & Whitney Maintenance Manual Wasp Jr. 
+(R-985) and Wasp (R-1340), revisão de março de 1973, informava que o modelo R-1340-
+AN-1 era equipado com carburador float-type (tipo boia), o mesmo PN que constava como 
+instalado no Mapa Informativo de Controle de Componentes.  
+Quanto ao funcionamento, o citado manual descrevia que este tipo de carburador 
+dosava o combustível em proporção ao fluxo de massa de ar para o motor, em função da 
+posição determinada pelo acelerador. Após ser dosado, o combustível era injetado na 
+massa de ar, misturado completamente, vaporizado e, em seguida, conduzido através dos 
+dutos e das válvulas de admissão. 
+1.4. Exames, testes e pesquisas 
+O documento Type Certificate Data Sheet (TCDS – folha de dados de certificado de 
+tipo), EA 8801-10, de 05FEV2018, referente à certificação de projeto de tipo do avião AT-
+401B, prescrevia que o motor da aeronave deveria ser equipado com carburador, conforme 
+destacado na Figura 2 a seguir. 
+ 
+Figura 2 – Especificação de carburador da aeronave AT-401B.  
+Fonte: TCDS EA-8801-10 da ANAC, de 05FEV2018. 
+Contudo, ao examinar o motor do PT-WQY, a Comissão de Investigação SIPAER não 
+encontrou o carburador instalado. Constatou, ainda, a instalação de dispositivo, 
+compreendendo partes e peças adicionais, com fixação à sua parte frontal e com indicação 
+de ligação à alimentação da mistura de ar-combustível para cilindros do motor, configuração 
+que não estava prevista no manual de manutenção do motor (Figuras 3 a 5).
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+4 de 9 
+ 
+Figura 3 – Vista frontal do motor R-1340-AN-1.  
+Fonte: Pratt & Whitney Maintenance Manual Wasp Jr. (R-985) and Wasp (R-1340), 
+revisão de março de 1973. 
+ 
+Figura 4 – Detalhe da instalação de dispositivo, não previsto em manual de manutenção, 
+fixado no motor do PT-WQY.  
+  
+Figura 5 – Detalhe da instalação de dispositivo, não previsto em manual de manutenção, 
+fixado no motor do PT-WQY.
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+5 de 9 
+De acordo com a base de certificação do projeto da aeronave, mencionada no TCDS 
+EA 8801-10, o sistema de combustível deveria atender aos requisitos do apêndice B do 
+Civil Aeronautics Manual (CAM – manual de aeronáutica civil) n° 8, da Autoridade de 
+Aviação Civil dos Estados Unidos, vigente em 15NOV1951, incluindo emendas até 
+20JAN1956, como mostrado na Figura 6. 
+ 
+Figura 6 – Referência sobre requisitos para sistemas – base certificação da aeronave 
+AT-401B.  
+Fonte: TCDS EA-8801-10 da ANAC, de 05FEV2018  
+Tais critérios de aeronavegabilidade especificados no item 42 Fuel System do CAM 8, 
+estipulavam que o sistema de combustível deveria ser construído e possuir arranjo de modo 
+a assegurar o fornecimento de combustível para o motor, em pressão e vazão adequadas, 
+para o seu funcionamento apropriado, sob todas as condições normais de operação. Em 
+adição, deveria ser demonstrada a capacidade de o sistema de combustível fornecer a 
+vazão de combustível requerida: 
+CAM 8 
+Appendix B 
+Airworthiness Criteria for Agricultural and Similar Special Purpose Aircraft 
+.42 Fuel System 
+The fuel system should be constructed and arranged in a manner to assure 
+the provision of fuel to each engine at a flow rate and pressure adequate for 
+proper engine functioning under all normal conditions of operation, and also 
+to minimize the possibility of the formation of vapor lock in the system. (grifo nosso) 
+.421 Fuel Flow Rate 
+The ability of the fuel system to provide the required fuel flow rate should be 
+demonstrated, with the airplane in the attitude corresponding to the best angle of 
+climb at minimum weight, and at a pressure not less than the minimum permissible 
+for satisfactory engine operation with the particular carburetor setting 
+employed. ([grifo nosso) 
+[…]  
+Sobre a realização de alterações na célula, motor, hélice, acessório, componente ou 
+suas partes, o RBAC 43 – Manutenção, Manutenção Preventiva, Reconstrução e Alteração, 
+Emenda n°04, de 02AGO2019, vigente à época do acidente, estabelecia o seguinte:
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+6 de 9 
+RBAC 43 
+Anexo A 
+A43.1 Grandes alterações, grandes reparos e manutenção preventiva 
+(a) Grandes alterações 
+[...] 
+(1) (xii) alterações no projeto básico dos sistemas elétrico, aviônico, hidráulico, 
+de combustível, de óleo, de refrigeração, de aquecimento, de pressurização, de 
+degelo ou de exaustão; (grifo nosso) 
+[...]  
+43.7 Pessoas autorizadas a aprovar o retorno ao serviço de um artigo após 
+manutenção, manutenção preventiva, reconstrução e alteração 
+[...] 
+(i)-I Uma pessoa somente pode aprovar o retorno ao serviço de um artigo que tenha 
+sido submetido a grande reparo ou grande alteração se ela for autorizada  
+conforme esta seção e se estes serviços foram executados com base em dados 
+técnicos aprovados, exceto como previsto no parágrafo 43.1(d). (grifo nosso) 
+[...]  
+Quanto à execução da manutenção para assegurar adequada condição de 
+aeronavegabilidade continuada da aeronave, o RBAC 91, vigente à época do acidente, 
+estabelecia o seguinte em sua seção 91.405: 
+91.405 Manutenção requerida 
+Cada proprietário ou operador de uma aeronave: 
+(a) deve ter essa aeronave inspecionada segundo esta Subparte e deve, entre 
+inspeções 
+obrigatórias, 
+reparar 
+discrepâncias 
+que 
+eventualmente 
+apareçam, conforme previsto no RBAC n° 43, exceto como previsto no 
+parágrafo (c) desta seção;  
+(b) deve assegurar-se de que o pessoal de manutenção tenha feito as 
+anotações apropriadas nos registros de manutenção de aeronave, 
+indicando que esta tenha sido aprovada para retorno ao serviço; (grifo 
+nosso) 
+[...]  
+Todavia, não foram identificadas especificações previstas pelo fabricante, ou 
+encontrados outros dados técnicos aprovados para a realização da alteração no projeto 
+básico do sistema de combustível do PT-WQY, tampouco foram localizados, nas 
+cadernetas de célula e de motor apresentadas à Comissão, os registros requeridos da 
+aprovação para retorno ao serviço da aeronave após a execução de tal alteração. 
+1.5. Informações adicionais 
+Tratava-se de um voo privado conduzido segundo o Regulamento Brasileiro de 
+Aviação Civil (RBAC) nº 91, Emenda 02, de 12FEV2021, que estabelecia os Requisitos 
+Gerais de Operação para Aeronaves Civis.  
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+Segundo o relato do piloto, o voo em rota transcorria normalmente até que o motor 
+começou a falhar, perdendo potência gradativamente. O piloto tentou efetuar um pouso de 
+emergência em pista não cadastrada, no município de Planura, MG, localizada a cerca de 
+27 milhas do aeródromo de destino, como mostrado no croqui da Figura 7.
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+7 de 9 
+ 
+Figura 7 – Croqui da trajetória da aeronave até o local da ocorrência. 
+Fonte: adaptado do Google Earth. 
+A aeronave não conseguiu chegar à pista e acabou colidindo contra alguns arbustos 
+a poucos metros da cabeceira, ficando sem controle e desviando-se para a esquerda. 
+Na sequência, chocou-se contra uma árvore de médio porte, provocando a separação 
+estrutural da aeronave em duas partes. A parte traseira ficou junto à árvore e a dianteira 
+deslocou-se mais alguns metros, ocorrendo, em seguida, fogo na mesma (Figuras 8 e 9). 
+ 
+Figura 8 – Parte traseira da aeronave. 
+ 
+Figura 9 – Registro da parte dianteira da aeronave após o fogo.
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+8 de 9 
+2. ANÁLISE (Comentários / Pesquisas) 
+O piloto possuía a licença de PCM, estava com as habilitações de MNTE e PAGA em 
+vigor, assim como o seu CMA estava vigente. O PIC atendia aos requisitos regulamentares, 
+estando, portanto, qualificado para a realização do voo, tendo reportado que possuía cerca 
+de 3.000 horas totais de voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+Considerando a falha do motor relatada pelo piloto, o motor foi verificado após a 
+ocorrência, a fim de determinar as condições de operação que poderiam ter concorrido para 
+o acidente. 
+Essa verificação constatou que o motor da aeronave não estava equipado com 
+carburador, além disso possuía instalado um dispositivo adicional, compreendendo partes 
+e peças com indicação de ligação ao sistema de alimentação de combustível. Não foi 
+possível identificar quando ocorreram as alterações observadas. 
+Entretanto, considerando o tempo decorrido desde a última manutenção programada 
+e as horas de operação acumuladas após essa manutenção, é possível que as alterações 
+no sistema já estivessem implementadas por ocasião da última inspeção quando a 
+aeronave foi dada como aeronavegável. 
+A análise das evidências, considerando que tal configuração não estava prevista em 
+manual do fabricante do motor, na especificação de tipo do fabricante da aeronave, ou em 
+outros dados técnicos requeridos, apontou para a realização de uma grande alteração não 
+aprovada, envolvendo a alimentação de combustível da aeronave.  
+Como consequência da grande alteração em sistema crítico, sem a aprovação 
+prevista, não foi demonstrado que o sistema de combustível da aeronave cumpria com os 
+requisitos de aeronavegabilidade aplicáveis ao projeto, inclusive se fornecia combustível ao 
+motor, com pressão e vazão adequadas, em todas as condições normais de voo para a 
+operação segura da aeronave.  
+A operação em desacordo com as regulamentações aeronáuticas em vigor pode 
+implicar níveis de segurança abaixo dos mínimos aceitáveis estabelecidos pelo Estado 
+Brasileiro. 
+Ao se deixar de observar os níveis mínimos de segurança definidos pelo Estado 
+Brasileiro, garantidos por meio do cumprimento dos RBAC, pode-se criar condições 
+inseguras latentes, as quais deverão ser eliminadas ou mitigadas por meio do cumprimento 
+da própria regulamentação.    
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA em vigor; 
+b) o piloto estava com as habilitações de aeronave MNTE e PAGA em vigor; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) a aeronave decolou de SJIL a fim de realizar voo privado;
+
+A-053/CENIPA/2021 
+ 
+PT-WQY 
+01ABR2021 
+ 
+9 de 9 
+i) durante o voo em rota, o motor começou a falhar, perdendo potência; 
+j) o piloto tentou efetuar um pouso de emergência em pista não cadastrada, no 
+município de Planura, MG; 
+k) a aeronave não conseguiu chegar à pista e acabou colidindo contra arbustos antes 
+da cabeceira; 
+l) ocorreu a separação estrutural da aeronave em duas partes e a parte dianteira 
+incendiou-se; 
+m) constatou-se que o sistema de combustível da aeronave não estava equipado com 
+carburador; 
+n) foram encontradas evidências de grande alteração no sistema de combustível do 
+motor do PT-WQY, sem que houvesse especificações do fabricante para tal 
+modificação; 
+o) não foram encontrados dados técnicos aprovados para essa grande alteração nas 
+cadernetas de célula e de motor apresentadas; 
+p) a aeronave teve danos substanciais; e 
+q) o piloto saiu ileso. 
+3.2 Fatores Contribuintes 
+- Manutenção – indeterminado; 
+- Outro (Instalação de grande alteração não aprovada) – contribuiu; e 
+- Outro (Falta de aderência às normas e regulamentos) – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-053/CENIPA/2021 - 01  
+ 
+ 
+ 
+                    Emitida em: 09/12/2025 
+Divulgar os ensinamentos colhidos na presente investigação aos operadores da aviação 
+agrícola, alertando sobre os riscos decorrentes de alterações não aprovadas na aeronave, 
+seus sistemas ou componentes, bem como sobre a importância do correto controle da 
+manutenção, para assegurar o atendimento às especificações previstas e a conservação 
+das aeronaves em adequadas condições de aeronavegabilidade. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 9 de dezembro de 2025.

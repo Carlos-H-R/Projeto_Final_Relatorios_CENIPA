@@ -1,0 +1,170 @@
+arquivo,fator_atribuido,vezes_no_teste,erros_melhor_modelo,taxa_erro
+79536_PTRXI.pdf,Conformidade Regulatória (RBAC 91),4,4,1.0
+78200_PRTLZ.pdf,"Sistemas, Motor e Manutenção",3,2,0.667
+78608_PTLNG.pdf,"Sistemas, Motor e Manutenção",8,5,0.625
+67066_PTIYB.pdf,"Sistemas, Motor e Manutenção",9,5,0.556
+77636_PRSKK.pdf,Operação em Voo e Terreno,7,3,0.429
+80369_PTONJ.pdf,Operação em Voo e Terreno,11,4,0.364
+79035_PRTOS.pdf,"Sistemas, Motor e Manutenção",6,2,0.333
+80581_PTUNT.pdf,"Sistemas, Motor e Manutenção",6,2,0.333
+66645_PTUJL.pdf,"Sistemas, Motor e Manutenção",3,1,0.333
+60924_PTPAC.pdf,"Sistemas, Motor e Manutenção",10,3,0.3
+78712_PTVIZ.pdf,Operação em Voo e Terreno,11,3,0.273
+61053_PRYMO.pdf,Operação em Voo e Terreno,5,1,0.2
+78612_PTNMJ.pdf,"Sistemas, Motor e Manutenção",11,2,0.182
+79097_PTUVY.pdf,"Sistemas, Motor e Manutenção",11,2,0.182
+66522_PTAXY.pdf,"Sistemas, Motor e Manutenção",6,1,0.167
+66880_PTKGC.pdf,Operação em Voo e Terreno,7,1,0.143
+78350_PTICN.pdf,Conformidade Regulatória (RBAC 91),7,1,0.143
+79301_PTUTH.pdf,Operação em Voo e Terreno,8,1,0.125
+77271_PTFFG.pdf,"Sistemas, Motor e Manutenção",9,1,0.111
+78550_PTVUU.pdf,Operação em Voo e Terreno,9,1,0.111
+77441_PTJVL.pdf,Operação em Voo e Terreno,10,1,0.1
+78183_PRRFB.pdf,Operação em Voo e Terreno,11,1,0.091
+60689_PRJLA.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+60694_PTHUC.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
+60721_PTVYJ.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
+60728_PTVUA.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+60800_PPLMM.pdf,Operação em Voo e Terreno,7,0,0.0
+60859_PTUQJ.pdf,Operação em Voo e Terreno,7,0,0.0
+60862_PTAHE.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+60882_PRZRA.pdf,Operação em Voo e Terreno,11,0,0.0
+60892_PPJBL.pdf,Operação em Voo e Terreno,8,0,0.0
+60922_PPMBN.pdf,Operação em Voo e Terreno,9,0,0.0
+60974_PRCRF.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+61003_PRGKG.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+61051_PTVLI.pdf,Operação em Voo e Terreno,6,0,0.0
+65218_PRTAC.pdf,Operação em Voo e Terreno,10,0,0.0
+65383_PTDJH.pdf,Operação em Voo e Terreno,8,0,0.0
+65425_PTUUW.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+65469_PRMJW.pdf,Operação em Voo e Terreno,11,0,0.0
+65490_PTEFQ.pdf,Operação em Voo e Terreno,8,0,0.0
+65493_PPMMJ.pdf,Operação em Voo e Terreno,4,0,0.0
+65548_PTKEX.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+65569_PTDTW.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+65717_PRJVF.pdf,Operação em Voo e Terreno,5,0,0.0
+65815_PRDYD.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+65923_PTWEB.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+65982_PTIBL.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+66022_PRIDR.pdf,Operação em Voo e Terreno,8,0,0.0
+66049_PRUAM.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+66086_PTREI.pdf,Operação em Voo e Terreno,10,0,0.0
+66128_PRAJF.pdf,Operação em Voo e Terreno,7,0,0.0
+66131_PTWQR.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+66192_PTRFK.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+66309_PRSOM.pdf,Operação em Voo e Terreno,10,0,0.0
+66349_PRLKA.pdf,Operação em Voo e Terreno,5,0,0.0
+66451_PTWBO.pdf,Operação em Voo e Terreno,5,0,0.0
+66503_PTWFV.pdf,Operação em Voo e Terreno,10,0,0.0
+66585_PPEPB.pdf,Operação em Voo e Terreno,8,0,0.0
+66613_PRFOG.pdf,Operação em Voo e Terreno,10,0,0.0
+66616_PTMEA.pdf,Operação em Voo e Terreno,7,0,0.0
+66639_PTXTU.pdf,Operação em Voo e Terreno,7,0,0.0
+66646_PTYZM.pdf,Operação em Voo e Terreno,6,0,0.0
+66843_PTLHT.pdf,Operação em Voo e Terreno,8,0,0.0
+66953_PRMFR.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+66962_PTWBP.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
+66987_PTAOM.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+67040_PTLKX.pdf,"Sistemas, Motor e Manutenção",13,0,0.0
+67058_PRPRF.pdf,Operação em Voo e Terreno,10,0,0.0
+67137_PUMON.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+77278_PTJVM.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+77301_PTUZI.pdf,"Sistemas, Motor e Manutenção",14,0,0.0
+77304_PTURV.pdf,Operação em Voo e Terreno,10,0,0.0
+77316_PRMFP.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+77354_N154KQ.pdf,Operação em Voo e Terreno,10,0,0.0
+77424_PRMPE.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
+77439_PRXLX.pdf,Operação em Voo e Terreno,6,0,0.0
+77474_PTSNC.pdf,"Sistemas, Motor e Manutenção",3,0,0.0
+77505_PTRHM.pdf,Operação em Voo e Terreno,7,0,0.0
+77544_PTNRR.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+77653_PUFSZ.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+77660_PRSER.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+77667_PTOQX.pdf,Operação em Voo e Terreno,10,0,0.0
+77670_PTAVO.pdf,Operação em Voo e Terreno,4,0,0.0
+77675_PTWUL.pdf,Operação em Voo e Terreno,5,0,0.0
+77717_PRVEC.pdf,Operação em Voo e Terreno,4,0,0.0
+77726_PTFJS.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+77770_PRCOW.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+77786_PTUMY.pdf,Operação em Voo e Terreno,8,0,0.0
+77819_PTVOP.pdf,Operação em Voo e Terreno,6,0,0.0
+77830_PTIXC.pdf,Operação em Voo e Terreno,5,0,0.0
+77847_PTGFO.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+77852_PUJYZ.pdf,Conformidade Regulatória (RBAC 91),3,0,0.0
+77864_PTBYQ.pdf,Operação em Voo e Terreno,10,0,0.0
+77868_PRACF.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+77878_PTUCP.pdf,Operação em Voo e Terreno,8,0,0.0
+77893_PRWLL.pdf,Operação em Voo e Terreno,5,0,0.0
+77895_PRRCJ.pdf,Operação em Voo e Terreno,7,0,0.0
+77995_PTBMZ.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
+78058_PRDMC.pdf,Operação em Voo e Terreno,10,0,0.0
+78103_PTMXA.pdf,Operação em Voo e Terreno,7,0,0.0
+78147_PTWGV.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
+78160_PTRON.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+78162_PRACR.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+78175_PTLJN.pdf,Conformidade Regulatória (RBAC 91),5,0,0.0
+78176_PTLJS.pdf,Operação em Voo e Terreno,8,0,0.0
+78198_PUBTO.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+78311_PTUMV.pdf,"Sistemas, Motor e Manutenção",14,0,0.0
+78314_PPJLB.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+78372_PTKIL.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+78390_PUDVD.pdf,Operação em Voo e Terreno,7,0,0.0
+78430_PTUOL.pdf,Operação em Voo e Terreno,6,0,0.0
+78432_PUBIA.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+78532_PTHPG.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+78552_PRRCS.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+78607_PTGYT.pdf,Operação em Voo e Terreno,5,0,0.0
+78619_PTUYJ.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+78695_PTKLO.pdf,Operação em Voo e Terreno,5,0,0.0
+78703_PPMMG.pdf,Operação em Voo e Terreno,9,0,0.0
+78735_PUFNA.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+78737_PRZLB.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+78743_PTNXT.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+78752_PTURD.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+78764_PUSUC.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
+78765_PRRAU.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+78768_PUSRT.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+78774_PTYZF.pdf,Operação em Voo e Terreno,7,0,0.0
+78832_PTLTJ.pdf,Operação em Voo e Terreno,10,0,0.0
+79034_PTUXJ.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
+79042_PTUAA.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
+79043_PPZCG.pdf,Conformidade Regulatória (RBAC 91),10,0,0.0
+79060_PPSCS.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+79121_PRCJD.pdf,Operação em Voo e Terreno,9,0,0.0
+79124_PUJJL.pdf,Conformidade Regulatória (RBAC 91),10,0,0.0
+79128_PTUXY.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+79129_PTOST.pdf,Operação em Voo e Terreno,10,0,0.0
+79131_PTUMC.pdf,Operação em Voo e Terreno,6,0,0.0
+79179_PPWFM.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+79195_PTVFW.pdf,"Sistemas, Motor e Manutenção",3,0,0.0
+79198_PTUGA.pdf,Operação em Voo e Terreno,6,0,0.0
+79199_PTGQI.pdf,Operação em Voo e Terreno,10,0,0.0
+79206_PTAOP.pdf,Operação em Voo e Terreno,9,0,0.0
+79213_PPFLF.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
+79223_PPDXR.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+79232_PRSPI.pdf,Operação em Voo e Terreno,8,0,0.0
+79317_PTOBU.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
+79323_PPGJH.pdf,Operação em Voo e Terreno,8,0,0.0
+79359_PUACR.pdf,Conformidade Regulatória (RBAC 91),9,0,0.0
+79397_PTUGO.pdf,Operação em Voo e Terreno,7,0,0.0
+79414_PTIZO.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+79423_PRSOH.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+79494_PRAAT.pdf,Operação em Voo e Terreno,6,0,0.0
+79497_PRBSR.pdf,Operação em Voo e Terreno,6,0,0.0
+79565_PTNDL.pdf,Conformidade Regulatória (RBAC 91),5,0,0.0
+79599_PRMJZ.pdf,Operação em Voo e Terreno,12,0,0.0
+79619_PTRPU.pdf,Conformidade Regulatória (RBAC 91),7,0,0.0
+79798_PRTCE.pdf,Operação em Voo e Terreno,9,0,0.0
+79961_PREJR.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
+80011_PTWQY.pdf,Operação em Voo e Terreno,5,0,0.0
+80073_PRZSF.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
+80402_PRYRH.pdf,Operação em Voo e Terreno,10,0,0.0
+80406_PPWRS.pdf,Operação em Voo e Terreno,8,0,0.0
+80685_PRSAO.pdf,Operação em Voo e Terreno,9,0,0.0
+80797_PPGEJ.pdf,Operação em Voo e Terreno,8,0,0.0
+81263_PRCOL.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+81673_PTUVC.pdf,Operação em Voo e Terreno,5,0,0.0
+81732_PUDAY.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+82458_PTGGU.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
+83193_PTBXF.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
+PS-XEU_15_02_2025-PORT.PUB..pdf,Operação em Voo e Terreno,5,0,0.0
