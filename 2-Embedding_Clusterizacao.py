@@ -34,6 +34,13 @@ STOPWORDS_PT = [
     "pelas", "pelo", "pelos", "por", "qual", "quando", "que", "se", "sem",
     "ser", "seu", "seus", "sua", "suas", "são", "também", "ter", "tinha",
     "um", "uma", "uns", "umas", "durante", "após", "antes", "sobre", "até",
+    "ainda", "assim", "bem", "cada", "caso", "dia", "dois", "duas", "ele",
+    "ela", "eles", "elas", "então", "essa", "esse", "esta", "este", "estava",
+    "fato", "forma", "havia", "meio", "mesmo", "muito", "nem", "outra",
+    "outro", "parte", "pois", "ponto", "possui", "pode", "poderia", "qualquer",
+    "relacao", "relação", "sendo", "sido", "somente", "tanto", "tempo",
+    "toda", "todo", "todos", "vez", "aeronave", "voo", "piloto", "relatorio",
+    "relatório", "cenipa", "fl", "figura", "acidente", "ocorrência", "ocorrencia",
 ]
 
 # --- EXPRESSÕES REGULARES PARA RECORTE DAS SEÇÕES NARRATIVAS ---
