@@ -1,0 +1,721 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+01JUN2023 
+- 
+12:24 (UTC) 
+ 
+SERIPA IV 
+ 
+A-093/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[OTHR] OUTROS    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AV. RAGUEB CHOHFI 
+ 
+SÃO PAULO 
+ 
+SP 
+ 
+23°35’43”S 
+046°27’04”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PP-EOS 
+ 
+HELIBRAS 
+ 
+AS 350 B2 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+POLÍCIA MILITAR DO ESTADO DE SÃO PAULO 
+ 
+ADE 
+ 
+POLICIAL 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+4 
+4 
+- 
+- 
+- 
+- 
+X 
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+4 
+4 
+- 
+- 
+- 
+- 
+  
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+1 
+- 
+- 
+1 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+2 de 14 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo de Campo de Marte (SBMT), São Paulo, SP, para 
+uma missão policial de apoio aeromédico, com dois pilotos e dois Operadores de Suporte 
+Médico (OSM) a bordo. 
+No curso da operação, o helicóptero pousou no local do atendimento. Durante o 
+pouso, o deslocamento de ar oriundo do rotor principal (downwash) provocou o tombamento 
+de objetos no interior de uma loja próxima, tendo atingido uma colaboradora que se 
+encontrava dentro do estabelecimento. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da posição das aeronaves em relação à loja. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Helicóptero (PCH) e estava com a habilitação de Helicóptero Monomotor a Turbina 
+(HMNT) vigente. O seu Certificado Médico Aeronáutico (CMA) estava vigente. 
+Os registros da CIV digital indicaram que o PIC operava aeronaves e AS 350 B2 desde 
+2019 quando iniciou sua atuação como piloto na Unidade Aérea Pública (UAP) da Polícia 
+Militar do Estado de São Paulo e que tinha SBMT como origem ou destino da grande 
+maioria de seus voos. 
+Nos 30 dias anteriores ao acidente, ele operou em trinta e cinco oportunidades. O PIC 
+também possuía registros de voos em aeronaves AS 350 B3, AS 350 BA, entre outras.  
+O piloto Second in Command (SIC – segundo em comando), que ocupava o assento 
+da esquerda, possuía a licença de PCH e estava com a habilitação de HMNT e o CMA 
+vigentes.  
+O SIC, de modo semelhante ao PIC, também havia realizado a maior parte de seus 
+voos em aeronaves AS 350 B2 e a maioria partindo de SBMT, sua base operacional. Nos 
+30 dias que antecederam o voo da ocorrência, ele operou em treze oportunidades. Também 
+possuía registros de voos em AS 350 B3 e AS 350 BA, entre outras. 
+O Pilot Flying (PF – piloto que opera), que estava efetivamente exercendo o controle 
+da aeronave, no assento da direita, era o PIC. O Pilot Monitoring (PM – piloto que monitora), 
+que exercia a função de segundo em comando, estava sentado no assento da esquerda.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+3 de 14 
+Os OSM não possuíam licenças ou habilitações registradas na Agência Nacional de 
+Aviação Civil (ANAC). As suas funções e treinamentos eram específicas, em conformidade 
+com a seção 90.221 do Regulamento Brasileiro da Aviação Civil (RBAC) nº 90, Emenda nº 
+01, de 09NOV2022, o qual estabelecia os Requisitos para Operações Especiais de Aviação 
+Pública. 
+O OSM que ocupava o assento da esquerda, era enfermeiro militar e o OSM que 
+ocupava o assento da direita era médico militar. Ambos iniciaram suas formações 
+operacionais na Divisão de Medicina de Aviação da própria UAP da Polícia Militar do Estado 
+de São Paulo (PMESP), em São Paulo, SP, seguindo os treinamentos previstos em solo, 
+estágio em voo e voos avaliados, em 2010 e 2018, respectivamente. 
+A seção 90.21 – Subparte C – “Requisitos gerais para tripulação” do RBAC 90, em 
+vigor na data do acidente, estabelecia que: 
+(a) Para os efeitos deste Regulamento: 
+(1) tripulação mínima: tripulação definida no certificado de aeronavegabilidade da 
+aeronave; e 
+(2) tripulação operacional: tripulação mínima acrescida do pessoal requerido para a 
+realização das operações especiais de aviação pública. 
+Nota: operadores aerotáticos e de suporte médico, embora componham a tripulação 
+operacional, não são membros da tripulação (tripulantes), conforme definido na 
+seção 90.3. 
+Após a checagem das evidências, foi verificado que os pilotos e os OSM atendiam 
+aos requisitos regulamentares, estando, portanto, qualificados para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PP-EOS era um AS350 B2 “Esquilo” (designador ICAO AS50), de Serial 
+Number (SN – número de série) 3181, fabricada pela Helibras, no ano de 2000, e estava 
+inscrita na Categoria de Registro de Administração Direta Estadual (ADE). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula e motor estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “100 horas”, foi realizada por mecânico do 
+Comando de Aviação da Polícia Militar (CavPM), da PMESP, em 20MAIO2023, estando 
+com 9 horas e 2 minutos voados após a inspeção. 
+A última verificação para revalidação de CVA e as inspeções dos tipos “150 e 600 
+horas”, além de outras tarefas de manutenção, foram realizadas nas instalações da 
+Organização de Manutenção (OM) Helibrás, em São Paulo, SP, sendo concluída em 
+14JUN2022, estando com 353 horas e 32 minutos voados após essa inspeção. 
+A aeronave possuía na ocasião da ocorrência 6.902 horas e 32 minutos totais de voo. 
+Não foram encontradas evidências de falhas da aeronave ou de seus componentes 
+que pudessem ter contribuído para a ocorrência. 
+De acordo com o Manual de Instrução do AS350, Seção 7.1, página 1, a aeronave 
+possuía as dimensões apresentadas na Figura 2.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+4 de 14 
+ 
+Figura 2 – Dimensões do AS-350 B2 – destaque em vermelho para a distância entre as 
+pontas das pás do rotor principal.  
+Fonte: Manual de Instrução Helibras. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações meteorológicas 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo de Campo de Marte (SBMT), distante cerca de 14 NM do local 
+da ocorrência, traziam as seguintes informações: 
+METAR SBMT 011100Z 18003KT 090V230 9999 SCT019 16/16 Q1023 
+METAR SBMT 011200Z 18003KT 140V230 9999 SCT019 18/15 Q1023 
+Verificou-se que as condições estavam propícias à realização do voo, com visibilidade 
+acima de 10 km e poucas nuvens. O vento tinha baixa intensidade, com cerca de 3 kt com 
+variação entre 140º e 230º. 
+A temperatura ambiente estava 18ºC, de acordo com o METAR vigente. 
+Não havia indícios nem reportes de restrições à visibilidade durante aquela operação. 
+1.6. Informações operacionais 
+Tratava-se de uma Operação Especial de Aviação de Segurança Pública, conduzida 
+conforme os requisitos do RBAC 90, Emenda 01, na qual havia dois pilotos e dois 
+profissionais da área de saúde a bordo. 
+O PIC informou que chegou à base operacional em SBMT, assumindo suas atividades 
+por volta das 09h20min (UTC).  
+Após inteirar-se das ocorrências e das atividades realizadas pelas equipes anteriores, 
+realizou a inspeção pré-voo da aeronave, deixando-a preparada para eventual acionamento 
+em missão de resgate aeromédico. Informou, ainda, ter realizado um briefing com a equipe 
+designada para compor sua tripulação. 
+Aproximadamente às 11h50min (UTC), o Centro de Operações da Polícia Militar 
+(COPOM), acionou o CavPM, para apoio de uma operação, devido ao fato de policiais 
+militares terem sido atingidos por disparo de arma de fogo.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+5 de 14 
+Durante a preparação para a decolagem, houve uma coordenação entre os tripulantes 
+operacionais para definir os pormenores da operação no local. 
+Também foi acionado para a missão o PR-SPS (Águia 22). A decolagem do PP-EOS 
+ocorreu, aproximadamente, às 12h10min (UTC), minutos após a saída do Águia 22. 
+No momento da decolagem, o helicóptero estava com 1.909 kg. No momento do 
+pouso, o peso era de, aproximadamente, 1.885 kg. O Peso Máximo de Decolagem (PMD) 
+estabelecido pelo fabricante era de 2.250 kg. 
+A aeronave operava dentro do limite de peso e balanceamento. 
+A rota pretendida, conforme plano de voo sob Visual Flight Rules (VFR – regras de 
+voo visual), previa a decolagem de SBMT às 12h10min (UTC) e pouso às 12h24min (UTC), 
+na Avenida Ragueb Chohfi, altura do nº 3.600, Jardim Três Marias, local da ocorrência. 
+Ao visualizar a avenida e o PR-SPS no solo, o PIC do PP-EOS reduziu a velocidade, 
+de forma que os OSM pudessem abrir as portas da cabine de carga da aeronave, conforme 
+previsto em Procedimento Operacional Padrão da UAP. 
+Já nas proximidades do local destinado ao pouso, o PP-EOS manteve uma altura de 
+segurança, enquanto o PIC realizou um sobrevoo de 360° com curvas pela direita sobre o 
+local.  
+O SIC estabeleceu breve comunicação com a tripulação da aeronave PR-SPS, que já 
+se encontrava em solo, com a finalidade de atualizar-se acerca das condições operacionais 
+no local, incluindo o posicionamento das ambulâncias, a presença de transeuntes nas 
+proximidades da área selecionada para o pouso, as condições de vento e a existência de 
+possíveis obstáculos. 
+Durante a aproximação final, um integrante do CavPM, tripulante da outra aeronave 
+que já estava em solo na localidade, auxiliou no balizamento e nas orientações para o pouso 
+final.  
+Os quatro tripulantes operacionais do PP-EOS concordaram com o posicionamento 
+da aeronave e o espaço restrito definido para o pouso final. Observando o balizador, 
+localizado alguns metros à frente do PR-SPS, e ciente que o vento estava calmo, houve a 
+decisão de pouso em posição relativa de frente para o PR-SPS. 
+O PIC sinalizou a todos que estava iniciando o procedimento final para pouso em área 
+restrita, deslocando a aeronave até a vertical do local escolhido. Nesse momento, o SIC 
+reduziu os volumes dos rádios policial e aeronáutico, mantendo a cabine estéril.  
+Não houve reporte do SIC, nem dos OSM sobre problemas com obstáculos durante o 
+pouso. A avenida onde a aeronave pousou possuía, aproximadamente, 12 metros de 
+largura, com recuo da calçada em um dos seus lados de, aproximadamente, 11 metros. 
+Essa avenida possuía duas faixas de rolamento com sentidos opostos.  
+O PP-EOS pousou no centro de uma dessas faixas, permanecendo com o limite do 
+disco do rotor principal a uma distância horizontal aproximada de 20 metros da porta de 
+acesso do estabelecimento localizado no lado recuado da via (Figura 3).
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+6 de 14 
+ 
+Figura 3 – Croqui do posicionamento das aeronaves em relação ao estabelecimento 
+comercial. 
+Após a aeronave pousar, os tripulantes operacionais desembarcaram e iniciaram suas 
+atividades referentes à missão proposta. Aproximadamente 8 minutos após o pouso final, 
+a tripulação recebeu a informação de que uma pessoa havia sofrido um ferimento 
+provocado pelo sopro do rotor (downwash) dentro de um estabelecimento comercial 
+próximo a área escolhida para o pouso. 
+O referido estabelecimento comercial dispunha de amplos acessos frontais destinados 
+à carga, descarga e exposição de seus produtos (portas e janelas), além de área frontal 
+não pavimentada utilizada para estacionamento e circulação de veículos (Figura 4). 
+ 
+Figura 4 – Vista da entrada do estabelecimento comercial e seus produtos. 
+Fonte: adaptado do Google Earth. 
+As equipes de saúde que atuavam em solo e que já se encontravam no local, 
+realizaram o atendimento à vítima. 
+O CavPM operava segundo os requisitos estabelecidos na Subparte A – Geral, seção 
+90.5, do RBAC 90 e realizava operações aéreas de segurança pública, de urgência e 
+emergência médica, de segurança viária, de proteção ao meio ambiente, e para transporte 
+e proteção de dignatários.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+7 de 14 
+No âmbito das operações do CavPM, verificou-se que a UAP dispunha de um Manual 
+de Operações aprovado em 21NOV2022, o qual estabelecia as diretrizes gerais para a 
+condução das atividades aéreas da unidade.  
+Conforme previsto nesse manual, as operações aéreas deveriam atender aos 
+Procedimentos Operacionais Padrão (POP) previamente estabelecidos, destinados a 
+orientar a execução das missões realizadas. Nesse sentido, o Manual de Operações do 
+CavPM estabelecia, em sua seção B, página 40, que: 
+Toda operação aérea realizada pelo CavPM seguirá um Procedimento Operacional 
+Padrão (POP), estabelecido conforme normas aeronáuticas e da PMESP, definindo 
+como deve ser executada a missão passo a passo, entre outros itens de interesse, 
+devidamente aprovado pelo Comandante da Aviação. 
+O manual ainda informava que tais procedimentos se encontravam organizados em 
+coletânea específica anexada ao Manual de Operações, destinada a detalhar os 
+procedimentos operacionais aplicáveis às diversas modalidades de missão executadas 
+pela unidade. 
+Na sua página 42, o referido manual definia: 
+POUSOS E DECOLAGENS DE ÁREAS NÃO CADASTRADAS 
+As aeronaves em operações aéreas de segurança pública e de defesa civil poderão 
+pousar e decolar de áreas não cadastradas pela ANAC, para embarcar ou 
+desembarcar passageiros, vítimas, pacientes ou tripulantes, bem como para 
+embarcar determinados materiais e equipamentos, desde que cumpram a 
+normatização vigente e os procedimentos previstos em POP específico. 
+ÁREA RESTRITA 
+É toda área que não possui homologação para operações de pouso ou de 
+decolagem com helicóptero por parte dos órgãos aeronáuticos. Podem apresentar 
+obstáculos que dificultem uma aproximação com a aeronave, exigindo 
+procedimentos diversos do circuito de tráfego padrão e da aproximação normal. A 
+operação em área restrita deve ser eventual e a responsabilidade recai totalmente 
+sobre o operador. 
+Suas dimensões devem ser suficientes para conter, no mínimo, a aeronave (AS50 
+– Esquilo) em sua totalidade, seja para o pouso completo ou para 
+desembarque/embarque em baixa altura. Compreende as dimensões aproximadas 
+de 20m x 25m. 
+Para pouso ou decolagem de área restrita é obrigatório que a equipe seja composta 
+por tripulação mínima de Tripulante Operacional ou por Médico e Enfermeiro de Voo 
+para orientarem o pouso e a decolagem, posicionados no banco traseiro, do lado 
+esquerdo da aeronave. 
+A UAP também possuía um POP específico para o assunto, datado de 15SET2021, 
+que definia o procedimento para operação em área restrita. 
+Sobre o pouso em área restrita, essa publicação interna estabelecia, entre outras, as 
+seguintes ações: 
+1.3. quanto à área definida, o Cmt Anv deve assegurar-se de que tenha as 
+dimensões aproximadas de 25m x 20m, sendo possível o toque da aeronave com 
+afastamentos distribuídos e equitativos, principalmente das pás do rotor principal e 
+de cauda em relação aos obstáculos. Caso haja a intenção do desembarque dos 
+Trip Op para intervenção direta em ocorrência policial, a área deve ter 
+aproximadamente 40m x 40m.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+8 de 14 
+ 
+1.4. a Tripulação deve observar se nas adjacências do local escolhido existem 
+estruturas ou materiais que possam ser movimentados e/ou danificados pelo vento 
+produzido pelo rotor da aeronave em sua aproximação (downwash), como bancas 
+de 
+jornal, 
+carrinho 
+de 
+ambulantes, 
+guarda-sóis, 
+veículos 
+estacionados 
+(motocicletas), outdoors, placas de construção ou painéis de divulgação, telhas, 
+tampas de caixa d’água, madeiras ou entulhos no solo ou em construções próximas, 
+entre outros, bem como se há saídas e acessos disponíveis para o deslocamento 
+de pessoas ou veículos do local pretendido para o pouso; 
+[...] 
+1.11. com a aeronave no efeito solo, a Tripulação deve manter-se atenta quanto à 
+aproximação de pessoas e veículos ou a qualquer objeto ou material que possa vir 
+a se movimentar em razão do deslocamento de ar produzido pelos rotores 
+(“downwash”) e causar danos à aeronave, às pessoas ou a algum outro bem, 
+reportando imediatamente ao Cmt Anv. 
+1.7. Informações adicionais 
+Em 11ABR2019, a ANAC publicou a Resolução nº 512 – Emenda nº 00, aprovando o 
+RBAC 90, intitulado “Requisitos para operações especiais de aviação pública”. 
+Com relação à seção 90.101 Requisitos gerais, da Subparte H, do referido RBAC, o 
+sistema de manuais da UAP deveria ser composto pelas seguintes publicações: 
+(1) MOP, segundo a subparte I deste Regulamento; 
+(2) Programa de treinamento; 
+(3) SOP, segundo a subparte J deste Regulamento; 
+(4) MGSO, segundo a subparte K deste Regulamento; 
+(5) MEL, se aplicável, nos termos da seção 90.87 deste Regulamento; e 
+(6) outros manuais e publicações a critério da UAP.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+9 de 14 
+Por sua vez, a seção 90.111 Requisitos gerais, da Subparte I, o Manual de Operações 
+(MOP) deveria: 
+(1) ser um mecanismo de padronização para o alcance do desempenho da 
+segurança operacional da UAP; 
+(2) ser aprovado pelo gestor da UAP; 
+(3) prover instruções detalhadas das atividades da UAP, com orientações relativas 
+à segurança operacional; 
+(4) ser aplicado com consistência e uniformidade dentro da UAP; 
+(5) incentivar o reporte de discrepâncias, melhorias, atualizações, melhores práticas 
+para a implantação e revisão desta publicação; 
+(6) ser integrado ao SGSO do órgão ou ente público; e 
+(7) ser utilizado durante os treinamentos.  
+A seção 90.121 Requisitos gerais, da Subparte J, referente aos POP, estabelecia que 
+estes deveriam: 
+(1) ser um mecanismo de padronização para o alcance do desempenho da 
+segurança operacional da UAP; 
+(2) ser aprovados pelo gestor da UAP; 
+(3) ser elaborados por modelo de aeronave quando houver diferenças significativas 
+na operação dos diversos modelos da frota da UAP, independentemente da 
+habilitação requerida para sua pilotagem. No entanto, para manter uma filosofia 
+operacional única, as diferenças entre os SOP para cada modelo de aeronave 
+devem se limitar às diferenças e às especificidades de cada modelo, facilitando a 
+transição dos tripulantes (ou de outras pessoas com função a bordo) entre os 
+referidos modelos; 
+(4) ser uma publicação formal, clara e abrangente, que verse sobre atividades 
+rotineiras da UAP e que tenha como objetivo o estabelecimento de um padrão 
+adequado para a realização da tarefa, de forma segura, organizada, coerente e 
+sustentável; 
+(5) ser mantidos a bordo da aeronave, para consulta dos tripulantes e das outras 
+pessoas com função a bordo; 
+Sobre a possibilidade de erros humanos no cumprimento das missões emergenciais 
+da Aviação de Segurança Pública no Brasil, Pinto (2011, p. 178)1, ao discorrer sobre a 
+possibilidade de erros humanos nesse tipo de operação, ressaltou que: 
+Um piloto de helicóptero da aviação de segurança pública poderá, durante uma 
+operação de missão emergencial, a cada quatro minutos de voo, fazer, inopinada e 
+simultaneamente, no mínimo, quarenta tomadas de decisão com ações de 
+manobras de voo e gerenciamento dos sistemas da aeronave, desde o acionamento 
+até o término da missão (considerando-se curvas, aplicações simultâneas de 
+pedais; aplicação de comandos coletivo e cíclico; subidas e descidas; 
+comunicações de rádio; pousos e decolagens restritas, checklist (lista de 
+verificação); mudanças constantes de proa e velocidade; scans (rápida 
+visualização) em instrumentos de painel; entre outros) tendo a tripulação que 
+garantir a segurança de voo combinado com o alcance do êxito na missão. 
+Ainda segundo Pinto (2011, p.178), as missões aéreas emergenciais podem ser 
+divididas em nove fases, sendo a quarta uma das mais críticas (Figura 5). 
+                                                          
+1 PINTO, Milton Kern. A sobrevivência de helicópteros como um dos fatores preponderantes na aviação de segurança 
+pública do Brasil. Revista Conexão SIPAER, Brasília, v.2, n.3, p. 178-179, ago. 2011.  
+Disponível em:http://conexaosipaer.cenipa.gov.br/index.php/sipaer/article/view/109/136>. Acesso em 11 MAR. 2026
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+10 de 14 
+ 
+Figura 5 – Ciclo completo de uma operação aérea da Aviação de Segurança Pública. 
+Fonte: Pinto, 2011. 
+Na quarta fase, que abordava sobre a visualização do local da missão e aproximação, 
+Pinto (2011, p.180) relatava as possíveis incorreções, tais como (grifo nosso): 
+[...] seleção imprópria do local para pouso (área demasiadamente restrita ou área 
+de toque com muita incorreção no solo) gerando perigo para o desembarque ou 
+embarque; julgamento incorreto na aproximação em relação à rampa de planeio 
+para pouso ou voo pairado com obstáculos, associado à direção e intensidade do 
+vento; [...] 
+O downwash consiste no fluxo de ar descendente gerado pelo disco do rotor principal 
+em razão da sustentação produzida pelas pás. Esse escoamento induzido apresenta maior 
+velocidade na região imediatamente abaixo do rotor e pode causar intensa movimentação 
+de partículas soltas, interferência em estruturas próximas e influência significativa na 
+estabilidade durante pousos e decolagens, especialmente em áreas confinadas.  
+Já o sidewash corresponde ao componente lateral do escoamento do rotor, mais 
+perceptível fora do plano vertical do disco, resultante da combinação entre rotação das pás, 
+vento relativo e interação com a fuselagem e o solo. Esse efeito pode provocar 
+deslocamento lateral de detritos, influência sobre pedestres e veículos nas proximidades e 
+alterações locais no padrão de vento ao redor da aeronave. 
+Como referência técnica, tais definições encontram respaldo em publicações como o 
+Helicopter Flying Handbook da Federal Aviation Administration (FAA) FAA-H-8083-21 e em 
+literatura clássica de aerodinâmica de asas rotativas, como Principles of Helicopter 
+Aerodynamics, de J. Gordon Leishman. 
+Segundo a metodologia descrita pela FAA, o cálculo do downwash, considerando a 
+operação do PP-EOS no dia da ocorrência (altitude aproximada de 760 m acima do nível 
+do mar), pôde ser realizado de acordo com a fórmula abaixo, considerando o diâmetro do 
+rotor de 10,69 m → área do disco ≈ 89,7 m² e o peso da aeronave de 1.885 kg (T ≈ 18.492 
+N) no momento do acidente. O resultado da velocidade induzida ideal em pairado pela 
+teoria do momento era: 
+vᵢ = √(T / (2ρA))
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+11 de 14 
+vᵢ = √(18.492 / (2 × 1,14 × 89,7)) 
+vᵢ = √(18.492 / 204,5) 
+vᵢ ≈ √(90,42) 
+vᵢ ≈ 9,5 m/s 
+Assim, o downwash médio induzido no plano do disco era, aproximadamente, da 
+ordem de 9,5 m/s. No jato totalmente desenvolvido abaixo do rotor (região contraída), a 
+velocidade pode aproximar-se de 2 × vᵢ ≈ 19 m/s (≈ 68,4 km/h), valor teórico ideal, 
+desconsiderando perdas e efeitos tridimensionais. 
+O sidewash, por sua vez, tende a apresentar velocidades menores que o jato 
+descendente principal, porém ainda suficientes para deslocar objetos leves nas 
+proximidades da aeronave, especialmente em operações estacionárias ou com vento 
+cruzado.  
+Esses valores são estimativas teóricas baseadas em modelo ideal de rotor em 
+pairado, podendo variar conforme altitude-densidade, regime de potência e configuração 
+operacional. Cabe citar, inclusive, que a intensidade do sidewash é inversamente 
+proporcional à distância, reduzindo-se à medida que se considera distâncias maiores a 
+partir da vertical do disco rotor. 
+Ademais, com a finalidade de subsidiar análises relacionadas à intensidade dos 
+ventos de superfície, foram pesquisadas as velocidades médias e máximas dos ventos de 
+superfície na região de São Paulo, SP. Nesse contexto, foram registrados ventos com 
+velocidades próximas de 98 km/h na localidade. 
+Conforme a Escala de Beaufort da Organização Meteorológica Mundial (OMM), 
+ventos com velocidades entre 62 e 74 km/h correspondem à força 8, classificada como 
+ventania, podendo provocar movimentação significativa de árvores, dificuldades de 
+deslocamento e danos leves a estruturas. 
+Sobre a estrutura das portas no estabelecimento comercial 
+No interior do estabelecimento observou-se diferentes formas para a estabilização e 
+sustentação das portas destinadas às suas exposições. As estruturas consistiam em 
+suportes individuais tipo “cavaletes” apoiadas ao piso, dedicadas à manutenção das portas 
+em posição vertical. Verificou-se, ainda, a existência de modelos variados de suporte, 
+compatíveis com as dimensões e características dos diversos tipos de portas 
+comercializadas no local (Figura 6). 
+ 
+Figura 6 – Vista do interior da loja com destaque em amarelo ao sistema de estabilização das portas.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+12 de 14 
+2. ANÁLISE 
+Os pilotos possuíam as licenças de PCH, estavam com as habilitações HMNT e com 
+os CMA vigentes. Dessa forma, atendiam aos requisitos regulamentares, estando 
+qualificados para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+missão, com boa visibilidade e ventos de baixa intensidade, não sendo identificada 
+influência de fatores meteorológicos na ocorrência. 
+O último abastecimento da aeronave ocorreu em 01JUN2023, quando foram 
+adicionados 35 litros de combustível. Para a decolagem de SBMT, na missão que culminou 
+nesta ocorrência, a aeronave possuía um total de 320 litros a bordo. Considerando que 
+havia quatro ocupantes, verificou-se que a aeronave decolou dentro dos limites de peso e 
+balanceamento estabelecidos pelo fabricante.  
+A aeronave encontrava-se com o CVA válido e com as cadernetas atualizadas. Não 
+foram identificadas falhas de sistemas que pudessem ter contribuído para a ocorrência. 
+Tratava-se de operação conduzida sob os requisitos do RBAC 90, em missão 
+aeromédica, com pouso em área não cadastrada, caracterizada como área restrita, inserida 
+em ambiente urbano. 
+Durante a aproximação, a tripulação realizou reconhecimento do local, coordenação 
+com equipe em solo, tendo sido auxiliado por balizador para realização do pouso. Não 
+houve reportes, por parte dos tripulantes, de obstáculos impeditivos na área selecionada. 
+De acordo com os procedimentos operacionais padronizados aplicáveis, a tripulação 
+deveria avaliar não apenas as dimensões da área de pouso, mas também a presença de 
+estruturas, objetos ou materiais suscetíveis à movimentação pelo efeito do downwash do 
+rotor principal. 
+Embora a tripulação tenha realizado o reconhecimento da área de pouso, as 
+características do ambiente podem ter dificultado a identificação de objetos suscetíveis aos 
+efeitos do fluxo de ar produzido pelo rotor principal.  
+Nesse contexto, as portas mantidas em exposição comercial no interior da edificação 
+próxima possivelmente não se encontravam no campo visual direto dos pilotos, o que pode 
+ter limitado a antecipação de seu deslocamento desses objetos. Contudo, os dados 
+disponíveis não permitiram determinar em que medida aspectos relacionados à percepção 
+das condições do entorno influenciaram o desfecho da ocorrência. 
+O PP-EOS realizou o pouso em via pública, em área restrita, em proximidade a 
+edificações comerciais, postes e linhas de transmissão de energia. Após o pouso, verificou-
+se que o deslocamento de ar proveniente do rotor principal provocou a movimentação de 
+objetos no interior de uma loja de portas próximas, resultando em lesão a um terceiro. 
+Observou-se que a missão se tratava de operação aeromédica, portanto, sendo 
+aplicáveis, segundo POP específico, os requisitos de pouso em áreas com medidas 
+aproximadas de 20 x 25 m. 
+O procedimento referente à operação em áreas restritas previa requisitos de 
+distâncias aproximadas para pouso em determinados locais. Foi observado que a aeronave 
+se aproximou em área atendendo ao previsto nessa publicação interna. Contudo, mesmo 
+cumprindo tais distâncias, ocorreu a incidência de sidewash com intensidade suficiente para 
+causar interferências em estruturas e obstáculos, contribuindo para a ocorrência.  
+Analisou-se a possibilidade de os requisitos do referido POP terem sido definidos 
+levando-se em consideração estritamente a segurança física da aeronave, tendo em vista 
+o tamanho do disco rotor.
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+13 de 14 
+Entretanto, não foram identificadas, no referido POP, orientações específicas para a 
+avaliação dos efeitos do downwash/sidewash sobre pessoas, objetos e estruturas 
+localizados no entorno da área selecionada. É possível que essa limitação tenha reduzido 
+a abrangência da avaliação realizada pela tripulação, uma vez que o cumprimento dos 
+parâmetros dimensionais previstos no documento não assegurava, isoladamente, a 
+mitigação dos riscos decorrentes do fluxo de ar produzido pelo rotor principal. 
+Os fatos indicaram que, embora tenha havido reconhecimento e coordenação da 
+operação entre os tripulantes que operavam o PP-EOS e uma tripulação de outra aeronave 
+que se encontrava em solo, a avaliação realizada pode não ter contemplado, de forma 
+abrangente, os efeitos indiretos do downwash/sidewash sobre estruturas próximas à área 
+de pouso, especialmente aquelas não diretamente visíveis à tripulação do PP-EOS. 
+Ressalta-se que operações em áreas restritas, especialmente em ambiente urbano, 
+apresentam riscos inerentes associados à interação do fluxo de ar do rotor com o entorno, 
+podendo afetar objetos e estruturas além da área diretamente considerada pela tripulação. 
+Dessa forma, é possível que a avaliação das condições do local, no que se refere à 
+influência do efeito downwash/sidewash sobre o entorno da área definida para o pouso, 
+não tenha sido suficiente para mitigar os riscos presentes, contribuindo para a ocorrência. 
+Em uma ventania, conforme a Escala de Beaufort, a velocidade dos ventos pode 
+atingir 74 km/h, valor superior ao fluxo de ar estimado na vertical da aeronave em voo 
+pairado (≈ 68,4 km/h). Adicionalmente, foram registrados na localidade ventos com 
+velocidades próximas de 98 km/h, significativamente superior ao fluxo de ar gerado pelo 
+rotor principal. 
+Observou-se que o fluxo de ar produzido pela aeronave apresentava magnitude 
+inferior tanto ao limite superior da faixa de velocidade associada à ventania quanto aos 
+ventos efetivamente registrados na região. Contudo, ventos dessa intensidade são capazes 
+de provocar a movimentação de vegetação, a quebra de galhos de árvores e o 
+deslocamento de objetos leves expostos ao ambiente.  
+Logo, mesmo considerando o fluxo máximo de ar provocado pela aeronave, este seria 
+inferior tanto ao limite superior da faixa de velocidade associada à ventania quanto aos 
+ventos registrados na localidade. Nesse sentido, inferiu-se que os efeitos do sidewash 
+apresentavam magnitude inferior àquela observada em fenômenos meteorológicos que 
+ocorriam naturalmente na região. 
+Nesse contexto, considerando-se a velocidade do fluxo induzido pelo rotor principal, 
+associada à exposição da edificação aos ventos predominantes da localidade, não se pôde 
+descartar que as características relacionadas à disposição, à fixação e à estabilização das 
+portas mantidas em exposição comercial na loja tenham influenciado o desfecho da 
+ocorrência. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações de HMNT vigentes; 
+c) os pilotos estavam qualificados e possuíam experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor estavam atualizadas;
+
+A-093/CENIPA/2023 
+ 
+PP-EOS 
+01JUN2023 
+ 
+14 de 14 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) a operação foi realizada em área restrita, em ambiente urbano; 
+i) houve coordenação entre a tripulação do PP-EOS e uma outra tripulação que já se 
+encontrava em solo;  
+j) não foram reportados obstáculos impeditivos na área de pouso; 
+k) o downwash/sidewash provocado pelo rotor principal movimentou objetos em um 
+estabelecimento comercial próximo ao local do pouso; 
+l) os objetos atingiram uma colaboradora no interior da edificação; 
+m) a aeronave não teve danos; e 
+n) os tripulantes operacionais saíram ilesos e um terceiro sofreu lesão grave. 
+3.2 Fatores Contribuintes 
+- Julgamento de pilotagem – indeterminado; 
+- Percepção – indeterminado; e 
+- Processos Organizacionais – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-093/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 15/10/2026 
+Divulgar os ensinamentos obtidos na presente investigação às Unidades Aéreas Públicas, 
+com o propósito de alertar os pilotos de asas rotativas que realizam operações em áreas 
+restritas sobre a importância de uma adequada avaliação das condições do local 
+selecionado para pouso, considerando não apenas as dimensões da área e a separação 
+em relação aos obstáculos, mas também os potenciais efeitos do downwash/sidewash 
+sobre o ambiente circunvizinho, visando reduzir os riscos a pessoas e bens localizados nas 
+proximidades da área de operação. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 15 de outubro de 2026.

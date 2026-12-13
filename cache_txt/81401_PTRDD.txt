@@ -1,0 +1,554 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-055/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-RDD 
+MODELO: 
+AT-402B 
+DATA: 
+24MAR2023
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+2 de 14 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+3 de 14 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-RDD, modelo 
+AT-402B, ocorrido em 24MAR2023, tipificado como “[LOC-G] Perda de controle no solo” e 
+“[RE] Excursão de pista”. 
+Durante a corrida da decolagem, a aeronave guinou à esquerda, entrou em uma 
+plantação de milho localizada na lateral da área de pouso, onde ocorreu a sua parada total. 
+A aeronave teve danos substanciais. 
+O piloto saiu ileso.  
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) – Canadá, Estado de fabricação do motor.
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+4 de 14 
+ÍNDICE 
+1. INFORMAÇÕES FACTUAIS. ......................................................................................... 5 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ........................................................................................ 8 
+1.8. Auxílios à navegação. ................................................................................................... 8 
+1.9. Comunicações. .............................................................................................................. 8 
+1.10. Informações acerca do aeródromo. ............................................................................. 8 
+1.11. Gravadores de voo. ..................................................................................................... 8 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 8 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................... 9 
+1.13.1. Aspectos médicos. .................................................................................................. 9 
+1.13.2. Informações ergonômicas....................................................................................... 9 
+1.13.3. Aspectos Psicológicos. ........................................................................................... 9 
+1.14. Informações acerca de fogo. ....................................................................................... 9 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 10 
+1.16. Exames, testes e pesquisas. ..................................................................................... 10 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 10 
+1.18. Informações operacionais. ........................................................................................ 10 
+1.19. Informações adicionais. ............................................................................................. 11 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 12 
+2. ANÁLISE. ..................................................................................................................... 12 
+3. CONCLUSÕES. ............................................................................................................ 13 
+3.1. Fatos. .......................................................................................................................... 13 
+3.2. Fatores contribuintes. .................................................................................................. 14 
+4. RECOMENDAÇÕES DE SEGURANÇA. ..................................................................... 14 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. .......................................... 14
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+5 de 14 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    AT-402B 
+Operador: 
+Matrícula: PT-RDD 
+Particular 
+Fabricante:  Air Tractor 
+Ocorrência 
+Data/hora: 24MAR2023 – 19:00 (UTC) 
+Tipo(s):  
+Local:  Fazenda Carol 
+[LOC-G] Perda de controle no solo 
+[RE] Excursão de pista   
+Lat. 12°05’48”S 
+Long. 055°49’38”W 
+Município – UF: Sorriso – MT 
+1.1. Histórico do voo. 
+A aeronave iniciou a decolagem da área de pouso para uso aeroagrícola da Fazenda 
+Carol, Sorriso, MT, por volta das 19h00min Universal Time Coordinated (UTC – horário 
+universal coordenado), a fim de realizar operação aeroagrícola, com um piloto a bordo. 
+Durante a corrida no solo, o avião guinou à esquerda e entrou em uma plantação de 
+milho localizada na lateral da pista, onde ocorreu a sua parada total. 
+ 
+Figura 1 – Registro da aeronave no sítio do acidente.  
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+1 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais, com enrugamento nas asas, colapso da bequilha 
+e quebra da barra de pulverização (Figuras 2 e 3).
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+6 de 14 
+ 
+Figura 2 – Asa direita com enrugamentos. 
+ 
+Figura 3 – Colapso da bequilha e quebra da barra de pulverização (destaque). 
+1.4. Outros danos. 
+Não houve.
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+7 de 14 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+2.394:00 
+Totais, nos últimos 30 dias 
+68:36 
+Totais, nas últimas 24 horas 
+06:42 
+Neste modelo de aeronave 
+901:40 
+Neste modelo, nos últimos 30 dias 
+68:36 
+Neste modelo, nas últimas 24 horas 
+06:42 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube de Catanduva, SP, em 2012. 
+No ano de 2016, ele realizou o curso de formação de Piloto Agrícola – Avião (PAGA). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial – Avião (PCM) e estava com as 
+habilitações de Avião Monomotor Terrestre (MNTE) e PAGA vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o piloto operava a aeronave AT-402B, de 
+matrícula PT-RDD, desde outubro de 2021, totalizando 904 horas e 20 minutos de voo, e 
+que tinha a Fazenda Carol como local de operação frequente. 
+Nos trinta dias anteriores ao acidente, o PIC realizou dezesseis voos naquela 
+localidade, cumprindo o estabelecido na seção 61.21 do Regulamento Brasileiro da Aviação 
+Civil (RBAC) n° 61, Emenda nº 14, que tratava das Licenças, habilitações e certificados 
+para pilotos, no que concerne à experiência recente. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 402B-1388, foi fabricada pela 
+Air Tractor, em 2018, e estava inscrita na Categoria de Registro de Serviços Aéreos 
+Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+O Peso Máximo de Decolagem (PMD) do modelo era de 3.175 kg. 
+A operação com PMD de até 4.159 kg era permitida, desde que fossem cumpridos os 
+procedimentos descritos no suplemento Airplane Flight Manual Suplement – Brazilian 
+Agricultural Operations above Certified Maximun Weight 02-0147. 
+A envergadura da aeronave era de 15,54 m.
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+8 de 14 
+A última inspeção da aeronave, do tipo “100 horas”, foi realizada em 19MAR2023 pela 
+Organização de Manutenção (OM) Confiança Manutenção de Aeronaves Ltda., em Sorriso, 
+MT, estando com 26 horas e 58 minutos voados após a inspeção. 
+A última verificação para revalidação do CVA, foi realizada em 17OUT2022 pela OM 
+Confiança Manutenção de Aeronaves Ltda., em Sorriso, MT, estando com 300 horas e 6 
+minutos voados após a revisão. 
+Não havia reporte de discrepâncias na aeronave que restringissem a realização do 
+voo. 
+Inspeções Pré-Voo 
+O Airplane Flight Manual (AFM) 01-0023, Section 2 – Normal Procedures, Page 11-
+12, trazia a seguinte redação: 
+PREFLIGHT, WALK-AROUND INSPECTION: 
+[...] 
+50. Open hopper lid, check inside hopper and check lid gasket. Close hopper lid and 
+secure latch. 
+[...] 
+1.7. Informações meteorológicas. 
+Segundo observadores, as condições meteorológicas eram propícias ao tipo de voo. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+do Aeródromo Regional de Sorriso Adolino Bedin (SBSO), distante 24 NM do local do 
+acidente, trazia as seguintes informações: 
+METAR SBSO 241900Z 06004KT 9999 BKN020 26/20 Q1011 
+A visibilidade estava acima de 10 km, com cobertura de nuvens de 5 a 7 oitavos a 
+2.000 ft de altura. O vento tinha intensidade de 4 kt. 
+Dessa forma, considerou-se que as condições meteorológicas estavam acima das 
+mínimas para a realização da operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu em uma área de pouso para uso aeroagrícola da Fazenda Carol. 
+A pista era de terra, com cabeceiras 02/20 e dimensões de 900 x 20 m. 
+No momento do acidente, a área de pouso se encontrava seca e desobstruída. 
+A área era cercada por plantação de milho, com altura média superior a 1,5 m.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+As evidências físicas na área de pouso indicaram que, durante a corrida do pouso, 
+houve o contato da asa esquerda da aeronave com a plantação de milho. 
+O tipo de dano observado na plantação de milho mostrou que, à medida que a 
+aeronave avançava, aumentava o seu deslocamento lateral à esquerda (Figura 4).
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+9 de 14 
+ 
+Figura 4 – Marcas deixadas pela aeronave na plantação de milho. 
+Durante a ação inicial de investigação, o para-brisa da aeronave foi encontrado 
+coberto por defensivo agrícola (Figura 5). 
+ 
+Figura 5 – Para-brisas da aeronave. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+No momento da ocorrência, o sol se encontrava no azimute magnético 301° e com 
+elevação de 41°1. Nessa posição, ele incidia na aeronave em uma relativa de 80° à 
+esquerda. 
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+                                                          
+1 Dados do NOAA - Solar Position Calculator. Disponível em https://gml.noaa.gov/grad/solcalc/azel.html. Acesso em 
+18JUN2026.
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+10 de 14 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+Nada a relatar. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+A aeronave realizava operação aeroagrícola na Fazenda Carol, sob as regras do 
+RBAC 137 – Cadastro e requisitos operacionais: operações aeroagrícolas, Emenda nº 05, 
+de 02OUT2023. 
+A primeira decolagem do dia ocorreu às 11h15min (UTC), tendo a aeronave voado 2 
+horas e 54 minutos naquela manhã. 
+A operação foi reiniciada no período vespertino, tendo a primeira decolagem da tarde 
+ocorrido às 18h00min (UTC) e o voo durado uma hora, conforme registro do Diário de Bordo 
+da aeronave.  
+Após o pouso, o auxiliar de operação realizou o reabastecimento com o defensivo 
+agrícola. 
+Por volta das 19h00min (UTC), quando a aeronave realizava a segunda decolagem 
+do período da tarde a partir da cabeceira 02 da área de pouso, o PIC percebeu o vazamento 
+de defensivo agrícola pela tampa do hopper tank (Figura 6), o que resultou na redução da 
+visibilidade frontal. 
+ 
+Figura 6 – Dinâmica de vazamento do defensivo agrícola pela tampa do hopper 
+tank (setas vermelhas). 
+No decorrer da corrida no solo, a aeronave guinou à esquerda perdendo a reta de 
+decolagem. O contato entre a ponta da asa esquerda e a plantação de milho aumentou a
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+11 de 14 
+tendência de guinada da aeronave e o avião saiu dos limites da área de pouso após 
+percorrer cerca de 700 m.  
+Vale destacar que a diferença entre a envergadura da aeronave e a largura da pista 
+era de 4,46 m. 
+Logo após a ocorrência, foi observado que a junta de vedação da tampa do hopper 
+tank havia saído da posição original. 
+No momento do acidente, a aeronave estava com aproximadamente 4.050 kg, 
+encontrando-se dentro dos limites de peso e balanceamento estabelecidos pelo fabricante. 
+1.19. Informações adicionais. 
+Sobre o tema gerenciamento do risco, a seção 137.215 do RBAC 137, Subparte C, 
+Regras para as Operações Aeroagrícolas, estabelecia o seguinte: 
+137.215 Gerenciamento de risco 
+(a) O operador aeroagrícola é responsável pelo gerenciamento do risco das 
+operações, pela identificação de perigos e adoção das respectivas mitigações. 
+Quanto à área de pouso para uso aeroagrícola, a Subparte D – Área de Pouso para 
+Uso Aeroagrícola e Operações Aeroagrícolas em Aeródromos, do RBAC 137, estabelecia 
+o seguinte: 
+137.301 Área de pouso para uso aeroagrícola 
+(a) A construção e/ou disponibilização de uma área de pouso para uso aeroagrícola 
+são de inteira responsabilidade do proprietário da área. 
+[...] 
+(d) A área de pouso para uso aeroagrícola não necessita ser cadastrada na ANAC. 
+(e) Ninguém pode operar uma aeronave em área de pouso para uso aeroagrícola, 
+a menos que: 
+(1) a operação for exclusiva de atividades aeroagrícolas; 
+(2) o proprietário da área concordar com sua construção e utilização; 
+(3) a aeronave agrícola não transporte passageiros; 
+(4) a área a ser utilizada atenda às exigências para operação, com segurança, da 
+aeronave agrícola em seu máximo desempenho, de acordo com o respectivo 
+manual de voo aprovado; e 
+[...] 
+(f) A utilização de uma área de pouso para uso aeroagrícola é de inteira 
+responsabilidade do operador aeroagrícola. 
+[...] 
+Sobre os cuidados com as áreas de pouso para uso agrícola, o Guia de Boas Práticas 
+para Operações Aeroagrícolas, elaborado pela Agência Nacional de Aviação Civil (ANAC), 
+estabelecia: 
+4. ÁREAS DE POUSO PARA AEROAPLICAÇÃO E AERÓDROMOS 
+Uma característica que torna a operação de aeroaplicação única é a possibilidade 
+de pousar um avião em local diferente de um aeródromo. Helicópteros por sua 
+natureza já possuem uma maior liberdade para escolher o seu local de pouso, e 
+essa característica só veio a somar com o uso destas aeronaves nas operações no 
+campo. Para os aviões, esta liberdade está associada a uma exceção à regra geral 
+prevista na seção 91.102 do RBAC 91, que prevê a obrigação de uso de pistas 
+cadastradas. 
+Aviões agrícolas podem utilizar uma pista não cadastrada conforme previsão da 
+Subparte D do RBAC 137. Apesar de a construção e a disponibilização da pista 
+serem responsabilidade do proprietário da área, é essencial que o operador
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+12 de 14 
+aeroagrícola realize uma série de verificações para garantir a segurança das 
+operações. 
+Uma grande parte dos acidentes classificados como LOC-G possuem como fatores 
+contribuintes questões relacionadas a condições inseguras destas áreas de pouso. 
+Para uma operação segura em uma pista de pouso para aeroaplicação faz-se 
+necessária a adoção das seguintes práticas: 
+1) Realize uma inspeção da pista e registre suas observações em um Sistema de 
+Gerenciamento de Risco (GRSO), permitindo assim a identificação dos perigos e 
+possibilitando a implementação de ações mitigadoras. Verifique a antecedência 
+necessária para não ser surpreendido com uma pista inadequada no primeiro dia 
+de operação. 
+2) Mantenha o registro de avaliação destas pistas sempre atualizado e com ampla 
+divulgação para todo os pilotos e pessoal operacional. 
+3) Sempre confronte as últimas informações do seu GRSO com a realidade da pista 
+no momento do início das operações. As condições de uma pista em uma fazenda 
+e área rural são sujeitas a mudanças frequentes, uma vez que não dispõem de 
+mecanismos de proteção como os existentes nos aeroportos registrados. Deste 
+modo, uma pista pode se modificar em razão de variações do ambiente em seu 
+entorno, meteorologia, a presença de animais ou mesmo pela ação humana. 
+No Apêndice A do supracitado documento, foi disponibilizado um modelo de 
+Gerenciamento do Risco da Segurança Operacional (GRSO), de modo a registrar a 
+avaliação prévia de identificação dos perigos, o gerenciamento do risco e a adoção das 
+respectivas medidas mitigadoras (Figura 7). 
+ 
+Figura 7 – Modelo de GRSO para pistas de pouso para aeroaplicação. 
+Fonte: ANAC – Guia de Boas Práticas para Operações Aeroagrícolas, 1 ed., junho de 
+2023. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+A aeronave realizava operação aeroagrícola na Fazenda Carol, com base no RBAC 
+137, com apenas o piloto a bordo, tendo o acidente ocorrido na segunda decolagem do 
+período vespertino. 
+As condições meteorológicas eram favoráveis ao voo proposto e não foram 
+identificadas discrepâncias da aeronave que pudessem restringir a realização do voo. 
+Durante a corrida no solo, a partir da cabeceira 02 da área de pouso, o PIC percebeu 
+um vazamento de defensivo agrícola pela tampa do hopper tank, seguindo-se da perda da 
+reta de decolagem.
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+13 de 14 
+Com base nas pesquisas realizadas, foi afastada a possibilidade de a incidência da 
+luz solar ter contribuído para a redução da visibilidade do PIC. 
+A aeronave guinou à esquerda e ingressou em uma plantação de milho localizada na 
+lateral da pista, onde ocorreu a sua parada total. Considerou-se, ainda, que o contato entre 
+a ponta da asa esquerda e a plantação de milho potencializou a tendência de guinada, 
+levando a aeronave a ultrapassar os limites laterais da área de pouso. 
+Vale registrar que havia pouca margem de manobra para que o piloto gerenciasse 
+imprevistos dessa natureza, uma vez que a diferença entre a largura da área de pouso em 
+questão (20 m) e a envergadura da aeronave (15,54 m) era de 4,46 metros, o que 
+significava que havia 2,23 m de margem de manobra para cada lado da aeronave. 
+Nesse sentido, o fato de haver uma plantação de milho com altura média superior a 
+1,5 m margeando a área de pouso, caracterizava um perigo, apontando para a necessidade 
+da adoção de ações mitigadoras sob o escopo do gerenciamento do risco, em consonância 
+com o RBAC 137. 
+Esse aspecto remeteu à necessidade da realização de uma série de verificações pelo 
+operador aeroagrícola previstas no Guia de Boas Práticas para Operações Aeroagrícolas, 
+elaborado pela ANAC, indicando a necessidade de realizar um gerenciamento de risco que 
+permitisse a identificação dos perigos e a implementação de ações mitigadoras que 
+garantissem a adequada segurança das operações, particularmente, no que se referia à 
+existência de obstáculos no entorno das áreas de pousos. 
+Após o acidente, o para-brisa da aeronave foi encontrado coberto por defensivo 
+agrícola. O vazamento do defensivo agrícola foi associado ao possível posicionamento 
+inadequado da junta de vedação da tampa do hopper tank, durante a realização do último 
+reabastecimento da aeronave com defensivo agrícola. 
+Nesse sentido, a adequada verificação do posicionamento da referida junta de 
+vedação pelo pessoal de apoio, nos serviços de preparação da aeronave, seria a última 
+barreira para evitar o acidente em questão. 
+Diante das evidências identificadas, inferiu-se que o espalhamento do defensivo 
+agrícola pelo para-brisa da aeronave comprometeu a visibilidade frontal, concorrendo para 
+que o PIC não percebesse a perda da reta e deixasse de atuar nos pedais adequadamente, 
+visando à correção da trajetória de decolagem, culminando com uma guinada à esquerda 
+até a saída da pista. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com as habilitações de MNTE e PAGA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) a área de pouso era de terra e possuía dimensões aproximadas de 900 x 20 m; 
+i) a área de pouso era cercada por plantação de altura média superior a 1,5 metros; 
+j) a decolagem ocorreu a partir da cabeceira 02 da área de pouso;
+
+A-055/CENIPA/2023 
+ 
+PT-RDD 
+24MAR2023 
+ 
+14 de 14 
+k) de acordo com o relato do PIC, durante a corrida no solo, ele percebeu o vazamento 
+de defensivo agrícola pela tampa do hopper tank; 
+l) a aeronave guinou à esquerda e ingressou na plantação de milho localizada na 
+lateral da pista, onde ocorreu a sua parada total; 
+m) durante a ação inicial de investigação, o para-brisa da aeronave foi encontrado 
+coberto por defensivo agrícola; 
+n) a aeronave teve danos substanciais; e 
+o) o piloto saiu ileso. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – indeterminado. 
+É possível que, diante do comprometimento da visibilidade frontal, o PIC tenha 
+deixado de atuar adequadamente nos pedais, de modo a corrigir a trajetória da aeronave e 
+a evitar o seu deslocamento lateral, por não ter percebido a perda do eixo de decolagem. 
+- Pessoal de apoio – indeterminado.  
+O vazamento do defensivo agrícola pode ser associado ao posicionamento 
+inadequado da junta de vedação da tampa do hopper tank, durante o reabastecimento da 
+aeronave com defensivo agrícola nos instantes que antecederam a saída de pista, 
+sugerindo a inadequação dos serviços de preparação da aeronave por parte do pessoal de 
+apoio. 
+- Outro – condições da área de pouso para uso aeroagrícola – indeterminado. 
+É provável que a existência de uma plantação de milho cercando a área de pouso e a 
+limitada largura disponível para a operação de pouso e decolagem tenham agravado as 
+consequências da guinada à esquerda da aeronave e contribuído para a saída de pista. 
+4. RECOMENDAÇÕES DE SEGURANÇA. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-055/CENIPA/2023 – 01                                           Emitida em: 19/11/2026 
+Divulgar os ensinamentos obtidos na presente investigação aos operadores aeroagrícolas, 
+com o objetivo de elevar a consciência situacional dos profissionais que atuam na aviação 
+agrícola, particularmente, do pessoal de apoio, quanto aos riscos decorrentes de falhas na 
+realização de procedimentos operacionais, tais como o inadequado posicionamento da 
+junta de vedação da tampa do hopper tank das aeronaves modelo AT-402B durante o 
+reabastecimento com defensivo agrícola. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar 
+ 
+ 
+Em 19 de novembro de 2026.

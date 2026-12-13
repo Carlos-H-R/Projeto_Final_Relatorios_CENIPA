@@ -1,0 +1,1265 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-049/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-VQV 
+MODELO: 
+EMB-810D 
+DATA: 
+22MAR2023
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+2 de 29 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+3 de 29 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-VQV, modelo 
+EMB-810D, ocorrido em 22MAR2023, tipificado como “[FUEL] Combustível”. 
+Durante a aproximação para o pouso, a aeronave colidiu contra edificações de um 
+bairro residencial. 
+Constatou-se que houve falha do motor esquerdo, provavelmente em função do 
+esgotamento do combustível proveniente do tanque da asa direita, o qual alimentava os 
+motores durante a aproximação. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões graves. 
+Dois passageiros sofreram lesões fatais, dois sofreram lesões graves e um saiu ileso.  
+Não houve a designação de Representante Acreditado.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+4 de 29 
+ÍNDICE 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS .................................................. 5 
+1. INFORMAÇÕES FACTUAIS..................................................................................................... 7 
+1.1. Histórico do voo. ......................................................................................................................... 7 
+1.2. Lesões às pessoas. ................................................................................................................... 7 
+1.3. Danos à aeronave. ..................................................................................................................... 7 
+1.4. Outros danos. ............................................................................................................................. 8 
+1.5. Informações acerca do pessoal envolvido. ............................................................................ 8 
+1.5.1. Experiência de voo dos tripulantes.................................................................................... 8 
+1.5.2. Formação............................................................................................................................... 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................... 8 
+1.5.4. Qualificação e experiência no tipo de voo........................................................................ 8 
+1.5.5. Validade da inspeção de saúde. ........................................................................................ 8 
+1.6. Informações acerca da aeronave. ........................................................................................... 9 
+1.7. Informações meteorológicas. .................................................................................................12 
+1.8. Auxílios à navegação. .............................................................................................................12 
+1.9. Comunicações. .........................................................................................................................12 
+1.10. Informações acerca do aeródromo. ....................................................................................13 
+1.11. Gravadores de voo. ...............................................................................................................13 
+1.12. Informações acerca do impacto e dos destroços. ............................................................13 
+1.13. Informações médicas, ergonômicas e psicológicas.........................................................16 
+1.13.1. Aspectos médicos. ...........................................................................................................16 
+1.13.2. Informações ergonômicas...............................................................................................16 
+1.13.3. Aspectos Psicológicos. ....................................................................................................16 
+1.14. Informações acerca de fogo. ...............................................................................................16 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ......................16 
+1.16. Exames, testes e pesquisas. ...............................................................................................16 
+1.17. Informações organizacionais e de gerenciamento...........................................................20 
+1.18. Informações operacionais. ...................................................................................................20 
+1.19. Informações adicionais. ........................................................................................................23 
+1.20. Utilização ou efetivação de outras técnicas de investigação. ........................................23 
+2. ANÁLISE. ...................................................................................................................................23 
+3. CONCLUSÕES. .........................................................................................................................27 
+3.1. Fatos...........................................................................................................................................27 
+3.2. Fatores contribuintes. ..............................................................................................................28 
+4. RECOMENDAÇÕES DE SEGURANÇA ...............................................................................29 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. ...............................................29
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+5 de 29 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ANAC 
+Agência Nacional de Aviação Civil 
+AFIS-NV 
+Aerodrome Flight Information Service de SBNV – serviço de informação 
+de voo em aeródromo  
+ANP 
+Agência Nacional do Petróleo, Gás Natural e Biocombustíveis  
+APP-AN 
+Anápolis Approach Control – controle de aproximação de Anápolis  
+AvGas 
+Aviation Gasoline – gasolina de aviação  
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CIV 
+Caderneta Individual de Voo  
+CMA 
+Certificado Médico Aeronáutico  
+CVA 
+Certificado de Verificação de Aeronavegabilidade  
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+GPS 
+Global Positioning System – sistema de posicionamento global 
+GS 
+Ground Speed – velocidade em relação ao solo 
+ICA 
+Instrução do Comando da Aeronáutica  
+IFRA 
+Habilitação de Voo por Instrumentos – Avião  
+LABDATA 
+Laboratório de Análise de Dados de Gravadores de Voo  
+MCA 
+Manual do Comando da Aeronáutica  
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de aeródromo 
+MLTE 
+Habilitação de classe de Avião Multimotor Terrestre  
+OM 
+Organização de Manutenção  
+PCM 
+Licença de Piloto Comercial – Avião 
+PIC 
+Pilot in Command – piloto em comando 
+PMD 
+Peso Máximo de Decolagem  
+PN 
+Part Number – número de peça 
+PPR 
+Licença de Piloto Privado – Avião  
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RBAC 
+Regulamento Brasileiro da Aviação Civil  
+ROTAER 
+Manual Auxiliar de Rotas Aéreas  
+SBBR 
+Designativo de localidade – Aeródromo Presidente Juscelino Kubitschek, 
+Brasília, DF 
+SBGO 
+Designativo de localidade – Aeródromo Santa Genoveva, Goiânia, GO 
+SBNV 
+Designativo de localidade – Aeródromo Nacional de Aviação, Goiânia, 
+GO 
+SBPR 
+Designativo de localidade – Aeródromo Carlos Prates, Belo Horizonte, 
+MG 
+SERIPA VI 
+Sexto Serviço Regional de Investigação e Prevenção de Acidentes 
+Aeronáuticos  
+SIGWX 
+Significant Weather Chart – carta meteorológica significativa
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+6 de 29 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SITA 
+Designativo de localidade – Aeródromo Municipal de Taiobeiras, MG 
+SN 
+Serial Number – número de série 
+SNAP 
+Designativo de localidade – Aeródromo de Janaúba, MG 
+TCU 
+Towering Cumulus – cúmulos encastelados 
+TPP 
+Categoria de Registro Privada Serviços Aéreos Privados  
+TSN 
+Time Since New – tempo desde novo 
+TSO 
+Time Since Overhaul – tempo desde a última revisão geral 
+US Gal 
+US Gallons – galões americanos 
+UTC 
+Universal Time Coordinated – horário universal coordenado
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+7 de 29 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    EMB-810D 
+Operador: 
+Matrícula: PT-VQV 
+Rodrigues e Rocha Holding 
+Empreendimentos Patrimoniais Ltda. 
+e Outros 
+Fabricante:  Embraer 
+Ocorrência 
+Data/hora: 22MAR2023 - 20:07 (UTC) 
+Tipo(s):  
+Local:  Área urbana 
+[FUEL] Combustível   
+Lat. 16°37’05”S 
+Long. 049°21’18”W 
+Município - UF: Goiânia – GO 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo de Janaúba (SNAP), MG, com destino ao 
+Aeródromo Santa Genoveva (SBGO), Goiânia, GO, às 17h39min (UTC), a fim de 
+transportar pessoal, com um piloto e cinco passageiros a bordo. 
+Durante a aproximação, a aeronave alternou o destino para o Aeródromo Nacional de 
+Aviação (SBNV), Goiânia, GO. 
+Ao aproximar-se do novo destino, o piloto transmitiu uma mensagem de emergência. 
+Posteriormente, o avião colidiu contra edificações de um bairro residencial. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+2 
+- 
+Graves 
+1 
+2 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+1 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve a asa direita seccionada e torcida para cima. A asa esquerda teve 
+danos e perfurações no bordo de ataque e intradorso, além de enrugamento da estrutura. 
+O cone de cauda apresentava amassamento para a esquerda do eixo longitudinal da 
+aeronave. A deriva também estava torcida para a esquerda e o estabilizador horizontal do 
+lado direito teve danos substanciais.  
+ 
+Figura 1 – Situação da aeronave após o impacto.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+8 de 29 
+1.4. Outros danos. 
+Ao colidir contra as edificações, a aeronave destruiu a caixa d’água e o telhado de 
+uma residência, além de danificar paredes de uma casa adjacente e de um supermercado. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+514:49 
+Totais, nos últimos 30 dias 
+05:38 
+Totais, nas últimas 24 horas 
+00:30 
+Neste tipo de aeronave 
+276:03 
+Neste tipo, nos últimos 30 dias 
+05:38 
+Neste tipo, nas últimas 24 horas 
+00:30 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto e do diário de bordo da aeronave. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube do Estado de Minas Gerais, Belo Horizonte, MG, em 2010. 
+No mesmo ano, ele realizou seu treinamento para a obtenção da habilitação de classe 
+de Avião Multimotor Terrestre (MLTE). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial – Avião (PCM) e estava com a habilitação 
+de MLTE vigente. Sua habilitação de Voo por Instrumentos – Avião (IFRA) estava fora do 
+período de vigência desde fevereiro de 2023. 
+Segundo o Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, Emenda 13, que 
+tratava das Licenças, Habilitações e Certificados para Pilotos, em vigor na data da 
+ocorrência, os prazos e tolerâncias para a revalidação de habilitações eram assim 
+estabelecidos: 
+61.33 prazo e tolerância para revalidação de habilitação 
+[...] 
+(b) é permitida a operação normal relativa a uma habilitação vencida há menos de 
+30 (trinta) dias.  
+[...] 
+Dessa forma, apesar de a habilitação IFRA estar fora do período de vigência na data 
+da ocorrência, o piloto estava habilitado a realizar o voo por instrumentos.  
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital e do diário de bordo da aeronave indicaram que o piloto 
+operava a aeronave EMB-810D, de matrícula PT-VQV, desde outubro de 2022, totalizando 
+15 horas e 37 minutos em doze voos. Ele possuía 276 horas e 3 minutos voados em outras 
+aeronaves do mesmo modelo daquela envolvida neste acidente. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+9 de 29 
+1.6. Informações acerca da aeronave. 
+O EMB-810D era um avião bimotor de asa baixa e trem de pouso retrátil, inteiramente 
+metálico, com dois motores convencionais turboalimentados, com capacidade para 7 
+ocupantes. 
+A aeronave, de Serial Number (SN – número de série) 810814, foi fabricada pela 
+Embraer, em 1993, e estava inscrita na Categoria de Registro Privada Serviços Aéreos 
+Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motores e hélices estavam com as escriturações 
+parcialmente ilegíveis, visivelmente borradas, aparentemente devido a contato com água. 
+As últimas inspeções da aeronave, dos tipos “50 horas e Verificação para Revalidação 
+do CVA”, foram realizadas em 19AGO2022 pela Organização de Manutenção (OM) JDE 
+Aviation Manutenção de Aeronaves, em Conselheiro Lafaiete, MG, estando com 45 horas 
+e 12 minutos voados após a inspeção. 
+A última inspeção mais abrangente da aeronave, do tipo “1.000 horas”, foi realizada 
+em 29JUN2016 pela OM Quick Manutenção de Aeronaves Ltda., em Goiânia, GO, estando 
+com 646 horas e 12 minutos voados após a inspeção. 
+Não foram encontradas anotações de falhas de indicação dos liquidômetros nos 
+registros da aeronave. 
+Sistema de Combustível 
+A aeronave utilizava Aviation Gasoline (AvGas – gasolina de aviação) como 
+combustível, que era armazenada nos tanques instalados nas asas. Ela estava equipada 
+com tanques intermediários do tipo “Célula de Combustível” instalados entre os tanques 
+principais de cada asa. 
+A capacidade total do sistema era de 128 US Gallons (US Gal – galões americanos), 
+equivalentes a 484 litros de combustível, sendo 465 utilizáveis (232,5 litros em cada asa). 
+Cada motor acionava uma bomba de combustível que era parte do sistema de injeção. 
+A aeronave estava equipada, também, com um sistema auxiliar de combustível, que 
+incorporava uma bomba elétrica, cuja finalidade era alimentar o motor no caso de falha ou 
+pane no eixo da bomba de combustível, para partidas do motor, em terra ou em voo, e para 
+supressão de vapor. 
+Os dois interruptores das bombas auxiliares elétricas de combustível estavam 
+localizados no lado esquerdo inferior do painel de instrumentos. Eles eram do tipo tecla de 
+três posições: LO, HI e Desligado. 
+A posição LO era selecionada pressionando-se a parte superior do interruptor. A 
+posição HI era selecionada comprimindo-se a parte inferior do interruptor, mas isso só 
+poderia ser feito destravando-se a guarda de segurança adjacente. 
+Os controles de distribuição de combustível estavam localizados entre as poltronas 
+dianteiras. Havia uma seletora de combustível para cada um dos motores com inscrições 
+nas posições ABRE, FECHA e ALIMENT CRUZADA. 
+Durante a operação normal, as seletoras de combustível deveriam ficar na posição 
+ABRE, sendo cada motor alimentado pelo tanque do lado correspondente. 
+Os dois sistemas de combustível eram interconectados por linhas de alimentação 
+cruzada. Quando era selecionada a posição ALIMENT CRUZADA, o motor correspondente 
+era alimentado pelo tanque do lado oposto.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+10 de 29 
+Na posição FECHA, a seletora cortava o fluxo de combustível do lado correspondente. 
+O manual de operação da aeronave (M.O. – 810D/492, Rev. 19) trazia, em sua página 
+7-13, a seguinte nota sobre a utilização de alimentação cruzada: 
+Quando um motor torna-se inoperante e a seletora de combustível do motor 
+remanescente está posicionada em “ALIMENT CRUZADA”, 
+a seletora de 
+combustível do motor inoperante deve ser posicionada em “FECHA”. Não opere 
+com ambas as seletoras de combustível em “ALIMENT CRUZADA”. Não decole 
+com uma seletora de combustível posicionada em “ALIMENT CRUZADA”. 
+Hélices 
+As hélices eram de rotação constante, passo variável, embandeiráveis e acoplavam-
+se diretamente aos eixos dos motores. 
+Uma vez que elas eram contrarrotativas, havia uma tração balanceada durante a 
+decolagem e subida com ambos os propulsores funcionando, o que também eliminava o 
+fator de motor crítico em voo monomotor. 
+As hélices eram controladas pelos manetes de hélice, localizados no centro da caixa 
+de manetes. O embandeiramento de uma hélice era realizado recuando-se o manete 
+correspondente completamente, ultrapassando a indicação MIN RPM, até a posição 
+BANDEIRA. 
+Uma trava de embandeiramento, operada por força centrífuga, 
+impedia o 
+embandeiramento durante o corte do motor, tornando impossível o embandeiramento 
+sempre que a rotação caísse abaixo de 800 RPM. 
+Procedimento de Táxi 
+A seção 4 – Procedimentos Normais do M.O. – 810D/492, trazia, no parágrafo 4-27, 
+a seguinte descrição sobre a verificação da alimentação cruzada durante os procedimentos 
+de táxi: 
+Verifique a alimentação de combustível por meio da alimentação cruzada, movendo 
+uma seletora para a posição “ALIMENT CRUZADA” por alguns segundos, 
+mantendo a outra na posição “ABRE”. Reposicione ambas as seletoras de 
+combustível em “ABRE”. Não tente decolar com a seletora de combustível em 
+“ALIMENT CRUZADA”. 
+Procedimentos com um motor inoperante 
+A seção 3 – Procedimentos de Emergência do M.O. – 810D/492 descrevia, no 
+parágrafo 3-7, os procedimentos com um motor inoperante conforme a seguir: 
+IDENTIFICACÃO DO MOTOR INOPERANTE 
+Na falha do motor (Perda de Tração) estando os comandos coordenados, o nariz 
+da aeronave guinará na direção do motor inoperante. 
+PROCEDIMENTO 
+DE 
+CORTE 
+DO 
+MOTOR 
+(PROCEDIMENTO 
+DE 
+EMBANDEIRAMENTO) 
+Ao iniciar o Procedimento de Embandeiramento, lembre-se de que a velocidade 
+mínima de controle (VMC) é de 66 nós Vi (velocidade indicada) e a velocidade de 
+melhor razão de subida monomotor é de 92 nós Vi. Para executar o 
+embandeiramento, mantenha a direção e uma velocidade acima de 85 nós Vi. 
+Avance as manetes de mistura e de hélice. As manetes de potência deverão ser 
+avançadas, a fim de manter uma velocidade de segurança. Recolha os flapes e o 
+trem de pouso e identifique o motor inoperante. O nariz da aeronave guinará para o 
+lado do motor inoperante. Recue a manete de potência do motor inoperante para 
+verificar a falha do motor. 
+NOTA 
+Se as circunstâncias permitirem, no caso de falha do motor, o piloto pode tentar 
+restabelecer a potência, antes de decidir efetuar embandeiramento.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+11 de 29 
+Se as circunstâncias permitirem uma tentativa de restaurar a potência antes de 
+decidir pelo embandeiramento, ajuste a manete de mistura conforme necessário, 
+posicione a seletora de combustível em “ABRE” e selecione o magneto esquerdo 
+(L) ou direito (R). Abra o controle alternativo de ar e ligue o interruptor da bomba 
+auxiliar de combustível para a posição “HI”. Se a potência não for restaurada 
+imediatamente, desligue o interruptor da bomba auxiliar de combustível. 
+As hélices só podem ser embandeiradas enquanto o motor estiver girando acima 
+de 800 RPM. A perda da força centrífuga devido à queda de rotação determina o 
+acionamento de um pino batente que impede a hélice de embandeirar, sempre que 
+o corte do motor é efetuado no solo. A performance do avião em um voo monomotor 
+diminuirá, se a hélice do motor inoperante não for embandeirada. A manete da 
+hélice do motor inoperante deve ser colocada na posição “BANDEIRA” e a manete 
+da mistura na posição “CORTE”. 
+[...] 
+Posicione o controle da seletora de combustível do motor inoperante para a posição 
+“FECHA”. Se necessário, considere o uso da alimentação cruzada (consulte o item, 
+“Controle de Combustível Durante Operação Monomotor”). Desligue a bomba 
+auxiliar de combustível do motor remanescente. 
+[...] 
+ATERRAGEM MONOMOTOR 
+Complete o “Procedimento de Corte do Motor”, parágrafo 3-7. O trem de pouso não 
+deve ser abaixado e os flapes não devem ser estendidos até que o pouso esteja 
+assegurado. Mantenha altura e velocidade adicionais durante a aproximação, 
+considerando que a aterragem deve ser feita corretamente na primeira tentativa e 
+que uma arremetida deve ser evitada sempre que possível. 
+ATENÇÃO 
+Sob certas condições de carregamento e altitude-densidade, uma arremetida pode 
+ser impossível e em qualquer circunstância, a aplicação súbita de potência, durante 
+operação monomotor, toma o controle da aeronave mais difícil. 
+Controle de combustível durante operação monomotor 
+O manual de operação da aeronave estabelecia a possibilidade de utilização da 
+alimentação cruzada para aumentar seu alcance em caso de operação monomotor, 
+utilizando-se o combustível proveniente do tanque do lado oposto ao do motor 
+remanescente.  
+Para essa operação, a seletora de combustível do motor remanescente deveria ser 
+posicionada em ALIMENT CRUZADA e a seletora de combustível do motor inoperante 
+deveria estar na posição FECHA. As bombas auxiliares de combustível deveriam ser 
+desligadas. 
+Para a aterragem, a seletora de combustível do motor remanescente deveria ser 
+posicionada em ABRE e a do motor inoperante em FECHA. A bomba auxiliar de 
+combustível do propulsor operante deveria permanecer desligada, exceto em caso de falha 
+da sua bomba de combustível. 
+Desempenho 
+A Comissão de Investigação SIPAER calculou, a partir dos dados da Seção 5 – 
+Desempenho do M.O. – 810D/492, que, para a realização de um voo de navegação a uma 
+altitude de 7.000 ft com temperatura externa de 15°C e uma velocidade verdadeira média 
+de cruzeiro de 150 kt, os seguintes parâmetros de consumo seriam obtidos: 
+- consumo do solo – 16 l; 
+- subida – 114 l/h; 
+- cruzeiro (potência 55%) – 70,8 l/h; e
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+12 de 29 
+- descida – 76 l/h. 
+O consumo médio sob essas condições seria de, cerca de, 85 l/h. Logicamente, 
+quanto mais tempo a aeronave permanecesse em cruzeiro (etapa mais longa) menor seria 
+o consumo médio. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) dos Aeródromos SBNV e SBGO, distantes, respectivamente, 0,5 e 7,5 NM do 
+local do acidente, traziam as seguintes informações: 
+METAR SBNV 222000Z 25005KT 210V280 9999 FEW030 FEW035TCU SCT090 
+25/20 Q1016= 
+METAR SBGO 222000Z 25003KT 190V280 9999 FEW050 FEW053TCU SCT100 
+25/21 Q1016= 
+Verificou-se que as condições estavam acima das mínimas para a realização de uma 
+aproximação sob regras de voo visual em SBNV. A visibilidade estava acima de 10 km, 
+havia poucas nuvens a 3.000 ft, poucas nuvens a 3.500 ft, com presença de nuvens do tipo 
+Towering Cumulus (TCU – cúmulos encastelados) e nuvens esparsas a 9.000 ft. O vento 
+tinha intensidade de 5 kt. 
+As condições em SBGO eram parecidas. A visibilidade estava acima de 10 km, havia 
+poucas nuvens a 5.000 ft, poucas nuvens a 5.300 ft, com presença de nuvens do tipo TCU 
+e nuvens esparsas a 10.000 ft. O vento tinha intensidade de 3 kt. 
+A Carta de Vento do FL050, válida das 18h00min (UTC) às 00h00min (UTC), indicava 
+que o vento predominante para a rota era de cauda com intensidade de 5 kt e temperatura 
+de 20°C. 
+A Carta de Vento do FL100, válida das 18h00min (UTC) às 00h00min (UTC), indicava 
+que o vento predominante para a rota também era de cauda, com intensidade de 10 kt e 
+temperatura de 8°C. 
+A Significant Weather Chart (SIGWX – carta meteorológica significativa), válida das 
+18h00min (UTC) às 00h00min (UTC), não mostrava a existência de informações 
+significativas para a rota. 
+Foi reportado pelo piloto que havia formações esparsas durante a rota próximo a 8.000 
+ft de altitude. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+De acordo com as transcrições dos áudios de comunicação entre o PT-VQV e os 
+órgãos de controle, verificou-se que o PIC manteve contato rádio com o Anápolis Approach 
+Control (APP-AN – controle de aproximação de Anápolis) e que estabeleceu contato com 
+o Aerodrome Flight Information Service de SBNV (AFIS-NV – serviço de informação de voo 
+em aeródromo), não tendo sido observada anormalidade técnica de equipamentos de 
+comunicação durante a aproximação. 
+Com a finalidade de fundamentar as análises acerca da sequência de eventos que 
+antecederam o pouso forçado da aeronave, a Comissão de Investigação SIPAER destacou 
+algumas transmissões que podem auxiliar no entendimento da dinâmica do acidente. Para
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+13 de 29 
+o registro dos horários descritos neste campo, utilizou-se, como referência, o Universal 
+Time Coordinated (UTC – horário universal coordenado). 
+Às 19h41min09s, o PIC realizou uma chamada inicial para o APP-AN informando que 
+estava a 2 minutos para ingresso nos corredores via posição SATO e que cruzava 5.000 ft 
+em descida para 4.500 ft. 
+Às 19h42min15s, o APP-AN informou que não possuía o plano de voo do PT-VQV, 
+questionando sua procedência e destino. Em resposta, o PIC informou que o voo procedia 
+de SNAP e que inicialmente iria para SBGO, mas que solicitava a modificação do destino 
+para SBNV. 
+Adicionalmente, o APP-AN questionou qual era o equipamento e o número de 
+pessoas a bordo, obtendo como resposta que era um PA-34, 6 pessoas a bordo e que tinha 
+mais 1 hora e 40 minutos de autonomia. 
+Às 19h43min24s, o APP-AN orientou o PT-VQV a voar na proa de Teresópolis, proa 
+ideal 315°. 
+Às 19h50min15s, o APP-AN orientou o PT-VQV a voar na proa de Inhumas. 
+Às 19h59min10s, o PIC informou que estava na proa de Trindade. 
+Às 20h02min23s, o APP-AN orientou o PT-VQV a descer para a altitude de tráfego da 
+“Escolinha” (SBNV). 
+Às 20h04min40s, o APP-AN orientou o PT-VQV a chamar a Rádio Escolinha (AFIS-
+NV) em 131.05 MHz. 
+Às 20h05min00s, o PIC, após ter recebido informação de operação visual com vento 
+de 270° a 5 kt e ajuste de altímetro de 1017 hPa, reportou estar ingressando na perna do 
+vento para a pista 14. 
+Às 20h06min19s, a aeronave declarou emergência, não tendo feito transmissões 
+posteriores. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+O piloto estava utilizando um Global Positioning System (GPS – sistema de 
+posicionamento global) portátil GARMIN Aera 500, Part Number (PN – número de peça) 
+10R-024663, SN 1QN014400. 
+Esse equipamento era capaz de registrar informações relativas à navegação da 
+aeronave, tais como coordenadas geográficas, horários, velocidade sobre o solo, proas 
+verdadeiras e altitudes GPS. 
+1.12. Informações acerca do impacto e dos destroços. 
+A asa esquerda da aeronave impactou, inicialmente, a copa de uma árvore antes da 
+colisão contra o telhado de uma residência térrea, as paredes de um supermercado e de 
+um sobrado.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+14 de 29 
+ 
+Figura 2 – Imagem de câmera de segurança instantes antes da colisão da aeronave. 
+O trem de pouso do avião encontrava-se baixado e os flapes recolhidos. 
+A asa esquerda, que permaneceu sobre o telhado, estava relativamente mais 
+preservada, apresentando dobramento de sua estrutura e algumas perfurações em seu 
+intradorso. A asa direita foi substancialmente danificada em decorrência do impacto contra 
+edificações. 
+Em decorrência dos danos às asas, não foi possível fazer coleta de combustível dos 
+tanques ou obter alguma evidência da quantidade remanescente. Apesar disso, ao 
+ingressar na região sob a asa esquerda, a equipe de investigação percebeu um odor 
+característico de combustível que indicava a ocorrência de um vazamento pós-impacto. 
+Não foram observados indícios de vazamento de combustível na área sob a asa 
+direita. 
+A hélice esquerda foi encontrada com duas pás cujas pontas estavam voltadas para 
+trás e apresentavam marcas de atrito. A terceira pá desta hélice, voltada para cima, estava 
+intacta. 
+ 
+Figura 3 – Imagem da hélice e motor esquerdos. 
+A hélice direita desprendeu-se do motor, tendo sido encontrada no andar térreo do 
+edifício contra o qual a aeronave impactou. Nas paredes, foi possível observar marcas e 
+perfurações no sentido de deslocamento do avião.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+15 de 29 
+O motor direito ficou suspenso pela edificação, parcialmente preso à raiz da asa. O 
+restante da estrutura da asa teve enrugamento e torção para cima decorrentes do impacto. 
+ 
+Figura 4 - Imagem do motor e lateral direita da aeronave.  
+O cone de cauda e o estabilizador vertical estavam torcidos para a esquerda. O 
+estabilizador horizontal direito foi segmentado próximo ao seu ponto médio. Essas 
+estruturas estavam tangenciando a parede. 
+O pedestal de manetes, parcialmente deformado pelo impacto, foi encontrado com os 
+manetes de potência, rotação da hélice e mistura próximos ao ponto médio do seu curso. 
+As seletoras de combustível estavam posicionadas em ABRE para o motor esquerdo 
+e ALIMENT CRUZADA para o direito. A bomba auxiliar de combustível esquerda estava na 
+posição HI (inscrição AUX COMB ALTA nesta aeronave). 
+ 
+Figura 5 - Seletoras de combustível (a) e bombas auxiliares de combustível (b). 
+Assinalada em amarelo, a diferença na posição da bomba esquerda, evidenciando seu 
+acionamento.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+16 de 29 
+Não foi possível verificar a quantidade de combustível por meio dos ponteiros dos 
+liquidômetros. 
+Todos os magnetos de ambos os motores estavam ligados. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Os elementos de investigação relacionados aos aspectos psicológicos estão 
+consolidados nos dados factuais do item 1.18 (Informações Operacionais). Essa 
+abordagem foi adotada porque nesta ocorrência os fatores humanos e operacionais 
+estiveram intrinsecamente relacionados, sendo que as evidências psicológicas emergiram 
+organicamente do contexto operacional documentado. Dessa forma, mantê-las vinculadas 
+aos demais fatos contribuirá para a compreensão integral do acidente. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após o impacto. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Os ocupantes da aeronave foram resgatados pelas autoridades de segurança pública 
+e de saúde locais, tendo sido encaminhados para o Hospital Estadual de Urgências 
+Governador Otávio Lage de Siqueira (HUGOL), distante cerca de 5 km do local do acidente. 
+1.16. Exames, testes e pesquisas. 
+O conjunto motopropulsor do avião foi analisado por investigadores da Comissão de 
+Investigação SIPAER e da Embraer. 
+- Motor Esquerdo 
+O propulsor possuía 2.663 horas e 36 minutos Time Since New (TSN – tempo desde 
+novo) e 1.414 horas Time Since Overhaul (TSO – tempo desde a última revisão geral), que 
+foi realizada em 26AGO2008. 
+A hélice tripá Hartzell, modelo PHC-C3YF-2KYF, que estava acoplada a esse motor, 
+não estava embandeirada. Duas de suas pás apresentavam deformação plástica 
+(dobramento) para trás e arranhões em seus extradorsos e intradorsos. 
+O óleo do motor apresentava coloração, viscosidade e aspectos normais. Não foram 
+encontrados indícios de limalhas. 
+O turbocompressor apresentava aspecto normal, seu eixo girava livremente e as 
+tubulações de alimentação e retorno de óleo de lubrificação encontravam-se desobstruídas. 
+Os componentes do sistema de partida foram avaliados quanto à sua conformidade 
+dimensional, condição mecânica, lubrificação e acoplamento, não apresentando qualquer 
+indício de mau funcionamento. 
+A análise dos componentes do drive train do propulsor não mostrou discrepâncias que 
+pudessem ocasionar uma falha de motor. 
+Os pistões e cilindros estavam em bom estado, apresentando aspecto normal de 
+utilização.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+17 de 29 
+Durante o cheque funcional do sistema de alimentação, foram obtidos parâmetros 
+dentro dos previstos em Ordem Técnica. As tubulações, bicos injetores e válvula de 
+distribuição (aranha) estavam desobstruídos. 
+A análise do conjunto da hélice evidenciou a ausência de danos por torção nos 
+elementos internos do conjunto.  
+O eixo de manivelas (virabrequim) e o flange não apresentavam qualquer dano 
+significativo. 
+Esses achados indicavam uma condição de impacto sem potência ou com 
+desenvolvimento de baixa potência. Entretanto, a partir da análise nos sistemas e 
+componentes internos do motor, não foram identificadas discrepâncias que pudessem 
+resultar em uma falha do motor em voo. 
+- Motor Direito 
+O propulsor possuía 2.663 horas e 36 minutos de voo TSN e 1.414 horas TSO, que 
+foi realizada em 09OUT2008. 
+O óleo do motor apresentava coloração, viscosidade e aspectos normais. Não foram 
+encontrados indícios de limalhas. 
+O turbocompressor apresentava aspecto normal, seu eixo girava livremente e as 
+tubulações de alimentação e retorno de óleo de lubrificação encontravam-se desobstruídas. 
+Os componentes do sistema de partida foram avaliados quanto à sua conformidade 
+dimensional, condição mecânica, lubrificação e acoplamento, não apresentando qualquer 
+indício de mau funcionamento. 
+Os pistões e cilindros estavam em bom estado, apresentando aspecto normal de 
+utilização. 
+Durante o cheque funcional do sistema de alimentação, foram obtidos parâmetros 
+dentro dos previstos em Ordem Técnica. As tubulações, bicos injetores e válvula de 
+distribuição (aranha) estavam desobstruídos. 
+O eixo de manivelas do motor (virabrequim) apresentava uma fratura. Esse 
+componente foi analisado pela Comissão de Investigação SIPAER e o resultado indicou 
+que essa fratura havia sido causada por sobrecarga em torção, devido, provavelmente, ao 
+impacto do motor em rotação no momento do acidente (Figura 6).
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+18 de 29 
+ 
+Figura 6 – Eixo de manivelas (a). Vista aproximada da fratura no eixo (b). 
+A hélice tripá Hartzell, modelo PHC-C3YF-2KYF, desse grupo motopropulsor estava 
+desacoplada do motor. Ela foi encontrada com ângulo de passo condizente com uma 
+operação normal em voo (menor que o passo bandeira). 
+Dessa forma, a partir das análises realizadas, concluiu-se que o motor direito 
+desenvolvia potência no momento da colisão. 
+- Sistema de Combustível 
+As bombas de combustível apresentavam bom estado de conservação, tendo, durante 
+o teste em bancada, apresentado pressão e vazão compatíveis com o combustível utilizado 
+(AvGas). 
+O tanque de combustível direito foi substancialmente danificado pelo impacto, 
+impossibilitando a análise de seus componentes internos. 
+O tanque de combustível esquerdo apresentava boa condição de limpeza e 
+conservação. Seu filtro de combustível não apresentava sujidades ou obstruções. 
+- Combustível  
+Não foi possível coletar combustível para análise nos destroços do avião. Assim, uma 
+amostra oriunda do reservatório utilizado para o abastecimento da aeronave foi enviada 
+para análise na Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) e os 
+resultados mostraram que o combustível estava em conformidade com as especificações 
+para as características avaliadas.  
+- Dados de Voo 
+O GPS GARMIN Aera 500 foi analisado no Laboratório de Análise de Dados de 
+Gravadores de Voo (LABDATA) do CENIPA. 
+Por meio dos dados obtidos, foi possível reconstituir a trajetória da aeronave.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+19 de 29 
+ 
+Figura 7 – Trajetória horizontal da aeronave registrada pelo GPS. 
+O equipamento continha, ainda, registros de um voo anterior àquele em que ocorreu 
+o acidente realizado entre os Aeródromos Municipal de Taiobeiras (SITA), MG, e SNAP. 
+As altitudes GPS registradas quando da operação no solo, tanto em SITA quanto em 
+SNAP, eram coerentes com as constantes no Manual Auxiliar de Rotas Aéreas (ROTAER) 
+e não apresentavam diferenças superiores a 100 ft. 
+O voo entre SITA e SNAP teve duração de 31 minutos, com, aproximadamente, 13 
+minutos em subida, 9 minutos em voo de cruzeiro e 9 minutos de descida. 
+O voo no qual ocorreu este acidente teve duração total de 2 horas e 27 minutos, com, 
+aproximadamente, 10 minutos em subida, 2 horas e 3 minutos em voo de cruzeiro e 14 
+minutos de descida.  
+Às 20h05min26s (UTC), quando a velocidade sobre o solo era de 112 kt, foi registrada 
+uma curva para a direita com posterior reversão à esquerda. 
+ 
+Figura 8 – Trajetória de aproximação para SBNV.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+20 de 29 
+A colisão ocorreu a 725 metros da cabeceira 14 de SBNV, em área densamente 
+ocupada. 
+1.17. Informações organizacionais e de gerenciamento. 
+A aeronave foi adquirida em janeiro de 2021 por um particular e dois grupos 
+empresariais sediados na cidade de Taiobeiras, MG. 
+O avião era compartilhado por esses proprietários/operadores com o intuito de realizar 
+voos particulares de transporte. 
+O piloto envolvido no acidente exercia as funções de PIC e gerente operacional da 
+aeronave. 
+1.18. Informações operacionais. 
+Tratava-se de um voo privado, conduzido sob os requisitos estabelecidos pelo RBAC 
+n⁰ 91, Emenda 03, que estabelecia os Requisitos Gerais de Operação para Aeronaves 
+Civis, entre SITA e SBGO, com pouso intermediário em SNAP, no qual havia um piloto e 
+cinco passageiros a bordo. 
+A aeronave era abastecida em Taiobeiras com combustível oriundo de um 
+reservatório pertencente a um dos operadores. Os registros de abastecimento nessa 
+localidade não eram formalizados. 
+O último abastecimento do qual se obteve registro ocorreu no Aeródromo Carlos 
+Prates (SBPR), Belo Horizonte, MG, no dia 07MAR2023. Na ocasião, o avião foi abastecido 
+com 240 litros de AvGas. 
+No dia seguinte, 08MAR2023, foi realizado um voo entre SBPR e SITA, que teve a 
+duração de 2 horas e 18 minutos, e, de acordo com o diário de bordo, a aeronave estava 
+abastecida com 310 litros de combustível. Segundo relatos, o PT-VQV teria sido 
+abastecido, após o pouso em SITA, com 196 litros. 
+No dia anterior a este acidente, 21MAR2023, ainda segundo relatos, o avião teria 
+recebido mais 100 litros de AvGas. 
+Durante entrevistas, o piloto informou que foi verificado, visualmente, pelos bocais de 
+abastecimento, que a aeronave estaria com o tanque da direita completamente cheio e o 
+da esquerda quase totalmente cheio, totalizando, cerca de, 370 litros para o próximo voo, 
+que ocorreria no dia seguinte, entre SITA e SNAP. 
+Verificou-se que, no diário de bordo, estava registrado que, ao serem iniciados os 
+preparativos para essa etapa, o avião teria 330 litros de AvGas em seus tanques. 
+A imagem da Figura 9 teria sido registrada logo após esse último abastecimento. 
+ 
+Figura 9 – Imagem dos liquidômetros supostamente registrada após o abastecimento em 
+21MAR2023.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+21 de 29 
+As indicações dos liquidômetros mostravam que a aeronave estaria com cerca de 55 
+US Gal (208 litros) no conjunto de tanques da asa esquerda e 64 US Gal (242 litros – 
+tanques cheios) no conjunto de tanques da asa direita. Dessa forma, ela estaria abastecida 
+com 450 litros totais de combustível, dos quais 431 litros eram utilizáveis. 
+Não foi possível determinar se a foto representava realmente o momento posterior ao 
+abastecimento em 21MAR2023 com base nos dados disponíveis. 
+A intenção do voo era realizar o transporte de cinco passageiros para a cidade de 
+Goiânia, GO. Dois estavam na cidade de Taiobeiras, MG, onde foi iniciado o primeiro voo 
+do dia, e outros três aguardavam em Janaúba, MG. 
+A aeronave decolou de SITA com destino a SNAP às 16h40min (UTC), com o piloto e 
+dois passageiros a bordo. O pouso foi realizado no destino após 31 minutos de voo, às 
+17h11min (UTC). 
+As informações de horários de decolagem e pouso apresentadas acima foram 
+retiradas dos registros do GPS, pois elas foram consideradas mais precisas do que as 
+registradas do diário de bordo, que apresentavam horários cerca de 50 minutos mais cedo 
+(Figura 10). 
+ 
+Figura 10 – Registros da última página da Parte I do diário de bordo. No destaque em 
+vermelho, o voo anterior ao acidente (SITA – SNAP) e o combustível total a bordo 
+declarado (330 litros). 
+De acordo com os registros do diário de bordo, a aeronave estava com 330 litros de 
+combustível e, além do pessoal a bordo descrito, carregava 6 kg de carga. Não havia 
+registros sobre a etapa de voo em que ocorreu este acidente. 
+Para a primeira etapa, não foi apresentado plano de voo, uma vez que, conforme a 
+Instrução do Comando da Aeronáutica (ICA) 100-11/2017 – Plano de Voo, em vigor na data 
+da ocorrência, no parágrafo 2.3 – Obrigatoriedade da Apresentação, essa ação não era 
+compulsória para operação visual, caso o voo não estivesse sujeito ao Serviço de Controle 
+de Tráfego Aéreo. 
+Para a segunda etapa daquele dia, foi apresentado um plano de voo de SNAP para 
+SBGO. 
+A regra de voo proposta era “Z”, definida no Manual do Comando da Aeronáutica 
+(MCA) 100-11/2020 – Preenchimento dos Formulários de Plano de Voo, em vigor na data 
+da ocorrência, no parágrafo 2.2.2.1 Regras de Voo, da seguinte maneira: 
+[...] 
+Z - Quando se pretende que o voo inicialmente seja conduzido VFR, seguido por 
+uma ou mais mudanças subsequentes das regras de voo. 
+[...] 
+O tempo previsto de voo era de 2 horas e 35 minutos e a autonomia declarada era de 
+4 horas. O aeródromo de alternativa era o Presidente Juscelino Kubitschek (SBBR), 
+Brasília, DF. A velocidade planejada era de 150 kt. 
+Segundo o piloto, o plano foi apresentado para SBGO a fim de propiciar uma 
+aproximação sob regras de voo por instrumentos, caso houvesse degradação das
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+22 de 29 
+condições meteorológicas. Entretanto, se elas fossem favoráveis a uma aproximação 
+visual, o pouso seria realizado em SBNV. 
+De acordo com os dados do GPS, a aeronave decolou de SNAP às 17h39min (UTC). 
+Não foi realizado reabastecimento em SNAP, localidade na qual embarcaram mais 3 
+passageiros, totalizando 6 pessoas a bordo. 
+O peso básico operacional do PT-VQV era de 1.505 kg e o Peso Máximo de 
+Decolagem (PMD) da aeronave estipulado pelo seu fabricante era de 2.155 kg. Não foi 
+possível determinar com precisão a quantidade de combustível a bordo durante a 
+decolagem de SNAP. 
+Considerando um peso médio de 70 kg por ocupante e 6 kg de carga, a quantidade 
+máxima de combustível para que a aeronave estivesse dentro dos limites de peso e 
+balanceamento por ocasião dessa decolagem seria de 224 kg, cerca de 310 litros. 
+Durante a rota, foram realizados desvios laterais e horizontais, devido à meteorologia. 
+Segundo o piloto, a operação do sistema de combustível foi feita de forma normal, não 
+havendo desbalanceamento de combustível entre as asas e sem necessidade de utilização 
+de alimentação cruzada. Além disso, os liquidômetros teriam apresentado funcionamento 
+normal. 
+A imagem a seguir (Figura 11), que mostra o painel da aeronave, teria sido registrada 
+às 18h23min (UTC), momento em que o avião estava em voo de cruzeiro. 
+ 
+Figura 11 – Imagem do painel supostamente registrada às 18h23min (UTC). Em 
+destaque, os liquidômetros e instrumentos de voo selecionados. 
+Na imagem acima, foi possível identificar que a Ground Speed (GS – velocidade em 
+relação ao solo) era de 162 kt, a proa magnética indicada pelas bússolas era de, 
+aproximadamente, 280° e pelo GPS de 282°, a velocidade vertical era praticamente nula e 
+a altitude barométrica era de 6.600 ft (não foi possível verificar o ajuste QNH utilizado). 
+Não foi possível determinar qual era a indicação do horímetro da aeronave.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+23 de 29 
+As indicações dos liquidômetros mostravam que o avião estaria com, cerca de, 47 US 
+Gal (178 litros) no conjunto de tanques da asa esquerda e 64 US Gal (242 litros – tanques 
+cheios) no conjunto de tanques da asa direita. Dessa forma, a indicação era de 420 litros 
+totais de combustível naquele momento, dos quais 401 eram utilizáveis. 
+A Comissão de Investigação SIPAER calculou que, durante a realização da primeira 
+etapa de voo na data do acidente em estudo, a aeronave teria consumido 62 litros de 
+combustível (31 litros de cada asa). 
+Estimou-se que, desde a preparação para a decolagem de SNAP até o momento do 
+acidente, teriam sido utilizados 198 litros, o que resultaria em um consumo total de 260 
+litros de AvGas. 
+Calculou-se ainda que, desde a partida dos motores em SITA até o momento do 
+suposto registro da imagem da Figura 12, teriam sido consumidos 137 litros de AvGas. 
+Desse valor, 75 litros teriam sido consumidos entre o acionamento da aeronave em SNAP 
+e o momento dessa mesma imagem. 
+O voo transcorreu sem anormalidades e, quando em contato com o APP-AN, foi 
+solicitada a modificação do destino para SBNV. 
+A aeronave foi direcionada para o ingresso nos corredores visuais, tendo cumprido o 
+perfil previsto da aproximação para SBNV até declarar emergência e, pouco depois, colidir 
+contra obstáculos no solo, às 20h07min (UTC). 
+1.19. Informações adicionais. 
+Havia aeronaves do mesmo modelo que não eram equipadas com os tanques 
+intermediários de combustível. Esses aviões possuíam capacidade total de 371 litros, dos 
+quais 352 litros eram utilizáveis. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve.  
+2. ANÁLISE. 
+Tratava-se de um voo privado, conduzido sob os requisitos estabelecidos pelo RBAC 
+91, entre SITA e SBGO, com pouso intermediário em SNAP, no qual havia um piloto e cinco 
+passageiros a bordo. 
+O voo transcorreu normalmente até que, às 20h06min19s (UTC), já em aproximação 
+para SBNV, o PIC declarou emergência na frequência da AFIS-NV. Nesse momento, a 
+aeronave havia voado 2 horas e 27 minutos desde a decolagem de SNAP. A colisão contra 
+obstáculos no solo ocorreu cerca de 40 segundos após a declaração de emergência. 
+Tendo em vista que os dados levantados sobre as condições meteorológicas 
+mostravam que elas estavam acima das mínimas para a realização da operação sob as 
+regras do tipo de voo proposto, concluiu-se que não houve participação desse aspecto no 
+acidente em estudo. 
+A análise do motor esquerdo mostrou que havia deformações em duas das três pás 
+de sua hélice condizentes com um impacto no qual esse propulsor não desenvolvia 
+potência ou que ele estaria em regime de baixa potência. 
+Não obstante, após extensa verificação dos sistemas e componentes internos, não 
+foram identificadas discrepâncias que pudessem ocasionar a falha desse motor em voo. 
+Durante a análise do motor direito, verificou-se que havia ocorrido uma fratura do 
+virabrequim causada por sobrecarga em torção e que, devido a isso, a hélice estava
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+24 de 29 
+desacoplada do propulsor. Essa fratura era uma evidência de que o motor direito 
+desenvolvia potência no momento da colisão. 
+Apesar da impossibilidade de se coletar combustível nos destroços, uma amostra 
+oriunda do reservatório utilizado para o abastecimento da aeronave foi analisada pela ANP, 
+estando em conformidade com as especificações avaliadas. Desse modo, considerou-se 
+improvável que a falha do motor esquerdo estivesse relacionada à contaminação do 
+combustível. 
+No que concerne ao combustível a bordo no momento da primeira decolagem daquele 
+dia (de SITA para SNAP), os investigadores obtiveram informações conflitantes. 
+Estava registrado no diário de bordo que, por ocasião dessa primeira etapa do dia 
+22MAR2023, havia 330 litros de gasolina de aviação nos tanques do avião. Segundo 
+relatos, a aeronave teria sido abastecida em 08MAR2023, após realizar o voo de SBPR 
+para SITA, com 196 litros de combustível e, em 21MAR2023, teria recebido mais 100 litros, 
+totalizando, assim, 296 litros acrescentados aos tanques. 
+Durante uma entrevista, o piloto relatou ter verificado visualmente que o tanque da 
+asa direita estava completamente cheio e que o da asa esquerda continha pouco menos 
+do que a sua capacidade total, o que, segundo ele, representaria, cerca de, 370 litros totais. 
+Entretanto, caso a aeronave estivesse quase completamente abastecida deveria 
+haver mais combustível nos tanques (a capacidade total era 484 litros) e não os 370 
+reportados em entrevista. 
+Considerando o registro fotográfico dos liquidômetros (Figura 10), supostamente 
+efetuado ao final do reabastecimento adicional em SITA, estimou-se que havia 450 litros de 
+combustível a bordo, uma quantidade mais coerente com aquilo que o PIC informou ter 
+observado ao inspecionar visualmente os tanques. 
+Acredita-se que pode ter contribuído para essa discrepância entre os valores a 
+experiência do piloto com aeronaves que não possuíam os tanques intermediários que, 
+tipicamente, possuíam 371 litros de capacidade total de combustível. 
+É possível que o PIC, que havia realizado até a data do acidente doze voos na 
+aeronave, totalizando 15 horas e 37 minutos, não estivesse adequadamente familiarizado 
+com a capacidade dos tanques do PT-VQV. 
+Dessa maneira, o valor registrado no diário de bordo pode ter sido um erro de 
+transferência de aprendizado, devido a experiências anteriores com outras aeronaves do 
+mesmo modelo desprovidas de tanques intermediários ou a um equívoco na conversão de 
+US Gal para litros. 
+Além disso, no plano de voo apresentado para a etapa entre SNAP e SBGO, foi 
+declarada uma autonomia de 4 horas de voo. Para tal, a decolagem de SITA teria que ter 
+sido realizada com mais combustível do que o registrado no diário de bordo. 
+Dessa forma, diante das discrepâncias nas informações disponíveis, não foi possível 
+determinar com certeza qual era a quantidade de combustível na aeronave no momento da 
+primeira decolagem do dia em que ocorreu este acidente. 
+A imagem das indicações dos liquidômetros (Figura 12), alegadamente registrada às 
+18h23min (UTC), 44 minutos após a decolagem de SNAP, mostrava que os tanques da asa 
+direita ainda estariam completamente cheios e os da asa esquerda teriam, cerca de, 47 US 
+Gal (178 litros). 
+Comparando essa fotografia com a imagem da Figura 10, que supostamente mostrava 
+a indicação dos liquidômetros após o abastecimento em 21MAR2023, percebeu-se que
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+25 de 29 
+havia uma diferença de, aproximadamente, 30 litros na indicação de combustível da asa 
+esquerda e nenhuma diferença em relação à direita. 
+Isso representaria um consumo total, até aquele momento, de apenas 30 litros desde 
+a decolagem de SITA, somente dos tanques da asa esquerda. Entretanto, o consumo 
+estimado pela equipe de investigação até aquele momento seria de 137 litros, pois, no total, 
+o avião havia voado 1 hora e 14 minutos. 
+Considerando que, em circunstâncias normais, os tanques da direita deveriam 
+alimentar o motor correspondente, é possível que a imagem da Figura 12 mostrasse que 
+havia uma falha de indicação nesse liquidômetro. 
+Estimou-se que, na primeira etapa de voo (SITA – SNAP), seriam consumidos 62 litros 
+de combustível (31 litros de cada asa) e, cerca de, 75 litros (37,5 litros de cada asa) do 
+acionamento da aeronave em SNAP até as 18h23min (UTC), momento em que a imagem 
+da Figura 12 foi supostamente realizada. 
+Assim, a informação apresentada na imagem supostamente colhida às 18h23min 
+(UTC) mostrava que a quantidade de combustível indicada nos liquidômetros não guardava 
+coerência com as estimativas de consumo dos investigadores. Assim, embora não tenham 
+sido encontradas anotações de falhas desses equipamentos nos registros da aeronave, é 
+provável que as indicações estivessem incorretas. 
+Não obstante, mesmo que houvesse nos tanques os 330 litros registrados no diário 
+de bordo após o último abastecimento realizado em SITA, a aeronave teria combustível 
+suficiente para completar o voo, uma vez que os investigadores calcularam que o consumo 
+total seria de 260 litros até o momento do acidente. 
+Durante a ação inicial de investigação, apesar de não ter sido possível obter 
+evidências sobre a quantidade remanescente de combustível na asa esquerda em 
+decorrência dos danos ocorridos nos impactos, a equipe de investigação identificou o odor 
+característico de gasolina de aviação na região sob essa asa, o que indicava a ocorrência 
+de um vazamento pós-impacto naquele local. 
+Em contrapartida, a região próxima à asa direita, igualmente danificada pelos 
+impactos, não apresentava evidências de vazamento, tampouco havia combustível em seu 
+interior, o que sugeria ausência ou quantidade mínima de gasolina naquela asa no 
+momento do acidente. 
+Assim, os elementos de investigação colhidos indicavam que a emergência teria sido 
+iniciada com o esgotamento do combustível dos tanques da asa direita. 
+A posição das seletoras de combustível observada durante a análise dos destroços 
+(motor esquerdo em ABRE e motor direito em ALIMENT CRUZADA) corrobora essa 
+hipótese, uma vez que essa condição indicava uma intenção de alimentar ambos os 
+motores com combustível da asa esquerda, derivada da percepção de que somente haveria 
+gasolina utilizável nesses tanques. 
+O fato de o motor direito apresentar evidências de que desenvolvia potência no 
+momento do impacto com essa configuração de posicionamento das seletoras de 
+combustível, assim como a ausência de sinais que indicassem que havia combustível na 
+asa direita, também reforça a hipótese acima aventada. 
+Considerando a estimativa dos investigadores de que teriam sido utilizados 62 litros 
+de combustível (31 litros de cada asa) na primeira etapa de voo (SITA - SNAP) e 198 litros 
+(99 litros de cada asa) na segunda (SNAP - SBGO), caso a operação do sistema de 
+combustível estivesse sendo feita de forma normal, sem utilização da alimentação cruzada, 
+conforme relatado pelo PIC, até o momento do acidente teriam sido utilizados 130 litros da 
+gasolina armazenada em cada conjunto de tanques (esquerdo e direito).
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+26 de 29 
+No entanto, se durante a segunda etapa de voo a seletora de combustível do motor 
+esquerdo tivesse sido deixada em ALIMENT CRUZADA, toda a AvGas necessária (198 
+litros) teria sido proveniente da asa direita, o que, somado ao utilizado na primeira etapa de 
+voo (31 litros) daquele dia, resultaria em 229 litros consumidos do tanque direito, um valor 
+muito próximo do máximo utilizável que deveria haver nesse conjunto de tanques (232,5 
+litros), o que explicaria o apagamento do motor esquerdo devido ao esgotamento do 
+combustível (pane seca). 
+Essa hipótese também explica a razão de o motor esquerdo não estar desenvolvendo 
+potência ou estar em regime de baixa potência apesar de a extensa verificação dos seus 
+sistemas e componentes internos não ter identificado discrepâncias que pudessem 
+ocasionar a sua falha em voo. 
+Dessa forma, os elementos de investigação reunidos apontam para a possibilidade de 
+que o tanque da direita foi completamente abastecido para os voos daquele dia e o seu 
+combustível teria se esgotado, resultando em uma falha de motor. 
+A Figura 12, a seguir, apresenta de forma gráfica e resumida a dinâmica da ocorrência 
+à qual os investigadores chegaram. 
+ 
+Figura 12 – Combustível consumido estimado no dia da ocorrência, total e em cada 
+tanque. 
+Nesse cenário, apesar de ambos os motores estarem sendo alimentados pelo mesmo 
+tanque, o motor esquerdo teria falhado antes, levando o piloto a checar a posição das 
+seletoras, perceber um possível esgotamento do combustível da asa direita e, em um ato 
+reflexo, inverter a posição das seletoras de alimentação de combustível, deixando-as na 
+configuração observada por ocasião da ação inicial de investigação (esquerda em ABRE e 
+direita em ALIMENT CRUZADA). 
+A seletora de combustível do motor esquerdo pode ter sido deixada inadvertidamente 
+em ALIMENT CRUZADA por ocasião do táxi antes da decolagem de SNAP, momento em 
+que era prevista a realização do cheque de alimentação cruzada, no qual as seletoras 
+deveriam ser posicionadas alternadamente em ALIMENT CRUZADA e posteriormente 
+colocadas em ABRE. 
+Uma segunda hipótese é a de que, em algum momento no início do voo, teria sido 
+selecionada a alimentação cruzada do motor esquerdo na intenção de reduzir a diferença 
+entre as quantidades de combustível observadas na Figura 10 e que o comando tenha sido 
+mantido nessa posição até que se esgotou o combustível dos tanques direitos. 
+Em qualquer das hipóteses elencadas anteriormente, é possível que um rebaixamento 
+do nível de atenção tenha acarretado a redução da possibilidade de uma resposta 
+adequada, que seria monitorar a indicação de quantidade de combustível dos tanques e
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+27 de 29 
+outros sinais de desbalanceamento durante o voo e reposicionar a seletora do tanque 
+esquerdo para ABRE, o que resultaria em desatenção, distração e disfunção no sistema de 
+alerta e contribuiria para o provável esgotamento do combustível existente nos tanques 
+direitos. 
+Analisando a posição das bombas auxiliares (esquerda em HI e direita em desligada), 
+das seletoras de combustível e dos manetes de potência, hélice e combustível observada 
+durante a ação inicial de investigação, inferiu-se que a falha do motor esquerdo foi 
+percebida e que estavam sendo realizados procedimentos para o reestabelecimento da 
+potência desse propulsor. 
+O procedimento para falha do motor em voo previa essa tentativa. No entanto, também 
+era necessário recolher o trem de pouso, os flapes, além de manter a direção e uma 
+velocidade acima de 85 nós Vi. Caso a potência não fosse reestabelecida, o interruptor da 
+bomba auxiliar deveria ser desligado e a hélice embandeirada. 
+No entanto, o que se observou foi que o trem de pouso estava baixado e a hélice 
+esquerda não estava embandeirada, o que aumentava o arrasto aerodinâmico e reduzia a 
+performance monomotor. 
+Considerando que no momento da declaração de emergência a aeronave estava 
+alinhada com o eixo da pista e próxima a ela (a colisão contra obstáculos no solo ocorreu 
+cerca de 40 segundos após esse momento) e que, posteriormente, o avião adotou uma 
+proa divergente em relação à da aproximação final, ainda em descida, inferiu-se que, 
+nesses momentos, estava sendo dada prioridade ao reestabelecimento da potência do 
+motor esquerdo. 
+Assim, é provável que uma avaliação inadequada de todas as variáveis envolvidas 
+naquele momento do voo tenha resultado na decisão de priorizar a retomada de potência 
+no motor esquerdo, em detrimento da alternativa de configurar adequadamente a aeronave, 
+melhorando assim a sua performance, e prosseguir para o pouso monomotor no 
+aeródromo. 
+Essa alternativa poderia mitigar a probabilidade e a severidade das consequências 
+deste acidente, visto que a opção presumidamente adotada resultou na colisão contra 
+obstáculos a 725 metros da cabeceira 14 de SBNV, em área densamente ocupada. 
+É possível que um julgamento inadequado, associado ao viés de vivenciar uma 
+situação crítica próximo ao solo na aproximação final para o pouso, tenha comprometido a 
+qualidade do processo decisório do piloto e dificultado a análise rápida de alternativas mais 
+adequadas à situação, contribuindo, dessa forma, para esta ocorrência. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação MLTE vigente; 
+c) o piloto estava com a habilitação IFRA fora do período de vigência desde fevereiro 
+de 2023; 
+d) segundo o RBAC 61, Emenda 13, era permitida a operação normal relativa a uma 
+habilitação cuja vigência se findou há menos de 30 (trinta) dias; 
+e) o PIC estava qualificado e possuía experiência no tipo de voo; 
+f) a aeronave estava com o CVA válido;
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+28 de 29 
+g) as cadernetas de célula, motores e hélices estavam com as escriturações 
+parcialmente ilegíveis; 
+h) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+i) foi registrado no diário de bordo que, durante a decolagem de SITA, a aeronave 
+estava abastecida com 330 litros de combustível, carregava 3 pessoas e 6 kg de 
+carga; 
+j) a partir dos dados extraídos do GPS portátil GARMIN Aera 500 que estava sendo 
+utilizado pelo PIC, verificou-se que a decolagem de SNAP ocorreu às 17h39min 
+(UTC). Nesse trecho, havia 6 pessoas a bordo; 
+k) às 20h06min19s (UTC), o PIC declarou emergência; 
+l) a aeronave colidiu contra edificações a 725 metros da cabeceira da pista 14 de 
+SBNV, cerca de 40 segundos depois; 
+m) o trem de pouso da aeronave encontrava-se baixado e os flapes recolhidos; 
+n) as seletoras de combustível estavam posicionadas em ABRE para o motor esquerdo 
+e ALIMENT CRUZADA para o motor direito; 
+o) sob a região da asa esquerda no local do acidente, a equipe de investigação 
+percebeu um odor característico de combustível, que indicava a ocorrência de um 
+vazamento pós-impacto; 
+p) não foram observados indícios de vazamento de combustível na área sob a asa 
+direita; 
+q) os achados nos exames do motor esquerdo indicavam uma condição de impacto 
+sem potência ou com desenvolvimento de baixa potência; 
+r) a partir das análises realizadas, concluiu-se que o motor direito desenvolvia potência 
+no momento da colisão; 
+s) a aeronave teve danos substanciais; e 
+t) o piloto e dois passageiros sofreram lesões graves, dois sofreram lesões fatais e um 
+saiu ileso. 
+3.2. Fatores contribuintes. 
+- Atenção – indeterminado. 
+É possível que um rebaixamento do nível de atenção tenha acarretado a redução da 
+possibilidade de uma resposta adequada, que seria monitorar a indicação de quantidade 
+de combustível dos tanques e outros sinais de desbalanceamento durante o voo e 
+reposicionar a seletora do tanque esquerdo para ABRE, o que resultaria em desatenção, 
+distração e disfunção no sistema de alerta e contribuiria para o provável esgotamento do 
+combustível existente nos tanques direitos. 
+- Julgamento de pilotagem – indeterminado. 
+É provável que uma avaliação inadequada de todas as variáveis envolvidas naquele 
+momento do voo tenha resultado na decisão de priorizar a retomada de potência no motor 
+esquerdo em detrimento da alternativa de configurar adequadamente a aeronave, 
+melhorando assim a sua performance, e prosseguir para o pouso monomotor no 
+aeródromo, o que poderia mitigar a probabilidade e a severidade das consequências deste 
+acidente, visto que a opção presumidamente adotada resultou na colisão contra obstáculos 
+a 725 metros da cabeceira 14 de SBNV, em área densamente ocupada.
+
+A-049/CENIPA/2023 
+ 
+PT-VQV 
+22MAR2023 
+ 
+29 de 29 
+- Processo decisório – indeterminado. 
+É possível que um julgamento inadequado, associado ao viés de vivenciar uma 
+situação crítica próximo ao solo na aproximação final para o pouso, tenha comprometido a 
+qualidade do processo decisório do piloto e dificultado a análise rápida de alternativas mais 
+adequadas à situação, contribuindo, dessa forma, para esta ocorrência. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 12 de junho de 2026.

@@ -1,0 +1,466 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+21FEV2023 
+- 
+15:00 (UTC) 
+ 
+SERIPA IV 
+ 
+A-034/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LOC-I] PERDA DE CONTROLE EM VOO 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA SANTA TEREZINHA 
+ 
+CORUMBÁ 
+ 
+MS 
+ 
+18°28’08”S 
+057°03’41”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-BGZ 
+ 
+CESSNA AIRCRAFT 
+ 
+172A 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+PARTICULAR 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+3 
+3 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+4 
+4 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+2 de 10 
+1.1. Histórico do voo 
+A aeronave decolou de uma área coberta por vegetação rasteira na Fazenda Santa 
+Terezinha, Corumbá, MS, com destino à Fazenda Visa Estância (SSVA), Ladário, MS, por 
+volta das 15h00min (UTC), a fim de realizar um voo privado, com um piloto e três 
+passageiros a bordo. 
+Durante a decolagem, após a rotação, houve a perda de controle em voo e colisão 
+contra o solo. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Sítio do acidente. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Privado – 
+Avião (PPR) e estava com a habilitação de Avião Monomotor Terrestre (MNTE) vigente. 
+Seu Certificado Médico Aeronáutico (CMA) estava vigente. 
+Não foi possível acessar a Caderneta Individual de Voo (CIV) física do piloto. Os 
+registros da CIV digital indicaram que o PIC operava o modelo Cessna 172A desde 
+10JUL2022. Com base na CIV digital, observou-se que, na data do acidente, o piloto 
+contava com uma experiência de, aproximadamente, 222 horas totais de voo, sendo cerca 
+de 26 horas naquele modelo de aeronave. 
+Nos 90 dias que antecederam ao acidente, o PIC realizou cerca de nove decolagens 
+e pousos no comando do PT-BGZ, cumprindo os requisitos de experiência recente na 
+aeronave, conforme previsto na seção 61.21 do Regulamento Brasileiro da Aviação Civil 
+(RBAC) n° 61, Emenda nº 16, que tratava sobre licenças, habilitações e certificados para 
+pilotos. 
+Após a checagem das evidências, foi verificado que o PIC atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-BGZ era um Cessna, modelo 172A, de Serial Number (SN – número 
+de série) 47477, fabricada pela Cessna Aircraft Company, em 1960, e estava inscrita na 
+Categoria de Registro de Serviços Aéreos Privados (TPP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido. 
+O motor que equipava a aeronave era um Continental O-300-C de SN 20.750 D-O-C, 
+com 145 HP de potência e rotação máxima de 2.700 RPM.
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+3 de 10 
+As cadernetas de célula, motor e hélice estavam com as escriturações desatualizadas. 
+A última inspeção de “100 horas”, bem como a verificação de aeronavegabilidade, foi 
+realizada pela Organização de Manutenção (OM) ONA – Oficina Nazário de Aviação Ltda., 
+no dia 23JUN2022. Naquela data, a aeronave contava com 11.809 horas e 25 minutos totais 
+de voo. 
+Não foi possível determinar as horas totais de voo da aeronave na data do acidente, 
+tendo em vista que o diário de bordo não se encontrava atualizado. 
+Não havia gravadores de voo instalados na aeronave, pois não eram requeridos. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações meteorológicas 
+Não havia Meteorological Aerodrome Report (METAR – reporte meteorológico de 
+aeródromo) no local em que ocorreu o acidente. 
+Contudo, considerando que a primeira decolagem da aeronave no dia do acidente 
+ocorreu a 4NM do aeródromo de Corumbá (SBCR), MS, foram pesquisadas as condições 
+desse aeródromo. 
+METAR SBCR 211300Z 02004KT 9999 OVC013 25/23 Q1012 
+METAR SBCR 211400Z 04009KT 9999 OVC014 27/23 Q1013 
+Os METAR do referido aeródromo registravam céu encoberto a 1.300 ft e 1.400 ft, 
+entre 13h00min (UTC) e 14h00min (UTC). 
+A imagem do satélite meteorológico METEOSAT composta pelos canais 1, 2 e 3, das 
+14h00min (UTC) apresentava uma extensa cobertura de nuvens em toda a região em que 
+o voo se desenvolveu, desde a primeira decolagem no dia (Figura 2). 
+Segundo relatos do PIC, as condições meteorológicas na Fazenda Santa Terezinha 
+estavam acima das mínimas para a realização do voo. 
+ 
+Figura 2 – Imagem do satélite meteorológico METEOSAT para o dia 21FEV2023 às 
+14h00min (UTC).  
+Fonte: CPTEC/INPE (https://satelite.cptec.inpe.br/acervo).
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+4 de 10 
+1.6. Informações operacionais 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis.  
+O PIC afirmou ter decolado de SSVA, por volta das 13h00min (UTC), com destino ao 
+aeródromo Fazenda Nazaré (SSFN), Corumbá, MS, com 50 litros de combustível nos 
+tanques. O objetivo era realizar o transporte de três passageiros (um casal e um menor) no 
+trecho inverso (SSFN/SSVA). 
+O embarque dos passageiros em SSFN foi agilizado, sem corte do motor, uma vez 
+que havia preocupação com a deterioração das condições meteorológicas na região. 
+O piloto relatou que, após a decolagem de SSFN, as condições meteorológicas não 
+estavam adequadas para Visual Flight Rules (VFR – regras de voo visual) no aeródromo 
+de destino (SSVA). Diante disso, ele tentou retornar para SSFN, contudo, as condições 
+desse aeródromo também se degradaram e não era possível operar em VFR. 
+Assim, diante da inexistência de alternativa adequada, o PIC prosseguiu para a 
+Fazenda Santa Terezinha, de propriedade de um dos passageiros, após ser informado 
+sobre a existência de uma pista em boas condições no local (Figura 3). 
+O pouso na Fazenda Santa Terezinha ocorreu por volta das 13h50min (UTC), com a 
+finalidade 
+de 
+aguardar 
+a 
+melhoria 
+das 
+condições 
+meteorológicas. 
+Passados 
+aproximadamente 60 minutos, o PIC decidiu decolar após constatar que, na região, as 
+condições meteorológicas já eram favoráveis ao voo em VFR. 
+ 
+Figura 3 – Rota percorrida (SSVA-SSFN-ZZZZ) e pretendida (ZZZZ-SSVA). 
+Fonte: adaptado de skyvector.com 
+Com relação ao consumo de combustível da aeronave, considerou-se a informação 
+de que a aeronave decolou de SSVA com aproximadamente 50 litros de combustível nos 
+tanques, tendo voado 30 minutos até SSNF e mais 20 minutos até a Fazenda Santa 
+Terezinha. 
+Nesse sentido, considerando que o voo ocorreu numa altitude média de 5.000 pés, 
+com o motor funcionando em um regime de 2.400 RPM e observando o previsto na pág. 5-
+4, Cruise & range performance, Owners Manual Cessna 172 and Skyhawk (Figura 4), foi 
+possível obter uma estimada de consumo de aproximadamente 26,8 litros por hora de voo.
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+5 de 10 
+Sendo assim, é possível concluir que a autonomia da aeronave a partir da primeira 
+decolagem era de cerca de 1 hora e 50 minutos de voo. 
+Até o pouso na Fazenda Santa Terezinha, consumiu-se um total aproximado de 22,5 
+litros. 
+ 
+Figura 4 – Cruise & range performance. 
+Fonte: Owners Manual Cessna 172 and Skyhawk, pág. 5-4 
+Nesse sentido, considerando que a decolagem da Fazenda Santa Terezinha ocorreu 
+quando a aeronave se encontrava com cerca de 27,5 litros de combustível nos tanques, 
+para realizar o voo de regresso a SSVA, com duração prevista de 40 minutos e um consumo 
+estimado de 18 litros, restaria nos tanques, ao chegar naquele destino, cerca de 9,5 litros 
+de combustível utilizável, correspondendo a cerca de 21 minutos de autonomia. 
+Para a decolagem da Fazenda Santa Terezinha, ocorrida por volta das 15h00min 
+(UTC), após a melhoria da visibilidade, a massa total da aeronave foi calculada com base 
+no peso básico vazio de 1.411,24 lb (640 kg). O peso dos ocupantes totalizou 275 kg, sendo 
+o piloto (80 kg) e o menor (35 kg) posicionados nos assentos dianteiros, enquanto os dois 
+adultos (80 kg cada) ocuparam os assentos traseiros.
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+6 de 10 
+Somando-se o combustível remanescente de 19,4 kg (27 litros), a massa total de 
+decolagem resultou em, aproximadamente, 934 kg (2.060 lb), valor que se situou abaixo do 
+Peso Máximo de Decolagem (PMD) de 998 kg (2.200 lb) previsto no manual da aeronave, 
+operando dentro dos limites de peso e balanceamento. 
+No que tange à performance, o manual do Cessna 172A previa a utilização de 0° de 
+flape para decolagens normais ou 10° para pistas curtas. O fabricante advertia 
+expressamente que deflexões de 30° ou 40° não eram recomendadas para a decolagem. 
+Segundo relato do piloto, a corrida para decolagem se deu em uma área coberta por 
+vegetação rasteira, com obstáculo a cerca de 500 metros do ponto de partida. A aeronave 
+atingiu a velocidade de rotação e saiu do solo. 
+O piloto informou que, logo após a decolagem, percebeu o aviso sonoro de estol. Em 
+reação ao aviso, comandou a deflexão total dos flapes (40°). Após esse comando, ocorreu 
+o afundamento da asa esquerda e consequente o impacto contra o terreno. 
+O PIC não se recordava da velocidade na qual comandou a rotação. A velocidade 
+para configuração de decolagem curta era de 56 mph e a velocidade de estol com flapes 
+totalmente estendidos era de 52 mph.  
+De acordo com o Owners Manual do Cessna 172 and Skyhawk, pág. 5-3, o cálculo da 
+distância da corrida de decolagem era definido conforme a tabela disposta na Figura 5. 
+Para a ocorrência em questão, levou-se em consideração a altitude do campo de 330 
+ft, o peso da aeronave de 2.060 Lbs, a temperatura de 25º C / 77º F e o vento com 
+componente de proa de 10 kt. 
+- Corrida sobre a pista: 471 ft (144 metros); e 
+- Total para livrar obstáculo de 50 ft: 890 ft (271 metros). 
+Com base nos dados acima e utilizando-se o fator de correção de 7%, por se tratar de 
+pista de grama, calculou-se o ground run de 533 ft (162 metros) e o to clear 50 ft obstacle 
+de 952 ft (290 metros). 
+ 
+Figura 5 – Take-off data. 
+Fonte: Owners Manual Cessna 172 and Skyhawk, pág. 5-3. 
+1.7. Informações adicionais 
+Eficiência aerodinâmica 
+Sobre sustentação, peso e estol, a cartilha da ANAC (2025) da série “Asas do 
+Conhecimento”, sobre Aerodinâmica do Voo, dispunha o seguinte: 
+SUSTENTAÇÃO
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+7 de 10 
+O piloto pode controlar a sustentação. Sempre que o manche ou stick é movido para 
+frente ou para trás, o AOA é alterado. À medida que o AOA aumenta, a sustentação 
+aumenta (todos os outros fatores permanecendo iguais). Quando a aeronave atinge 
+o AOA máximo, a sustentação começa a diminuir rapidamente. Este é o ponto de 
+estagnação, conhecido como AOA crítico do CL-MAX. Examine a figura 2 (aqui 
+figura 6), observando como o coeficiente de sustentação (CL) aumenta até que o 
+ângulo de ataque crítico seja alcançado, e depois diminui rapidamente com qualquer 
+aumento adicional no AOA.  
+ 
+Figura 6 – Coeficientes de sustentação (CL) e arrasto (CD) em vários ângulos de ataque. 
+Fonte: ANAC, 2025 – Série Asas do Conhecimento, Aerodinâmica do Voo. 
+ESTOL 
+A velocidade de estol de uma aeronave específica não é um valor fixo para todas 
+as situações de voo, mas uma determinada aeronave sempre estola no mesmo 
+AOA, independentemente da velocidade do ar, peso, fator de carga ou altitude de 
+densidade. Cada aeronave tem um AOA particular em que o fluxo de ar se separa 
+da superfície superior da asa e o estol ocorre. Esse AOA crítico varia de 
+aproximadamente 16° a 20°, dependendo do projeto da aeronave. Porém, cada 
+aeronave tem apenas um AOA específico em que o estol ocorre. 
+Área de operação 
+O croqui do acidente (Figura 7) mostra a área da Fazenda Santa Terezinha utilizada 
+para a operação da aeronave, com aproximadamente 640 metros de comprimento, a qual 
+já havia sido, anteriormente, uma pista de pouso registrada com o designativo (SSTG), 
+porém, na data do acidente, esse registro estava cancelado pela ANAC.
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+8 de 10 
+ 
+Figura 7 – Croqui da área de pouso na Fazenda Santa Terezinha. 
+A referida área era coberta por uma vegetação rasteira (Figura 8) e, de acordo com 
+as imagens colhidas no sítio do acidente, foi possível observar a existência de vegetação 
+nativa no último terço do local, constituindo-se de obstáculo (Figura 9). 
+ 
+Figura 8 – Área da Fazenda Santa Terezinha utilizada para a operação da aeronave. 
+ 
+Figura 9 – Presença de obstáculo na área utilizada para a operação da aeronave. 
+Requisitos de combustível para voos visuais (VFR) 
+Sobre o assunto, a seção 91.151 do RBAC 91 EMD 03, estabelecia que: 
+(a) Somente é permitido começar um voo VFR em um avião se, considerando vento 
+e condições meteorológicas conhecidas, houver combustível e óleo suficiente para 
+voar até o local previsto para primeiro pouso e, assumindo velocidade normal de 
+cruzeiro: 
+(1) durante o dia, voar mais, pelo menos, 30 minutos, exceto para voos acrobáticos 
+afastados no máximo 50 km (27 NM) de um aeródromo; ou
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+9 de 10 
+(2) durante a noite, voar mais, pelo menos, 45 minutos. 
+2. ANÁLISE 
+O piloto possuía a licença de PPR e estava com a habilitação de MNTE, bem como 
+seu CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, portanto, 
+qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+Apesar das cadernetas de célula, motor e hélice estarem com as escriturações 
+desatualizadas, não foram identificadas condições de funcionamento da aeronave que 
+pudessem influenciar no ocorrido. 
+Com relação ao gerenciamento de combustível, o fato de o tempo estimado de voo 
+entre a Fazenda Santa Terezinha e SSVA ser de 40 minutos, enquanto a aeronave 
+dispunha de cerca de 60 minutos de autonomia, remete ao descumprimento do disposto no 
+nº 1, alínea “a”, da seção 91.151 do RBAC 91, que estabelecia os requisitos de combustível 
+para voos visuais. Todavia, essa condição não constituiu fator contribuinte para a 
+ocorrência. 
+Sobre as condições de decolagem, com base nos dados da tabela TAKE-OFF DATA, 
+com o devido fator de correção, calculou-se o ground run de 533 ft (162 metros) e o to clear 
+50 ft obstacle de 952 ft (290 metros). Em tese, tais distâncias não se configuravam 
+restrições para a decolagem. 
+Quanto às características físicas da área disponível para a decolagem, foi possível 
+supor que a presença de vegetação rasteira comprometeu o desempenho da aeronave 
+durante a corrida no solo, além de provocar certa apreensão do PIC em relação à 
+aproximação com o obstáculo. 
+Os aspectos acima podem remeter a uma inadequada avaliação dos parâmetros 
+intervenientes na operação, concorrendo para que o PIC não percebesse o desempenho 
+da aeronave na corrida da decolagem. 
+Nesse sentido, infere-se que o PIC tenha comandado a rotação da aeronave 
+prematuramente, em função dos obstáculos, permitido que a velocidade se degradasse até 
+atingir a condição de pré-estol. 
+Ademais, deve-se considerar que a aplicação de full flaps na condição de pré-estol 
+concorreu para um aumento do arrasto aerodinâmico, o que impediu a manutenção do 
+gradiente de subida necessário para a transposição de obstáculos e para a manutenção da 
+sustentação, agravando a condição do estol. Tal aplicação de comando tornou o acidente 
+irreversível, uma vez que a aeronave se encontrava a baixa altura, não sendo possível, 
+portanto, o incremento de velocidade em atitude picada. 
+Além disso, observou-se que não existe no modelo de aeronave em questão a 
+previsibilidade de atuação dos flapes durante a corrida de decolagem, tendo tal ação 
+degradado a performance de decolagem. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação de aeronave MNTE vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido;
+
+A-034/CENIPA/2023 
+ 
+PT-BGZ 
+21FEV2023 
+ 
+10 de 10 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) na área de decolagem da Fazenda Santa Terezinha, havia vegetação rasteira e 
+obstáculos aproximadamente a 500 metros do local escolhido para iniciar a corrida; 
+i) o piloto informou que, logo após a decolagem, percebeu o aviso sonoro de estol; 
+j) houve aplicação de flapes full após o aviso sonoro de estol; 
+k) a aeronave perdeu a sustentação, afundando a asa esquerda e vindo a se chocar 
+contra o solo; 
+l) a aeronave teve danos substanciais; e 
+m) todos os ocupantes da aeronave saíram ilesos. 
+3.2 Fatores Contribuintes 
+- Aplicação dos comandos – contribuiu; 
+- Julgamento de pilotagem – contribuiu; e 
+- Planejamento de voo – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 17 de setembro de 2026.

@@ -1,0 +1,1128 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-144/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PP-MEU 
+MODELO: 
+EC 120B 
+DATA: 
+14DEZ2022
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+2 de 29 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+3 de 29 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PP-MEU, modelo 
+EC 120B, ocorrido em 14DEZ2022, tipificado como “[SCF-PP] Falha ou mau funcionamento 
+do motor”. 
+Durante a aproximação para pouso, houve apagamento não comandado do motor da 
+aeronave, a qual perdeu altitude e colidiu contra o solo em uma clareira, nas proximidades 
+do heliponto. 
+A aeronave teve danos substanciais. 
+O piloto e um passageiro sofreram lesões leves, enquanto três passageiros sofreram 
+lesões graves. 
+Houve a designação de Representante Acreditado do Bureau d'Enquêtes et 
+d'Analyses pour la Sécurité de l'Aviation Civile (BEA) – França, Estado de fabricação da 
+aeronave.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+4 de 29 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ........................................................................................ 8 
+1.8. Auxílios à navegação. ................................................................................................... 9 
+1.9. Comunicações. .............................................................................................................. 9 
+1.10. Informações acerca do aeródromo. ............................................................................. 9 
+1.11. Gravadores de voo. ................................................................................................... 10 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 10 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 11 
+1.13.1. Aspectos médicos. ................................................................................................ 11 
+1.13.2. Informações ergonômicas..................................................................................... 11 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 11 
+1.14. Informações acerca de fogo. ..................................................................................... 11 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 11 
+1.16. Exames, testes e pesquisas. ..................................................................................... 11 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 22 
+1.18. Informações operacionais. ........................................................................................ 22 
+1.19. Informações adicionais. ............................................................................................. 25 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 25 
+3.1. Fatos. .......................................................................................................................... 27 
+3.2. Fatores contribuintes. .................................................................................................. 28
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+5 de 29 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    EC 120B 
+Operador: 
+Matrícula: PP-MEU 
+Helirio Táxi Aéreo Ltda. 
+Fabricante:  Eurocopter France 
+Ocorrência 
+Data/hora: 14DEZ2022 – 13:55 (UTC) 
+Tipo(s):  
+Local:  Bairro Recreio dos Bandeirantes 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 23°00’26”S 
+Long. 043°26’56”W 
+Município - UF: Rio de Janeiro – RJ 
+1.1. Histórico do voo. 
+A aeronave decolou do Heliponto Recreio (SDRE), Rio de Janeiro, RJ, por volta das 
+13h25min (UTC), a fim de realizar transporte de pessoal, para um voo local, com um piloto 
+e quatro passageiros a bordo. 
+Com cerca de trinta minutos de voo, durante a aproximação para pouso, ocorreu o 
+apagamento não comandado do motor da aeronave. O piloto tentou realizar um pouso de 
+emergência e veio a colidir contra o solo em uma clareira, nas proximidades do heliponto 
+de origem. 
+ 
+Figura 1 – Local de parada da aeronave PP-MEU. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+3 
+- 
+Leves 
+1 
+1 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. A sua estrutura foi danificada em vários pontos 
+distintos. Os esquis foram entortados e quebrados, a porta dianteira direita foi arrancada e 
+o para-brisa foi quebrado. 
+As pás do rotor principal tiveram danos estruturais ao se chocarem contra o terreno. 
+O conjunto da empenagem, rotor de cauda e estabilizadores horizontal e vertical, foram 
+separados da fuselagem da aeronave. 
+Houve, ainda, a quebra da superfície estabilizadora vertical inferior.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+6 de 29 
+Com a quebra do eixo de transmissão do rotor de cauda, a sua extremidade próxima 
+ao rotor de cauda foi arrancada de seu acoplamento, ficando exposta e separada a, 
+aproximadamente, 30 m do seu alojamento (Figura 2). 
+ 
+Figura 2 – Vista lateral com detalhe para o rotor de cauda separado da aeronave. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+3.601:12 
+Totais, nos últimos 30 dias 
+01:42 
+Totais, nas últimas 24 horas 
+00:30 
+Neste modelo de aeronave 
+09:12 
+Neste modelo, nos últimos 30 dias 
+01:42 
+Neste modelo, nas últimas 24 horas 
+00:30 
+Obs.: os dados relativos às horas voadas foram obtidos por meio de informações 
+prestadas pelo operador. A Caderneta Individual de Voo (CIV) digital do piloto não estava 
+atualizada. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Helicóptero (PPH) na Companhia do Ar, Rio de Janeiro, RJ, em 2001. No ano de 2007, ele 
+obteve a licença de Piloto Comercial – Helicóptero (PCH). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PCH e estava com as habilitações de Helicóptero 
+Multimotor (HMLT) e Helicóptero Monomotor a Turbina (HMNT) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+A CIV eletrônica dispunha de registros datados de 02FEV2013 a 30JUL2014.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+7 de 29 
+Na totalidade desses registros, o PIC exerceu a função de Piloto em Instrução, voando 
+aeronaves de modelos Bell 429 e R22. 
+De acordo com as informações coletadas, o PIC já havia voado as aeronaves de 
+modelo AS350, EC 120 e R44. 
+Registros fornecidos pelo operador mostravam que, nos trinta dias anteriores ao 
+acidente, o PIC havia realizado 1 hora e 42 minutos de voo. 
+As Fichas de Avaliação do Piloto (FAP) do PIC registravam um desempenho 
+satisfatório nas avaliações durante os voos de exame de proficiência. O PIC havia sido 
+contratado pelo operador há pouco mais de um ano. 
+Também foram apresentados certificados de treinamentos realizados no período de 
+janeiro de 2021 a outubro de 2022. O treinamento de Corporate Resource Management 
+(CRM – gerenciamento de recursos da organização) foi realizado em janeiro de 2021 e 
+acontecia a cada dois anos. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (S/N – número de série) 1079, foi fabricada pela 
+Eurocopter France, em 1999, e estava inscrita na Categoria de Registro Privada – Serviços 
+de Transporte Aéreo Público não Regular – Táxi-Aéreo (TPX). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula e motor estavam com as escriturações atualizadas. 
+As últimas inspeções da aeronave, dos tipos “7 dias / 15 horas / 100 horas”, foram 
+realizadas em 21NOV2022 pela Organização de Manutenção (OM) Helimar Helicópteros, 
+no Rio de Janeiro, RJ, estando com 5 horas e 45 minutos voados após a inspeção. 
+A última inspeção mais abrangente da aeronave, do tipo “144M”, foi realizada em 
+26JAN2022 pela OM Helimar Helicópteros, estando com 112 horas voadas após a 
+inspeção. 
+A aeronave dispunha de um Vehicle and Engine Multifunction Display (VEMD) que se 
+tratava de um sistema eletrônico de monitoramento, composto por dois módulos principais: 
+o display superior, que apresentava dados relacionados aos parâmetros do motor, como 
+torque, temperatura de saída da turbina e Gas Generator Speed (NG – velocidade de 
+rotação da turbina geradora de gases), podendo exibir excedências ao final do voo; e o 
+display inferior, que mostrava informações da célula da aeronave, como quantidade de 
+combustível, tensões do sistema elétrico, estado das baterias, ciclos do motor e tempo de 
+voo. Os alertas eram acionados pelo Control Warning Panel (CWP – painel de alertas), e 
+não pelo VEMD. 
+O sistema registrava dados operacionais para fins de manutenção e diagnóstico, com 
+capacidade de armazenar excedentes de parâmetros, permitindo o rastreamento de 
+possíveis falhas. O VEMD funcionava como um painel centralizado de leitura dos principais 
+sistemas da aeronave, reunindo dados em tempo real durante o voo. 
+A aeronave estava equipada com um motor modelo Arrius 2F, fabricado pela Safran 
+Helicopter Engines (SafranHE), turboeixo composto por um compressor centrífugo de 
+estágio único, uma câmara de combustão anular de fluxo reverso, uma turbina de alta 
+pressão de estágio único, uma turbina de potência de estágio único e uma caixa de redução.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+8 de 29 
+O sistema de ignição era de baixa tensão e alta energia, e incluía um gerador de alta 
+energia, dois injetores e dois ignitores. A partida do motor era realizada por meio de uma 
+eletroválvula. 
+O sistema de combustível era composto por dois tanques com bolsas de elastômero 
+resistentes a colisão (crash resistant), um sistema de alimentação, uma porta de 
+reabastecimento e um sistema de medição. As conexões eram preparadas para resistência 
+a impactos. 
+O tanque superior era localizado acima do compartimento de carga e alimentava o 
+tanque inferior por gravidade. O tanque inferior era localizado abaixo do piso do 
+compartimento de carga, sendo dele que o motor recebia o combustível. 
+O tanque inferior também incluía uma bomba de partida, uma válvula de dreno rápido 
+de combustível e uma bomba de decantação com válvula de dreno de sedimentos. Um 
+sistema de ventilação no lado direito e um bocal de abastecimento no lado esquerdo eram 
+instalados no tanque superior. 
+Por meio do sistema de alimentação e regulagem, o combustível era aspirado através 
+do filtro pela bomba de alta pressão. O fluxo era regulado pela válvula dosadora, de acordo 
+com a potência requerida em voo normal. O princípio do sistema era manter uma rotação 
+constante do eixo Nf, independentemente da potência solicitada ao motor, mediante o 
+controle da rotação Ng. 
+O sistema de controle de combustível era do tipo hidromecânico, o qual utilizava uma 
+Fuel Control Unit (FCU – unidade de controle de combustível), Part Number (P/N – número 
+de peça) 0319870100, S/N 164M, para a dosagem do combustível enviado às linhas de 
+distribuição e bicos injetores, conforme Figura 3. 
+ 
+Figura 3 – Diagrama esquemático do sistema de combustível do motor Arrius 2F. 
+Fonte: Turbomeca Training – Safran Group. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) e o Terminal Aerodrome Forecast (TAF – previsão de aeródromo) do 
+Aeródromo de Jacarepaguá – Roberto Marinho (SBJR), distante 4,43 NM do local do 
+acidente, traziam as seguintes informações: 
+METAR SBJR 141300Z 22005KT 9999 FEW025 30/19 Q1014 
+METAR SBJR 141400Z 18005KT 9999 FEW025 30/18 Q1013
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+9 de 29 
+TAF SBJR 140855Z 1412/1424 16010KT 7000 SCT020 BKN040 TX28/1416Z 
+TN22/1424Z BECMG 1416/1418 13006KT 9999 FEW020 SCT040 BECMG 
+1422/1424 CAVOK RMK PFV 
+Foi confeccionado um gráfico com as condições meteorológicas de SBJR na data da 
+ocorrência, conforme Figura 4. 
+ 
+Figura 4 – Gráfico das condições meteorológicas do aeródromo SBJR (velocidade do 
+vento em azul, visibilidade em verde, temperatura em vermelho e cobertura de nuvens 
+em cinza). 
+Verificou-se no METAR que as condições estavam acima das mínimas para a 
+realização do voo sob Visual Flight Rules (VFR – regras de voo visual), com visibilidade 
+horizontal acima de 10 km e poucas nuvens a 2.500 ft. 
+Entre 13h00min e 14h00min (UTC), o vento tinha direção 220° e intensidade de 5 kt. 
+A temperatura era de 30°C e o ponto de orvalho 19°C. A pressão atmosférica ao nível do 
+mar tinha marcação entre 1.014 e 1.013 hPa. 
+O TAF emitido às 08h55min (UTC) tinha um período de validade das 12h00min (UTC) 
+até as 24h00min (UTC) do dia 14DEZ2022. Essa previsão meteorológica, indicava que 
+naquele período a visibilidade horizontal poderia chegar a 7 km, com nuvens dispersas a 
+2.000 ft e nuvens entre 5/8 e 7/8 do céu (BKN) a 4.000 ft. 
+A temperatura máxima prevista era de 28°C às 16h00min (UTC) e a temperatura 
+mínima prevista era de 22°C às 24h00min (UTC). O TAF indicava também que mudanças 
+graduais dessas condições poderiam ocorrer entre 16h00min (UTC) e 18h00min (UTC) e 
+entre 22h00min (UTC) e 24h00min (UTC). 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+10 de 29 
+A aeronave operava a partir do Heliponto SDRE, que era privado e permitia operações 
+sob VFR, em período diurno e noturno. 
+A área de pouso do heliponto era de concreto, com dimensões de 18,90 x 18,90 m, 
+com elevação de 26 ft. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços foram localizados fora da área de operação, a cerca de 235 metros do 
+Heliponto SDRE, em uma clareira nas suas proximidades. 
+O local apresentava vegetação rasteira, com gramíneas esparsas e solo firme, em 
+uma área plana e com espaço aberto, cercada por árvores e edificações residenciais ao 
+fundo (Figura 5). 
+ 
+Figura 5 – Vista da clareira vizinha ao Heliponto SDRE onde a aeronave realizou o 
+pouso forçado. 
+A fuselagem principal da aeronave permaneceu concentrada em um único ponto, com 
+uma distância aproximada de 8 metros entre o ponto de primeiro impacto e o local final de 
+repouso. A proa da aeronave encontrava-se defasada cerca de 110° à direita em relação à 
+trajetória percorrida durante a aproximação para o pouso. 
+O rotor principal apresentava danos visíveis nas extremidades das pás, com indícios 
+de contato com o solo. A seção traseira foi separada do conjunto da fuselagem e foi 
+encontrada à retaguarda da aeronave, com o conjunto do rotor de cauda com poucos 
+danos, mantendo-se em uma posição próxima ao restante dos destroços. 
+A estrutura externa da aeronave apresentava quebras localizadas e amassamentos, 
+especialmente na parte inferior das longarinas do trem de pouso do tipo esqui. O conjunto 
+de assentos e os cintos de segurança da cabine permaneciam em posição, sem sinais de 
+deslocamento significativo. 
+Fragmentos do cone de cauda e do compartimento traseiro foram encontrados 
+próximos à aeronave, sem evidência de incêndio ou presença de fluido combustível sobre 
+o solo.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+11 de 29 
+Os danos observados estavam concentrados nas seções inferior frontal e traseira da 
+aeronave. As evidências observadas na célula e a distribuição dos destroços sugerem que 
+o impacto com o solo ocorreu com alta energia e com baixa velocidade horizontal. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O PIC foi descrito por pessoas próximas como uma pessoa ativa, sociável, 
+determinada e comprometida.  No desempenho da atividade aérea, era considerado um 
+piloto habilidoso e experiente. 
+Conforme o relato do PIC, ele detinha o conhecimento do local da ocorrência e do 
+trajeto que realizaria, pois fazia os voos panorâmicos na cidade do Rio de Janeiro 
+diariamente. 
+Na semana anterior ao acidente, sua rotina foi normal mantendo a sua alimentação 
+adequada e noites de sono tranquilas. Além disso, não fazia uso de medicamentos 
+controlados e nem fez uso de bebidas alcóolicas. 
+Conforme escala apresentada pelo operador, o PIC estava de folga no sábado, 
+domingo e segunda-feira. Na terça-feira, dia que antecedeu a ocorrência, trabalhou 
+normalmente das 8 horas às 17 horas. 
+Não houve evidência de que questões de ordem psicológica tenham afetado o 
+desempenho do PIC nesta ocorrência. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+A primeira tentativa de resgate das vítimas foi realizada por pessoas que estavam nas 
+proximidades do local da queda da aeronave. 
+A aeronave encontrava-se em local de fácil acesso. A porta principal foi removida e 
+os ocupantes da aeronave foram posicionados do lado de fora enquanto aguardavam o 
+resgate. 
+O Grupamento de Operações Aéreas (GOA) do Corpo de Bombeiros do Estado do 
+Rio de Janeiro (CBMERJ), minutos após o acidente, chegou ao local e realizou o 
+atendimento e remoção das vítimas para o Hospital Lourenço Jorge. 
+1.16. Exames, testes e pesquisas. 
+Durante a ação inicial de investigação, foram realizados exames detalhados na 
+aeronave conduzidos por membros da Comissão de Investigação SIPAER, técnicos da 
+Helibras e da SafranHE. 
+Inicialmente, os investigadores analisaram a estrutura da aeronave e os comandos de 
+voo, particularmente na parte inferior da cabine, a fim de identificar possíveis deformações 
+causadas pelo impacto.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+12 de 29 
+ 
+Figura 6 – Aeronave PP-MEU posicionada para acesso às áreas comprometidas. 
+A análise visual inicial apontou que a região ao redor do tubo de torção estava 
+aparentemente preservada, embora o componente apresentasse sinais de deslocamento e 
+tensionamento atribuídos às deformações estruturais resultantes da colisão contra o solo. 
+Esse tensionamento foi constatado como um fator que contribuiu para o 
+endurecimento dos comandos, evidenciado tanto na base do comando coletivo quanto nas 
+longarinas esquerda e direita, que apresentavam danos e desalinhamento. O tubo do 
+comando coletivo encontrava-se deslocado e em contato com a estrutura da aeronave 
+(Figura 7). 
+ 
+Figura 7 – Tubo do comando coletivo deslocado e em contato com a estrutura da 
+aeronave. 
+A posição da empunhadura (twist grip) observada no local do acidente estava 
+levemente fora da posição de voo. A leitura obtida indicava um ângulo de, 
+aproximadamente, 40°, quando o valor esperado para a posição de voo estaria em torno 
+de 56°, com tolerância de ±3°.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+13 de 29 
+Essa posição intermediária também foi verificada no mecanismo da FCU, embora a 
+imagem registrada não permitisse uma avaliação mais precisa. 
+Testes realizados, posteriormente, mostraram que a posição de voo padrão da 
+empunhadura correspondia a cerca de 57° na FCU, o que se encontrava dentro do intervalo 
+operacional normal. Já na posição IDLE, foram observadas leituras em torno de 34°, sendo 
+que o valor esperado seria de, aproximadamente, 27°. Para a posição OFF, o valor 
+registrado foi de 2°, enquanto o desejado estaria entre -1 e -10° (Figura 8). 
+ 
+Figura 8 – Leitura obtida no mecanismo da FCU. 
+Durante os testes de deslocamento do comando de fluxo de combustível, foram 
+observadas as seguintes leituras na FCU: na posição inicial antes do movimento, cerca de 
+40°; na posição de passo mínimo, 30°, sem que o índice encostasse no batente 
+correspondente; e na posição de máxima elevação do coletivo, o índice atingiu cerca de 
+105°, também sem contato com o batente. 
+Esses dados indicavam que os batentes de referência não estavam sendo alcançados 
+nas extremidades de curso do coletivo, o que pode ser atribuído a deformações ou 
+obstruções mecânicas nos comandos. 
+No painel da cabine, verificou-se que o interruptor da bomba auxiliar de combustível 
+permanecia na posição OFF, estando em bom estado, ao contrário de outras tampas de 
+chaves que se soltaram no impacto (Figura 9).
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+14 de 29 
+ 
+Figura 9 – Bomba auxiliar de combustível na posição OFF. 
+Também foi observado que o cabo de segurança da válvula de corte de combustível 
+se encontrava rompido, informação corroborada pelo relato do piloto, que afirmou ter 
+acionado a válvula manualmente após o impacto como medida de segurança. 
+A alavanca do freio do rotor estava na posição de repouso (não aplicada), e foi 
+constatado que a aeronave não estava equipada com o interruptor de emergência, cuja 
+ausência foi confirmada durante a inspeção. 
+No que diz respeito à admissão de ar do motor, a entrada encontrava-se livre de 
+detritos e sem a presença de filtro de areia. O tubo de ar P2, responsável pela condução 
+do fluxo de ar do motor, apresentava conexões ajustadas corretamente e sem sinais de 
+vazamento. 
+As linhas de retorno e suprimento de combustível estavam intactas, bem conectadas 
+e sem evidências de rompimentos ou vazamentos. Por fim, a conexão elétrica do motor 
+também estava em boas condições, sem danos visíveis e devidamente encaixada (Figura 
+10). 
+ 
+Figura 10 – Tubo de P2 com conexões ajustadas e sem sinais de vazamento. 
+Com o suporte do BEA, autoridade francesa responsável pelas investigações de 
+ocorrências envolvendo aeronaves civis, foi realizado um trabalho que descreveu em 
+detalhes a análise espectral realizada a partir de um vídeo registrado por um dos 
+passageiros no momento da ocorrência e de um segundo vídeo obtido a partir de uma 
+câmera a bordo da aeronave que tinha por finalidade gravar o voo panorâmico.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+15 de 29 
+Ambos os vídeos continham não apenas as imagens do voo, mas também o áudio 
+ambiente da cabine, o que permitiu à equipe de investigação aplicar técnicas especializadas 
+para a extração e interpretação de dados sonoros. A metodologia adotada incluiu a 
+utilização de espectrogramas, representações visuais da intensidade das frequências ao 
+longo do tempo, permitindo a identificação das assinaturas acústicas dos componentes do 
+sistema propulsivo. 
+As frequências identificadas foram atribuídas a diferentes partes do conjunto 
+motopropulsor, incluindo a família harmônica (H1 a H7) do Main Rotor (MR – rotor principal), 
+a frequência fundamental do eixo de transmissão do Tail Rotor (TR – rotor de cauda), a 
+segunda harmônica do redutor epicicloidal, as frequências harmônicas do redutor cônico, 
+as frequências de engrenamento do eixo de transmissão do TR e de um acessório (bomba 
+de lubrificação), e a frequência gerada pela turbina de gás do motor Arrius 2F. 
+A assinatura acústica extraída dos vídeos revelou-se compatível com os padrões 
+normalmente observados em gravações realizadas no interior da cabine de uma aeronave 
+EC 120B. Não foram observadas anomalias espectrais que pudessem ser associadas a 
+danos repentinos ou progressivos nos componentes rotativos do sistema propulsor. As 
+frequências do compressor centrífugo do motor Arrius 2F e da engrenagem cônica foram 
+utilizadas para traçar os gráficos de velocidade do Main Rotor Speed (NR – velocidade de 
+rotação do rotor principal) e do Gas Generator Speed (NG – velocidade de rotação da 
+turbina geradora de gases). 
+A análise espectral confirmou que a queda nas rotações do motor (NG) e do rotor 
+principal (NR) foi simultânea e abrupta. O gráfico de velocidade indicou que o motor 
+começou a perder rotação cerca de 40 segundos antes do impacto, sendo o aviso de 
+rotação mínima do rotor principal (NR) cruzado durante a sequência. 
+Não houve sinais anteriores de oscilações, instabilidades ou ruídos anormais no 
+espectro, o que indicou que a falha ocorreu de forma imediata e sem qualquer alerta sonoro 
+perceptível (Figura 11). 
+ 
+Figura 11 – Análise gráfica com recorte do momento em que a rotação do motor cai até a 
+colisão contra o solo.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+16 de 29 
+Com a finalidade de identificar os fatores que contribuíram para o mau funcionamento 
+do motor da aeronave PP-MEU, foram realizados ensaios físico-químicos de amostras do 
+combustível e do óleo lubrificante. Os resultados das análises das amostras mostraram que 
+esses fluídos estavam de acordo com as suas respectivas especificações e não 
+apresentaram indícios de contaminação. 
+Membros da Comissão de Investigação SIPAER realizaram a extração de dados do 
+VEMD, sistema responsável pelo monitoramento contínuo dos parâmetros de operação do 
+helicóptero. A análise contemplou, com êxito, a leitura de dois módulos principais: o módulo 
+1, que registrava os parâmetros gerais da célula e do voo (Main Vehicle Parameters), e o 
+módulo 2, destinado ao monitoramento dos parâmetros do motor (Engine Monitoring 
+Parameters). 
+O conteúdo obtido evidenciou que, nos momentos imediatamente anteriores à perda 
+de potência, todos os parâmetros relacionados ao funcionamento do motor – tais como NG, 
+Turbine Gas Temperature (TGT – temperatura dos gases na turbina), torque e combustível 
+– estavam dentro das faixas operacionais normais, não indicando qualquer variação 
+progressiva ou tendência de falha. Esses dados apontaram que o corte do motor ocorreu 
+de maneira abrupta e inesperada, sem prévio indício de degradação no desempenho dos 
+sistemas propulsivos da aeronave. 
+Paralelamente, os dados obtidos mostraram que, pouco antes do evento, o helicóptero 
+estava em voo com torque reduzido e, logo em seguida, todos os parâmetros monitorados 
+sofreram uma queda abrupta para zero. Essa descontinuidade instantânea nos registros 
+indicou a parada súbita do motor e a perda de propulsão sem qualquer transição gradual 
+ou oscilação nos indicadores antes do corte do motor. 
+O motor Arrius 2F, S/N 34386, foi removido da aeronave e analisado pela Comissão 
+de Investigação SIPAER, na sede da SafranHE, na presença de investigadores do BEA, da 
+Airbus Helicopters e da própria SafranHE. 
+Durante a inspeção inicial, observou-se que o motor estava visualmente íntegro, com 
+seus componentes conectados corretamente e sem indícios aparentes de falhas 
+catastróficas. Os rotores do gerador de gás e da turbina de potência giravam livremente e 
+não havia sinais de contaminação metálica nos plugs magnéticos dos módulos. Uma leve 
+rigidez na movimentação na haste do comando de potência foi constatada, mas 
+considerada irrelevante para os objetivos da análise. 
+O exame detalhado incluiu inspeções visuais, retirada e análise do filtro de óleo no 
+qual foi identificado um único fragmento não metálico, verificação do nível de óleo 
+(classificado como médio), inspeção boroscópica das aletas dos estágios de turbina e da 
+câmara de combustão, onde foram observados depósitos carbonizados nas extremidades 
+dos tubos de chama. 
+Esses depósitos eram comuns em motores Arrius e não foram associados diretamente 
+ao evento. Também foi identificada a presença de depósitos brancos no compressor 
+centrífugo, possivelmente, relacionados à ingestão de poeira ou areia no momento do 
+impacto contra o solo. 
+Concluída essa etapa, o motor foi preparado para os testes em bancada, sendo 
+conectado aos sistemas de combustível, ar, óleo, sensores e drenos. O primeiro teste 
+consistiu na purga do sistema de combustível, na partida do motor até a rotação de marcha 
+lenta e na verificação dos parâmetros básicos de operação, todos considerados 
+satisfatórios. 
+Em seguida, realizaram-se testes de vibração, nos quais os níveis se mantiveram 
+dentro dos limites aceitáveis (abaixo de 15 mm/s para os rotores e 20 mm/s no total), bem
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+17 de 29 
+como ensaios de aceleração e desaceleração em ciclos rápidos (1 s) e lentos (5 s), nos 
+quais não foram observadas falhas de combustão nem extinções. 
+Um teste de extinção foi executado, durante o qual a vazão de combustível foi 
+subitamente reduzida de 130 L/h para 27 L/h, em cinco repetições consecutivas. Em 
+nenhuma delas foi observada extinção da chama. Em um sexto teste, mais alinhado ao 
+perfil do acidente (vazão inicial de 65 L/h, correspondente a aproximadamente 80% de 
+rotação do gerador de gás), também não ocorreu extinção. Os resultados foram 
+consistentes com os padrões de aceitação e indicaram operação normal. 
+Nos testes de desempenho, sete pontos de aquisição foram registrados. A potência 
+desenvolvida ficou acima do critério mínimo, enquanto a temperatura T4 excedeu 
+levemente o limite superior, o que foi atribuído à idade do motor (2.738 horas de operação) 
+e, portanto, dentro da margem de envelhecimento aceitável. Adicionalmente, a pedido da 
+Airbus Helicopters, foi realizado um teste de corte abrupto do fornecimento de combustível, 
+com o motor estabilizado a 80% de NG, para correlacionar a desaceleração do motor com 
+os dados de áudio extraídos de vídeos do acidente. Os resultados mostraram boa 
+correlação, reforçando a eficácia da metodologia. 
+Após os testes em bancada, o motor foi submetido a inspeções complementares. A 
+inspeção visual do filtro de combustível da FCU não revelou partículas metálicas ou sinais 
+de obstrução, corroborando a ausência de ativação do indicador de pré-bloqueio. A câmara 
+de combustão foi inspecionada novamente por boroscópia e observou-se que os depósitos 
+de carvão anteriormente detectados haviam desaparecido, possivelmente, removidos 
+durante os testes em funcionamento e o aspecto das partes internas era considerado usual 
+(Figura 12). 
+ 
+Figura 12 – Vista interna da câmara de combustão obtida por meio de inspeção 
+boroscópica. 
+Um dos focos principais da investigação foi o Preference Injector (PI – injetor 
+preferencial), de P/N 0319730440, S/N 1166T. Esse componente foi removido, 
+inspecionado visualmente com auxílio de binóculo e submetido a ensaios em bancada, 
+conforme o procedimento de teste Acceptance Test Procedure (ATP) MEE 73-15-01. 
+A peneira interna do PI estava limpa e em boas condições. Apesar de pequenos 
+depósitos carbonizados ao redor dos orifícios, não havia obstruções visíveis.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+18 de 29 
+O fluxo medido nos dois ciclos de teste foi de 22,6 e 22,7 L/h, dentro dos limites 
+especificados. Testes adicionais de parada e reinício do fluxo de combustível, realizados 
+de forma repetida, também não resultaram em qualquer obstrução (Figura 13). 
+ 
+Figura 13 – PI removido para inspeção e teste em bancada. 
+Importante destacar que o Service Bulletin (SB – boletim de serviço) 319 73 4850, 
+relacionado a entupimento em injetores reparados por determinado fornecedor, não se 
+aplicava ao PI instalado no PP-MEU, pois esse não havia sido reparado por aquele 
+prestador e tinha apenas 100 horas de uso no momento do acidente. 
+O sistema de combustível da aeronave foi analisado, com pesquisas e testes 
+conduzidos por representantes técnicos da Airbus Helicopters, além da participação de 
+representantes da Comissão de Investigação SIPAER e da SafranHE. Na oportunidade, 
+ocorreram inspeções visuais, testes hidráulicos e medições de pressão simulando as 
+condições do voo no momento do evento. 
+A inspeção preliminar da célula revelou que o tampão de abastecimento estava 
+corretamente instalado e travado, sem anomalias visíveis. Foi observada a presença de 
+pequenas pedras retidas no filtro da entrada do tanque, sem impacto aparente no 
+desempenho do sistema. 
+A placa inferior do tanque, que abrigava a bomba de combustível, o sensor de nível e 
+a válvula de drenagem, apresentava danos estruturais consistentes com os impactos do 
+acidente. 
+A conexão da bomba de combustível encontrava-se deslocada entre a placa e a 
+fuselagem, tendo sido desconectada para a realização dos testes subsequentes. A placa
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+19 de 29 
+estava fixada em apenas um dos quatro pontos de ancoragem, mas não foram observados 
+vazamentos de combustível. 
+A linha de suprimento de combustível, desconectada anteriormente para a retirada do 
+motor, estava em bom estado e sem limite de vida útil registrado. A aeronave não era 
+equipada com medidor de fluxo de combustível, sendo esse item opcional. As linhas de 
+ventilação dos tanques foram testadas com injeção de ar comprimido e não apresentaram 
+obstruções, estando as grades em boas condições. 
+O Fuel Shut-Off Lever (manete de corte de combustível) não estava acionado, embora 
+o snapwire (fio de segurança) estivesse rompido, indicando que o corte foi ativado 
+manualmente pelo piloto após a aterrissagem de emergência. Já o interruptor da bomba 
+auxiliar de combustível encontrava-se na posição OFF, de acordo com o procedimento 
+normal de voo, pois a operação em voo do EC 120B se dava sob self-feeding mode 
+(alimentação por sucção), conforme Figura 14. 
+ 
+Figura 14 – Manete de corte de combustível com o fio de segurança rompido. 
+A seguir, foi conduzida uma simulação do sistema de alimentação de combustível 
+utilizando um ferramental específico, incluindo uma unidade de controle de fluxo, uma 
+bomba de transferência e mangueiras transparentes para verificação da presença de 
+bolhas de ar. O objetivo foi reproduzir o fluxo de combustível até a entrada do motor, 
+medindo a pressão absoluta disponível nas condições do evento. Após o acidente, a 
+aeronave havia sido armazenada por cerca de oito meses em hangar e continha, 
+aproximadamente, 47 litros de combustível durante os testes. Na data do acidente, 
+estimava-se que o tanque continha cerca de 120 litros de  Querosene de Aviação (QAV-1). 
+A coleta de amostras de combustível, tanto pelo dreno quanto pela bomba auxiliar, 
+não revelou a presença de água nem de contaminantes. Também não foi identificada 
+qualquer perda de combustível ou vazamento no sistema. A pressão estática (ΔP) do 
+sistema foi medida em 141 mba e o nível de coluna de combustível estimado em 1,808 m. 
+O volume correspondente no tanque era de, aproximadamente, 47 litros. 
+Simulou-se então o consumo de combustível com um fluxo de 300 L/h, acima do 
+consumo real da Arrius 2F (~175 L/h), a fim de adotar uma abordagem conservadora. Em 
+princípio, foram observadas bolhas de ar nas mangueiras, cuja origem foi rastreada até 
+uma conexão do dispositivo de medição. Após a reinstalação adequada, o sistema não 
+apresentou mais bolhas, comprovando a estanqueidade do circuito.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+20 de 29 
+Com base nas medições, a pressão absoluta estimada na entrada da Hydro-
+Mechanical Unit (HMU – unidade hidromecânica), durante os testes, foi de 807 mbar. 
+Recalculando a condição real do voo, considerando a altitude (300 ft), temperatura externa 
+de 29°C e quantidade estimada de 120 L de combustível, a pressão absoluta na entrada 
+da HMU foi estimada em 797 mbar. Tal valor estaria bem acima do mínimo exigido pelo 
+manual de instalação do motor Arrius 2F (150 mbar), o que validou o funcionamento do 
+sistema em termos hidráulicos. 
+Verificações adicionais foram realizadas em componentes individuais. O filtro principal 
+apresentou uma leve presença de impurezas minerais, mas a extensão da área filtrante 
+tornava seu impacto sobre o fluxo de combustível desprezível. A bomba auxiliar estava em 
+boas condições, assim como a mangueira de alimentação, que passou por inspeção 
+boroscópica. O tanque inferior também foi inspecionado visualmente com o uso de espelho 
+e não foram identificadas contaminações internas. 
+Ao final da inspeção, os técnicos concluíram que o circuito de combustível da 
+aeronave encontrava-se em conformidade com os parâmetros de projeto e funcionamento. 
+Não foram detectadas falhas que pudessem comprometer sua operação normal, incluindo 
+ausência de vazamentos, ingestão de ar ou perdas de pressão anormais. Os valores 
+medidos confirmaram que a pressão na entrada do motor estava dentro dos limites 
+operacionais. 
+Com o suporte do fabricante do motor, foi realizada a inspeção e ensaios funcionais 
+da FCU e do conjunto de válvulas de combustível (Figura 15). 
+ 
+Figura 15 – Inspeção visual da FCU antes dos testes em bancada. 
+Durante os testes em bancada da FCU, P/N 0319870100, S/N 164M, verificou-se, 
+inicialmente, um vazamento atípico no coletor de dreno da entrada da Power Turbine speed 
+of rotation (N2 – velocidade de rotação da turbina de potência), o qual se reduziu 
+significativamente no segundo acionamento e cessou durante a operação contínua do 
+componente.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+21 de 29 
+Nos testes subsequentes, foi registrada uma queda acentuada na pressão de saída 
+da bomba de combustível da FCU. Enquanto na primeira verificação a pressão alcançou 
+4.780 kPa, ultrapassando o valor máximo de referência de 4.700 kPa, nas verificações 
+seguintes a pressão caiu para 1.750 kPa e, em determinado momento, atingiu 900 kPa. 
+Foram realizados ensaios de curva de aceleração, curva de estatismo e verificação 
+de estabilidade. A curva de aceleração estava conforme as especificações, e a curva de 
+estatismo apresentou valores levemente abaixo dos limites de aceitação para componentes 
+novos ou recém-reparados, mas considerados aceitáveis para componentes em uso. O 
+ensaio de estabilidade indicou que, em uma condição de baixa inércia (simulando 
+autorrotação), a variação de fluxo de combustível excedeu o limite tolerado. Nas demais 
+condições, os resultados ficaram dentro das especificações. 
+O fluxo mínimo medido foi de 46,9 L/h, ligeiramente abaixo do mínimo exigido de 47 
+L/h. O fluxo máximo registrado foi de 190,9 L/h, também ligeiramente acima do limite de 
+189 L/h. Esses desvios foram considerados aceitáveis para componentes com tempo de 
+uso. O filtro de combustível foi inspecionado ao final de cada turno de ensaios. Pela manhã, 
+não foram encontrados contaminantes; entretanto, à tarde, pequenas partículas metálicas 
+foram observadas e armazenadas para posterior análise. 
+Nos dados relativos ao histórico de manutenção dessa FCU, constava que em 2011 
+passou por revisão geral na OM SafranHE, sediada em Tarnos, França. Durante essa 
+operação, um mecanismo recém revisado, “0 hours TSO”, do sistema de bombeamento da 
+FCU foi instalado. Constava, também, que, em 2013, a FCU retornou para a mesma OM, 
+SafranHE, devido à baixa NR, naquele momento a FCU contava com 237 horas pós-revisão 
+geral. 
+A análise da FCU revelou que uma das buchas autocompensadoras do engrenamento 
+da bomba apresentava ausência de um canal de lubrificação (groove) no mancal (driven 
+gear). Foi identificado que essa não conformidade já existia desde a revisão geral realizada 
+em 2011, quando um novo conjunto de bomba foi instalado. 
+O histórico da FCU indicou que, em 2013, o componente foi submetido a uma 
+manutenção parcial devido à baixa rotação do rotor principal (NR), sem intervenções na 
+bomba. No momento do acidente, a FCU acumulava 1.125 horas desde a última revisão 
+geral (Figura 16). 
+ 
+Figura 16 – Detalhe de uma das buchas autocompensadoras com ausência do sulco de 
+lubrificação.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+22 de 29 
+A ausência do sulco de lubrificação poderia comprometer o equilíbrio do campo de 
+pressão no mancal, impactando a eficiência volumétrica da bomba e potencialmente 
+resultando em alimentação insuficiente de combustível para o motor. 
+A SafranHE declarou que a não conformidade criava condições propícias à redução 
+da eficiência volumétrica e da vazão fornecida em condições específicas de operação, 
+incluindo características do fluido, folga do mancal, velocidade de rotação e pressão. O 
+fabricante esclareceu, ainda, que, na bomba de deslocamento positivo investigada, a 
+redução da vazão fornecida levaria a uma diminuição subsequente da pressão. 
+A não conformidade foi identificada durante o ensaio funcional da FCU, mas não havia 
+sido detectada nos ATP anteriores. Segundo a SafranHE, o ATP não foi concebido para 
+identificar essa não conformidade específica em produto novo ou reparado em revisão geral 
+e era realizado em condições padronizadas e não se destinava a substituir inspeções 
+dimensionais de componentes internos. 
+De acordo com a investigação de qualidade da SafranHE, uma antecipação de uma 
+modificação no processo de fabricação, datada de 2011, é a causa da não conformidade. 
+Inicialmente, os mancais eram fornecidos sem o sulco que era usinado durante o processo 
+de fabricação. Desde a modificação, os mancais passaram a ser fornecidos com o sulco e 
+a usinagem foi cancelada. Assim, mancais sem o sulco podem ter sido fornecidos aos 
+montadores, os quais podem ter montado esses mancais (sem sulco) na bomba de alta 
+pressão (HP) de combustível. 
+Com relação ao conjunto de válvulas de combustível (Fuel Valves Assembly), 
+identificado pelo P/N 0319958160 e S/N 431M, foi conduzido um ensaio funcional, conforme 
+o procedimento ATP MEE 73-14-05. 
+O componente foi aprovado em todos os parâmetros avaliados: válvula de purga, 
+válvula de pressurização, válvula de distribuição aos injetores e vedação geral, motivo pelo 
+qual se optou por não realizar a sua desmontagem. 
+1.17. Informações organizacionais e de gerenciamento. 
+A aeronave do fabricante Eurocopter France, modelo EC 120B, era operada pela 
+Helirio Táxi Aéreo Ltda., que pertencia ao Grupo Helimar Helicópteros. 
+A empresa era certificada pela ANAC, operava há mais de 40 anos e oferecia os 
+serviços de passeios de voo panorâmico, fretamentos e translados. Sua sede ficava 
+localizada na zona oeste do Rio de Janeiro. 
+A programação do voo era recebida pelos pilotos com 24 horas de antecedência. No 
+entanto, quando chegavam no local de decolagem, ocorriam alterações na programação 
+divulgada. As mudanças eram frequentes e diárias. Os pilotos recebiam as informações de 
+última hora e não tinham tempo suficiente para se planejarem, realizando os procedimentos 
+de pré-voo e planejamento às pressas. 
+A empresa contava com uma equipe de oito pilotos e com uma frota de modelos EC 
+120B, AS350B2, AS350BA e R44. 
+Conforme dados levantados, havia reuniões mensais sobre Segurança Operacional. 
+A comunicação realizada entre os pilotos e a equipe da manutenção se dava por meio de 
+um grupo num aplicativo de mensagens no qual reportavam as panes. 
+1.18. Informações operacionais. 
+Tratava-se de um voo panorâmico conduzido sob os requisitos estabelecidos pelo 
+Regulamento Brasileiro da Aviação Civil (RBAC) n° 135, Emenda nº 12, que versava sobre 
+“Operações de serviço de transporte aéreo com aviões com configuração máxima
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+23 de 29 
+certificada de até 19 assentos para passageiros e capacidade máxima de carga paga de 
+até 3.400 kg (7.500 lb) ou helicópteros”. 
+Naquele voo, estavam a bordo o PIC e mais quatro passageiros com um peso total de 
+decolagem de 1.630 kg. O Peso Máximo de Decolagem (PMD) da aeronave era de 1.715 
+kg. Foi identificado cerca de 120 litros de combustível remanescente na aeronave PP-MEU. 
+A aeronave estava dentro dos limites de peso e balanceamento especificados pelo 
+fabricante. 
+A empresa operava a aeronave PP-MEU no Heliponto SDRE e realizava voos 
+panorâmicos no litoral da cidade do Rio de Janeiro, RJ. 
+De acordo com o relato de um dos passageiros, o voo que culminou no acidente foi 
+contratado para sobrevoar os principais pontos turísticos da cidade e ter a duração total de 
+30 minutos, conforme Figura 17. 
+ 
+Figura 17 – Trajeto planejado para 30 minutos de duração. 
+Fonte: site (https://helirio.com.br/services/roteiro-de-30-minutos/). 
+Conforme filmagens realizadas por câmeras a bordo da aeronave, o voo transcorreu 
+normalmente até o momento da aproximação para pouso em SDRE. 
+Um observador em solo, que aguardava o pouso para preparar o PP-MEU para o 
+próximo voo, relatou que a aeronave se aproximava pelo setor “W” como de costume e, 
+inesperadamente, perdeu altura curvando para a direita fora do padrão de aproximação. 
+Naquele momento, o observador percebeu que havia algo de errado e viu a aeronave 
+afundando em meio às árvores localizadas em um terreno próximo ao heliponto.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+24 de 29 
+ 
+Figura 18 – Aproximação da aeronave PP-MEU e desvio realizado para pouso em 
+emergência. 
+Fonte: adaptado do Google Earth. 
+De acordo com o relato do PIC, na aproximação final, ele mantinha a velocidade de 
+60 kt e, ao atingir uma altura aproximada de 250 ft, o motor apagou de forma repentina. 
+Instantes após o apagamento do motor, por meio do registro feito pelo passageiro que 
+ocupava a cadeira dianteira esquerda, foi possível observar o acendimento das luzes 
+Engine Pressure (ENG P – pressão de óleo do motor), Fuel Pressure (FUEL P – pressão 
+de combustível) e Generator (GENE – gerador) no painel de alarmes. 
+ 
+Figura 19 – Registro das luzes que se acenderam no painel de alarmes após o 
+apagamento do motor. 
+Segundo o Flight Manual (manual de voo) da aeronave EC 120B, as luzes ENG P, 
+FUEL P e GENE indicavam, respectivamente, que a pressão do óleo estava abaixo de 1,7 
+bar; que havia baixa pressão de combustível; e que o gerador DC estava fora de operação.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+25 de 29 
+O PIC declarou que, em virtude da baixa altura em que ocorreu a emergência, não 
+houve tempo hábil para realizar os procedimentos previstos no checklist e efetuar uma 
+comunicação adequada com os passageiros. 
+Na ocasião, ele tentou prosseguir com a aproximação e, ao julgar que não seria 
+possível, entrou em curva à direita e tentou realizar a manobra de autorrotação vindo a 
+colidir bruscamente contra o solo durante o pouso de emergência. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+A aeronave decolou do Heliponto SDRE com o objetivo de realizar um voo panorâmico 
+sobre a orla carioca, e mantinha-se em regime normal de operação até os minutos finais do 
+trajeto, quando sofreu uma perda abrupta de potência, exigindo uma manobra de pouso de 
+emergência em área descampada nas proximidades do heliponto de origem. 
+A documentação analisada e as entrevistas realizadas indicaram que o piloto possuía 
+habilitação válida, treinamento recente e familiaridade com a aeronave. Não houve indício 
+de que falhas de julgamento, planejamento ou execução das ações por parte do PIC 
+tenham contribuído para a ocorrência. As decisões observadas, no contexto da situação 
+vivenciada, foram compatíveis com os procedimentos operacionais previstos para o tipo de 
+missão realizada. 
+As condições meteorológicas no momento da ocorrência eram favoráveis ao voo 
+visual, com visibilidade adequada, ausência de precipitação e temperatura compatível com 
+o envelope operacional da aeronave. Não houve qualquer indicação de fenômeno adverso 
+ou mudança meteorológica súbita que pudesse ter interferido no desempenho da aeronave 
+ou na condução do voo. 
+A investigação não identificou fadiga, estresse, sobrecarga de trabalho ou qualquer 
+outro fator relacionado ao desempenho humano que pudesse ter influenciado 
+negativamente a conduta do piloto ou comprometido sua capacidade de gerenciar a 
+emergência. 
+Durante a investigação do acidente envolvendo a aeronave EC 120B, de matrícula 
+PP-MEU, foram conduzidos diversos exames e testes com o objetivo de esclarecer os 
+fatores que levaram à parada súbita do motor durante a fase final do voo. 
+As análises iniciais realizadas no local do impacto, assim como as inspeções 
+subsequentes na aeronave e seus sistemas, não evidenciaram falhas estruturais prévias. 
+O sistema de comandos de voo apresentava indícios de tensionamento e desalinhamento 
+provocados pela deformação da estrutura inferior da cabine no impacto. 
+Durante os testes realizados com o sistema de combustível da aeronave, incluindo 
+simulações com diferentes volumes de combustível e reproduzindo o perfil de voo, não 
+foram identificados vazamentos, obstruções ou ingestão de ar que comprometessem a 
+pressão de alimentação. Os valores medidos em solo indicaram que a pressão de 
+alimentação de combustível permaneceu bem acima do limite de 150 mbar estabelecido 
+como mínimo operacional. A aeronave operava sob alimentação por sucção (self-feeding 
+mode), e a chave da bomba elétrica encontrava-se na posição OFF, conforme os 
+procedimentos normais para aquela fase do voo.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+26 de 29 
+Em paralelo, os dados registrados pelo sistema VEMD foram extraídos e analisados 
+pelo fabricante. Os módulos 1 e 2 revelaram que todos os parâmetros de operação do motor 
+estavam dentro das faixas normais até o instante da parada. Foi observada uma redução 
+do torque pouco antes do evento, condizente com a fase de aproximação, seguida por uma 
+queda abrupta dos valores monitorados para zero, indicando parada súbita do motor sem 
+alertas prévios ou comportamento anômalo detectado pelo sistema de monitoramento. 
+Outro elemento relevante da investigação foi o vídeo gravado por uma câmera a bordo 
+da aeronave, cujo conteúdo audiovisual foi analisado por meio de técnicas de 
+espectrograma. A correlação entre os sons registrados e as frequências típicas de rotação 
+do motor e do rotor principal indicou uma queda abrupta e simultânea desses elementos, 
+reforçando a hipótese de uma perda súbita de potência. A ausência de ruídos anormais, 
+oscilações ou instabilidades nos segundos que antecederam o evento sugeriu que não 
+houve degradação progressiva do desempenho do sistema propulsor. 
+O motor Arrius 2F, de S/N 34386, foi transportado para a fábrica da SafranHE, onde 
+passou por uma campanha completa de testes em bancada. Durante os ensaios, o motor 
+funcionou normalmente, sem falhas de combustão ou extinções quando submetido a 
+acelerações rápidas e lentas. Os níveis de vibração estavam dentro dos limites 
+especificados e a potência gerada permaneceu acima do critério mínimo, ainda que com 
+leve elevação da temperatura T4, atribuída à idade do motor. 
+Os resultados dos testes de extinção, com redução abrupta de fluxo de combustível 
+foram consistentes com os padrões de aceitação e indicaram operação normal. Após os 
+testes, os resíduos inicialmente identificados na câmara de combustão foram eliminados, 
+reforçando o entendimento de que tais resíduos não influenciaram o evento. 
+Durante os exames, especial atenção foi dada à FCU e ao PI. O PI apresentava leve 
+depósito carbonizado, mas sem obstruções ou alterações no fluxo, cujos valores medidos 
+estavam dentro das tolerâncias especificadas. 
+O PI também não estava sujeito ao SB 319 73 4850 e não havia passado por reparos 
+no fornecedor listado no referido documento. 
+Os testes da FCU, contudo, revelaram perda de pressão de saída da bomba de 
+combustível, com valores decrescentes ao longo dos ciclos de teste. Em determinada fase 
+do ensaio, a pressão caiu para 900 kPa. Na desmontagem do componente, foi identificada 
+uma não conformidade de fabricação: ausência de canal de lubrificação (groove) em uma 
+das buchas autocompensadoras do engrenamento movido da bomba. 
+Essa não conformidade estava presente desde a revisão geral do componente em 
+2011 mas não havia sido detectada nos ATP padrão anteriores. Segundo a SafranHE, o 
+ATP da bomba de alta pressão consistia em um ensaio hidráulico estático de desempenho, 
+realizado em condições padronizadas de combustível e temperatura, e não substituia a 
+inspeção dimensional. Quanto ao ATP da FCU, a SafranHE indicou que o ensaio poderia 
+revelar os efeitos dessa não conformidade, embora não de forma reprodutível, em razão da 
+natureza fugaz e transitória do fenômeno. Nessas condições, a ausência do sulco de 
+lubrificação poderia comprometer a distribuição de pressão no mancal e poderia impactar 
+negativamente a eficiência volumétrica da bomba. 
+Com base nos elementos disponíveis, os testes realizados e os exames técnicos 
+conduzidos pelos fabricantes e Comissão de Investigação SIPAER, foi possível estabelecer 
+a sequência dos eventos operacionais e identificar as condições de funcionamento dos 
+sistemas da aeronave e do motor no momento da ocorrência. 
+A análise técnica da FCU, P/N 0319870100, S/N 164M, permitiu identificar uma não 
+conformidade interna, existente desde a revisão geral realizada em 2011. Essa não 
+conformidade criava condições propícias a uma queda na eficiência volumétrica e a uma
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+27 de 29 
+perda da vazão fornecida em outras condições específicas, como características do fluido, 
+folga do mancal, velocidade de rotação e pressões. Essa situação, embora não detectada 
+nos testes de aceitação padrão, foi revelada durante os ensaios em bancada e considerada 
+compatível com a parada do motor. 
+Segundo a investigação de qualidade da SafranHE, a não conformidade teve origem 
+no processo de fabricação. Após uma modificação no processo de fabricação em 2011, 
+mancais sem o sulco de lubrificação podem ter sido montados na bomba de alta pressão 
+de combustível. 
+Por fim, a parada inesperada do motor ocorreu em voo sem qualquer aviso prévio 
+detectável, em uma fase do voo que havia pouca margem para realizar um pouso em 
+segurança. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com as habilitações HMNT e HMLT vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do 
+voo; 
+h) durante a aproximação, o motor sofreu apagamento não comandado e o PIC 
+realizou um pouso forçado; 
+i) o vídeo gravado por uma câmera a bordo da aeronave registrou a queda 
+simultânea da rotação do motor e do rotor principal, sem indícios prévios de 
+oscilação, ruídos anormais ou degradação progressiva; 
+j) a leitura dos dados extraídos do VEMD demonstrou que os parâmetros 
+operacionais do motor estavam dentro da normalidade até o momento da parada; 
+k) os testes do motor no banco de ensaios demonstraram funcionamento normal, 
+sem falhas de combustão ou perda de desempenho, com todos os parâmetros 
+dentro das margens aceitáveis para o tempo total de operação; 
+l) a inspeção funcional da FCU revelou queda acentuada de pressão da bomba de 
+combustível, além de variações de fluxo fora dos limites em regime de baixa 
+inércia; 
+m) a análise da FCU revelou a ausência de um canal de lubrificação (groove) na 
+bucha autocompensadora da bomba, comprometendo o desempenho 
+volumétrico do componente; 
+n) a não conformidade na FCU estava presente desde a revisão geral realizada em 
+2011 e não foi identificada nos testes de aceitação subsequentes; 
+o) a aeronave teve danos substanciais; e 
+p) o PIC e um passageiro sofreram lesões leves, enquanto três passageiros 
+sofreram lesões graves.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+28 de 29 
+3.2. Fatores contribuintes. 
+- Fabricação – contribuiu. 
+A FCU apresentava ausência do sulco de lubrificação em uma das buchas 
+autocompensadoras da engrenagem movida da bomba de alta pressão (HP) de 
+combustível. Essa não conformidade teve origem na implementação de uma 
+modificação no processo de fabricação em 2011, que permitiu que mancais sem o sulco 
+de lubrificação requerido fossem montados na bomba. 
+Em condições específicas de operação, incluindo variações nas características do 
+combustível, nas folgas dos mancais, na velocidade de rotação e na pressão, essa não 
+conformidade poderia comprometer a distribuição de pressão no mancal, reduzir a 
+eficiência volumétrica da bomba e, consequentemente, diminuir a vazão de combustível 
+fornecida. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-144/CENIPA/2022 – 01                                            Emitida em: 25/11/2026 
+Divulgar os ensinamentos obtidos na presente investigação às Organizações de 
+Manutenção certificadas para o modelo EC 120B, a fim de reforçar a importância de 
+inspeções minuciosas em testes de aceitação de componentes críticos, em especial no que 
+tange às falhas identificadas em componentes internos da FCU. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+A SafranHE atualizou, em 2015, seu procedimento de tratamento de modificações de 
+projeto e de industrialização e, em 2018, seu procedimento de controle da validação 
+industrial de itens fabricados internamente. Segundo a SafranHE, essas atualizações 
+precederam a identificação da não conformidade, detectada em 2024 durante a 
+investigação. 
+Em 21OUT2024, a SafranHE emitiu o Service Bulletin (SB) obrigatório 319 73 4854, 
+versão A, determinando a remoção das FCU do Arrius 2F potencialmente afetadas e seu 
+envio a um Centro de Reparo da SafranHE, a fim de verificar a presença do sulco em cada 
+conjunto de mancal. Em 28JUL2025, a versão B reduziu a lista de números de série 
+afetados para cinco. 
+Em 24OUT2024, entrou em vigor a Diretriz de Aeronavegabilidade (AD) 2024-0202 
+da European Union Aviation Safety Agency (EASA), determinando a substituição das FCU 
+afetadas em até 15 horas de voo ou 30 dias, o que ocorresse primeiro, e proibindo sua 
+instalação. Em 15SET2025, entrou em vigor a revisão 1 da AD, atualizando a lista de 
+números de série afetados de acordo com a SB versão B. 
+Para a frota Arriel 1E2, a SafranHE enviou uma carta de contenção aos clientes 
+envolvidos, solicitando o retorno das FCU potencialmente afetadas para inspeção.
+
+A-144/CENIPA/2022 
+ 
+PP-MEU 
+14DEZ2022 
+ 
+29 de 29 
+A SafranHE informou que, até 22OUT2026, 28 das 31 FCU potencialmente afetadas 
+(17 da frota Arrius 2F e 14 da frota Arriel 1E2) haviam sido devolvidas e inspecionadas, com 
+todos os mancais encontrados conformes, e que três FCU ainda não haviam sido 
+devolvidas. 
+Em 25 de novembro de 2026.

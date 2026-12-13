@@ -1,0 +1,356 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+05JUN2023 
+- 
+12:30 (UTC) 
+ 
+SERIPA VII 
+ 
+A-096/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA SANTA RITA 
+ 
+HUMAITÁ 
+ 
+AM 
+ 
+07°38’42”S 
+063°05’18”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-UKK 
+ 
+NEIVA 
+ 
+EMB-202 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+PARTICULAR 
+ 
+TPP-XX 
+ 
+AGRÍCOLA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+1 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-096/CENIPA/2023 
+ 
+PT-UKK 
+05JUN2023 
+ 
+2 de 7 
+1.1. Histórico do voo 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Santa Rita, 
+no município de Humaitá, AM, por volta das 12h30min Universal Time Coordinated (UTC – 
+horário universal coordenado), para realizar um voo de aplicação de defensivo agrícola, 
+com um piloto a bordo. 
+Durante a atividade, houve perda de potência do motor, levando o piloto a realizar 
+pouso de emergência em uma estrada localizada na área de lavoura da fazenda. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PT-UKK. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía licença de Piloto Comercial – 
+Avião (PCM) e estava com habilitações de Avião Monomotor Terrestre (MNTE) e Piloto 
+Agrícola – Avião (PAGA) vigentes. O seu Certificado Médico Aeronáutico (CMA) estava 
+vigente. 
+A Caderneta Individual de Voo (CIV) do PIC registrava um total de 1.480 horas de voo, 
+sendo, aproximadamente, 720 horas no modelo EMB-202 Ipanema. Nos 90 dias anteriores 
+à ocorrência, o PIC havia registrado 45 horas de voo na mesma classe de aeronave, 
+atendendo ao requisito de experiência recente estabelecido na seção 61.21 do 
+Regulamento Brasileiro da Aviação Civil (RBAC) nº 61. 
+O piloto realizou a sua formação inicial em um Centro de Instrução de Aviação Civil 
+(CIAC) e, desde 2015, atuava regularmente em operações aeroagrícolas. Era o proprietário 
+e único piloto da aeronave acidentada, operando-a em voos agrícolas sazonais na região. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-UKK era um EMB-202, de Serial Number (SN – número de série) 
+200771, fabricada em 1997 pela Indústria Aeronáutica Neiva e estava registrada na 
+Categoria Privada Serviços Aéreos Privados (operando com etanol) (TPP-XX). Sua 
+operação com etanol era feita com base na Instrução Suplementar (IS) n° 137.201-001 – 
+"uso de etanol em aeronaves agrícolas". 
+Conforme o Mapa Informativo de Controle de Componentes, emitido pela Organização 
+de Manutenção (OM) SERRA Manutenção, em 18MAR2023, a célula totalizava 5.729 
+horas, com a última revisão realizada em 25MAR2023.
+
+A-096/CENIPA/2023 
+ 
+PT-UKK 
+05JUN2023 
+ 
+3 de 7 
+O motor Lycoming IO-540-K1J5D apresentava Time Since Overhaul (TSO – tempo 
+desde revisão geral) de 1.348,6 horas, ainda dentro do limite de Time Between Overhaul 
+(TBO – tempo entre revisão geral) de 1.500 horas.  
+Os principais componentes (hélice, governador, alternador, starter, magnetos, bomba 
+injetora e válvulas) estavam com prazos e limites devidamente controlados. 
+O diário de bordo registrava 5.746,6 horas totais de célula no dia da ocorrência, com 
+o voo de 05JUN2023 lançado. A última anotação feita pelo piloto descreveu a perda de 
+potência do motor e o pouso de emergência. 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+1.4. Exames, testes e pesquisas 
+O motor Lycoming modelo IO-540-K1J5D, que equipava a aeronave, foi analisado em 
+OM certificada, sob acompanhamento de representantes da Comissão de Investigação 
+SIPAER. 
+Durante os exames, verificou-se que não houve indícios de falha nos sistemas de 
+combustível, ignição e lubrificação do motor. Os bicos injetores encontravam-se 
+desobstruídos, a bomba de combustível operava normalmente e não foram observadas 
+contaminações por limalha no filtro de óleo ou no cárter.  
+As velas de ignição apresentavam desgaste normal, e não foram identificadas 
+anormalidades no sistema de ignição.  
+Na inspeção interna, constatou-se a ausência de compressão no cilindro nº 04. 
+Durante a análise, foi identificada a ruptura da válvula de admissão desse cilindro, com 
+separação do pé da válvula. Foram observados danos no pistão do cilindro nº 04, 
+compatíveis com impacto decorrente da falha da válvula.  
+Adicionalmente, foi identificado desgaste acentuado no came do eixo de válvulas 
+correspondente, bem como nas capas do tucho hidráulico, o que tornou abrasiva a região 
+de contato entre os componentes.  
+A análise metalúrgica indicou que a fratura da válvula ocorreu por fadiga do material, 
+com propagação de trinca e ruptura final por sobrecarga, conforme Figuras 2, 3, 4, 5 e 6. 
+ 
+Figura 2 – Vista frontal do motor.
+
+A-096/CENIPA/2023 
+ 
+PT-UKK 
+05JUN2023 
+ 
+4 de 7 
+ 
+Figura 3 – Vista dos pistões com destaque para a marca deixada pela válvula de 
+admissão na cabeça do pistão do cilindro nº 04. 
+ 
+Figura 4 – Vista dos cilindros pares sem as tampas das válvulas. 
+ 
+Figura 5 – Vista aproximada mostrando a válvula de admissão do cilindro. Observa-se a 
+ausência do pé de válvula de admissão do cilindro nº 04 sem as molas.
+
+A-096/CENIPA/2023 
+ 
+PT-UKK 
+05JUN2023 
+ 
+5 de 7 
+ 
+Figura 6 – Fotos da válvula de admissão do cilindro nº 04 mostrando a região da fratura 
+e o fragmento do pé da válvula rompido. 
+1.5. Informações meteorológicas 
+As informações meteorológicas foram obtidas junto ao PIC e indicaram ausência de 
+fenômenos significativos no momento do voo. O piloto relatou visibilidade acima de 10 km, 
+ausência de nebulosidade e turbulência, vento calmo e inexistência de precipitação ou 
+restrições à visibilidade. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+do Aeródromo Governador Jorge Teixeira de Oliveira (SBPV), Porto Velho, RO, distante 
+cerca de 100 NM do local da ocorrência, trazia as seguintes informações: 
+METAR SBPV 051200Z 19003KT CAVOK 25/24 Q1015= 
+Verificou-se que o vento apresentava direção de 190° e 3 kt de intensidade, céu claro, 
+temperatura de 25°C, ponto de orvalho de 24°C e pressão atmosférica de 1.015 hpa. 
+Após a checagem das evidências, concluiu-se que as condições meteorológicas 
+estavam acima das mínimas para a realização do voo. 
+1.6. Informações operacionais 
+Tratava-se de um voo realizado segundo os requisitos do RBAC 137, com o objetivo 
+de executar a aplicação de defensivos agrícolas, tendo um piloto a bordo. 
+O primeiro voo do dia transcorreu sem anormalidades. Após retornar à área de pouso 
+para reabastecimento de combustível e defensivos, a aeronave decolou novamente às 
+12h10min (UTC) para o segundo voo do dia.  
+Por volta das 12h30min (UTC), ocorreu perda de potência do motor, levando o piloto 
+a executar um pouso de emergência em uma estrada da lavoura.  
+Durante a desaceleração, não foi possível frear totalmente a aeronave, a qual veio a 
+colidir contra a vegetação marginal. 
+1.7. Informações adicionais 
+Nada a relatar. 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e PAGA, 
+bem como o seu CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, 
+portanto, qualificado para a realização do voo.
+
+A-096/CENIPA/2023 
+ 
+PT-UKK 
+05JUN2023 
+ 
+6 de 7 
+As condições meteorológicas no momento da ocorrência eram favoráveis e não foram 
+identificados fatores dessa natureza que tenham contribuído para o evento. 
+O peso e o balanceamento não foram considerados fatores contribuintes para esta 
+ocorrência. 
+O mapa de controle de componentes indicava que os principais itens de célula, motor 
+e acessórios se encontravam dentro dos limites de tempo e inspeção, incluindo o motor 
+Lycoming IO-540-K1J5D, que possuía 1.348 horas e 35 minutos de voo desde a última 
+revisão geral, abaixo do TBO de 1.500 horas de voo. 
+O diário de bordo apresentava escriturações compatíveis, com os voos recentes 
+registrados e a última anotação feita pelo piloto descrevendo a perda de potência e o pouso 
+de emergência. 
+Os exames realizados no motor evidenciaram que os sistemas de combustível, 
+ignição e lubrificação se encontravam em condições normais de funcionamento, não sendo 
+identificadas falhas ou contaminações que pudessem comprometer a operação do motor.  
+Dessa forma, esses sistemas foram considerados improváveis como fator 
+desencadeador da perda de potência observada. 
+A inspeção interna do motor revelou ausência de compressão no cilindro nº 04, sendo 
+identificada a ruptura da válvula de admissão correspondente, com separação do pé da 
+válvula. Adicionalmente, foram observados danos no pistão desse cilindro, compatíveis 
+com impacto decorrente da falha da válvula, o que reforçou a degradação do funcionamento 
+daquele conjunto. Verificou-se, ainda, desgaste acentuado no came do eixo de válvulas e 
+nas capas do tucho hidráulico, condição que tornou abrasiva a região de contato entre os 
+componentes, contribuindo para o comprometimento do sistema de acionamento de 
+válvulas. Esse tipo de mecanismo caracterizou um processo progressivo de degradação, 
+que evoluiu ao longo do tempo até a falha final do componente. 
+A ruptura da válvula de admissão do cilindro nº 04 resultou na perda de compressão 
+e na consequente redução da eficiência de funcionamento do motor, impactando 
+diretamente na capacidade de geração de potência. 
+O Manual de Manutenção do motor Lycoming IO-540 previa a inspeção periódica dos 
+componentes do sistema de acionamento de válvulas, incluindo came, tuchos hidráulicos e 
+válvulas, em intervalos definidos pelo fabricante.  
+Embora as cadernetas de manutenção estivessem atualizadas, os registros 
+disponíveis não permitiram confirmar se as inspeções específicas desses componentes 
+foram realizadas nos intervalos e com a profundidade preconizados pelo fabricante, não 
+sendo possível determinar se o desgaste identificado poderia ter sido detectado 
+previamente durante a manutenção de rotina. 
+Considerando os achados técnicos e a compatibilidade entre os danos observados e 
+os efeitos em voo, concluiu-se que a perda de potência decorreu da ruptura por fadiga da 
+válvula de admissão do cilindro nº 4, associada ao desgaste de componentes do sistema 
+de acionamento de válvulas.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações de MNTE e PAGA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo;
+
+A-096/CENIPA/2023 
+ 
+PT-UKK 
+05JUN2023 
+ 
+7 de 7 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave encontrava-se dentro dos limites de peso e balanceamento para a 
+operação; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) o motor apresentava 1.348 horas e 35 minutos de voo desde a última revisão geral, 
+abaixo do TBO de 1.500 horas de voo; 
+i) os exames laboratoriais constataram a ruptura do pé da válvula de admissão do 
+cilindro nº 4 por fadiga do material, além de desgaste no came do eixo de comando; 
+j) a aeronave teve danos substanciais; e 
+k) o PIC saiu ileso. 
+3.2 Fatores Contribuintes 
+- Manutenção da aeronave – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 1 de dezembro de 2026.

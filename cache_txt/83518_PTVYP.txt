@@ -1,0 +1,399 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+14FEV2024 
+- 
+14:00 (UTC) 
+ 
+SERIPA V 
+ 
+A-027/CENIPA/2024 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA SANTA FÉ 
+ 
+SÃO LOURENÇO DO SUL 
+ 
+RS 
+ 
+31°18’37”S 
+051°56’21”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-VYP 
+ 
+EMBRAER 
+ 
+EMB-202 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+BOLZAER AVIAÇÃO AGRÍCOLA LTDA. 
+ 
+SAE-XX 
+ 
+AGRÍCOLA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+- 
+1 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-027/CENIPA/2024 
+ 
+PT-VYP 
+14FEV2024 
+ 
+2 de 7 
+1.1. Histórico do voo 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Santa Fé, 
+São Lourenço do Sul, RS, por volta das 13h40min (UTC), a fim de realizar um voo local de 
+aplicação de defensivos agrícolas, com um piloto a bordo. 
+Após cerca de 20 minutos de voo, o piloto percebeu diminuição da rotação do motor 
+e perda de potência. A aeronave realizou um pouso forçado em uma área de plantação de 
+arroz e, na sequência, capotou, vindo a parar em posição invertida. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Vista da aeronave após a parada total. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Ele estava com as habilitações de Avião Monomotor Terrestre (MNTE) e de 
+Piloto Agrícola – Avião (PAGA) vigentes. O seu Certificado Médico Aeronáutico (CMA) 
+estava vigente. 
+A sua Caderneta Individual de Voo (CIV) digital registrava um total de 2.302 horas e 
+19 minutos, sendo 500 horas e 48 minutos no modelo de aeronave desta ocorrência. Os 
+últimos voos lançados na CIV digital ocorreram em 31JAN2024 e 04FEV2024, totalizando 
+nove pousos. Verificou-se que o PIC possuía experiência recente conforme preconizava a 
+seção 61.21 do Regulamento Brasileiro da Aviação Civil (RBAC) nº 61. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-VYP, um EMB-202 “Ipanema”, de Serial Number (SN – número de 
+série) 20001260, foi fabricada pela Embraer, em 2013, e estava inscrita na Categoria de 
+Registro de Serviço Aéreo Especializado Público – Aeroagrícola (operando com etanol) 
+(S11). Ela era monomotora, de asa baixa, com trem de pouso tipo triciclo convencional e 
+tinha Peso Máximo de Decolagem (PMD) de 1.800 kg. 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. As cadernetas de célula, 
+hélice e motor estavam com as escriturações desatualizadas.
+
+A-027/CENIPA/2024 
+ 
+PT-VYP 
+14FEV2024 
+ 
+3 de 7 
+A última inspeção, do tipo “50 horas”, foi realizada por mecânico habilitado em 
+10DEZ2023. Após essa inspeção, a aeronave voou 25 horas e 42 minutos. O referido 
+serviço foi registrado apenas no diário de bordo, não tendo sido localizado o correspondente 
+registro nas cadernetas de célula, hélice e motor da aeronave. 
+O motor que equipava a aeronave era um Lycoming IO-540-K1J5, de SN L-36025-
+48E, com 300 HP de potência e rotação máxima de 2.700 RPM. Conforme indicado na 
+plaqueta de identificação do motor, para utilização de Aviation Gasoline (AvGas – gasolina 
+de aviação), o avanço de ignição especificado era de 20° Antes do Ponto Morto Superior 
+(APMS). 
+O motor da aeronave encontrava-se convertido para operar com Álcool Etílico 
+Hidratado Combustível (AEHC), tendo a conversão sido concluída em 07JUL2022. 
+A aeronave possuía uma Autorização Especial de Voo (AEV) para uso de etanol, 
+emitida em 08JUL2022, conforme a Instrução Suplementar (IS) Nº 137.201-001, Rev. E, da 
+Agência Nacional de Aviação Civil (ANAC) em vigor à época da ocorrência. 
+Após a conversão, constavam na caderneta de motor os registros de três serviços de 
+manutenção que contemplavam a calagem e o sincronismo dos magnetos, realizados em 
+27DEZ2022, 18MAR2023 e 04AGO2023, dentre outros itens pertinentes à manutenção. 
+1.4. Exames, testes e pesquisas 
+O motor da aeronave foi examinado em Organização de Manutenção (OM) certificada. 
+Durante a análise, constatou-se que o motor não apresentava avarias decorrentes do pouso 
+de emergência realizado pela aeronave. 
+Nas verificações iniciais, foi constatado que havia compressão em todos os cilindros, 
+por meio de teste que serviu para identificar vazamentos anormais. 
+A inspeção do sistema de combustível não identificou anormalidades ou discrepâncias 
+nos componentes que pudessem comprometer o desenvolvimento de potência do motor. 
+Os resultados obtidos nos ensaios físico-químicos da amostra de etanol coletada no tanque 
+da asa direita da aeronave encontravam-se de acordo com as suas respectivas 
+especificações, não tendo sido identificados indícios de contaminação. 
+No sistema de lubrificação também não se observou discrepância ou anormalidade 
+que pudesse prejudicar a lubrificação do motor. Os componentes internos que 
+necessitavam de lubrificação estavam normais e havia presença de óleo nos orifícios 
+utilizados para esse fim. A hélice estava com as três pás com dobramento voltado para trás 
+(Figura 2). 
+ 
+Figura 2 – Vista geral da hélice com as três pás dobradas para trás.
+
+A-027/CENIPA/2024 
+ 
+PT-VYP 
+14FEV2024 
+ 
+4 de 7 
+Foi observada uma discrepância no sistema de ignição, uma vez que ambos os 
+magnetos apresentavam avanço de ignição inicial de 16,5° APMS. Na plaqueta de 
+identificação do motor, estava previsto o avanço de ignição de 20° APMS. 
+Os magnetos foram encaminhados para a realização de teste funcional, no qual foi 
+constatado que apresentavam funcionamento normal. 
+1.5. Informações meteorológicas 
+Não havia informações meteorológicas disponíveis para a localidade do acidente. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+do Aeroporto João Simões Lopes Neto (SBPK), Pelotas, RS, aeródromo mais próximo do 
+local do acidente, localizado a cerca de 32 NM do local da ocorrência, trazia as seguintes 
+informações: 
+METAR SBPK 141400Z 11010KT 9999 BKN035 24/20 Q1022= 
+No período das 14h00min (UTC) do dia 14FEV2024, SBPK apresentava vento de 110° 
+com intensidade de 10 kt, visibilidade horizontal igual ou superior a 10 km, céu nublado a 
+3.500 pés, temperatura de 24°C, ponto de orvalho de 20°C e pressão atmosférica de 1022 
+hPa. 
+De acordo com os dados levantados, as condições meteorológicas estavam acima 
+das mínimas para a realização do voo. 
+1.6. Informações operacionais 
+Tratava-se de um voo aeroagrícola conduzido conforme o Regulamento Brasileiro da 
+Aviação Civil (RBAC) nº 137, Emenda nº 05, que estabelecia o cadastro e requisitos 
+operacionais para operações aeroagrícolas. 
+Segundo o PIC, após aproximadamente 20 minutos de voo, durante uma passagem 
+de aplicação agrícola, houve diminuição da rotação do motor seguida de perda de potência. 
+Devido à percepção da pane a baixa altura, o piloto optou por realizar um pouso 
+forçado em frente sobre a plantação de arroz. 
+ 
+Figura 3 – Imagem do PT-VYP em meio à lavoura após a ocorrência, evidenciando a 
+trajetória da aeronave até a posição final. 
+A aeronave tinha um peso básico operacional de 1.071 kg e, segundo relatos, contava 
+com cerca de 50 litros de etanol (36 kg) em seus tanques e 500 kg de produto agrícola no 
+hopper, que, somados ao peso do piloto de, aproximadamente, 84 kg, perfaziam um total 
+de 1.691 kg. De acordo com a ficha de pesagem, o PMD da aeronave era de 1.800 kg.
+
+A-027/CENIPA/2024 
+ 
+PT-VYP 
+14FEV2024 
+ 
+5 de 7 
+Conforme dados coletados, a Comissão de Investigação SIPAER concluiu que a 
+aeronave operava dentro dos limites de peso e balanceamento especificados pelo 
+fabricante. 
+1.7. Informações adicionais 
+O poder calorífico é a propriedade termodinâmica que representa a quantidade de 
+calor liberado pela queima completa do combustível. 
+Para a conversão de um motor a gasolina de aviação para etanol, algumas 
+modificações podem ser efetuadas na tentativa de equiparar o seu desempenho. A primeira 
+delas é a vazão de combustível, que deve ser aumentada devido ao baixo poder calorífico 
+do etanol hidratado em relação à gasolina de aviação – cerca de 40% menos. 
+A ignição é o acionamento da centelha APMS durante o tempo de compressão do 
+motor. O avanço de ignição pode influenciar no desempenho, na economia de combustível, 
+nas emissões e na detonação. Aumentar o avanço de ignição pode melhorar o desempenho 
+e reduzir o consumo de combustível. No entanto, o aumento excessivo do avanço de 
+ignição também pode levar à detonação e a possíveis danos ao motor. Diminuir demais o 
+avanço pode resultar na perda de desempenho. 
+A Instrução Suplementar (IS) Nº 137.201-001, Rev. E, emitida em 25JAN2022, que 
+apresentava as recomendações a serem consideradas na modificação de uma aeronave, 
+de um motor convencional e de sua respectiva instalação na aeronave para utilização de 
+etanol, trazia o seguinte texto: 
+5.7 Recomendações 
+5.7.1 Uma possível forma simplificada de alteração para o uso do etanol num motor 
+aeronáutico convencional é mediante o aumento da vazão de combustível com a 
+recalibração do sistema de combustível do motor e alteração nos avanços de 
+ignição, não sendo recomendado um aumento da taxa de compressão (Grifo 
+nosso). 
+Com relação à recomendação acima, a mesma IS mencionava que: 
+5.7.10 O cumprimento das recomendações anteriores não é mandatório. Contudo, 
+essas recomendações devem ser avaliadas criteriosamente pelo requerente, o qual 
+deve atentar para os riscos relacionados ao não cumprimento de qualquer uma 
+delas. 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e PAGA, 
+bem como o seu CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, 
+portanto, qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+A aeronave estava com o CVA válido e operava dentro dos limites de peso e 
+balanceamento. As cadernetas de célula, hélice e motor estavam com as escriturações 
+desatualizadas. 
+No dia da ocorrência, a aeronave decolou por volta das 13h40min (UTC), a fim de 
+realizar um voo local de aplicação de defensivos agrícolas, com um piloto a bordo.  
+De acordo com os relatos, após cerca de 20 minutos de voo, enquanto realizava uma 
+passagem de aplicação, o piloto percebeu a diminuição da rotação do motor e subsequente 
+perda de potência, levando-o a realizar um pouso forçado em uma área de plantação de 
+arroz. 
+Nesse contexto, o motor foi examinado, a fim de determinar suas condições de 
+operação no voo que culminou no acidente.
+
+A-027/CENIPA/2024 
+ 
+PT-VYP 
+14FEV2024 
+ 
+6 de 7 
+Durante a análise, constatou-se que o motor não apresentava avarias decorrentes do 
+pouso de emergência realizado pela aeronave. 
+Nas verificações iniciais, foi constatado que havia compressão em todos os cilindros, 
+excluindo-se problemas nas válvulas, trinca na câmara de combustão, empenamentos nas 
+sedes das válvulas e outras anormalidades que poderiam resultar no mau funcionamento 
+do motor. 
+A inspeção do sistema de combustível mostrou que os componentes não 
+apresentaram anormalidades ou discrepâncias que pudessem comprometer o 
+desenvolvimento de potência do motor. 
+Durante a análise do motor, foi observado que todos os componentes internos que 
+necessitavam de lubrificação estavam normais e que havia presença de óleo em todos os 
+orifícios utilizados para esse fim, não se observando discrepância ou anormalidade que 
+pudessem prejudicar a lubrificação do motor. 
+A hélice estava com as três pás com dobramento voltado para trás, um indicativo de 
+que o motor não estava parado no instante em que foi realizado o pouso de emergência. 
+Esse também foi um indicativo de que o motor poderia estar com pouca potência. Porém, 
+deve ser considerado que o piloto pode ter reduzido a potência do motor no instante do 
+pouso. 
+O motor da aeronave encontrava-se convertido para operar com AEHC, tendo a 
+conversão sido concluída em 07JUL2022. Ademais, a aeronave possuía uma AEV para uso 
+de etanol, emitida em 08JUL2022. 
+A IS nº 137.201-001, Rev. E, ressaltava que uma alternativa simplificada para 
+viabilizar o uso de etanol em motor aeronáutico convencional envolveria aumento da vazão 
+e recalibração do sistema de combustível, bem como ajustes nos avanços de ignição. A 
+mesma IS destacava que tais recomendações não tinham caráter mandatório, devendo, 
+contudo, ser avaliadas criteriosamente pelo requerente, considerando os riscos decorrentes 
+do não atendimento. 
+Para a conversão de um motor a gasolina de aviação para etanol algumas 
+modificações podem ser efetuadas na tentativa de equiparar o seu desempenho. A primeira 
+delas é a vazão de combustível, que deve ser aumentada devido ao baixo poder calorífico 
+do etanol hidratado em relação à gasolina de aviação – cerca de 40% menos. 
+Verificou-se que ambos os magnetos estavam ajustados para 16,5° APMS, valor 
+inferior aos 20° APMS previstos na plaqueta do motor para operação com gasolina de 
+aviação.  
+De acordo com as características do etanol, combustível de menor poder calorífico 
+em relação à gasolina de aviação, o ajuste nessa condição poderia resultar em ignição 
+tardia, com reflexos no aproveitamento da combustão e na potência desenvolvida pelo 
+motor. 
+Não foi possível estabelecer se a discrepância no ajuste do ponto de ignição, 
+considerada de forma isolada, foi suficiente para causar a perda total de potência do motor.  
+Entretanto, não se pôde descartar a possibilidade de que essa condição tenha atuado 
+de maneira concomitante com outros fatores não identificados pela Comissão de 
+Investigação SIPAER, contribuindo para a ocorrência. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente;
+
+A-027/CENIPA/2024 
+ 
+PT-VYP 
+14FEV2024 
+ 
+7 de 7 
+b) o piloto estava com as habilitações de MNTE e PAGA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam desatualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) enquanto realizava uma passagem de aplicação de defensivos agrícolas, o piloto 
+realizou um pouso forçado em uma área de plantação de arroz; 
+i) o motor da aeronave encontrava-se convertido para operar com AEHC; 
+j) ambos os magnetos estavam com 16,5° APMS de avanço de ignição inicial e, na 
+plaqueta de identificação do motor, estava previsto 20° APMS; 
+k) a aeronave teve danos substanciais; e 
+l) o PIC sofreu lesões leves. 
+3.2 Fatores Contribuintes 
+- Manutenção da aeronave – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 8 de dezembro de 2026.

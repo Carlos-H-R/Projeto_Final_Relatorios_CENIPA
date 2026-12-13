@@ -1,0 +1,1015 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-077/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PP-MDS 
+MODELO: 
+R-44 
+DATA: 
+20JUN2022
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+2 de 24 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+3 de 24 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PP-MDS, modelo R-
+44, ocorrido em 20JUN2022, tipificado como “[SCF-NP] Falha ou mau funcionamento de 
+sistema/componente”. 
+Durante o voo em rota, ocorreu uma falha elétrica na aeronave e o piloto efetuou um 
+procedimento de autorrotação e um pouso de emergência em área não preparada. 
+A aeronave teve danos substanciais. 
+O piloto e o passageiro saíram ilesos. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação da aeronave.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+4 de 24 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 6 
+1.2. Lesões às pessoas. ....................................................................................................... 6 
+1.3. Danos à aeronave. ........................................................................................................ 6 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................... 9 
+1.9. Comunicações. .............................................................................................................. 9 
+1.10. Informações acerca do aeródromo. ............................................................................. 9 
+1.11. Gravadores de voo. ..................................................................................................... 9 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 9 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 10 
+1.13.1. Aspectos médicos. ................................................................................................ 10 
+1.13.2. Informações ergonômicas..................................................................................... 10 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 10 
+1.14. Informações acerca de fogo. ..................................................................................... 11 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 11 
+1.16. Exames, testes e pesquisas. ..................................................................................... 11 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 16 
+1.18. Informações operacionais. ........................................................................................ 16 
+1.19. Informações adicionais. ............................................................................................. 18 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 20 
+3.1. Fatos. .......................................................................................................................... 22 
+3.2. Fatores contribuintes. .................................................................................................. 22
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+5 de 24 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ACU 
+Alternator Control Unit – unidade de controle do alternador  
+ANAC 
+Agência Nacional de Aviação Civil 
+AvGas 
+Gasolina de Aviação 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CMA 
+Certificado Médico Aeronáutico 
+CMM 
+Component Maintenance Manual  
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+HMNC 
+Habilitação de Helicóptero Monomotor Convencional 
+IFRH 
+Habilitação de Voo por Instrumentos – Helicóptero 
+INVH 
+Habilitação de Instrutor de Voo – Helicóptero 
+MM 
+Maintenance Manual - manual de manutenção 
+NSCA 
+Norma de Sistema do Comando da Aeronáutica 
+NTSB 
+National Transportation Safety Board 
+OM 
+Organização de Manutenção 
+PCH 
+Licença de Piloto Comercial – Helicóptero 
+PIC 
+Pilot in Command – piloto em comando 
+P/N 
+Part Number – número de peça 
+POH 
+Pilot’s Operating Handbook – manual de operação do piloto 
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RHC 
+Robinson Helicopter Company  
+RPM 
+Rotações Por Minuto  
+SAE 
+Categoria de Registro de Serviços Aéreos Especializados 
+SBPR 
+Designativo de localidade – Aeródromo Carlos Prates, Belo Horizonte, 
+MG 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SJUY 
+Designativo de localidade – Heliponto Sinal Empreendimentos, Rio das 
+Ostras, RJ 
+SN 
+Safety Notice – aviso de segurança 
+S/N 
+Serial Number – número de série 
+TPX 
+Categoria de Registro de Transporte Aéreo Público Não Regular 
+TSN 
+Time Since New – tempo desde novo 
+TBO 
+Time Between Overhaul – tempo desde a revisão geral  
+UTC 
+Universal Time Coordinated – horário universal coordenado
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+6 de 24 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    R-44 
+Operador: 
+Matrícula: PP-MDS 
+Helic Fly Táxi e Serviços Aéreos 
+Especializados Ltda. 
+Fabricante:  Robinson Helicopter 
+Ocorrência 
+Data/hora: 20JUN2022 - 15:45 (UTC) 
+Tipo(s):  
+Local:  Área rural no distrito de Ubá 
+[SCF-NP] Falha ou mau 
+funcionamento de sistema / 
+componente    
+Lat. 21°01’46”S 
+Long. 043°04’47”W 
+Município - UF: Ubá – MG 
+1.1. Histórico do voo. 
+A aeronave decolou do Heliponto Sinal Empreendimentos (SJUY), Rio das Ostras, RJ, 
+aproximadamente, às 14h30min (UTC), com destino ao Aeródromo Carlos Prates (SBPR), 
+Belo Horizonte, MG, para um voo de translado, com um piloto e um passageiro a bordo.  
+Durante o voo em rota, o piloto efetuou um procedimento de autorrotação e um pouso 
+de emergência em área rural. 
+ 
+Figura 1 – Posição final da aeronave. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+1 
+1 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais no rotor principal e no cone de cauda. 
+1.4. Outros danos. 
+Não houve.  
+ 
+1.5. Informações acerca do pessoal envolvido.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+7 de 24 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+714:08 
+Totais, nos últimos 30 dias 
+40:00 
+Totais, nas últimas 24 horas 
+02:06 
+Neste modelo de aeronave 
+300:00 
+Neste modelo, nos últimos 30 dias 
+40:00 
+Neste modelo, nas últimas 24 horas 
+02:06 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Helicóptero (PPH) na Escola Minas Helicópteros, em Minas Gerais, no ano de 2016. Em 
+continuidade à sua progressão operacional, obteve, em 2017, a licença de Piloto Comercial 
+– Helicóptero (PCH) e, posteriormente, a habilitação de Instrutor de Voo – Helicóptero 
+(INVH). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PCH e estava com as habilitações de Helicóptero 
+Monomotor Convencional (HMNC) e Voo por Instrumentos – Helicóptero (IFRH) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+O piloto iniciou sua experiência operacional voando aeronaves do modelo R22. Após 
+a obtenção da licença de PCH, em 2017, passou a atuar profissionalmente. A partir de 
+2020, começou a operar regularmente aeronaves do modelo R44. 
+Grande parte de seu histórico operacional foi desenvolvido junto ao operador, 
+especificamente na aeronave de matrícula PP-MDS, que passou a voar a partir de outubro 
+de 2020. Até a data da ocorrência, o tripulante acumulava 714 horas e 8 minutos de voo, 
+das quais, aproximadamente, 300 horas eram no modelo da ocorrência. 
+Nos trinta dias que antecederam o acidente, o PIC realizou diversos voos com 
+finalidade comercial, voltados à realização de voos panorâmicos na cidade de Rio das 
+Ostras, RJ. 
+Adicionalmente, em agosto de 2021, o PIC realizou o exame de proficiência para 
+revalidar sua habilitação HMNC, estando, portanto, com a mesma vigente. 
+Dessa forma, o piloto estava qualificado e possuía experiência no tipo de voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (S/N – número de série) 685, foi fabricada pela 
+Robinson Helicopter Company (RHC), em 2000, e estava inscrita na Categoria de Registro 
+de Transporte Aéreo Público Não Regular (TPX) e Serviços Aéreos Especializados (SAE) 
+– AF/P/R. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula e motor apresentavam escrituras atualizadas, mas com 
+discrepância quanto ao registro de horas. Após verificações, a Comissão de Investigação
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+8 de 24 
+SIPAER considerou que a discrepância se tratava apenas de um equívoco de registro, 
+conseguindo obter esclarecimentos quanto ao registro de utilização.  
+A inspeção do tipo "50 horas" anterior à ocorrência foi realizada em 17MAI2022 pela 
+OM Claro Aviação, em Belo Horizonte, MG. Até essa data, a aeronave havia voado 53 
+horas e 12 minutos desde a inspeção anterior, ou seja, 3 horas e 12 minutos acima do 
+intervalo de 50 horas estabelecido. Na ocasião da inspeção, a aeronave possuía TSN (Time 
+Since New, tempo desde novo) de 3452:36 h e o motor, TSN de 2231:00 h. 
+O último registro de utilização nas cadernetas de célula e motor indicava TSN de 
+3458:42 h para a aeronave e de 2237:06 h para o motor. Portanto, na data da ocorrência, 
+haviam sido voadas 6 horas e 6 minutos após a inspeção de 17MAI2022. 
+A última inspeção mais abrangente da aeronave, do tipo “12 meses”, foi finalizada em 
+16FEV2022 pela OM Claro Aviação, em Belo Horizonte, MG. 
+Segundo o Pilot’s Operating Handbook (POH – manual de operação do piloto), o 
+sistema elétrico da aeronave operava em 14 volts em corrente contínua, normalmente 
+fornecida por um alternador ou por uma bateria selada do tipo chumbo-ácido. 
+A aeronave era equipada com um tacômetro eletrônico duplo, responsável por indicar, 
+simultaneamente, a porcentagem de Rotações Por Minuto (RPM) do motor e do rotor 
+principal por meio de dois ponteiros distintos, conforme ilustrado na Figura 2 a seguir: 
+ 
+Figura 2 – Tacômetro duplo. 
+O funcionamento do tacômetro poderia ser alimentado tanto pelo alternador quanto 
+diretamente pela bateria da aeronave. Para isso, havia um circuito elétrico individualizado 
+para cada indicação, cada qual protegido por seu próprio circuit breaker. 
+Adicionalmente, mesmo com os interruptores da bateria e do alternador desligados, o 
+tacômetro permaneceria energizado, pois dispunha de um circuito independente de 
+alimentação, configurado como by-pass, permitindo seu funcionamento contínuo a partir da 
+bateria.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+9 de 24 
+O sistema de alertas da aeronave era composto por indicações sonoras e visuais. A 
+sinalização de baixa rotação do rotor principal era acionada por meio de um switch elétrico 
+ajustado para ativar uma buzina e uma lâmpada com a inscrição “LOW RPM” sempre que 
+a rotação do rotor principal atingisse valores inferiores a 97%. 
+ 
+Figura 3 – Aviso sonoro de baixa RPM do rotor. 
+Fonte: POH. 
+É importante ressaltar que o acionamento da buzina e da luz indicativa “LOW RPM” 
+não estava vinculado à leitura fornecida pelo Dual Tachometer, mas sim a um switch elétrico 
+instalado diretamente no sistema do rotor principal. 
+Da mesma forma, a lâmpada com a inscrição “OIL” tinha por finalidade indicar a perda 
+de pressão de óleo no motor enquanto a luz “ALT” estava associada à indicação de baixa 
+voltagem no sistema do alternador. 
+ 
+Figura 4 – Informação de falha do alternador. 
+Fonte: POH. 
+1.7. Informações meteorológicas. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços da aeronave estavam concentrados em uma área de plantação, dentro 
+de uma propriedade rural, que apresentava terreno consideravelmente irregular.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+10 de 24 
+ 
+Figura 5 – Destroços da aeronave. 
+Não foram identificadas marcas no solo que sugerissem que a aeronave tenha 
+percorrido distância significativa após o impacto. 
+O painel de instrumentos e a bateria foram projetados para fora da fuselagem no 
+momento da colisão. 
+Não havia porcas, arruelas ou cabos fixados nos polos, como é possível observar na 
+Figura 6. 
+ 
+Figura 6 – Bateria encontrada fora da aeronave. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho do tripulante. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+11 de 24 
+O piloto, com 27 anos de idade, era descrito por pessoas de seu convívio como 
+dedicado e meticuloso em relação aos procedimentos de segurança de voo. Obteve sua 
+primeira habilitação aos 20 anos e iniciou sua atuação profissional aos 22 anos, realizando 
+voos de instrução e operações para empresas de táxi-aéreo. 
+Desde outubro de 2020, encontrava-se vinculado ao operador da aeronave envolvida 
+na ocorrência, mantendo bom relacionamento com os demais colaboradores da 
+organização. 
+O piloto era amigo do passageiro que estava a bordo da aeronave no acidente em 
+tela. Segundo relatos, os mesmos desenvolviam uma conversa amigável até o momento 
+do acidente. 
+Cerca de um ano antes do acidente, o piloto esteve envolvido em uma situação de 
+emergência durante a operação de uma aeronave do mesmo modelo (R44), também a 
+serviço do mesmo operador. Na ocasião, a aeronave apresentou perda de altitude logo 
+após a decolagem, levando o piloto a executar uma manobra de autorrotação. Esse 
+episódio foi considerado relevante para o histórico do piloto, tendo sido relatado por 
+pessoas próximas como um evento de forte impacto emocional. 
+- Aspectos cognitivos e influência de experiências anteriores. 
+Quanto aos aspectos cognitivos, a tendência humana à interpretação de informações 
+com base em experiências anteriores é reconhecida na literatura especializada. Em 
+situações de elevada pressão operacional, essa característica pode afetar a avaliação das 
+condições de voo. Da mesma forma, a exposição a eventos de alta carga emocional pode 
+aumentar o risco de sobrecarga cognitiva, comprometendo a capacidade de 
+processamento de informações e impactando o desempenho na execução de tarefas 
+críticas. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após o impacto. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+- Óleo lubrificante do motor e Gasolina de Aviação (AvGas). 
+Durante a análise dos destroços foram recolhidas amostras de combustível e de óleo 
+do motor diretamente na aeronave para que fossem analisadas em laboratório específico. 
+O resultado indicou que ambas as amostras estavam de acordo com as suas respectivas 
+especificações e não apresentaram indícios de contaminação. 
+- Tacômetro. 
+O Dual Tachometer (tacômetro duplo), S/N 685, que equipava a aeronave, foi 
+analisado por membros da Comissão de Investigação SIPAER em uma OM certificada, 
+momento em que nenhuma anormalidade foi identificada durante os testes. 
+- Grupo motopropulsor. 
+A aeronave era equipada com um motor fabricado pela empresa Lycoming, modelo 
+O-540-F1B5 e S/N L-26445-40A. Possuía 53 horas e 12 minutos voadas Time Since 
+Overhaul (TSO – tempo desde revisão geral) e 2.231 horas Time Since New (TSN – tempo 
+desde novo).  
+A análise foi conduzida por membros da Comissão em uma OM certificada pela 
+Agência Nacional de Aviação Civil (ANAC).
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+12 de 24 
+Preliminarmente, a inspeção visual indicou que o motor se encontrava íntegro, sem 
+indícios de danos decorrentes do pouso de emergência em terreno não preparado. 
+Em continuidade, foram realizados testes funcionais em bancada nos dois magnetos, 
+os quais apresentaram centelhamento adequado, sem evidências de anomalias. Foi 
+constatado, ainda, que a calibragem dos magnetos atendia às especificações estabelecidas 
+pelo fabricante. 
+Na sequência, o alternador foi testado em bancada apropriada, não sendo 
+identificadas discrepâncias que pudessem comprometer o funcionamento do sistema 
+elétrico, tendo sido observada a transmissão normal de carga para a bateria. 
+Posteriormente, o motor foi instalado em bancada apropriada e submetido a teste de 
+funcionamento. Durante o ensaio, o motor operou por 40 minutos em diversos regimes de 
+potência, incluindo oito minutos em operação com potência máxima. Não foram observadas 
+anomalias no desempenho durante todo o procedimento. 
+ 
+Figura 7 – Motor realizando giro em bancada. 
+- Sistema elétrico. 
+A análise dos destroços indicou que, com exceção da bateria, os componentes do 
+sistema elétrico da aeronave apresentavam bom aspecto visual. 
+A bateria recuperada exibia deformação no entorno de ambos os polos, com o polo 
+positivo inclinado lateralmente. Os polos mantinham-se fixos à estrutura e a tampa não 
+apresentava marcas de carbonização.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+13 de 24 
+ 
+Figura 8 – Bateria da aeronave PP-MDS  
+Foram realizados testes de continuidade nos trechos dos circuitos de cablagem, 
+compreendendo o percurso entre a saída do porta-fusível da bateria até o conector geral 
+de transmissão de dados do painel, bem como entre a chave da clutch switch e o conector 
+de passagem. 
+Testes adicionais foram realizados na fiação responsável pela transmissão do sinal 
+do magneto do motor para o tacômetro da aeronave. Não foram identificadas 
+descontinuidades nos circuitos analisados. 
+De acordo com o Maintenance Manual (MM – manual de manutenção) da aeronave, 
+a alimentação do tacômetro duplo era composta por um circuito que incluía um diodo/fusível 
+de proteção (Circuit Breaker), Part Number (P/N – número de peça) A045-2, um fusível de 
+3 amperes (através do clutch switch, se o interruptor da bateria estiver desativado), um relé 
+da bateria (P/N 70-111224-5), uma Alternator Control Unit (ACU – unidade de controle do 
+alternador), P/N VR418-5, e a própria bateria. 
+Os testes realizados no diodo, no fusível, e no relé da bateria indicaram que esses 
+componentes apresentavam desempenho compatível com suas funcionalidades. 
+Entretanto, foi constatado que a ACU não regulou adequadamente a tensão, 
+realizando o corte apenas quando a tensão atingiu 19,1V (Figura 9). Conforme o MM 
+(página 31.7), a ACU deveria regular a tensão de saída do alternador entre 13,7V e 13,9V, 
+com desligamento, em caso de sobretensão entre 15,75V e 16,25V.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+14 de 24 
+ 
+Figura 9 – Análise da ACU. 
+O MM não estabelecia qualquer manutenção programada na ACU. 
+- Análise da bateria. 
+A bateria instalada na aeronave era fabricada pela empresa Concorde, do tipo 
+chumbo-ácido, selada, modelo RG-25XC, com capacidade nominal de 12 volts e 24 
+amperes. 
+Conforme relato do piloto, foi detectado um odor forte descrito de queimado pouco 
+antes da percepção da falha de motor. Após o pouso de emergência, ao tentar abandonar 
+a aeronave, o piloto relatou ter tocado na bateria, percebendo temperatura elevada 
+suficiente para causar queimaduras na pele. 
+Segundo relatos obtidos pela Comissão de Investigação SIPAER, no âmbito da 
+manutenção da aeronave, poderia ter havido uma prática de adição periódica de água 
+destilada na bateria, com o objetivo de prolongar sua vida útil. 
+Devido ao estado da bateria pós-ocorrência, com deformação no entorno dos polos, 
+de causa não determinada, não foi possível averiguar indícios de adição de água destilada 
+previamente ao evento, com a finalidade de restaurar uma eventual degradação. 
+No MM da aeronave R44, em vigor na época da ocorrência, capítulo 37 (Electrical 
+System), item 37-11 (Lead-Acid Battery Installation), constava a seguinte observação 
+conforme mostra a Figura 10: 
+ 
+Figura 10 – NOTE sobre a manutenção da bateria. 
+Fonte: MM. 
+O fabricante da bateria disponibilizava o Component Maintenance Manual (CMM) n° 
+5-0171, edição de outubro de 2007, revisado em dezembro de 2018. Esse documento 
+estabelecia, na página 3, item 1, letra H – Theory of Operation, que não se devia remover 
+as válvulas de alívio de pressão nem adicionar água ou eletrólito nas baterias do tipo RG, 
+considerando que o projeto de recombinação de gás eliminava a necessidade de reposição
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+15 de 24 
+de fluido. Conforme o documento, a perda de água era mínima durante o carregamento e 
+não requeria reposição, sendo expressamente contraindicada a adição de água. 
+CAUTION: 
+DO NOT REMOVE THE PRESSURE RELIEF VALVES ON NA RG® BATTERY 
+AND DO NOT ADD WATER OR ELECTROLYTE. THE RECOMBINANT GAS 
+DESIGN ELIMINATES THE NEED TO REPLENISH WATER AND ELECTROLYTE. 
+REMOVING THE PRESSURE RELIEF VALVE VOIDS THE WARRANTY.  
+When valve regulated batteries are on charge, oxygen combines chemically with the 
+lead at the negative plates in the presence of sulfuric acid to form lead sulfate and 
+water. This oxygen recombination suppresses the generation of hydrogen at the 
+negative plates. Overall, there is minimal water loss during charging. A very small 
+quantity of water may be lost as a result of self-discharge reactions. However, such 
+loss is so small that no provision need be made for water replenishment. 
+O mesmo CMM, na página 109, item 11 (Fault Isolation Summary), apresentava um 
+quadro com as falhas potenciais para o componente, sem mencionar a necessidade de 
+reposição de fluido, recomendando, em caso de anormalidades, a substituição da bateria 
+(Figura 11). 
+ 
+Figura 11 – Fault Isolation Summary. 
+Fonte: CMM. 
+Por fim, o MM da aeronave R44, capítulo 37 (Electrical System), página 37.15, item 
+37-110, letra B (Troubleshooting), apresentava procedimentos de solução de problemas 
+relacionados à bateria (Figura 12). 
+ 
+Figura 12 – Troubleshooting do Sistema Elétrico da aeronave. 
+Fonte: adaptado do MM.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+16 de 24 
+Em consulta sobre a divergência entre as informações de manutenção da bateria 
+contidas no troubleshooting do MM e as especificações do CMM do fabricante, 
+particularmente quanto aos procedimentos de recompletamento de fluido, a RHC informou 
+que no passado, oferecia uma bateria de chumbo-ácido, mas esse tipo de bateria não era 
+mais instalada nas aeronaves durante a montagem na fábrica. 
+Contudo, como alguns operadores ainda possuíam aeronaves com esse componente, 
+as etapas de diagnóstico de problemas relacionadas à bateria de chumbo-ácido 
+continuavam constando no manual de manutenção. As baterias Concorde RG24-15, 
+atualmente em produção pela RHC não requeriam manutenção com água ou eletrólito, por 
+isso, não havia instruções sobre como realizar a manutenção das baterias no MM. 
+1.17. Informações organizacionais e de gerenciamento. 
+O operador era uma empresa certificada para a prestação de serviços de táxi-aéreo, 
+conforme os requisitos estabelecidos pelo Regulamento Brasileiro da Aviação Civil (RBAC) 
+nº 135 – Operações de Transporte Aéreo Público com Aviões com Configuração Máxima 
+Certificada de Assentos para Passageiros de até 19 Assentos e Capacidade Máxima de 
+Carga Paga de até 3.400 kg (7.500 lb), ou Helicópteros. Neste voo específico, ele cumpria 
+os requisitos do RBAC 91 – Requisitos gerais de operação para aeronaves civis. 
+O processo de seleção de tripulantes era realizado internamente, sob avaliação direta 
+do proprietário da empresa. Para o exercício da função de piloto chefe, eram exigidos, 
+inicialmente, no mínimo, 500 horas de voo e três anos de experiência. Para a função de 
+piloto, previa-se o requisito de 500 horas de voo, sem exigência de experiência prévia. 
+Posteriormente, conforme atualização do Manual Geral de Operações, o requisito mínimo 
+para a função de piloto foi reduzido para 300 horas de voo. 
+O PIC envolvido na ocorrência ingressou na empresa mediante indicação de terceiros, 
+tendo realizado voos de avaliação com o proprietário antes de sua efetivação. 
+O planejamento operacional de cada voo era de responsabilidade dos pilotos, 
+incluindo a execução dos cálculos de combustível e de peso dos passageiros, sem 
+intervenção direta do Gerente de Segurança Operacional no que se referia aos aspectos 
+técnicos da operação. 
+A comunicação com os clientes, incluindo informações sobre condições 
+meteorológicas 
+adversas 
+ou 
+eventuais 
+impedimentos 
+operacionais, 
+era 
+de 
+responsabilidade exclusiva da empresa, sem participação direta dos pilotos nesses 
+procedimentos.  
+1.18. Informações operacionais. 
+A aeronave estava dentro dos limites de peso e balanceamento estabelecidos pelo 
+fabricante. 
+O Diário de Bordo da aeronave não foi disponibilizado à Comissão de Investigação 
+SIPAER. No entanto, conforme relatos obtidos, o piloto havia passado os dias anteriores 
+realizando sobrevoos na região de Rio das Ostras, RJ, com a finalidade de conduzir voos 
+panorâmicos privados. 
+No voo em tela, o PIC estava retornando com a aeronave para a sede da empresa, 
+localizada no Aeródromo de SBPR, transportando um passageiro sentado na cadeira da 
+esquerda que, embora fosse habilitado como piloto, não desempenhava função operacional 
+a bordo. Segundo informações coletadas, o referido passageiro havia contribuído 
+previamente com a divulgação dos voos panorâmicos realizados na localidade.  
+Não foram relatadas pelo PIC anormalidades ou falhas mecânicas que pudessem 
+estar relacionadas à cadeia de eventos nos dias que antecederam a ocorrência.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+17 de 24 
+Durante o voo, foi identificado que tanto o PIC quanto o passageiro faziam uso de 
+aparelhos celulares conectados a um carregador instalado na aeronave. Os dispositivos 
+estavam sendo utilizados como apoio à navegação visual por meio de aplicativos 
+específicos. 
+No voo do acidente, quando a aeronave se encontrava a, aproximadamente, 500 ft de 
+altura, o PIC percebeu um odor incomum no interior da cabine. Naquele momento, não 
+foram identificadas anomalias nos instrumentos da aeronave. 
+Diante disso, tanto o PIC quanto o passageiro consideraram a possibilidade de que o 
+odor estivesse sendo originado na parte externa da aeronave, particularmente na região do 
+motor, e passaram a realizar buscas visuais por eventuais sinais de fumaça ou outros 
+indícios de anormalidade. 
+O PIC relatou que, nesse momento, enquanto buscava pela fonte do odor, ele 
+observou uma redução na indicação de ambas as rotações no Dual Tachometer, ouviu a 
+buzina de baixa RPM do rotor e percebeu a diminuição no barulho do motor. Ato contínuo, 
+iniciou os procedimentos para falha do motor, baixando o coletivo e aplicando o cíclico à 
+frente. O pouso, em área não preparada com terreno acentuadamente irregular, levou a 
+aeronave a inclinar lateralmente para a esquerda, resultando em tombamento durante a 
+fase final do procedimento. 
+A Seção 3, Emergency Procedures, do POH estabelecia o seguinte procedimento 
+para falha do motor para alturas entre 8 e 500 ft (Figura 13). 
+ 
+Figura 13 – Procedimento de falha do motor entre 8 e 500 ft. 
+Fonte: POH. 
+Segundo o POH, além da buzina e da luz de baixa RPM, a falha de potência poderia 
+ser indicada por uma alteração no nível de sons emitidos pelo motor, por uma guinada à 
+esquerda, acendimento da luz de baixa pressão de óleo do motor e decréscimo de RPM do 
+motor, conforme Figura 14. 
+ 
+Figura 14 – Informações sobre falha de motor. 
+Fonte: POH.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+18 de 24 
+O POH contemplava a emergência relacionada ao acionamento do alerta de baixa 
+rotação do rotor principal (LOW RPM HORN), descrita na seção Audio Alerts (Figura 15): 
+ 
+Figura 15 – LOW RPM HORN. 
+Fonte: POH. 
+O sistema de alerta sonoro era acionado por alto-falantes localizados na lateral do 
+console de instrumentos (em aeronaves mais antigas) ou pelo sistema de áudio integrado 
+(em versões mais recentes). O alerta sonoro ocorria de forma simultânea à iluminação da 
+luz de advertência “LOW RPM”, indicando que o rotor principal atingiu uma rotação inferior 
+a 97% de RPM. 
+Para restaurar o RPM, o POH orientava o piloto a baixar o coletivo, aplicar potência 
+no manete (roll throttle on) e, em voo à frente, movimentar o cíclico para trás. O alerta 
+sonoro e a luz de advertência eram desativados automaticamente quando o coletivo 
+estivesse completamente abaixado. 
+1.19. Informações adicionais. 
+A RHC emitiu, em maio de 2013, com revisão em julho de 2021, o Safety Notice (SN 
+– aviso sobre segurança) 41, intitulado "Pilot Distractions", no qual alertava sobre os riscos 
+associados à distração do piloto durante o voo, com ênfase no uso de dispositivos 
+eletrônicos pessoais como telefones celulares. 
+PILOT DISTRACTIONS 
+Pilot distractions from mobile phones have been the cause of several recent fatal 
+accidents. (grifo nosso) 
+Modern avionics and personal electronic devices, in particular mobile phones, can 
+easily divert the pilot’s attention from the primary duty of controlling the helicopter. 
+Reading charts and attending to passengers are other common distractions. (grifo 
+nosso) 
+During flight, be conscious of distractions and vigilant about keeping eyes focused 
+outside as much as possible. Any avionics programming that takes more than a few 
+seconds should be done while on the ground. Mobile phones should be carried in 
+case of unscheduled or emergency landing but should never be used by the pilot 
+during flight. (grifo nosso) 
+O documento mencionava que distrações causadas por celulares já estiveram 
+associadas a acidentes fatais. Destacava que aviônicos modernos e dispositivos 
+eletrônicos pessoais podiam desviar com facilidade a atenção do piloto de sua principal 
+tarefa, que era o controle da aeronave. A leitura de cartas e o atendimento a passageiros 
+foram destacados como fontes comuns de distração durante o voo. 
+A recomendação do fabricante era de que celulares fossem levados a bordo apenas 
+para uso em caso de pousos não programados ou emergenciais e que jamais fossem 
+utilizados pelo piloto durante o voo. Atividades que exigiam mais do que alguns segundos
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+19 de 24 
+de atenção, como programação de aviônicos ou uso de aplicativos, deveriam ser realizadas 
+exclusivamente com a aeronave no solo. 
+Por fim, o documento destacava que durante o voo, o piloto deveria manter vigilância 
+externa contínua, sendo consciente das distrações e priorizando o foco visual fora da 
+aeronave. 
+O Relatório Final nº A-002/CENIPA/2019 do CENIPA apresentou a imagem de uma 
+falha de motor de uma aeronave R44. Na imagem, é possível observar a indicação da RPM 
+do motor em “0”, a pressão de admissão do motor registrando cerca de 27 inHg (pressão 
+atmosférica local, indicando ausência de pressão induzida na linha de admissão de 
+combustível), o acendimento da luz de baixa voltagem do alternador e o acendimento da 
+luz de baixa pressão do óleo, conforme Figura 16. 
+ 
+Figura 16 – Registro de uma falha de motor em aeronave R44. 
+Fonte: Relatório Final do CENIPA A-002/CENIPA/2019. 
+Em outubro de 1982, a RHC emitiu o SN-10 Fatal Accidents Caused By Low RPM 
+Rotor Stall, conforme descrito abaixo: 
+FATAL ACCIDENTS CAUSED BY LOW RPM ROTOR STALL 
+A primary cause of fatal accidents in light helicopters is failure to maintain rotor RPM. 
+To avoid this, every pilot must have his reflexes conditioned so he will instantly add 
+throttle and lower collective to maintain RPM in any emergency. 
+The R22 and R44 have demonstrated excellent crashworthiness as long as the pilot 
+flies the aircraft all the way to the ground and executes a flare at the bottom to reduce 
+his airspeed and rate of descend. Even when going down into rough terrain, trees, 
+wires or water, he must force himself to lower the collective to maintain RPM until 
+just before impact. The ship may roll over and be severly damaged, but the 
+occupants have an excellent chance of walking away from it without injury. 
+Power available from the engine is directly proportional to RPM. If the RPM drops 
+10%, there is 10% less power. With less power, the helicopter will start to settle, and 
+if the collective is raised to stop it from settling, the RPM will be pulled down even 
+lower, causing the ship to settle even faster. If the pilot not only fails to lower 
+collective, but instead pulls up on the collective to keep the ship from going down, 
+the rotor will stall almost immediately. When it stalls, the blades will either "blow 
+back" and cut off the tail cone or it will just stop flying, allowing the helicopter to fall 
+at an extreme rate. In either case, the resulting crash is likely to be fatal. 
+No matter what causes the low rotor RPM, the pilot must first roll on throttle and 
+lower the collective simultaneously to recover RPM before investigating the problem.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+20 de 24 
+It must be a conditioned reflex. In forward flight, applying aft cyclic to bleed off 
+airspeed will also help recover lost RPM. 
+O SN-10 abordava os riscos operacionais associados à perda de RPM do rotor em 
+voo, destacando que falhas na manutenção adequada da rotação eram uma das principais 
+causas de acidentes fatais em helicópteros leves. 
+O documento enfatizava que, diante de qualquer emergência, o piloto devia reagir 
+imediatamente aplicando potência no manete e reduzindo o coletivo, a fim de preservar a 
+RPM do rotor. Essa resposta devia ocorrer de forma reflexa, sendo considerada crítica para 
+a recuperação segura da condição de voo. 
+Ainda segundo o fabricante, o R22 e o R44 demonstravam boa capacidade de 
+absorção de impacto desde que o piloto mantivesse o controle até o solo, utilizando a 
+técnica de flare para reduzir a velocidade no toque. O texto alertava que, ao tentar 
+compensar a perda de sustentação aumentando o coletivo, o piloto poderia reduzir ainda 
+mais a RPM, levando ao estol do rotor. Essa condição poderia resultar na perda total de 
+sustentação, com consequente queda em alta razão, com elevada probabilidade de 
+fatalidade. 
+O fabricante recomendava que qualquer perda de RPM deveria ser inicialmente 
+tratada com a recuperação imediata aplicando potência no manete e reduzindo o coletivo 
+antes de se investigar a origem do problema. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+A Comissão de Investigação SIPAER conduziu ensaios específicos para a avaliação 
+de possíveis curtos-circuitos nos magnetos, considerando os relatos do PIC sobre a 
+possibilidade de associação entre a falha elétrica e a perda de potência do motor. 
+Para tal, foi simulada uma condição de curto-circuito mediante a ligação do terminal 
+negativo de uma bateria à carcaça da bancada de testes onde os magnetos estavam 
+instalados.  
+Durante os procedimentos, o funcionamento dos magnetos permaneceu dentro dos 
+parâmetros de normalidade, não sendo identificadas anomalias que indicassem falha de 
+ignição associada à condição simulada. 
+2. ANÁLISE. 
+Tratava-se de um voo de traslado entre as cidades de Rio das Ostras, RJ, e Belo 
+Horizonte, MG, com um piloto e um passageiro a bordo.  
+A aeronave encontrava-se dentro dos limites de peso e balanceamento estabelecidos 
+pelo fabricante e o piloto possuía qualificação e experiência compatíveis com o tipo de voo 
+realizado. 
+Durante o deslocamento, o piloto utilizava um aplicativo de auxílio à navegação em 
+seu aparelho celular e mantinha uma conversa amigável com o passageiro. Embora não 
+estivesse com função técnica a bordo, o passageiro também era piloto e ocupava o assento 
+da esquerda. 
+A RHC publicou, em 2013, a SN-41 (Pilot Distractions), a qual alertava sobre fatores 
+que contribuíam para a distração do piloto em voo, com ênfase na utilização de dispositivos 
+eletrônicos pessoais, como telefones celulares, e na interação com passageiros. O 
+documento orientava que aparelhos celulares fossem utilizados somente em solo, 
+recomendando que atividades que demandassem atenção prolongada, como consultas em 
+aplicativos de navegação, fossem evitadas em voo. 
+Diante desse cenário, a interação entre os ocupantes da cabine, aliada à utilização do 
+dispositivo eletrônico, pode ter contribuído para a diminuição do nível de atenção do PIC
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+21 de 24 
+aos aspectos relevantes para a operação, bem como para a degradação da sua consciência 
+situacional em um momento anterior à condição de emergência. 
+Em um determinado momento do voo, o PIC percebeu um odor descrito como cheiro 
+de queimado no interior da cabine e passou a procurar possíveis causas para sua origem. 
+Posteriormente, a Comissão de Investigação SIPAER identificou que o superaquecimento 
+da bateria poderia estar associado à liberação de gases com esse odor. 
+Nesse contexto, o PIC relatou que observou uma redução simultânea em ambas as 
+indicações do Dual Tachometer (motor e rotor) e ouviu a buzina de baixa RPM do rotor. 
+Acreditando que estava ocorrendo uma falha de motor, ele optou por executar 
+imediatamente os procedimentos de autorrotação, conforme descrito no POH. 
+Nesse modelo de aeronave, o fabricante estabelecia que a falha de motor poderia ser 
+identificada por diversos parâmetros, como alteração no nível de sons emitidos pelo motor, 
+guinada da aeronave à esquerda, acendimento da luz de baixa pressão de óleo do motor e 
+decréscimo de RPM. O piloto deveria considerar todos esses fatores em seu processo 
+decisório, a fim de adotar as medidas operacionais mais adequadas às condições 
+presentes. 
+Os exames, testes e análises conduzidas pela Comissão de Investigação SIPAER não 
+identificaram condições características que evidenciassem uma efetiva perda de potência 
+no grupo motopropulsor da aeronave. 
+O fato de o PIC não ter percebido as demais indicações disponíveis que poderiam 
+caracterizar uma falha ou mau funcionamento do motor sugeriu que a sua atenção estava 
+fixada no gerenciamento de outras anormalidades, em especial o superaquecimento da 
+bateria, durante o voo. Tal condição pode ter contribuído para um rebaixamento no 
+processo de ativação de informações relevantes, limitando a percepção situacional às 
+variáveis mais imediatas e reduzindo a capacidade de resposta adequada diante do cenário 
+apresentado na cabine de pilotagem.  
+Sob tal perspectiva, é possível que a consciência situacional do PIC tenha sido 
+comprometida em decorrência da busca da origem do odor percebido, associada à provável 
+distração devido à utilização de dispositivos móveis com aplicativos de navegação. Tal 
+condição pode ter reduzido a capacidade de processamento de informações relevantes do 
+ambiente operacional, interferindo na percepção precisa dos fatores e condições que 
+afetavam a operação, contribuindo para um processo de tomada de decisão não alinhado 
+às condições reais da aeronave, com a consequente adoção do procedimento de 
+autorrotação. 
+Em análise complementar, a exposição anterior do piloto a um evento de emergência 
+com a mesma aeronave e modelo, também envolvendo a execução de autorrotação, pode 
+ter influenciado seu julgamento no evento em tela, com possível ativação de respostas 
+automáticas baseadas em memória emocional e experiências prévias. 
+Dessa forma, considerou-se a possibilidade de que, durante a tentativa de identificar 
+a origem do odor percebido na cabine, o piloto ou o passageiro tenha, inadvertidamente, 
+atuado nos comandos de voo, resultando na redução da rotação do rotor principal para 
+valores inferiores a 97%. Tal condição seria suficiente para acionar o alarme de baixa 
+rotação, além de provocar a queda concomitante das indicações de rotação do motor e do 
+rotor no Dual Tachometer. 
+Sobre os gases emanados pela bateria, que contribuíram na cadeia de eventos deste 
+acidente, é possível que componente tenha sofrido superaquecimento sem deformação 
+térmica, além da possibilidade de ter sido submetido a procedimento de manutenção 
+inadequado, tal como a reposição de fluido eletrolítico. Tal prática contrariava as
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+22 de 24 
+orientações do fabricante da bateria, conforme estabelecido no CMM, o qual vedava 
+expressamente esse tipo de intervenção em baterias do tipo selada.  
+Contudo, o MM da aeronave apresentava um item de troubleshooting que ainda 
+mencionava essa possibilidade, o que, segundo esclarecimentos prestados pela RHC, 
+decorria do fato de ainda existirem aeronaves mais antigas operando com modelos de 
+bateria distintos. A ausência de uma distinção clara no manual pode ter contribuído para a 
+adoção da conduta inadequada por parte do operador. Todavia, não foi possível confirmar 
+que isso tivesse ocorrido. 
+Por fim, a decisão de realizar uma autorrotação, em um contexto no qual não havia 
+confirmação inequívoca de falha do grupo motopropulsor, sugeriu um processo de decisão 
+prejudicado por fatores operacionais, cognitivos e psicológicos. A observação incompleta 
+das indicações disponíveis, associada à fixação da atenção no gerenciamento das 
+anormalidades e à redução da capacidade de processamento das informações 
+operacionais, contribuiu para a adoção de um procedimento de emergência que, 
+possivelmente, não era necessário diante das reais condições da aeronave. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação HMNC vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) o PIC relatou que executou os procedimentos previstos para autorrotação após 
+observar a queda dos parâmetros do Dual Tachometer; 
+i) ficou evidenciado que a ACU não regulou a tensão de acordo com os padrões 
+estabelecidos pelo fabricante nos testes realizados; 
+j) a bateria sofreu deformação no entorno de ambos os polos, com o polo positivo 
+inclinado lateralmente. Os polos mantinham-se fixos à estrutura e a tampa não 
+apresentava marcas de carbonização; 
+k) durante os testes em bancada, o motor apresentou funcionamento normal, sem 
+indícios de falha mecânica ou mau funcionamento;  
+l) a aeronave teve danos substanciais; e 
+m) o PIC e o passageiro saíram ilesos. 
+3.2. Fatores contribuintes. 
+- Atenção – indeterminado. 
+É possível que o uso de dispositivos móveis com aplicativos de navegação tenha 
+concorrido para a distração, reduzindo a atenção do PIC aos estímulos relevantes para a 
+operação.  
+Além disso, o fato de o PIC não ter percebido as demais indicações disponíveis que 
+caracterizariam uma falha efetiva de motor sugeriu a fixação da atenção no gerenciamento 
+de outras anormalidades durante o voo. Tal condição pode ter contribuído para um
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+23 de 24 
+rebaixamento no processo de ativação de informações relevantes, limitando a percepção 
+situacional às variáveis mais imediatas e reduzindo a capacidade de resposta adequada 
+diante do cenário apresentado na cabine de pilotagem.  
+- Julgamento de pilotagem – indeterminado. 
+Observou-se que o PIC interpretou a redução dos valores indicados no Dual 
+Tachometer, acompanhada do possível acionamento da buzina de baixa rotação do rotor 
+(LOW RPM), como indicativo de falha do motor, procedendo com a execução dos 
+procedimentos de autorrotação. Entretanto, os testes realizados pela Comissão de 
+Investigação SIPAER não identificaram falhas no sistema que corroborassem a hipótese 
+de falha mecânica no motor.  
+- Manutenção da aeronave – indeterminado. 
+A eventual realização de procedimentos de manutenção destinados a regular o nível 
+de fluido de uma bateria selada, ainda que possa ter ocorrido pela interpretação equivocada 
+de informações presentes no MM da aeronave, configurou uma prática em desacordo com 
+as orientações expressas no CMM do fabricante da bateria, o qual não previa esse tipo de 
+intervenção. 
+- Memória – indeterminado. 
+O PIC vivenciou uma emergência com forte impacto emocional cerca de um ano antes 
+desta ocorrência. Experiências dessa natureza ficam marcadas na memória episódica, 
+podendo ser reativadas em situações similares. Isso pode ter causado respostas 
+automáticas baseadas em emoção e não em análise racional do contexto atual. 
+- Percepção – indeterminado. 
+É possível que a consciência situacional do PIC tenha sido comprometida pela 
+combinação da busca da origem do odor percebido, associada à possível distração devido 
+à utilização de dispositivos móveis com aplicativos de navegação. Tal condição pode ter 
+reduzido a capacidade de processamento de informações relevantes do ambiente 
+operacional, interferindo na percepção precisa dos fatores e condições que afetavam a 
+operação, contribuindo para um processo de tomada de decisão não alinhado às condições 
+reais da aeronave, com a consequente adoção do procedimento de autorrotação. 
+- Processo decisório – indeterminado. 
+Ao executar o procedimento de autorrotação sem a confirmação de todos os 
+parâmetros que caracterizariam uma falha de motor em voo, o PIC pode ter conduzido a 
+aeronave a uma condição de emergência não adequada às circunstâncias operacionais 
+naquele momento. 
+- Sistemas de apoio – indeterminado. 
+Segundo o fabricante da bateria, não devia ser realizada qualquer intervenção 
+relacionada ao nível de fluido do componente, uma vez que se tratava de uma bateria 
+selada, de baixa manutenção. No entanto, o fabricante da aeronave estabelecia, no MM, 
+procedimentos referentes à verificação e manutenção do fluido da bateria, considerando a 
+possibilidade de alguns operadores possuírem modelos mais antigos, com características 
+diferentes. 
+Essa informação, contudo, não estava apresentada de forma robusta e excludente 
+nos procedimentos de troubleshooting, de forma a deixar claro para qual tipo de bateria ela 
+era direcionada e para qual tipo não deveria ser considerada, o que pode ter levado o 
+operador em tela a adotar práticas de manutenção incompatíveis com o modelo de bateria 
+instalado na aeronave.
+
+A-077/CENIPA/2022 
+ 
+PP-MDS 
+20JUN2022 
+ 
+24 de 24 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-077/CENIPA/2022 – 01                                            Emitida em: 21/10/2026 
+Atuar junto ao fabricante da aeronave, a fim de verificar se os procedimentos de 
+manutenção para a bateria, estabelecidos no troubleshooting do Maintenance Manual (MM 
+– manual de manutenção), cap. 37, pág. 37.15, fig. 37-110, das aeronaves modelo R44, 
+são robustos de forma a evitar interpretações equivocadas das ações de manutenção a 
+serem realizadas conforme o tipo de bateria instalada. 
+A-077/CENIPA/2022 – 02                                            Emitida em: 21/10/2026  
+Divulgar os ensinamentos obtidos na presente investigação às empresas detentoras de um 
+Certificado de Operador Aéreo (COA) e que operam o mesmo modelo de aeronave 
+envolvido na ocorrência, com o objetivo de que os mesmos sejam utilizados nos eventos 
+internos de promoção da segurança operacional, em especial a divulgação e o adequado 
+entendimento da Safety Notice SN-41 (Pilot Distractions), emitida pelo fabricante, 
+reforçando a importância da mitigação de distrações durante o voo. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 21 de outubro de 2026.

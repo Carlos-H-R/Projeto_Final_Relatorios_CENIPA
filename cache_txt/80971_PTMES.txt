@@ -1,0 +1,1640 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-103/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-MES 
+MODELO: 
+208B 
+DATA: 
+10SET2022
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+2 de 41 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+3 de 41 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-MES, modelo 
+208B, ocorrido em 10SET2022, tipificado como “[SCF-PP] Falha ou mau funcionamento do 
+motor”. 
+Durante o voo, houve perda de potência gradual no motor. A tripulação efetuou um 
+pouso forçado em uma região de floresta. 
+A aeronave teve danos substanciais. 
+Um piloto sofreu lesões fatais. O outro piloto e os quatro passageiros sofreram lesões 
+leves. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação da aeronave e do 
+Transportation Safety Board (TSB) – Canadá, Estado de projeto e fabricação do motor.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+4 de 41 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 7 
+1.2. Lesões às pessoas. ....................................................................................................... 7 
+1.3. Danos à aeronave. ........................................................................................................ 7 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 8 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 8 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 9 
+1.6. Informações acerca da aeronave. ................................................................................. 9 
+1.7. Informações meteorológicas. ...................................................................................... 16 
+1.8. Auxílios à navegação. ................................................................................................. 16 
+1.9. Comunicações. ............................................................................................................ 16 
+1.10. Informações acerca do aeródromo. ........................................................................... 16 
+1.11. Gravadores de voo. ................................................................................................... 16 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 16 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 19 
+1.13.1. Aspectos médicos. ................................................................................................ 19 
+1.13.2. Informações ergonômicas..................................................................................... 19 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 19 
+1.14. Informações acerca de fogo. ..................................................................................... 20 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 20 
+1.16. Exames, testes e pesquisas. ..................................................................................... 20 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 26 
+1.18. Informações operacionais. ........................................................................................ 30 
+1.19. Informações adicionais. ............................................................................................. 35 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 36 
+3.1. Fatos. .......................................................................................................................... 39 
+3.2. Fatores contribuintes. .................................................................................................. 40
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+5 de 41 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ACC-AZ 
+Amazônico Area Control Center – centro de controle de área Amazônico 
+ANAC 
+Agência Nacional de Aviação Civil 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CIV 
+Caderneta Individual de Voo  
+CMA 
+Certificado Médico Aeronáutico 
+CSO 
+Comissão de Segurança Operacional 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+DSEI 
+Distrito Sanitário Especial Indígena 
+DCTA 
+Departamento de Ciência e Tecnologia Aeroespacial 
+EDS 
+Espectroscopia de Raios-X por Energia Dispersiva 
+EO 
+Especificação Operativa 
+ELT 
+Emergency Locator Transmitter – transmissor localizador de emergência 
+FAA 
+Federal Aviation Administration 
+FAP 
+Ficha de Avaliação de Piloto 
+FCU 
+Fuel Control Unit – unidade de controle de combustível 
+GASO 
+Grupo de Ação de Segurança Operacional 
+HSI 
+Hot Section Inspection – inspeção da seção quente 
+IFRA 
+Habilitação de Voo por Instrumentos – Avião 
+MAX 
+Maximum – máximo 
+MCA 
+Manual do Comando da Aeronáutica 
+MEV 
+Microscópio Eletrônico de Varredura 
+MGE 
+Manual Geral da Empresa 
+MGO 
+Manual Geral de Operações 
+MGM 
+Manual Geral de Manutenção 
+MGSO 
+Manual de Gerenciamento da Segurança Operacional 
+MNTE 
+Habilitação de classe Avião Monomotor Terrestre 
+NADSO 
+Nível Aceitável de Desempenho da Segurança Operacional 
+NTSB 
+National Transportation Safety Board 
+OM 
+Organização de Manutenção 
+PAC 
+Plano de Ações Corretivas 
+PCM 
+Licença de Piloto Comercial – Avião 
+PF 
+Pilot Flying – piloto que opera 
+PIC 
+Pilot in Command – piloto em comando 
+PM 
+Pilot Monitoring – piloto que monitora 
+PN 
+Part Number – número de peça
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+6 de 41 
+POH 
+Pilot’s Operating Handbook – manual de operação do piloto 
+PPR 
+Licença de Piloto Privado – Avião 
+PTO 
+Programa de Treinamento Operacional 
+QAV-1 
+Querosene de Aviação 
+RASO 
+Relatório de Auditoria de Segurança Operacional 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+RCC 
+Rescue Coordination Center – centro de coordenação de salvamento 
+RPM 
+Rotações Por Minuto 
+RSO 
+Reporte de Segurança Operacional 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SALVAERO 
+Salvamento Aeronáutico 
+SGSO/SMS 
+Sistema de Gerenciamento da Segurança Operacional 
+SHP 
+Shaft Horsepower – potência no eixo em HP 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SIC 
+Second In Command – segundo em comando 
+SN 
+Serial Number – número de série 
+SNCJ 
+Designativo de localidade – Aeródromo Piquiatuba, Santarém, PA 
+SNOX 
+Designativo de localidade – Aeródromo Oriximiná, PA 
+TPX 
+Categoria de Registro de Transporte Aéreo Público Não Regular 
+TSB 
+Transportation Safety Board  
+TSN 
+Time Since New – tempo desde novo 
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual 
+VSI 
+Vertical Speed Indicator – indicador de razão vertical
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+7 de 41 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    208B 
+Operador: 
+Matrícula: PT-MES 
+Piquiatuba Táxi Aéreo Ltda. 
+Fabricante:  Cessna Aircraft 
+Ocorrência 
+Data/hora: 10SET2022 – 13:50 (UTC) 
+Tipo(s):  
+Local:  Aldeia Indígena Ayaramã 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 00°16’21”S 
+Long. 056°48’50”W 
+Município - UF: Oriximiná – PA 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Oriximiná (SNOX), PA, com destino à pista da 
+Aldeia Indígena Ayaramã, Oriximiná, PA, por volta das 13h00min (UTC), a fim de realizar 
+transporte de passageiros, com dois pilotos e quatro passageiros a bordo. 
+Durante a fase de descida, os pilotos e os passageiros notaram odor de combustível, 
+sucedido de perda de potência gradual do motor. 
+Foi executado um pouso forçado em uma região florestal. No pouso, a aeronave 
+colidiu contra as árvores e o terreno, vindo a parar de dorso. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+4 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais em toda a sua estrutura, como fuselagem, 
+semiasas direita e esquerda, empenagem, estabilizadores vertical e horizontal, superfícies 
+de comando, trem de pouso, conjunto motopropulsor e interior da cabine (Figura 1). 
+ 
+Figura 1 – Vista de parte da aeronave no local do acidente. 
+1.4. Outros danos. 
+Não houve. 
+ 
+1.5. Informações acerca do pessoal envolvido.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+8 de 41 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+6.343:41 
+1.513:01 
+Totais, nos últimos 30 dias 
+40:03 
+46:32 
+Totais, nas últimas 24 horas 
+00:00 
+02:05 
+Neste modelo de aeronave 
+2.514:28 
+1.002:16 
+Neste modelo, nos últimos 30 dias 
+15:34 
+46:32 
+Neste modelo, nas últimas 24 horas 
+00:00 
+02:05 
+Obs.: os dados do Pilot In Command (PIC – piloto em comando) foram coletados de 
+relatórios de voo cedidos pelo operador. Os dados relativos às horas voadas do Second In 
+Command (SIC – segundo em comando) foram obtidos por meio dos registros de sua 
+Caderneta Individual de Voo (CIV) digital no Sistema Integrado de Informações da Aviação 
+Civil (SACI) da Agência Nacional de Aviação Civil (ANAC). 
+1.5.2. Formação. 
+O PIC obteve a licença de Piloto Privado – Avião (PPR) em 1981. Durante todo o 
+processo investigativo, não foi possível coletar dados sobre a sua escola de formação. 
+O SIC realizou o curso de PPR no Aeroclube do Pará, PA, em 2010. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC e o SIC possuíam a licença de Piloto Comercial – Avião (PCM) e estavam com 
+suas habilitações de Avião Monomotor Terrestre (MNTE) e Voo por Instrumentos – Avião 
+(IFRA) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+O PIC era piloto comercial desde 17MAIO1982 e possuía vínculo empregatício com o 
+operador do PT-MES desde 02MAIO2008, exercendo a função de Piloto Chefe da empresa 
+à época do acidente. 
+Sua CIV digital estava desprovida de quaisquer registros e a Comissão de 
+Investigação SIPAER não teve acesso à sua CIV física, impossibilitando a mensuração das 
+horas totais voadas desde a sua formação como PPR em 1981. 
+Segundo o Relatório Detalhado de Horas Voadas cedido pelo operador, o PIC possuía 
+um total de 6.343 horas e 41 minutos de voo em diversos modelos de aeronaves, dentre as 
+quais 2.514 horas e 28 minutos foram no modelo 208B desde 2008. 
+Essa única fonte de dados contendo informações sobre sua expertise, apontou a 
+realização de 104 horas e 17 minutos totais de voo nos 90 dias anteriores ao acidente. 
+Seu último exame de proficiência de revalidação da habilitação MNTE foi realizado 
+em uma aeronave Cessna, modelo 208B, em 23AGO2021 e dentro do período de 12 meses 
+calendáricos que precederam o voo da ocorrência. A Ficha de Avaliação de Pilotos (FAP) 
+correspondente assinalou desempenho satisfatório. 
+O SIC era PCM desde 27JUN2014 e possuía vínculo empregatício com o operador 
+desde 01OUT2020. A sua CIV digital estava atualizada e registrava um total de 1.513 horas 
+e 1 minuto de voo desde 2011, dentre as quais 1.002 horas e 16 minutos foram no modelo 
+208B, indicando, ainda, a realização de 30 horas de treinamento em simulador de voo em 
+2015. 
+Essa Caderneta também apontou a realização de 112 horas e 43 minutos totais de 
+voo para diversos destinos nos 90 dias anteriores à ocorrência aeronáutica.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+9 de 41 
+O último exame de proficiência de revalidação da habilitação MNTE do SIC foi 
+realizado em uma aeronave Cessna, modelo 208B, em 12FEV2022. A FAP correspondente 
+não apontou deficiências na condução desse voo de verificação. 
+Ambos os pilotos atendiam aos critérios de experiência recente, para voo sob Visual 
+Flight Rules (VFR – regra de voo visual), estabelecidos na Seção 135.247 do Regulamento 
+Brasileiro da Aviação Civil (RBAC) nº 135, Emenda nº 12, de 25AGO2022 em vigor na 
+ocasião da ocorrência. 
+Verificou-se, ainda, que os pilotos atendiam aos requisitos do Currículo de 
+Treinamento Periódico para Pilotos – Aeronaves Classe estabelecidos pelo operador em 
+seu Programa de Treinamento Operacional (PTO) vigente. 
+Após a checagem das evidências, foi verificado que os pilotos atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 208B0507, foi fabricada pela 
+Cessna Aircraft em 1996 e estava inscrita na Categoria de Registro de Transporte Aéreo 
+Público Não Regular (TPX). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+O Diário de Bordo, nº 52/PT-MES/2022, aberto em 28JUL2022, estava atualizado e 
+registrava a aeronave, até o dia do acidente, com 22.036 horas e 45 minutos totais de célula 
+Time Since New (TSN – tempo desde novo), excetuando-se as horas voadas neste dia. 
+As informações de peso vazio básico constantes em sua última Ficha de Peso e 
+Balanceamento, datada de 14SET2020, assim como os pesos dos tripulantes, dos 
+passageiros e da carga preenchidos no manifesto de carga, além da estimativa de 
+combustível remanescente nos tanques no momento do acidente, apontaram que o PT-
+MES estava operando dentro dos limites de peso e balanceamento. 
+A última inspeção da aeronave, do tipo “DOC 06 (200H ou 12M)”, iniciada em 
+08SET2022, foi finalizada em 10SET2022, dia do acidente, pela Organização de 
+Manutenção (OM) do operador, em Santarém, PA, estando a aeronave com 1 hora e 50 
+minutos após a inspeção. 
+A penúltima inspeção da aeronave, do tipo “DOC 02 (24M)”, foi finalizada em 
+12AGO2022 pela OM do operador, em Santarém, PA, estando a aeronave com 92 horas e 
+55 minutos após a inspeção. 
+A última inspeção mais abrangente da aeronave, do tipo “DOC 09 (800H ou 12M)”, foi 
+finalizada em 24JAN2022 pela OM do operador, em Santarém, PA, estando a aeronave 
+com 589 horas e 25 minutos após a inspeção. 
+As horas TSN registradas após a última inspeção do tipo “DOC 06 (200H ou 12M)”, 
+finalizada no dia do acidente, e os relatos de que a aeronave voou 1 hora e 50 minutos 
+nesse dia, indicaram que essa aeronave possuía, aproximadamente, 22.038 horas e 36 
+minutos totais TSN no momento da ocorrência. 
+O PT-MES era equipado com um motor Pratt & Whitney Canada, modelo PT6A-114A, 
+SN PCE-19239, fabricado em 1993 e com potência no eixo de 675 SHP (Figura 2).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+10 de 41 
+ 
+Figura 2 – Vista geral do motor da aeronave PT-MES. 
+A última inspeção do motor, do tipo “100/200/400H”, foi realizada concomitante à 
+última inspeção do tipo “DOC 06” da aeronave, e finalizada em 10SET2022, dia do acidente, 
+também pela OM do operador, registrando o motor com 21.411 horas e 30 minutos totais 
+TSN. 
+O último Overhaul (revisão geral) desse grande componente foi realizado em 
+27OUT2021, por uma OM terceirizada, em Goiânia, GO, quando o motor possuía 20.729 
+horas e 15minutos totais TSN. 
+Assim, considerando as horas voadas no dia do acidente, inferiu-se que esse 
+propulsor possuía um total de 21.413 horas e 15 minutos totais TSN até o momento da 
+ocorrência, totalizando 683 horas e 59 minutos desde a última revisão geral. 
+Todos os registros de manutenção das cadernetas foram realizados conforme 
+preconizava a legislação aeronáutica em vigor e cumpriam os intervalos definidos pelo 
+manual de manutenção do fabricante, desde a última verificação de CVA. 
+Vale destacar que a OM terceirizada responsável pela última revisão geral do motor 
+registrou em caderneta todos os acessórios que não acompanharam esse grande 
+componente, como a Fuel Control Unit (FCU – unidade de controle de combustível), 
+essencial para alimentação de combustível do motor (Figura 3). 
+ 
+Figura 3 – Lista de itens aeronáuticos que não acompanharam o motor. 
+Fonte: caderneta de motor nº 06/PT6A-114A, parte IV, página 116/151. 
+Segundo os registros das cadernetas de célula e de motor, a instalação do motor no 
+PT-MES foi executada no dia 11DEZ2021, em Santarém, PA, por colaboradores da própria 
+OM do operador, estando esse grande componente com as mesmas 20.729 horas e 16 
+minutos totais TSN após a revisão.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+11 de 41 
+Nessa ocasião, os acessórios de alimentação de combustível foram reintegrados ao 
+motor, inclusive a FCU. Todo esse conjunto foi inspecionado e considerado aeronavegável, 
+conforme registro de manutenção da parte IV da caderneta de motor (Figura 4). 
+ 
+Figura 4 – Registro de instalação e inspeção do motor e de seus acessórios. 
+Fonte: caderneta de motor nº 06/PT6A-114A/2016, Parte IV, página 118/151. 
+Adicionalmente, nessa mesma data de instalação do motor, o último CVA da aeronave 
+foi emitido, também pela OM do operador, tendo sido o PT-MES considerado 
+aeronavegável, conforme registro da parte II da caderneta de célula (Figura 5). 
+ 
+Figura 5 – Assentamento referente ao último CVA da aeronave. 
+Fonte: caderneta de célula nº 007/PT-MES/2015, Parte II, página 072/151. 
+Ainda, um assentamento na caderneta de célula evidenciou a realização de uma única 
+ação de manutenção corretiva, em 05ABR2022, tipificada por um serviço de limpeza do 
+conector elétrico do Fuel Flow Transducer (transmissor de fluxo) do motor, tendo sido a 
+aeronave considerada aeronavegável após sua efetivação (Figura 6).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+12 de 41 
+ 
+Figura 6 – Registro referente à única manutenção corretiva (não programada). 
+Fonte: caderneta de célula nº 007/PT-MES/2015, Parte II, página 075/151. 
+Ressalta-se que essa ação de manutenção não programada ocorreu a partir de uma 
+variação de fluxo de combustível no indicador do painel de instrumentos, observada pelo 
+piloto que voou o PT-MES no dia 04ABR2022. Esse foi o único registro relacionado a 
+parâmetros de performance do motor dos últimos três diários de bordo. 
+As inspeções apontadas nas Figuras 5 e 6 foram as únicas de efetivo manuseio dos 
+acessórios de alimentação de combustível do motor, evidenciadas desde a última revisão 
+geral até o acidente, tendo a aeronave voado 683 horas e 59 minutos nesse ínterim. 
+Todas as demais inspeções programadas de motor nesse lapso temporal não previam 
+ou cumpriram montagem e desmontagem desses componentes de alimentação de 
+combustível, correspondendo apenas a tarefas de checagem visual de estado geral, que 
+previam examinar todas as tubulações e mangueiras do motor, incluindo os tubos 
+relacionadas à alimentação de combustível, verificando danos, vazamentos, corrosão, 
+rachaduras, torque de conexões e desalinhamentos. 
+Vale lembrar que todas essas ações de manutenção, desde a última revisão geral do 
+motor até o acidente, foram conduzidas pelo mesmo mecânico de aeronaves e validadas 
+pelo mesmo inspetor de manutenção da OM do operador, e não registraram anomalias ou 
+mesmo eventuais substituições do tubo de pressão primária de combustível, Part Number 
+(PN – número de peça) 3034789, instalado no motor do PT-MES em 11DEZ2021, data da 
+última verificação para emissão do CVA. 
+Relatos apontaram que, em geral, as ações de manutenção realizadas no PT-MES 
+foram apoiadas por auxiliares de manutenção, desde a montagem e instalação do motor no 
+dia 11DEZ2021 até a última inspeção finalizada no dia do acidente. Entretanto, não foi 
+possível aprofundar a investigação desse aspecto por ausência de registro nominal desses 
+ajudantes nas ordens de serviço da OM. 
+Dessa forma, o PT-MES e seus componentes foram considerados aeronavegáveis 
+pela OM do operador após a última inspeção programada, finalizada no dia do acidente, 
+10SET2022, conforme parte II da caderneta de célula (Figura 7).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+13 de 41 
+ 
+Figura 7 – Registro da última inspeção programada. 
+Fonte: caderneta de célula nº 008/PT-MES/2022, Parte II, página 018/151. 
+Sobre o funcionamento do grupo motopropulsor da aeronave PT-MES, a edição 
+original do Pilot’s Operating Handbook (POH – manual de operação do piloto) explicitava 
+detalhes pertinentes ao entendimento da falha experimentada em voo. 
+O motor PT6A-114A era constituído de uma turbina livre de fluxo reverso, conectada 
+à caixa de redução do motor, e de outra turbina interligada ao compressor na seção 
+geradora de gases. Os acessórios do motor incluíam um gerador, que também atuava como 
+motor de partida, e um alternador, sendo alimentado com Querosene de Aviação (QAV-1) 
+pelo sistema de combustível da aeronave. 
+Esse propulsor era controlado por quatro manetes a partir do cockpit, sendo um de 
+potência, um de potência de emergência, um de combustível e um de hélice (Figura 8). 
+ 
+Figura 8 – Ilustração do pedestal de manetes de uma aeronave 208B, similar ao PT-
+MES. 
+O Power Lever (manete de potência) atuava sobre a FCU, permitindo o gerenciamento 
+da potência do motor nas diferentes fases do voo, de IDLE (marcha lenta ou mínima) até
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+14 de 41 
+MAX (máxima), e a redução da velocidade da aeronave na corrida após o pouso, de BETA 
+a REVERSE (faixa do reverso).  
+Segundo o manual, a faixa de potência empregada em voo era de 400 ft-lb a 1.865 ft-
+lb, sendo esse último o valor máximo contínuo (100%). 
+O Emergency Power Lever (manete de potência de emergência), também interligado 
+à FCU, possuía as posições NORMAL (normal), IDLE (marcha lenta ou mínima) e MAX 
+(máxima), e quando era acionada fora da posição NORMAL, acendia a luz que indicava a 
+sua utilização (EMERGENCY PWR LEVER) no Annunciator Panel (painel de alarmes) do 
+painel de instrumentos.  
+O manual trazia que eventuais falhas da FCU poderiam resultar em decréscimo do 
+fluxo de combustível e em ineficácia do manete de potência. Nesses casos, o manete de 
+emergência poderia ser demandado para sobrepujar o funcionamento automático da FCU 
+e controlar manualmente esse fluxo. 
+O Fuel Condition Lever (manete de combustível) era interligado à FCU e possuía as 
+posições CUT OFF (corte), LOW IDLE (marcha lenta baixa) e HIGH IDLE (marcha lenta 
+alta).  
+Esse comando controlava a rotação da turbina de gases (Ng) por meio do fluxo de 
+combustível entregue à FCU. A primeira posição cortava o fluxo de combustível para os 
+bicos injetores, sendo utilizada em situações de falha ou corte do motor. A segunda 
+estabelecia uma rotação de, aproximadamente, 52% Ng, sendo utilizada durante a partida 
+e taxiamento. A terceira determinava uma rotação mínima de cerca de 65% Ng, sendo 
+utilizada prioritariamente em voo.  
+O Propeller Control Lever (manete de hélice) atuava no governador de hélice a fim de 
+ajustar a inclinação do ângulo das pás da hélice e auxiliar na performance do motor.  
+De MIN (mínimo) à MAX (máximo), o piloto ajustava a RPM da hélice conforme cada 
+fase do voo, variando a rotação da hélice entre 1.600 RPM e 1.900 RPM, sendo que a 
+posição FEATHER (bandeira) era utilizada durante o corte do motor, devendo ser 
+demandada em uma falha desse grande componente em voo para reduzir a resistência ao 
+avanço da aeronave e maximizar a sustentação. 
+Verificou-se o funcionamento do sistema de combustível e a sua relação com o regime 
+de potência do motor, uma vez que esses comandos constituíam elementos fundamentais 
+para a segurança da operação da aeronave.  
+Esse sistema era composto por um Fuel Heater (aquecedor de combustível), uma Fuel 
+Drive Pump (bomba de combustível), uma FCU, um Fuel Flow Transducer (transmissor de 
+fluxo), um Flow Divider (divisor de fluxo), uma válvula dreno, uma linha dupla de combustível 
+com 14 Fuel Nozzles (bicos injetores) e um Fuel Can and Drain (reservatório e dreno) 
+(Figura 9).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+15 de 41 
+ 
+Figura 9 – Ilustração do funcionamento do sistema de combustível do motor PT6A-114A. 
+Fonte: Brazilian Pilot´s Operating Handbook (POH), Model 208B, PT-MES, Original Issue 
+– 1MAY1990, Revision 24, Section 7, page 72. 
+O combustível proveniente dos tanques era aquecido e encaminhado à bomba de 
+combustível do motor, de onde prosseguia, sob pressão, até a unidade de controle de 
+combustível, controlada por meio do manete de potência. 
+Na FCU, o combustível era dosado automaticamente pelo regime do manete de 
+potência e percorria o Primary Fuel Pressure Tube (tubo de pressão primária de 
+combustível), de metal aço inox, unidirecional, até o transmissor de fluxo. Era direcionado 
+aos bicos injetores na câmara de combustão, a fim de gerar a potência necessária ao motor. 
+De acordo com o Maintenance Manual (manual de manutenção) do fabricante do 
+motor, esse tubo era fixado a um ponto do motor por meio do Bracket, Primary Fuel 
+Pressure Tube (suporte, tubo de pressão primaria de combustível), com a finalidade de 
+evitar vibrações excessivas, para além do seu limite estrutural (Figura 10). 
+ 
+Figura 10 – Esquema de instalação das tubulações de entrega de combustível e do 
+conjunto divisor de fluxo, destacando-se o Bracket, PN 3029645.  
+Fonte: Maintenance Manual, Section 73-10-03 Fuel Lines, Maintenance Practices, rev. 
+43.0, page 2, 11/JUL/22.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+16 de 41 
+1.7. Informações meteorológicas. 
+Segundo informações prestadas pelo SIC, não havia nebulosidade significativa ou 
+outras restrições à visibilidade, e as condições meteorológicas eram propícias à realização 
+do voo visual. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+De acordo com relatos, o SIC cotejou a emergência e a intenção de realizar uma 
+amerrissagem no Rio Trombetas, na frequência do Amazônico Area Control Center (ACC-
+AZ – centro de controle de área Amazônico), porém não obteve resposta. 
+Em seguida, declarou emergência na frequência livre (123,45 MHz), estabeleceu 
+contato bilateral com um piloto de outra aeronave, informou que estava a 10 minutos da 
+pista da Aldeia Ayaramã, no rumo magnético 353º, procedente de SNOX, solicitando-o que 
+informasse a condição de emergência ao ACC-AZ e à empresa do operador do PT-MES, o 
+que foi realizado. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços foram encontrados em uma região florestal de difícil acesso, do tipo 
+igapó a, aproximadamente, 22 NM do destino pretendido, em um ponto no terreno de 672 
+ft de altitude em relação ao nível do mar (Figura 11). 
+ 
+Figura 11 – Croqui do acidente com o PT-MES. 
+Fonte: adaptado do Google Earth. 
+Uma filmagem realizada por um dos passageiros evidenciou que o primeiro impacto 
+ocorreu na copa das árvores, com asas niveladas e ângulo de arfagem ligeiramente 
+positivo.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+17 de 41 
+A coleta de dados no sítio dos destroços foi procedida a partir da infiltração dos 
+investigadores por meio do guincho de um helicóptero, e o lapso temporal das atividades 
+foi exíguo em decorrência de restrições operacionais desse vetor. 
+Contudo, foi possível observar que os vestígios de colisão da aeronave estendiam-se 
+linearmente por, aproximadamente, 30 metros, desde o primeiro impacto contra a copa das 
+árvores até o ponto de parada do conjunto principal da fuselagem no solo. 
+Os fragmentos da aeronave distribuíram-se de forma linear, revelando o 
+desprendimento das semiasas, da empenagem (seção traseira que compreende os 
+estabilizadores vertical e horizontal) e do trem de pouso principal. 
+A porção maior da fuselagem, compreendida pela nacele do motor e pelas cabines 
+dianteira e traseira, estacionou de dorso e parcialmente inclinada para o posto esquerdo de 
+pilotagem. 
+Não foi possível atestar a quantidade de QAV-1 remanescente nos tanques de 
+combustível, tampouco as posições das superfícies de comando primárias e secundárias, 
+visto o grau de destruição das semiasas e da empenagem. 
+No painel superior, as Fuel Tank Selectors (seletoras de combustível) estavam na 
+posição OFF (fechadas) (Figura 12). 
+ 
+Figura 12 – Vista das seletoras de combustível direita e esquerda em OFF. 
+Os danos ao painel de instrumentos foram mais evidentes no lado esquerdo do posto 
+de pilotagem, o lado do PIC, em virtude do giro de rotação à esquerda realizado pela 
+fuselagem durante o pouso forçado. 
+O velocímetro do posto de pilotagem da esquerda ficou destruído. O velocímetro da 
+direita estava zerado e não possuía marcas visíveis que pudessem indicar a velocidade da 
+aeronave no momento do impacto. 
+Ambos os Vertical Speed Indicator (VSI – indicador de velocidade vertical) travaram 
+próximos à indicação zero. 
+No painel do pedestal, os manetes de potência, de emergência e de combustível 
+estavam posicionados à frente (curso máximo). 
+O manete de hélice estava no ressalto mecânico que limitava as posições de mínima 
+RPM e de bandeira (Figura 13).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+18 de 41 
+ 
+Figura 13 – Pedestal de manetes do PT-MES no local do acidente. 
+A alavanca de comando dos flapes encontrava-se embaixo, posição FULL (30º), 
+entretanto, seu indicador estava em UP (neutro/recolhido). 
+O indicador do compensador do profundor encontrava-se na posição NOSE DOWN 
+(nariz para baixo), o do leme de direção ligeiramente à direita da posição RUD TRIM 
+(neutro) e do aileron em LEFT (esquerda). 
+O painel de interruptores de acionamento do sistema de ignição, da bateria e da 
+bomba de reforço de combustível estava danificado pelo impacto. O painel dos disjuntores 
+estava íntegro e não apontou evidências de circuitos desarmados (disjuntores saltados). 
+Quanto ao conjunto motopropulsor, embora os impactos contra os obstáculos tenham 
+ocasionado danos à hélice, de forma geral, o motor manteve-se preservado e fixado à 
+aeronave (Figura 14). 
+ 
+Figura 14 – Vista da lateral direita do motor do PT-MES no local do acidente. 
+O tubo de pressão primária de combustível, PN 3034789, foi encontrado seccionado 
+durante a primeira inspeção visual do motor no local da ocorrência (Figura 15).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+19 de 41 
+ 
+Figura 15 - Vista do tubo de combustível fraturado no sítio de destroços. 
+Importa salientar a ausência do Bracket, Primary Fuel Pressure Tube (suporte, tubo 
+de pressão primaria de combustível), PN 3029645, previsto no manual do fabricante (Figura 
+16). 
+ 
+Figura 16 – Em 01, suporte do motor do PT-MES ausente no local da ocorrência. Em 02, suporte instalado 
+em um motor de mesmo modelo. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Na função de Piloto Chefe, o PIC era considerado uma pessoa com espírito de 
+liderança positiva pelos demais colaboradores da empresa, que cobrava o cumprimento de 
+todas as normas e legislações em vigor.  
+Foi relatado que ele não exercia pressões para o cumprimento das operações e das 
+ações de manutenção e que demonstrava preocupação com a segurança operacional.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+20 de 41 
+Na função de piloto, relatos indicaram que o PIC possuía conhecimento teórico e 
+prático acerca dos manuais da aeronave e das normas em vigor condizentes, sendo 
+reconhecido como uma referência de profissional e colega de trabalho. 
+Relatos do SIC reforçaram que o PIC era um profissional padronizado, atento às 
+normas e procedimentos de segurança. Complementou que, durante conversas no dia do 
+acidente, aparentava estar, segundo suas palavras, “bem feliz”, sem qualquer 
+comportamento atípico. 
+Sobre o SIC, relatos apontaram que ele detinha conhecimento teórico elevado dos 
+manuais da empresa e que atuava com iniciativa na tomada de decisão durante as 
+operações aéreas.  
+Foi reportado, ainda, que o SIC era pontual, prestativo e de boa convivência, 
+inexistindo relatos de atritos com outros colaboradores da empresa. 
+Não houve evidências de que questões de ordem psicológica tenham afetado o 
+desempenho da tripulação. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após o impacto. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Segundo o Salvamento Aeronáutico (SALVAERO), o sinal do Emergency Locator 
+Transmitter (ELT – transmissor localizador de emergência) do PT-MES não foi acionado. 
+Durante o impacto, conforme relatos, o cinto de segurança do SIC se rompeu.  
+Esse tripulante foi lançado do cockpit para cima do passageiro localizado 
+imediatamente atrás do PIC, à esquerda. O SIC foi retirado da aeronave por um dos 
+passageiros, pois estava desorientado. 
+O PIC permaneceu preso ao cinto e às ferragens, não sendo possível retirá-lo da 
+aeronave. 
+De acordo com o relato de um médico que estava entre os passageiros do PT-MES, 
+o PIC veio a óbito nos instantes seguintes ao acidente. 
+Os demais ocupantes informaram que os seus cintos de segurança foram eficazes e 
+que abandonaram a aeronave com apoio mútuo. 
+Nas horas seguintes, conforme relatado, todos aguardaram o resgate nas 
+proximidades do local do acidente, lançando mão de itens de sobrevivência e de primeiros 
+socorros. 
+Sobre as buscas, o Rescue Coordination Center (RCC – centro de coordenação de 
+salvamento) Amazônico engajou a aeronave de alerta 30 minutos após o acidente. O 
+operador também realizou buscas com uma outra aeronave de sua frota. 
+Os sobreviventes foram avistados próximos aos destroços e exfiltrados por meio do 
+guincho da aeronave de alerta, aproximadamente sete horas após o acidente. 
+1.16. Exames, testes e pesquisas. 
+Com a finalidade de identificar possíveis fatores contribuintes para a perda de potência 
+em voo, o motor Pratt & Whitney, modelo PT6A-114A, SN PCE-19239, e seus 
+componentes, foram extraídos do local do acidente e submetidos a exames, testes e 
+pesquisas (Figura 17).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+21 de 41 
+ 
+Figura 17 – Vista geral do motor do PT-MES desmodulado em OM certificada. A imagem 
+01 evidencia a seção de potência. A imagem 02 evidencia a seção geradora de gases. 
+Essas análises foram conduzidas em OM certificada e por pessoal habilitado, tendo 
+sido acompanhadas por colaboradores técnicos do SIPAER. 
+Inicialmente, realizou-se uma inspeção visual quanto ao estado geral do motor, sendo 
+constatada uma trinca no Case Assembly, Compressor Inlet (conjunto da caixa de entrada 
+de ar do compressor) compatível com a dinâmica de impacto da aeronave. 
+Verificou-se, ainda, que esse propulsor não apresentou travamento em seus 
+componentes internos nem outros danos que pudessem indicar o seu mau funcionamento 
+no voo da ocorrência. 
+Em seguida, foram procedidas inspeções visuais e testes funcionais nos acessórios 
+do motor. Uma parcela foi testada em bancada, conforme manual do fabricante, e outra 
+desmontada para avaliação interna criteriosa. 
+Dessas análises, somente a Compressor Bleed Valve (válvula de sangria do 
+compressor) apresentou anormalidade, um vazamento de ar em seu diafragma.  
+Todos os demais itens estavam íntegros e em conformidade com o manual do 
+fabricante. 
+Conforme indicado no manual do fabricante, esse vazamento da Bleed, caso fosse 
+experimentado em voo ou no solo, resultaria em redução de torque, perda de potência e 
+aumento de temperatura do motor. 
+Paralelamente ao exposto, mediante a condição de fratura do tubo de pressão 
+primária de combustível, a Comissão de Investigação SIPAER decidiu realizar uma análise 
+mais criteriosa desse componente aeronáutico. 
+Não foi possível proceder sua rastreabilidade documental por se tratar de um item 
+para o qual não havia atribuição de Serial Number e nem controle de utilização por horas 
+de voo ou tempo decorrido de instalação.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+22 de 41 
+Assim, não foi possível elucidar quando o tubo foi instalado no motor, se foi substituído 
+em algum momento ou se estava sendo utilizado nesse mesmo motor desde antes da 
+última revisão geral. 
+Importa ressaltar que o manual do fabricante não estabelecia tempo de vida útil fixo 
+ou manutenções específicas para o tubo de pressão primária de combustível, mas 
+determinava que suas condições estruturais deveriam ser observadas especificamente na 
+inspeção do tipo “DOC 02 (24M)” de célula e em todas as inspeções programadas do motor 
+e ações preditivas no tubo. 
+O manual estabelecia, ainda, que esse componente deveria ser obrigatoriamente 
+substituído quando sua condição estrutural não fosse mais aceitável para o voo, excluindo 
+a possibilidade de reparo.  
+Em seguida, sua avaliação comparativa com outro tubo íntegro de mesmo PN indicou 
+que os ângulos das dobras do item fraturado não correspondiam ao ângulo de fabricação 
+de 90° informado pelo fabricante, apontando deformação do conjunto (Figura 18). 
+ 
+Figura 18 – Vista da análise comparativa do tubo fraturado com outro de mesmo PN. 
+Dessa forma, as superfícies de fratura foram isoladas com material próprio para 
+preservação e transporte, sendo encaminhadas para exames laboratoriais. Nesses 
+exames, as superfícies apresentaram aspecto liso, com a presença de trincas e oxidações, 
+reações químicas geradas após o colapso desse tubo, evidenciando-se, ainda, indícios de 
+ruptura final por sobrecarga e ausência de corrosão. 
+Não obstante, decidiu-se realizar outra análise laboratorial do tubo fraturado nas 
+dependências da empresa Pratt & Whitney Canada, fabricante do motor, a qual foi 
+conduzida in loco pela Comissão de Investigação SIPAER.  
+Nessa segunda análise em laboratório, confirmou-se a condição de deformação do 
+seu conjunto, corroborando as observações da avaliação comparativa previamente 
+realizada (Figura 19).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+23 de 41 
+ 
+Figura 19 – Imagens (I) e (II) detalham os ângulos das dobras que não correspondiam ao 
+ângulo de fabricação de 90° informado pelo fabricante, evidenciando deformação. 
+Fonte: Parecer Técnico da Comissão de Investigação SIPAER. 
+Além disso, os exames estereoscópicos identificaram a presença de material estranho 
+de coloração dourada e prateada recobrindo as superfícies de fratura. A análise de 
+composição química desse material pela técnica analítica de Espectroscopia de Raios-X 
+por Energia Dispersiva (EDS), apontou a presença de ouro (Au) e prata (Ag), além de 
+quantidade elevada de carbono (C) e oxigênio (O).  
+Os demais elementos químicos identificados remeteram à composição do aço 
+inoxidável 321 (MAS 5570), compatível com o material de fabricação do tubo de pressão 
+primária de combustível, PN especificado pelo fabricante. 
+Cabe ressaltar que a presença de ouro e prata foi justificada tanto pela aplicação do 
+material próprio para preservação e transporte quanto pela manipulação de uma substância 
+utilizada na preparação dos produtos aeronáuticos nos exames laboratoriais, objetivando 
+aumentar a condutibilidade e a visibilidade das superfícies de fratura. 
+Em seguida, após a limpeza de uma das superfícies por imersão em álcool com auxílio 
+de ultrassom, o exame de Microscopia Eletrônica de Varredura (MEV) apontou fratura por 
+um processo de fadiga do material, caracterizado por múltiplos pontos de trincas de fadiga, 
+iniciadas em ranhuras circunferenciais da superfície externa de uma das dobras do tubo, 
+sugerindo incidência prévia de concentradores de tensão na face exterior (Figura 20).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+24 de 41 
+ 
+Figura 20 – Imagens do exame de MEV procedido em uma das superfícies de fratura. 
+Em (I), referência de localização das imagens. Em (II) e (III), detalhes da região de início 
+das múltiplas trincas (setas brancas) que caracterizaram o processo de fadiga. Em (IV), 
+detalhe de início de uma trinca.  
+Fonte: Parecer Técnico da Comissão de Investigação SIPAER. 
+Essa análise apontou, ainda, a ausência de corrosão e a presença de dimples 
+(alvéolos) porosos na superfície final da fratura, explicitando que o colapso total ocorreu por 
+um processo de sobrecarga a partir da propagação das trincas iniciais (Figura 21).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+25 de 41 
+ 
+Figura 21 – Imagens de MEV da superfície de fratura limpa. Em (I), referência para 
+localização das imagens. Em (II), região da superfície com aspecto de fratura final por 
+sobrecarga. Em (III), presença de alvéolos porosos típicos de fratura por sobrecarga. 
+Fonte: Parecer Técnico da Comissão de Investigação SIPAER. 
+Por fim, o exame metalográfico complementar por EDS indicou unicamente a 
+presença de elementos constituintes do material original do aço inoxidável, além de 
+confirmar uma microestrutura inalterada e homogênea, composta por grãos equiaxiais 
+(cristais) característicos desse metal. 
+Sobre os resultados expostos, ressalta-se que o Manual do Comando da Aeronáutica 
+(MCA) 3-6 “Manual de Investigação do SIPAER” vigente à época do acidente versava que: 
+12.2.4 FADIGA EM MATERIAIS METÁLICOS 
+A fadiga pode ser descrita como um processo de danos e falhas devido a repetidos 
+ou cíclicos carregamentos de um componente. Os esforços envolvidos podem [...] 
+criar trincas microscópicas [...] que levam à falha da peça. 
+Conforme esse manual, uma falha estrutural por fadiga deveria ser caracterizada pelo 
+surgimento, a partir de pontos concentradores de tensão cíclica e repetitiva, de uma ou 
+mais trincas na superfície exterior do material, que poderiam se propagar progressivamente 
+até atingir um ponto crítico e culminar em uma ruptura completa.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+26 de 41 
+1.17. Informações organizacionais e de gerenciamento. 
+Estrutura e Gestão do Operador da Aeronave 
+Sediada em Santarém, PA, a empresa do operador da aeronave prestava serviço de 
+táxi-aéreo havia 17 anos, com atuação nacional e sem qualquer tipo de isenção de 
+requisitos regulamentares. Nesse município, era constituída por uma sede operacional, 
+com um aeródromo e duas bases principais, de operações e de manutenção, além de 
+possuir, à época do acidente, outras quatro bases secundárias de operações, distribuídas 
+uniformemente nas cidades de Belém, PA, de Macapá, AP, de Itaituba, PA, e de Ourilândia 
+do Norte, PA. 
+Era certificada pela ANAC para a prestação de serviço de transporte aéreo público 
+não regular, conforme o RBAC 135, e classificada como Organização de Manutenção (OM) 
+de Produto Aeronáutico de Alta Complexidade e Porte Médio, segundo o RBAC 145. 
+Em seu histórico, possuía contratos firmados com órgãos públicos para eventuais 
+prestações de serviços de fretamento de aeronaves para o transporte de pessoas e carga, 
+incluindo remoções aéreas e aeromédicas. 
+Suas Especificações Operativas (EO) de Operador Aéreo, vigentes à época da 
+ocorrência, apontaram que sua frota era composta por uma única aeronave de asa rotativa 
+e onze vetores de asa fixa de modelos distintos, dos quais apenas um avião era do modelo 
+208B, fabricado pela Cessna Aircraft, de prefixo PT-MES, aeronave envolvida no acidente 
+em tela. 
+Suas EO de OM previam a realização de ações de manutenção em aeronaves e 
+motores, de sua frota e de terceiros, serviços esses limitados conforme essa documentação 
+emitida pela ANAC. Alguns serviços de manutenção dos seus produtos aeronáuticos eram 
+realizados em sua Sede Principal de Manutenção. Outros, como o Overhaul e o Hot Section 
+Inspection (HSI – inspeção da seção quente) de motores, eram terceirizados. 
+A Comissão de Investigação SIPAER verificou que a empresa dispunha de uma 
+coletânea de documentações requeridas pela ANAC, que englobava os manuais, 
+programas e procedimentos que norteavam as atividades especificadas em suas EO. 
+De acordo com seu Manual Geral de Operações (MGO), a empresa dispunha de 19 
+pilotos à época do acidente, dentre os quais 14 assumiam a função de Comandante e 5 de 
+Copilotos. 
+Segundo relatos e documentos coletados, a empresa dispunha de 18 mantenedores 
+na OM em 2022, dentre os quais 9 eram habilitados no modelo 208B. Desses, 5 eram 
+inspetores e 4 assumiam a função de mecânico. Essa quantidade em 2021 era similar, 
+quando a empresa possuía um mecânico a mais do que em 2022. 
+Evidenciou-se que todos os pilotos e mantenedores recebiam os treinamentos 
+requeridos para as suas funções exercidas e que, segundo relatos, a estrutura física da 
+empresa, principalmente o hangar de manutenção, era adequada. 
+De acordo com informações coletadas, o ambiente de trabalho nos diversos setores 
+da empresa era amistoso e favorável. A rotina e as práticas cumpriam os compromissos 
+estabelecidos na Lei do Aeronauta. Foi reportado que a pressão exercida pelas chefias 
+para a execução das tarefas era considerada normal pelos colaboradores, principalmente 
+pelos mantenedores, não tendo sido reportadas insatisfações ou queixas quanto à carga 
+de trabalho e divisão de tarefas. 
+Gerenciamento da Segurança Operacional pelo Operador da Aeronave 
+O Sistema de Gerenciamento da Segurança Operacional (SMS) do operador estava 
+condizente com o preconizado na seção 135.701, do RBAC 135, Emenda n° 12, de
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+27 de 41 
+25AGO2022, contemplando todas as atividades relacionadas à prestação do serviço de 
+táxi-aéreo, de manutenção e de apoio à manutenção. 
+A coletânea de informações, políticas e procedimentos do operador era representada 
+pelo Manual Geral da Empresa (MGE) e orientava seus colaboradores acerca de suas 
+atividades laborais. 
+O MGE era constituído pelo Manual de Gerenciamento da Segurança Operacional 
+(MGSO), Manual Geral de Operações (MGO), Manual Geral de Manutenção (MGM) e 
+demais manuais e programas requeridos para a empresa operar conforme suas EO.  
+De acordo com relatos, todos esses manuais e programas, bem como os manuais dos 
+fabricantes das suas aeronaves, eram disponibilizados de forma física e digital para 
+consulta dos colaboradores durante as suas tarefas.  
+O MGSO estava atualizado e apontava, como atividades desenvolvidas pela empresa, 
+as operações de transporte aéreo público não regular de passageiros sob demanda, de 
+transporte aeromédico, de manutenção própria e para terceiros. 
+A Política e os Objetivos do SMS da empresa estavam dispostos no MGSO, visando 
+à melhoria contínua do Nível Aceitável de Desempenho da Segurança Operacional 
+(NADSO) e ao atendimento das expectativas dos clientes. Segundo relatos, esses 
+conceitos eram promovidos e incentivados pela alta direção do operador. 
+Esse manual estabelecia as responsabilidades e o compromisso dos elos com a 
+Segurança Operacional nas atividades da empresa, desde o nível estratégico até os 
+colaboradores operacionais, administrativos e terceirizados. 
+O MGSO designava, ainda, uma Comissão de Segurança Operacional (CSO) para 
+assegurar a eficiência do Sistema, bem como um Grupo de Ação de Segurança 
+Operacional (GASO), detalhando suas atribuições. 
+Esse manual detalhava o processo de gerenciamento dos riscos à segurança 
+operacional, o qual previa planejar as atividades de identificação de perigos, bem como de 
+avaliação e controle dos riscos associados, a fim de manter a segurança das operações 
+em um nível aceitável. 
+Dentre as ferramentas de obtenção de dados para subsidiar o processo supracitado, 
+destacavam-se os registros de ocorrências aeronáuticas do operador, as auditorias 
+internas, independentes e da ANAC, bem como os Reportes de Segurança Operacional 
+(RSO) realizados de forma voluntária por seus colaboradores internos. 
+O manual detalhava, ainda, o processo de garantia da segurança operacional a ser 
+implementado e mantido pelo operador, desde as atividades relacionadas à supervisão e 
+monitoramento do desempenho da segurança operacional por meio de indicadores até a 
+implementação de mudanças organizacionais ou operacionais, que visavam à melhoria 
+contínua do seu SMS. 
+De acordo com o MGSO, esses processos eram conduzidos pelo GSO do operador, 
+com participação dos membros da GASO e da CSO, e apresentados anualmente ao Gestor 
+Responsável em uma reunião da CSO no mês de dezembro. 
+Finalmente, o manual determinava que o processo de melhoria contínua só seria 
+efetivado mediante apoio do Gestor Responsável na implementação das medidas 
+corretivas (mudanças), alcançando assim a maturidade do SMS.  
+Mediante toda essa análise documental exposta, com o intuito de buscar evidências 
+práticas que corroborassem o estabelecido no MGSO, decidiu-se, inicialmente, analisar os 
+relatórios de todas as auditorias internas procedidas pelo operador em seus processos, 
+desde 2019.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+28 de 41 
+Ressalta-se que, segundo o próprio operador, a auditoria interna era a principal 
+ferramenta de prevenção de ocorrências aeronáuticas do seu SMS, com potencial de 
+identificar as condições latentes antes que as falhas ativas ocorressem. 
+O Relatório de Auditoria de Segurança Operacional (RASO), emitido a partir da única 
+auditoria conduzida pelo GSO do operador em sua Base Principal, em setembro de 2019, 
+apontou que o operador possuía apenas três colaboradores que se alternavam nas funções 
+de mecânico e de inspetor, sendo os demais auxiliares de manutenção. 
+Esse documento complementou que houve um acréscimo de aeronaves da sua frota 
+e consequente aumento da demanda de inspeções programadas e de manutenções 
+corretivas, sem que houvesse readequação dessa quantidade de mantenedores. 
+O risco dessa condição foi classificado como inaceitável, tendo sido recomendado ao 
+Diretor de Manutenção a elaboração de um estudo sobre a necessidade de contratar outros 
+mecânicos e ao Gestor Responsável, a reestruturação desse quadro, a fim de adequar o 
+setor de manutenção às novas demandas. 
+Esse mesmo RASO também evidenciou, como consequência desse acréscimo de 
+aeronaves, que os setores responsáveis pelas atividades de registro e de controle técnico 
+de manutenção estavam sobrecarregados. 
+Essa condição foi considerada um fator de alto potencial de perigo, pois, segundo o 
+GSO do operador, poderia degradar a condição de aeronavegabilidade da aeronave e seu 
+retorno ao serviço e culminar em ocorrências aeronáuticas.  
+Nesse caso, recomendou-se ao Diretor de Manutenção a elaboração de um estudo 
+que abordasse a necessidade de contratação ou transferência de um colaborador para 
+esses setores e ao Gestor Responsável a reestruturação de pessoal dos setores.  
+Sobre isso, registros documentais cedidos pelo operador evidenciaram um acréscimo 
+de mantenedores capacitados em sua OM nos anos seguintes.  
+O RASO emitido a partir da auditoria conduzida pelo GSO do operador na área 
+patrimonial do Aeródromo Piquiatuba (SNCJ), Santarém, PA, em agosto de 2021, apontou 
+deficiências de infraestrutura aeroportuária. 
+Esse RASO evidenciou largura insuficiente da pista de pouso e ausência de 
+sinalização horizontal, apontou a presença de árvores de altura elevada e pavimentação 
+irregular em ambos os lados da faixa de pista, dimensões e formatos inadequados das 
+áreas de giro de ambas as cabeceiras, bem como vulnerabilidade do sistema de proteção 
+da área operacional (cercas, muros ou portões) do aeródromo, tendo sido constatada, no 
+decorrer da vistoria, a presença de fauna de grande porte (cavalos) na pista. 
+Nesse caso, os riscos de parcela dessas condições foram classificados como 
+inaceitáveis, tendo sido recomendado ao Gestor Responsável, encarregado pela gestão 
+operacional do Aeródromo SNCJ, que providenciasse as devidas correções. 
+Sobre isso, as medidas adotadas pelo operador consistiram em orientações de seus 
+colaboradores operacionais acerca dos achados da auditoria e em implementação de ações 
+corretivas imediatas para adequar o aeródromo às exigências regulamentares. 
+Adicionalmente, conforme outros dados cedidos pelo operador, nove Reportes de 
+Segurança Operacional (RSO) foram registrados por colaboradores internos em 2021, 
+dentre os quais apenas dois tiveram relação com a atividade de manutenção. Já em 2022, 
+apenas sete RSO foram gerados, contudo nenhum se relacionava com as ações da OM. 
+Cabe salientar que, não obstante esse baixo índice, a empresa informou ter voado 
+aproximadamente 11.500 horas em 2021 e 7.500 horas em 2022.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+29 de 41 
+Registros documentais de 2022, ano do acidente, apontaram preocupação do GSO 
+com relação a esse baixo índice de reportes RSO por parte dos colaboradores da empresa, 
+principalmente pelos funcionários da área de manutenção. 
+Por fim, a Comissão de Investigação SIPAER não identificou, em nenhuma das 
+evidências documentais disponibilizadas pelo operador, a realização da reunião anual da 
+CSO, com a presença do Gestor Responsável. Segundo o MGSO, nessa reunião deveriam 
+ser discutidos os resultados obtidos a partir da análise dos processos acima mencionados, 
+atinentes à melhoria contínua do SMS do operador. 
+Supervisão do SMS do Operador pela Autoridade de Aviação Civil 
+A fim de aferir a conformidade do operador com os requisitos regulatórios, a Comissão 
+de Investigação SIPAER decidiu analisar, inicialmente, os relatórios das duas últimas 
+auditorias realizadas pela Agência Reguladora no operador, anteriores ao acidente, no 
+âmbito da vigilância continuada. 
+Nesse escopo, avaliou-se os relatórios emitidos a partir das auditorias procedidas em 
+maio de 2021 e junho de 2022, ambas sobre o SMS do operador e na modalidade remota. 
+A primeira apontou oportunidades de melhorias no processo de gerenciamento de 
+riscos à segurança operacional constante no MGSO, especificando que o operador não 
+apresentou evidências de realização de análise e controle de riscos em suas sete bases 
+secundárias operadas à época. A segunda não apontou quaisquer não conformidades. 
+Importa salientar que, conforme descrito no Plano de Ações Corretivas (PAC) emitido 
+pela empresa a partir da primeira auditoria, o operador havia percebido um decréscimo na 
+quantidade de RSO a partir do segundo semestre de 2020, mesmo com incentivos do setor 
+responsável. 
+Adicionalmente, decidiu-se analisar o relatório da primeira auditoria da ANAC 
+realizada no operador, subsequente ao acidente, a fim de identificar possíveis tendências 
+ou condições latentes que pudessem ter relação com a ocorrência. Essa auditoria ocorreu 
+de forma remota nos processos do SMS da empresa, em 14FEV2023. 
+Dessa análise, apontamentos da Agência Reguladora evidenciaram inconsistências 
+na manutenção do processo de gerenciamento de riscos à segurança operacional previsto 
+no MGSO do operador. 
+Nessa ocasião, recomendou-se a formalização dos procedimentos das auditorias 
+internas e a redução da periodicidade das reuniões da Comissão de Segurança 
+Operacional (CSO), que consistiam, respectivamente, em ferramentas de identificação e de 
+análise de perigos incluídas no processo acima mencionado. 
+Sobre isso, importa destacar o que estabelecia a seção 135.707, do RBAC 135 que 
+vigorava à época do acidente, acerca do gerenciamento de riscos à segurança operacional: 
+135.707 Gerenciamento de riscos à segurança operacional 
+(a) Processo de identificação de perigos. 
+(1) O detentor de certificado deve desenvolver e manter um processo que assegure 
+que os perigos associados a seus produtos ou serviços sejam identificados. 
+(2) O processo de identificação de perigos deve ser baseado em uma combinação 
+de métodos reativos e proativos de coleta de dados de segurança operacional. 
+(b) Processo de avaliação e controle de riscos. 
+(1) O detentor de certificado deve desenvolver e manter um processo que assegure 
+a análise, avaliação e controle dos riscos à segurança operacional associados aos 
+perigos identificados.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+30 de 41 
+Além disso, outros registros apontaram não conformidades relacionadas ao processo 
+de garantia da segurança operacional preconizado pelo operador em seu manual. 
+Dessa forma, a ANAC destacou a ausência de evidências de que os indicadores 
+estipulados em manual estavam sendo medidos e analisados, bem como se o subprocesso 
+de gerenciamento de mudanças estava sendo aplicado em todas as esferas. 
+Cabe ressaltar que, acerca da garantia da segurança operacional, a seção 135.709, 
+desse mesmo regulamento complementava que: 
+135.709 Garantia da segurança operacional 
+(a) Processo de monitoramento e medição do desempenho da segurança 
+operacional. 
+(1) O detentor de certificado deve desenvolver e manter os meios necessários para 
+monitorar e medir o desempenho de segurança operacional da organização e para 
+validar a efetividade de seus controles de risco à segurança operacional. 
+(2) O desempenho de segurança operacional do detentor de certificado deve ser 
+monitorado e medido em relação a indicadores e metas de desempenho de 
+segurança operacional de seu SGSO. 
+(b) Processo de gerenciamento de mudanças. 
+(1) O detentor de certificado deve desenvolver e manter um processo para identificar 
+alterações que podem afetar o nível de risco à segurança operacional de seus 
+produtos ou serviços e para identificar e gerenciar os riscos à segurança operacional 
+que podem surgir a partir dessas mudanças. 
+(c) Processo de melhoria contínua do SGSO. 
+(1) O detentor de certificado deve monitorar e avaliar a efetividade dos processos 
+do SGSO de modo a permitir a melhoria contínua do desempenho global do sistema. 
+A Agência Reguladora especificava, ainda, as responsabilidades de gestores de um 
+operador de transporte aéreo público. A seção 119.72 do RBAC 119, Emenda 08, de 
+11FEV2021 e em vigor à época do acidente, versava que: 
+119.72 Responsabilidades do gestor responsável e do diretor ou gerente de 
+segurança operacional 
+(a) Independentemente de outras responsabilidades perante a organização, o 
+gestor responsável detém as responsabilidades elencadas a seguir: 
+(1) assegurar que o SGSO seja implementado de forma efetiva em todas as áreas 
+da organização do detentor do certificado, em conformidade com os requisitos 
+aplicáveis, de modo compatível com o porte e a complexidade das operações. 
+1.18. Informações operacionais. 
+Tratava-se de um voo de transporte aéreo público não regular de passageiros, dividido 
+em duas etapas, operando segundo os requisitos estabelecidos no RBAC 135. 
+Essa operação ocorreu em atendimento a um contrato firmado desde 2018 com a 
+União, por intermédio do Distrito Sanitário Especial Indígena (DSEI) Guamá Tocantins, sob 
+os termos da Resolução n° 623, de 07JUN2021, da ANAC. Tal Resolução estabelecia as 
+condições para operar em áreas não cadastradas, em terra, situadas na Amazônia Legal, 
+para pouso e decolagens de aviões, para detentores de certificado emitido segundo o 
+RBAC 119 e operando conforme RBAC 135. 
+Dados coletados evidenciaram que os pilotos estavam qualificados e possuíam 
+experiência no tipo de voo. Segundo o SIC, o plano de voo VFR foi confeccionado e todas 
+as ações atinentes ao planejamento da missão foram executadas na noite anterior. 
+Conforme planejado, a primeira etapa previa o translado da aeronave de SNCJ, 
+localizado na sede operacional da empresa, para SNOX, distantes 84 NM entre si, com 
+tempo de voo previsto de 42 minutos.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+31 de 41 
+A segunda etapa previa o transporte de 4 passageiros de SNOX para a pista da Aldeia 
+Indígena Ayaramã, com uma distância aproximada de 154 NM, e previsão de 1 hora e 17 
+minutos de tempo de voo. 
+Em ambas as etapas, o PIC assumiria a função de Pilot Flying (PF – piloto que opera) 
+e o SIC atuaria como Pilot Monitoring (PM – piloto que monitora). 
+Dados coletados e validados pela Comissão de Investigação SIPAER apontaram que 
+a aeronave estava dentro dos limites de peso e balanceamento especificados pelo 
+fabricante, possuindo 2.000 lb de QAV-1 em seus tanques de combustível. 
+Essa quantidade de combustível correspondia a uma autonomia de 6 horas e 30 
+minutos de voo, conforme consumo de 306 lb/h previsto em manual. 
+De acordo com os relatos do SIC, a primeira etapa foi realizada sem intercorrências. 
+A segunda etapa transcorreu normalmente, até que, já em descida, restando 10 minutos de 
+voo para o destino, com 1.300 ft-lb de torque, um intenso odor de combustível a bordo foi 
+perceptível. 
+A partir desse momento, o PIC atuou nos comandos de voo interrompendo a descida 
+e estabelecendo uma atitude de voo nivelado, enquanto o SIC tentava contatar os órgãos 
+de controle e relembrava os passageiros sobre os procedimentos de emergência e 
+evacuação, detalhados no briefing realizado antes do voo. 
+Complementou que, após esse sintoma inicial, o PIC alterou a posição do manete de 
+potência de 1.300 ft-lb para 1.000 ft-lb de torque, a fim de verificar o regime do motor, e ao 
+retorná-lo totalmente à frente o torque não aumentou, levando o PIC a reduzir o manete de 
+potência para IDLE e a atuar no manete de potência de emergência. 
+Vale recordar que, segundo o manual, esse manete de emergência atuava 
+diretamente na FCU e deveria ser demandado quando o manete de potência fosse ineficaz 
+em uma falha dessa unidade de controle de combustível. 
+Conforme relatos do SIC, após a atuação no manete de emergência, o torque 
+decresceu e se manteve entre 500 ft-lb e 400 ft-lb de torque, estando a aeronave em 
+descida, entre 5.000 ft e 4.000 ft de altitude, com velocidade indicada aproximada de 90 kt. 
+Disse, ainda, não se recordar de outros parâmetros mantidos durante a emergência e 
+que não houve tentativa de realizar os procedimentos de partida do motor em voo. 
+Finalizou relatando sobre a intenção de realizarem uma amerrissagem nas águas do 
+Rio Trombetas. Contudo, a impossibilidade de manter uma razão de planeio suficiente levou 
+ao pouso forçado em uma região de floresta. 
+O pouso forçado ocorreu em uma área distante 5,8 NM da rota inicial e 3,5 NM das 
+margens desse rio (Figura 22).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+32 de 41 
+ 
+Figura 22 – Croqui do acidente com a aeronave PT-MES. 
+Fonte: adaptado do Google Earth. 
+Paralelamente ao exposto, foi possível extrair e analisar dados factuais das ações da 
+tripulação e de parâmetros de voo durante a emergência, por meio da filmagem realizada 
+no interior da cabine. 
+Inicialmente, essa fonte de dados evidenciou que o PIC exerceu a função de PF, 
+enquanto o SIC alternava sua atenção entre as atribuições de PM e as orientações aos 
+passageiros acerca dos procedimentos de emergência e evacuação. 
+Por conseguinte, foi possível estimar que, com cinco segundos de filmagem, o 
+altímetro do PT-MES indicava 1.450 ft de altitude e o indicador de velocidade vertical 1.000 
+ft/min de razão de descida, aproximadamente (Figura 23). 
+ 
+Figura 23 – Frame de cinco segundos da filmagem, com o altímetro e o indicador de 
+velocidade vertical em destaque. 
+Com 18 segundos, estimou-se que o indicador de velocidade vertical registrava 
+aproximadamente 1.200 ft/min de razão de descida (Figura 24).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+33 de 41 
+ 
+Figura 24 – Frame com 18 segundos, com o indicador de velocidade vertical em 
+destaque. 
+Com 32 segundos, restou evidenciado que o altímetro indicava exatos 1.000 ft de 
+altitude (Figura 25). 
+ 
+Figura 25 – Frame com 32 segundos, com parcela do altímetro em destaque. 
+Com 61 segundos, foi possível estimar que o piloto cruzava, aproximadamente, 700 ft 
+de altitude (Figura 26). 
+ 
+Figura 26 – Frame com 61 segundos de filmagem, com o altímetro em destaque.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+34 de 41 
+Mediante o exposto, inferiu-se que houve uma variação de 750 ft de altura em 56 
+segundos, traduzindo uma razão de descida média aproximada de 800 ft/min, sendo 
+inexequível extrair outros dados factuais de parâmetros de voo ou de regime de motor. 
+Foi possível evidenciar também, com 58 segundos de filmagem, que a hélice operava 
+no seu passo bandeira durante a emergência, atestando que o PIC havia selecionado o 
+manete de hélice na posição FEATHER (Figura 27). 
+ 
+Figura 27 – Frame com 58 segundos, com uma das pás da hélice em destaque. 
+Adicionalmente, a filmagem do passageiro revelou uma luz vermelha acesa no painel 
+de alarmes do PT-MES durante a emergência. O processo de identificação dessa luz 
+considerou o seu posicionamento em relação às demais. Para tanto, todas as colunas de 
+luzes foram enumeradas em ordem crescente da esquerda para a direita (Figura 28). 
+ 
+Figura 28 – Frame com 16 segundos, com o painel de alarmes em destaque. 
+Ao confrontar essa captura de imagem com o painel de alarmes do manual da 
+aeronave, foi possível inferir que a luz vermelha EMERGENCY PWR LEVER estava acesa, 
+apontando que o manete de potência de emergência estava fora da posição NORMAL 
+(Figura 29).
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+35 de 41 
+ 
+Figura 29 – Painel de alarmes da edição original do manual da aeronave PT-MES. 
+Fonte: Brazilian Pilot’s Operating Handbook, Model 208B with PT6A-114A (675 SHP) 
+Engine, Original Issue – 1MAY1990, Revision 24, Section 7, AIRPLANE AND SYSTEM 
+DESCRIPTION, FUEL SYSTEM, p. 7-22. 
+Um último dado coletado a partir dessa filmagem evidenciou que o primeiro impacto 
+na copa das árvores ocorreu de asas niveladas e ângulo de arfagem ligeiramente positivo, 
+condizente com o procedimento de emergência descrito em manual. 
+Sobre o pouso de emergência sem potência, o POH da aeronave PT-MES trazia o 
+seguinte: 
+POUSO DE EMERGÊNCIA SEM POTÊNCIA DO MOTOR 
+1. Assentos, cintos de segurança, cintos de ombro - FIXAR 
+2. Velocidade – 100 KIAS (com flapes recolhidos) / 80 KIAS (com flapes estendidos) 
+3. Manete de potência – IDLE (mínima) 
+4. Manete de controle da hélice – FEATHER (bandeira) 
+5. Manete de condição de combustível – CORTAR 
+6. Interruptor da bomba de combustível – DESLIGADO 
+7. Chave de ignição – NORMAL 
+8. Interruptor de energia de emergência (se instalado) – DESLIGADO 
+9. Equipamentos não essenciais – DESLIGADOS 
+10. Válvula de corte de combustível – OFF (puxar) 
+11. Seletor dos tanques de combustível – OFF (um alarme sonoro soará) 
+12. Flapes - CONFORME NECESSÁRIO (RECOMENDADO TOTALMENTE) 
+13. Portas da tripulação – DESTRAVAR ANTES DO POUSO 
+14. Chave da bateria – DESLIGAR quando o pouso estiver assegurado 
+15. Toque no solo – LEVEMENTE CAUDA BAIXA 
+16. Freios – Aplicar 
+1.19. Informações adicionais. 
+Dados estatísticos coletados do Painel SIPAER evidenciaram que a empresa se 
+deparou com 18 eventos de segurança operacional em suas operações nos últimos 5 anos, 
+dentre os quais 3 acidentes, 6 incidentes graves, 8 incidentes e uma única ocorrência 
+anormal. 
+Algumas dessas ocorrências resultaram na emissão de Recomendações de 
+Segurança relacionadas à implementação de ações corretivas, em conformidade com os
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+36 de 41 
+RBAC 135 e 43, que englobaram, dentre outros assuntos, a necessidade de aperfeiçoar a 
+condução do processo de identificação e avaliação de riscos em suas atividades 
+operacionais e preconizado em seu MGSO. 
+Acerca das últimas inspeções da aeronave e do motor terem sido executadas pelo 
+mesmo mecânico e validadas pelo mesmo inspetor da OM do operador, o capítulo 14 
+Human Factors (fatores humanos), do Aviation Maintenance Handbook (manual de 
+manutenção de aviação) (FAA-H-8083-30A) da Federal Aviation Administration (FAA), 
+publicado em 2018 e vigente à época do acidente, abordava algumas peculiaridades sobre 
+a relação dos fatores humanos com a manutenção aeronáutica. 
+Esse documento descrevia a complacência como um estado de autossatisfação, 
+adquirido ao longo do tempo a partir de repetições constantes de determinada tarefa, com 
+potencial de ocasionar desatenção em trabalhos laborais críticos, mesmo quando havia 
+experiência acumulada. 
+Complementava que, especificamente na manutenção aeronáutica, tarefas repetitivas 
+de determinado item de inspeção poderiam ser negligenciadas ou ignoradas, 
+especialmente nos casos de o colaborador responsável já ter executado essas atividades 
+repetidas vezes sem nunca ter vivenciado uma falha. 
+O Guia da FAA concluía enfatizando que, para manter a segurança da aviação, era 
+fundamental que os profissionais de manutenção combatessem a complacência, mantendo 
+a atenção e a consciência sobre perigos, independentemente de sua expertise. 
+Sobre o pouso em emergência, o capítulo 18 do Airplane Flying Handbook (manual 
+de voo do avião) (FAA-H-8083-3C), de 26ABR2022, da FAA, citava que a chave para o 
+gerenciamento bem sucedido em uma emergência era aderir aos procedimentos 
+determinados pelos fabricantes das aeronaves. 
+Complementava, como forma de aprimoramento do conhecimento geral dos pilotos, a 
+descrição de recomendações genéricas acerca de procedimentos a serem adotados pelos 
+pilotos durante um pouso de emergência em região florestal. 
+Embora pousar em florestas não seja uma perspectiva confortável, as seguintes 
+diretrizes gerais ajudam a tornar a experiência viável. 
+- Use a configuração normal de pouso (flapes e trem de pouso baixados). 
+- Mantenha a velocidade em relação ao solo baixa, voando contra o vento. 
+- Faça contato com a menor velocidade indicada possível, mas não abaixo da 
+velocidade de estol. 
+- Evite o contato direto da fuselagem com troncos de árvores pesados. 
+[...] 
+- É ideal que o contato inicial com as árvores seja realizado de forma simétrica, 
+ambas as asas devem encontrar resistência igual nos galhos da árvore. 
+- Se o contato com tronco de árvores for inevitável após o avião estar no solo, é 
+melhor envolver ambas as asas simultaneamente, direcionando o avião entre duas 
+árvores devidamente espaçadas. No entanto, não tente esta manobra enquanto 
+ainda estiver no ar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo de transporte aéreo público não regular, de SNOX para a pista 
+da Aldeia Indígena Ayaramã, com dois pilotos e quatro passageiros a bordo, conduzido sob 
+os requisitos estabelecidos pelo RBAC 135 e pela Resolução n° 623 da ANAC.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+37 de 41 
+Os pilotos estavam qualificados e possuíam experiência no tipo de voo. 
+Não houve evidências de que as ações da tripulação tenham contribuído para a falha 
+experimentada em voo, ou mesmo agravado a situação após a constatação da pane. 
+Segundo os relatos do SIC e de acordo com os dados coletados no local do acidente, todos 
+os procedimentos operacionais previstos foram realizados, culminando em pouso forçado 
+em região florestal adversa. 
+A aeronave estava operando dentro dos limites de peso e balanceamento e todas as 
+suas escriturações estavam atualizadas. 
+Sobre os registros de manutenção, a última revisão geral do motor foi realizada por 
+uma OM terceirizada, em 27OUT2021, e não englobou os assessórios de alimentação de 
+combustível do motor.  
+A instalação do motor e de seus acessórios no PT-MES, após esse overhaul e a 
+emissão do último CVA da aeronave, ocorreu no dia 11DEZ2021, providenciado pela OM 
+do operador, tendo a aeronave sido considerada aeronavegável. 
+Todas as inspeções programadas ou corretivas subsequentes, da aeronave e do 
+motor, foram conduzidas pelo mesmo mecânico e validadas pelo mesmo inspetor dessa 
+OM e, segundo relatos, a empresa utilizou auxiliares de manutenção para apoiar os 
+mecânicos nessas inspeções.  
+Algumas dessas inspeções englobavam a checagem do estado geral de tubulações e 
+mangueiras de alimentação de combustível, ocasiões em que a aeronave foi considerada 
+aeronavegável, não havendo quaisquer assentamentos que evidenciassem discrepâncias 
+no tubo de pressão primária de combustível ou a troca desse componente. 
+Da análise dos destroços, verificou-se que o tubo de pressão primária de combustível, 
+PN 3034789, que direcionava o querosene de aviação a partir da FCU ao transmissor de 
+fluxo do motor, estava seccionado. Além disso, foi constatada a ausência do suporte que 
+deveria ancorar o conjunto desse tubo ao motor. 
+Os registros das escriturações da aeronave corroboraram a hipótese de ter havido 
+não conformidade de manutenção na montagem do motor e seus componentes antes da 
+instalação desse propulsor na aeronave em 11DEZ2021, na época dos procedimentos para 
+a emissão do último CVA. 
+Dessa forma, considerando a convergência entre os relatos dos ocupantes do PT-
+MES e essas circunstâncias evidenciadas pelos investigadores no sítio de destroços, 
+buscou-se envidar os esforços iniciais no propulsor e no tubo em questão. 
+Das análises e testes dos componentes internos e acessórios do motor, foi possível 
+inferir, em um primeiro momento, que as discrepâncias encontradas não tiveram relação 
+direta com o odor de combustível e a falha do motor experimentados em voo.  
+É provável que a trinca encontrada no conjunto da caixa de entrada de ar do 
+compressor tenha sido ocasionada pelos impactos da aeronave contra as árvores e o solo 
+durante o procedimento de pouso forçado. Além disso, a discrepância encontrada na 
+válvula de sangria do compressor, se experimentada em voo, resultaria em sinais distintos 
+do que foi presenciado pela tripulação, tendo sido descartada essa hipótese como fator 
+contribuinte para a perda de potência em voo. 
+Por conseguinte, uma segunda etapa de análise teve seu enfoque no tubo de pressão 
+primária de combustível, essencial à alimentação de combustível do motor, o qual foi 
+encontrado fraturado logo após o acidente. 
+Os exames visuais em laboratório apontaram que os ângulos das dobras desse item 
+não correspondiam aos ângulos de fabricação de 90° preconizados, evidenciando a
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+38 de 41 
+deformação do conjunto. Essa situação pode ter sido ocasionada pela imposição de 
+tensões mecânicas inadequadas no conjunto do tubo durante as suas inspeções e efetivo 
+manuseio procedidas pela OM do operador. 
+Os exames de MEV identificaram características condizentes com um processo de 
+fadiga do material aço inox, caracterizado por trincas iniciais de fadiga em ranhuras 
+circunferenciais da superfície externa do tubo, as quais se propagaram até uma região de 
+fratura final por sobrecarga. 
+Dessa forma, inferiu-se que as tensões cíclicas impostas repetidamente ao tubo de 
+combustível pela ausência do seu suporte de ancoragem, nos diversos voos anteriores, 
+produziram uma concentração de cargas excessivas em um único ponto da superfície do 
+componente. 
+Assim, a falha estrutural do tubo de pressão primária de combustível originou-se a 
+partir de um processo de fadiga, possivelmente nucleado por deformações mecânicas fora 
+dos parâmetros de projeto, com ruptura final por sobrecarga, culminando no vazamento de 
+combustível com forte odor dentro da aeronave e na falha do motor. 
+Sobre o exposto, embora os relatos tenham indicado que as práticas adotadas 
+seguiam os manuais do fabricante, evidências documentais corroboraram a hipótese de 
+que essa deformação tenha sido ocasionada por falhas procedimentais durante as ações 
+de manutenção conduzidas pela OM do operador e que envolveram o efetivo manuseio 
+desse tubo de combustível, como a montagem do motor e sua instalação na aeronave em 
+11DEZ2021. 
+Acrescenta-se que a deformação do conjunto e a ausência do seu suporte de 
+ancoragem eram condições que deveriam ter sido observadas nas inspeções e 
+manutenções realizadas pela OM do operador até o dia do acidente, denotando falhas 
+consecutivas nas tarefas de manutenção. 
+Importa destacar que, em conformidade com a legislação em vigor, os registros 
+referentes a esse componente aeronáutico não exigiam o controle por número de série e 
+nem de utilização por horas de voo ou tempo decorrido de instalação, condição que 
+impossibilitou a Comissão de Investigação SIPAER de identificar detalhadamente o seu 
+histórico de utilização.  
+Sobre o fato de as ações de manutenção do PT-MES terem sido executadas pelos 
+mesmos mantenedores, considerou-se a hipótese, corroborada pelo entendimento da FAA 
+sobre o tema, de que essas atividades repetitivas tenham gerado um estado de desatenção 
+desses agentes para com o tubo de pressão primária de combustível e o respectivo suporte. 
+Não obstante a impossibilidade de se aprofundar acerca da qualidade dos serviços de 
+manutenção executados pela OM do operador, a Comissão de Investigação SIPAER 
+buscou identificar outras condições latentes que pudessem estar relacionados às falhas 
+ativas já abordadas.  
+Sobre isso, apesar de a empresa do operador dispor de estrutura organizacional e 
+coletânea documental compatíveis com as atividades desenvolvidas, o seu SMS 
+apresentou inconsistências entre o que estava preconizado em manual e as ações 
+efetivamente executadas no âmbito da sua segurança operacional. 
+Foi possível evidenciar, por diversos registros documentais, que algumas ações 
+relacionadas aos processos de gerenciamento dos riscos e de garantia da segurança 
+operacional do operador, eram executadas sem fluxo adequado ou registros documentais 
+padronizados, com potencial de se tornarem ineficientes.  
+Essa circunstância dificultou identificar se os desempenhos dos processos eram 
+medidos e se as lições aprendidas a partir das análises realizadas eram efetivamente
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+39 de 41 
+consolidadas nos diversos setores da empresa, inclusive as lições provenientes das 
+ocorrências aeronáuticas anteriores do operador. 
+Acerca da supervisão da segurança operacional nas atividades da OM do operador, 
+salientou-se a ausência de registros que pudessem demonstrar a realização de auditorias 
+internas especificamente direcionadas aos processos e atividades do SMS.  
+Segundo dados coletados, essas auditorias seriam as principais ferramentas de 
+prevenção de ocorrências aeronáuticas, uma vez que, por meio delas, os perigos e os seus 
+riscos associados poderiam ser levantados, permitindo que as condições latentes e as 
+possíveis falhas ativas fossem identificadas e culminassem no reforço das defesas do SMS. 
+Ademais, o índice de reportes de segurança dos colaboradores da OM do operador 
+nos anos de 2021 e 2022 sugeriu a hipótese de haver um nível de atenção insuficiente para 
+com a mentalidade de segurança operacional desses colaboradores, haja vista o 
+considerável volume de horas voadas e ações de manutenção realizadas pela empresa. 
+Não obstante a preocupação com a segurança operacional em todas as esferas da 
+empresa identificada por meio dos documentos de segurança operacional, constatou-se 
+uma ineficiência na gestão de processos organizacionais cruciais para manter a segurança 
+em um nível aceitável, principalmente no escopo das atividades de manutenção, que pode 
+ter contribuído para o evento. Tais deficiências levantaram a hipótese de que havia falhas 
+de supervisão gerencial sobre o SMS do operador. 
+A associação dessas circunstâncias pode ter instaurado um cenário de condições 
+latentes nos processos da OM do operador, que permaneceram ocultas ao longo do tempo 
+e possivelmente levaram às falhas ativas nas atividades de manutenção, culminando no 
+colapso estrutural do tubo de pressão primária de combustível e na consequente falha do 
+motor em voo. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações MNTE e IFRA vigentes; 
+c) os pilotos estavam qualificados e possuíam experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) o SIC relatou que as condições meteorológicas estavam acima das mínimas para a 
+realização do voo; 
+h) a última revisão geral do motor foi realizada por uma empresa terceirizada, que 
+registrou em caderneta a ausência dos seus assessórios no recebimento do motor; 
+i) todas as ações de manutenção procedidas na aeronave e no motor, subsequentes 
+à última revisão geral até o dia do acidente, foram conduzidas pelos mesmos 
+profissionais da OM do operador e apoiadas por auxiliares de manutenção; 
+j) todas as ações de manutenção procedidas na aeronave e no motor, subsequentes 
+à última revisão geral até o dia do acidente, atestaram as suas condições de 
+aeronavegabilidade; 
+k) o tubo de pressão primária de combustível foi encontrado seccionado na primeira 
+inspeção visual do motor no local da ocorrência;
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+40 de 41 
+l) o suporte que ancoraria o tubo de pressão primária de combustível ao motor, para 
+evitar vibrações excessivas, não estava instalado; 
+m) exames laboratoriais apontaram uma deformação do conjunto do tubo de pressão 
+primária de combustível; 
+n) exames laboratoriais evidenciaram múltiplos locais de trincas de fadiga, iniciadas em 
+ranhuras circunferenciais da superfície externa do tubo, sugerindo a presença prévia 
+de concentradores de tensão na sua face exterior; 
+o) exames laboratoriais apontaram que as microtrincas de fadiga se propagaram até 
+uma região de fratura final por sobrecarga; 
+p) segundo relatos, durante o voo em rota, houve odor de combustível a bordo e perda 
+de potência do motor; 
+q) a tripulação executou um pouso de emergência em região florestal de difícil acesso; 
+r) a aeronave teve danos substanciais; 
+s) o SIC e quatro passageiros sofreram lesões leves; e 
+t) o PIC sofreu lesões fatais. 
+3.2. Fatores contribuintes. 
+- Manutenção da aeronave – contribuiu. 
+A deformação do tubo de pressão primária de combustível e a ausência do seu 
+suporte de ancoragem, associadas a inobservância dessas condições durante as 
+inspeções conduzidas pela OM do operador, denotaram inadequações dos procedimentos 
+de manutenção e traduziram ausência de conformidade com manuais e ordens técnicas, o 
+que contribuiu para o acidente em tela. 
+- Processos organizacionais – indeterminado. 
+Não obstante a preocupação com a segurança operacional em todas as esferas da 
+empresa identificada por meio dos documentos de segurança operacional, constatou-se 
+uma ineficiência na gestão de processos organizacionais cruciais para manter a segurança 
+em um nível aceitável, principalmente no escopo das atividades de manutenção, que pode 
+ter contribuído para o evento. 
+- Supervisão gerencial – indeterminado. 
+A condução deficiente de processos organizacionais conjecturou a hipótese de que 
+havia falhas de supervisão gerencial do SMS do operador. A associação dessas 
+circunstâncias pode ter instaurado um cenário de condições latentes nos processos da OM 
+do operador, que permaneceram ocultas ao longo do tempo e possivelmente levaram às 
+falhas de manutenção evidenciadas, culminando no colapso estrutural do tubo de pressão 
+primária de combustível e consequente falha do motor do PT-MES em voo. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”.
+
+A-103/CENIPA/2022 
+ 
+PT-MES 
+10SET2022 
+ 
+41 de 41 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-103/CENIPA/2022 – 01                                            Emitida em: 17/08/2026 
+Atuar junto à Piquiatuba Táxi Aéreo Ltda. (COM nº 0607-02/ANAC), a fim de assegurar que 
+os serviços de manutenção realizados pela empresa ocorram em conformidade com as 
+previsões dos Manuais e Programas de Manutenção estabelecidos pelos fabricantes. 
+A-103/CENIPA/2022 – 02                                            Emitida em: 17/08/2026 
+Divulgar os ensinamentos obtidos nesta investigação às Organizações de Manutenção 
+certificadas no modelo 208B, a fim de que os mesmos sejam utilizados nos eventos internos 
+de promoção da segurança operacional, objetivando alertar sobre a importância da 
+realização dos serviços de manutenção em conformidade com as previsões dos Manuais e 
+Programas de Manutenção estabelecidos pelos fabricantes. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 17 de agosto de 2026.

@@ -1,0 +1,402 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+21SET2022 
+- 
+17:51 (UTC) 
+ 
+SERIPA III 
+ 
+A-107/CENIPA/2022 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[CTOL] COLISÃO COM OBSTÁCULO DURANTE A DECOLAGEM E 
+POUSO    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+CAMPO DE FUTEBOL EM ÁREA 
+URBANA 
+ 
+ENGENHEIRO CALDAS 
+ 
+MG 
+ 
+19°11’15”S 
+042°02’36”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PR-ALX 
+ 
+ROBINSON HELICOPTER COMPANY 
+ 
+R44 II 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+ROTORFLY TÁXI AÉREO E SERVIÇOS AÉREOS 
+ESPECIALIZADOS LTDA. 
+ 
+TPX 
+ 
+TÁXI-AÉREO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+3 
+1 
+2 
+- 
+- 
+- 
+  
+Leve 
+Total 
+4 
+1 
+3 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-107/CENIPA/2022 
+ 
+PR-ALX 
+21SET2022 
+ 
+2 de 7 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Coronel Altino Machado (SBGV), Governador 
+Valadares, MG, com destino a uma área de pouso não cadastrada na cidade de Engenheiro 
+Caldas, MG, por volta das 17h36min (UTC), a fim de realizar transporte de pessoal, com 
+um piloto e três passageiros a bordo. 
+Durante a aproximação para o pouso, a aeronave colidiu contra uma rede elétrica, o 
+que resultou na perda de controle e, posteriormente, na colisão com o solo. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços da aeronave. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Helicóptero (PCH). Ele estava com a habilitação de Helicóptero Monomotor Convencional 
+(HMNC) e o seu Certificado Médico Aeronáutico (CMA) vigentes. 
+Verificou-se que a Caderneta Individual de Voo (CIV) digital do piloto não estava 
+atualizada, sendo os últimos voos registrados em 28FEV2021 e 02MAR2020. 
+A Instrução Suplementar (IS) Nº 61-001, Rev. D, vigente desde 01JUL2020, trazia o 
+seguinte texto com relação aos lançamentos das horas de voo na CIV digital: 
+5.1 Disposições Gerais 
+[...] 
+5.1.5 É da responsabilidade de cada piloto manter atualizadas sua CIV e sua CIV 
+Digital, bem como a veracidade de seu conteúdo. 
+De acordo com informações fornecidas pela empresa de táxi-aéreo operadora, o PIC 
+acumulava aproximadamente 1.474 horas totais de voo, das quais cerca de 1.065 horas 
+eram especificamente no modelo da aeronave envolvido na ocorrência. Os registros 
+constantes no Diário de Bordo da aeronave PR-ALX indicavam a realização de diversos 
+voos com participação do referido piloto. No entanto, tais lançamentos não constavam na 
+sua CIV digital. 
+Conforme previsto no Programa de Treinamento Operacional (PTO) do operador, o 
+PIC havia concluído o treinamento em Corporate Resource Management (CRM –
+
+A-107/CENIPA/2022 
+ 
+PR-ALX 
+21SET2022 
+ 
+3 de 7 
+treinamento de gerenciamento da corporação) em fevereiro de 2022, além do treinamento 
+periódico de solo e de voo para a aeronave R44, realizado em março do mesmo ano. 
+As Fichas de Avaliação de Piloto (FAP) relativas aos voos de exame de proficiência 
+para a revalidação da habilitação mais recentes não indicaram qualquer deficiência técnica 
+ou operacional que pudesse sugerir limitações quanto à proficiência ou à capacidade do 
+piloto para a condução segura da aeronave. 
+Após a checagem das evidências, a Comissão de Investigação SIPAER considerou 
+que a ausência de lançamento dos voos na CIV digital indicava apenas um lapso 
+documental, concluindo que o piloto atendia aos requisitos regulamentares, estando, 
+portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PR-ALX era um R44 II, de Serial Number (SN – número de série) 11473, 
+foi fabricada pela Robinson Helicopter Company, em 2006, e estava inscrita na Categoria 
+de Registro de Transporte Aéreo Não Regular (TPX). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula e motor estavam com as escriturações atualizadas. 
+Não foram detectadas falhas ou mau funcionamento dos sistemas da aeronave que 
+pudessem ter contribuído para o acidente em tela. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações adicionais 
+Tratava-se de um voo para transporte de passageiros, conduzido conforme o 
+Regulamento Brasileiro de Aviação Civil (RBAC) n°135, Emenda n° 12, que estabelecia os 
+requisitos para as operações de transporte aéreo público com aviões com configuração 
+máxima certificada de assentos para passageiros de até 19 assentos e capacidade máxima 
+de carga paga de até 3.400 kg (7.500 lb), ou helicópteros. 
+Na época da ocorrência, a aeronave operava segundo um contrato de intercâmbio 
+para 
+uso 
+compartilhado 
+entre 
+a 
+HRP 
+Serviço 
+Aéreo 
+Especializado 
+Ltda. 
+(Proprietária/Intercambiadora) e a Rotorfly Táxi Aéreo e Serviços Aéreos Especializados 
+Ltda. (Operadora/Intercambiada). O prazo do contrato era limitado, com início no dia 
+28JUN2022 (data da averbação junto ao Registro Aeronáutico Brasileiro – RAB) e 
+encerramento no dia 31DEZ2023. 
+Antes do voo, o operador encaminhou ao PIC, por meio de aplicativo de mensagens, 
+a rota a ser executada, bem como um gerenciamento de risco que contemplava aspectos 
+relacionados ao pouso, com destaque para a existência de cabos de alta tensão situados 
+nas proximidades do campo de futebol previsto para o pouso. 
+Entretanto, observou-se que o referido planejamento não foi integralmente 
+considerado pelo PIC, assim como o gerenciamento de risco antes do voo, tendo em vista 
+que o Plano de Voo apresentado previa o pouso na cidade de Açucena, MG, e não em 
+Engenheiro Caldas. 
+O local do novo pouso era cerca de 17 NM de SBGV, cujos Meteorological Aerodrome 
+Reports (METAR – reporte meteorológico de aeródromo) traziam as seguintes informações:  
+METAR SBGV 211700Z 12007KT 9999 SCT030 BKN080 32/18 Q1010= 
+METAR SBGV 211800Z 09006KT CAVOK 33/19 Q1009=
+
+A-107/CENIPA/2022 
+ 
+PR-ALX 
+21SET2022 
+ 
+4 de 7 
+Na mesma linha, observadores registraram, por meio de vídeos, a aproximação da 
+aeronave para pouso, sendo possível confirmar que a meteorologia estava adequada ao 
+voo sob Visual Flight Rules (VFR – regras de voo visual). 
+Durante a aproximação, a aeronave ingressou na perna do vento, com proa 
+aproximada de 315°, e, posteriormente, na perna base, com proa de 225°. Nessa trajetória, 
+o PIC não percebeu a presença de cabos de rede elétrica, e a aeronave os atingiu, 
+resultando na perda de controle e no subsequente impacto com o solo. A sequência do 
+evento é apresentada na Figura 2: à esquerda, a aeronave momentos antes da colisão com 
+a rede e, à direita, é captado o instante do impacto contra os cabos de alta tensão. 
+ 
+Figura 2 – Registro da aproximação da aeronave, com destaque para as torres de alta 
+tensão e o momento do impacto contra os fios. 
+A Robinson Helicopter Company (RHC) emitiu, em 1984, a Safety Notice (SN – aviso 
+de segurança) n° 16, que apresentava os riscos de voar próximo a linhas de alta tensão, 
+conforme pode ser observado na Figura 3. 
+ 
+Figura 3 – SN-16. 
+Fonte: RHC.
+
+A-107/CENIPA/2022 
+ 
+PR-ALX 
+21SET2022 
+ 
+5 de 7 
+Em tradução livre, a SN-16 mencionava que voar em direção a fios, cabos e outros 
+objetos era, de longe, a principal causa de acidentes fatais com helicópteros. Os pilotos 
+deviam estar constantemente atentos a esse perigo muito real. 
+Orientava ainda os pilotos para: 
+ 
+observar as torres, pois os fios não seriam vistos a tempo; 
+ 
+voar diretamente sobre as torres, quando cruzar as linhas de transmissão; 
+ 
+considerar os fios de aterramento menores, geralmente invisíveis, que ficam bem 
+acima dos fios maiores e mais visíveis;  
+ 
+fazer uma varredura constante do terreno elevado, em ambos os lados de sua rota 
+de voo, em busca de torres; e 
+ 
+sempre se manter a pelo menos 500 ft Above Ground Level (AGL – acima do nível 
+do solo), exceto durante a decolagem e o pouso. Mantendo-se sempre acima de 500 
+ft AGL, você pode virtualmente eliminar a principal causa de acidentes fatais. 
+No que tange à operação de pousos de helicópteros em áreas não cadastradas, o 
+RBAC 91, na seção 91.329, emenda n°3 de 14JUN2021, estabelecia o seguinte: 
+(a) Ressalvado o previsto no parágrafo 91.102(d) deste Regulamento, pousos e 
+decolagens de helicópteros em áreas não cadastradas podem ser realizados, sob 
+total responsabilidade do operador, desde que: 
+(1) a operação seja realizada: 
+(i) em áreas: 
+[...] 
+(B) cujo acesso do público esteja restringido; ou 
+(C) desabitadas, em que não haja demarcações ou construções no solo que 
+indiquem poder haver a presença de pessoas em um raio de 30 metros do ponto de 
+toque (exceto aquelas pessoas envolvidas com a operação); 
+(ii) onde a área de aproximação final e de decolagem e a área de toque estejam 
+livres de obstáculos ou animais que possam comprometer a segurança da 
+operação; e 
+[...] 
+(4) a operação seja realizada sob regras de voo VFR diurno e em condições VMC; 
+(5) o responsável pelo local tenha autorizado a operação ou, no caso de áreas 
+desabitadas, não a tenha proibido; e 
+(6) o operador realize um gerenciamento de risco de forma a garantir um nível 
+aceitável de risco à segurança da operação, da aeronave, de seus ocupantes e de 
+terceiros.  
+[...] 
+2. ANÁLISE (Comentários / Pesquisas) 
+O piloto possuía a licença de PCH e estava com a habilitação de HMNC, bem como 
+seu CMA, vigentes. Ele atendia aos requisitos regulamentares, estando, portanto, 
+qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas necessárias para a 
+realização do voo. 
+A manutenção da aeronave estava de acordo com os padrões estabelecidos pelo 
+fabricante e não foram detectadas falhas ou mau funcionamento dos sistemas da aeronave 
+que pudessem ter contribuído para o acidente em tela.
+
+A-107/CENIPA/2022 
+ 
+PR-ALX 
+21SET2022 
+ 
+6 de 7 
+Antes do voo, o operador encaminhou ao PIC a rota prevista, bem como um 
+gerenciamento de risco específico para o pouso, no qual constava a presença de cabos de 
+alta tensão nas proximidades do campo de futebol selecionado para a operação. Observou-
+se, entretanto, que tais informações podem não ter sido devidamente consideradas na 
+condução do voo, uma vez que o Plano de Voo apresentado indicava como destino uma 
+localidade distinta, situada no município de Açucena, MG. 
+Verificou-se, ainda, que a supervisão exercida pelo operador não se mostrou efetiva, 
+uma vez que se limitou ao repasse do gerenciamento de risco por meio de aplicativo de 
+mensagens, sem a adoção de medidas que assegurassem a plena ciência do PIC acerca 
+dos aspectos críticos da operação, notadamente a presença de cabos de alta tensão 
+próximos à área prevista para o pouso. 
+Nesse contexto, não foi evidenciado que o PIC estivesse efetivamente ciente da 
+existência de cabos de rede elétrica nas proximidades do local de pouso e, durante a 
+aproximação, não visualizou a presença dos fios, o que pode ter sido causado por uma 
+percepção seletiva (visão de túnel) na busca do local exato para pousar, resultando na 
+colisão da aeronave com a linha de alta tensão.  
+A SN-16, emitida pela RHC desde 1984, já apontava a colisão com fios como a 
+principal causa de acidentes fatais envolvendo helicópteros. Em razão dessa constatação, 
+a fabricante reforçava a importância de que operadores e pilotos considerassem 
+continuamente esse risco operacional.  
+Dentre outras recomendações, a RHC sugeria que os pilotos observassem 
+atentamente as torres de transmissão, por serem estruturas visivelmente mais fáceis de 
+identificar do que os fios em si, que muitas vezes não eram percebidos a tempo. 
+Adicionalmente, orientava para que os cruzamentos com linhas de transmissão fossem 
+realizados preferencialmente sobre as torres, reduzindo a possibilidade de contato com os 
+cabos. 
+Por fim, infere-se que o planejamento inadequado do voo, sem a devida consideração 
+do gerenciamento de risco, aliado à ineficiência da supervisão gerencial em assegurar que 
+o PIC tivesse plena ciência desses aspectos, foram fatores contribuintes para o acidente 
+em tela.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação HMNC vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) a aeronave decolou de SBGV com destino a cidade de Açucena, MG; 
+i) durante o voo, houve a mudança de destino para Engenheiro Caldas, MG; 
+j) durante a aproximação para o pouso, a aeronave colidiu com uma rede elétrica de 
+alta tensão, resultando na perda de controle e subsequente impacto contra o solo;  
+k) a aeronave teve danos substanciais; e
+
+A-107/CENIPA/2022 
+ 
+PR-ALX 
+21SET2022 
+ 
+7 de 7 
+l) o PIC e dois passageiros sofreram lesões leves e um passageiro saiu ileso. 
+3.2 Fatores Contribuintes 
+- Atenção – indeterminado; 
+- Percepção – indeterminado; 
+- Planejamento de voo – contribuiu; e 
+- Supervisão gerencial – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+O operador ampliou a interação com os pilotos contratados no tocante ao 
+gerenciamento de risco, com o propósito de assegurar que as informações fossem 
+plenamente compreendidas e consideradas na execução das operações.  
+Verificou-se que esse processo passou a receber maior atenção no âmbito da 
+empresa, incluindo casos em que voos foram redirecionados ou cancelados por não 
+atingirem o nível mínimo de segurança operacional estabelecido. 
+Em 9 de dezembro de 2025.

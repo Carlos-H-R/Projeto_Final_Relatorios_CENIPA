@@ -1,0 +1,923 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+05MAI2023 
+- 
+11:00 (UTC) 
+ 
+SERIPA V 
+ 
+A-075/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[ARC] CONTATO ANORMAL COM A PISTA 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO DE LAGES (SBLJ) 
+ 
+LAGES 
+ 
+SC 
+ 
+27°46’56”S 
+050°16’54”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-VKG 
+ 
+EMBRAER 
+ 
+EMB-820C 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+CORPO DE BOMBEIROS MILITAR DO ESTADO DE 
+SANTA CATARINA 
+ 
+ADE 
+ 
+INSTRUÇÃO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+2 
+2 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+2 
+2 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+2 de 17 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo de Lages (SBLJ), SC, por volta das 14h00min 
+(UTC), a fim de realizar um voo local, com dois pilotos a bordo. 
+Durante a realização de toque e arremetida em SBLJ, a aeronave tocou a pista com 
+os trens de pouso recolhidos. 
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) – Canadá, Estado de fabricação do motor. 
+ 
+Figura 1 – Registro da situação final do PT-VKG. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Ele estava com a habilitação de Avião Multimotor Terrestre (MLTE) vigente 
+e não possuía a habilitação de Instrutor de Voo – Avião (INVA). O seu Certificado Médico 
+Aeronáutico (CMA) estava vigente. 
+Não foi possível acessar a Caderneta Individual de Voo (CIV) física do PIC. A sua CIV 
+digital registrava um total de 1.030 horas, sendo 436 delas no modelo de aeronave desta 
+ocorrência. Contudo, ao se comparar os registros da CIV digital do PIC com o diário de 
+bordo da aeronave acidentada, verificou-se que a CIV digital dele não continha registros de 
+todos os voos feitos no PT-VKG.  
+Com base nos registros da CIV digital e do diário de bordo, verificou-se que os últimos 
+voos realizados pelo PIC na aeronave ocorreram em 18ABR2023, 01MAIO2023 e 
+02MAIO2023, tendo sido registrado um pouso em SBLJ em 02MAIO2023. 
+O piloto em instrução possuía a licença de Piloto Privado – Avião (PPR). Ele não 
+possuía habilitação de MLTE, mas a de Avião Monomotor Terrestre (MNTE) e o seu CMA 
+estavam vigentes. 
+Ele estava em fase de treinamento inicial para a obtenção da habilitação MLTE, 
+executada dentro do currículo do Curso de Comandante de Operações Aéreas (COA), 
+conforme Plano de Elevação do Corpo de Bombeiros Militar do Estado de Santa Catarina, 
+Unidade Aérea Pública (UAP) operadora da aeronave. 
+Não foi possível acessar a CIV física do piloto em instrução. Sua CIV digital registrava 
+um total de 41 horas e 40 minutos, sendo 4 horas e 20 minutos no modelo de aeronave 
+desta ocorrência.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+3 de 17 
+Contudo, ao se comparar os registros da CIV digital com o diário de bordo da aeronave 
+acidentada, verificou-se que nem todos os voos realizados no PT-VKG constavam na CIV 
+digital. Com base nos registros do diário de bordo, o piloto em instrução totalizava 6 horas 
+e 35 minutos na aeronave, tendo exercido a função de PF, na cadeira da esquerda, em 
+outras duas ocasiões, em 20ABR2023 e em 01MAIO2023.  
+Era a primeira vez que ele ocupava o assento dianteiro direito e exercia a função de 
+Pilot Monitoring (PM – piloto em monitoramento). 
+O restante de sua experiência, totalizando 37 horas e 21 minutos, foi acumulado em 
+aeronaves Cessna 150M Commuter, aeronave monomotora de asa alta e trem de pouso 
+triciclo fixo, cujo último voo havia sido realizado em 09ABR2022, aproximadamente um ano 
+antes do início das operações no PT-VKG. 
+O Regulamento Brasileiro da Aviação Civil (RBAC) nº 90, Requisitos para Operações 
+Especiais de Aviação Pública, vigente à época da ocorrência, Emenda nº 01, estabelecia, 
+em sua seção 90.29 (Requisitos do corpo docente da UAP), os critérios para atuação como 
+PIC e instrutores de voo em aeronaves. Um dos requisitos para que um piloto pudesse 
+atuar como instrutor de voo era a habilitação de Instrutor de Voo – Avião (INVA). 
+Contudo, o mesmo regulamento trazia a possibilidade de que pilotos sem essa 
+habilitação pudessem exercer a função de instrutor de voo eventual. Essa situação poderia 
+ocorrer em virtude da necessidade temporária de excepcional interesse público, a qual será 
+detalhada no item 1.7. Informações adicionais deste Relatório. A definição de instrutor de 
+voo contida no RBAC 90 estabelecia essa possibilidade, conforme destaca o trecho a 
+seguir:  
+Instrutor de voo em aeronave: piloto qualificado, segundo este Regulamento, e 
+responsável pelas instruções práticas realizadas em aeronave, conforme definido 
+neste normativo. Pode ou não possuir a habilitação de instrutor de voo (INVA/H) 
+emitida segundo o RBAC nº 61. 
+Em relação ao controle das horas de voo, o RBAC 90 estabelecia os seguintes 
+requisitos: 
+90.61 Controle de horas de voo dos pilotos da UAP 
+(a) A UAP deverá realizar o controle, por meio de registro e declaração individual, 
+das horas de voo dos pilotos nas operações especiais de aviação pública. O referido 
+controle deverá ser definido no MOP. 
+(b) O registro de horas de voo dos pilotos (piloto em comando ou piloto segundo em 
+comando) em operações especiais de aviação pública deverá ser computado de 
+forma integral. 
+(c) As declarações individuais de horas de voo dos pilotos devem ser íntegras e 
+conter: 
+(1) .... 
+ (d) A declaração individual de horas de voo emitida pela UAP é o documento de 
+comprovação de experiência de voo junto à ANAC. 
+(e) A UAP deverá expedir a declaração individual de horas de voo, segundo esta 
+seção, sempre que requerido pela ANAC ou a pedido do piloto. 
+Após a checagem das evidências, foi verificado que os pilotos atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-VKG era um EMB-820C (na versão NE-821) “Carajá”, de Serial 
+Number (SN – número de série) 820162, foi fabricada pela Embraer, em 1989, e estava 
+inscrita na Categoria de Registro de Administração Direta Estadual (ADE).
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+4 de 17 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motores e hélices apresentavam escriturações 
+desatualizadas, não constando os registros dos serviços de inspeção e manutenção 
+realizados na aeronave nos dias anteriores ao acidente, na cidade de Lages, onde ocorreu 
+seu último pouso. 
+A última inspeção realizada na aeronave registrada em caderneta foi a inspeção do 
+tipo “200 horas”, juntamente com a revalidação do CVA. Contudo, verificou-se, por meio de 
+Ordem de Serviço de Organização de Manutenção (OM), que a aeronave se encontrava 
+em SBLJ para a realização de inspeção do tipo “100 horas”, “MINOR” dos motores e 
+cumprimento de Diretrizes de Aeronavegabilidade (DA) emitidas pela Agência Nacional de 
+Aviação Civil (ANAC). 
+Devido ao fogo e à espuma utilizada para a contenção do incêndio após o acidente, o 
+diário de bordo ficou parcialmente danificado, sendo que algumas partes puderam ser 
+consultadas e outras não. 
+O Carajá era um avião monoplano, de asa baixa, construção metálica e trem de pouso 
+triciclo retrátil, com tripulação mínima de um piloto. Era derivado do modelo EMB-820C 
+“Navajo”, originalmente equipado com dois motores a pistão, sendo modificado, ainda em 
+fase de fabricação, para a versão NE-821, equipada com dois motores turboélice. 
+Os motores que equipavam a aeronave eram dois Pratt & Whitney PT6A-34, de SN 
+PCE57302 (motor direito) e PCE57325 (motor esquerdo), cada um com 550 HP de potência 
+e rotação máxima da hélice de 2.200 RPM. 
+Os motores da aeronave acionavam as duas bombas hidráulicas responsáveis pelo 
+funcionamento normal do sistema hidráulico. 
+Segundo o Manual de Operação (MO) MO-NE-821/001, revisão 10, de 19JUL2013, 
+em sua seção 7, Descrição e operação da aeronave e seus sistemas, a aeronave era 
+equipada com um trem de pouso triciclo, retrátil, acionado hidraulicamente e comandando 
+por uma seletora localizada no painel da aeronave.  
+Para operar o trem de pouso era necessário puxar a seletora do trem de pouso e levá-
+la para a posição EMBAIXO ou EM CIMA e, quando o trem de pouso atingisse a posição 
+selecionada, a alavanca seletora era forçada à posição neutra por meio de pressão 
+hidráulica. O Manual trazia que o retorno da seletora à posição neutra era uma indicação 
+de que as três pernas de força estavam completamente abaixadas ou completamente 
+recolhidas. 
+A aeronave possuía, ainda, um espelho instalado na lateral direita da carenagem do 
+motor esquerdo, que permitia ao piloto, sentado no assento dianteiro esquerdo, visualizar, 
+por meio do reflexo, a posição do trem de pouso auxiliar. 
+Ainda de acordo com o MO, o sistema do trem de pouso possuía um conjunto de luzes 
+indicadoras de posição, que era constituído por uma luz vermelha e três luzes verdes, todas 
+instaladas no painel de instrumentos, ao lado direito da seletora do trem de pouso.  
+A luz vermelha indicava quando o trem de pouso estava em trânsito, entre as posições 
+travado em cima e travado embaixo, e as três luzes verdes indicavam quando cada uma 
+das três pernas do trem de pouso estava travada embaixo. Esse sistema possuía uma 
+buzina de alarme que soava se pelo menos um dos manetes de potência fosse reduzido 
+para menos de 78% de Ng, parâmetro que correspondia à rotação do gerador de gases, e 
+o trem de pouso não estivesse travado embaixo.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+5 de 17 
+Segundo relato dos pilotos, a buzina do trem de pouso estava inoperante há algumas 
+semanas, sendo que tal inoperância já havia passado por tentativa de reparo, porém, sem 
+sucesso. Não foram encontrados registros de tentativas de reparo da buzina nas 
+cadernetas da aeronave. Apesar da degradação do diário de bordo, foi possível constatar 
+que não havia registros, no campo “situação técnica da aeronave”, informando sobre pane 
+na buzina do trem de pouso.  
+O fabricante da aeronave não havia emitido uma Master Minimum Equipment List 
+(MMEL – lista mestra de equipamentos mínimos), assim como a UAP não havia 
+desenvolvido uma Minimum Equipment List (MEL – lista mínima de equipamentos), 
+documentos destinados a orientar a operação da aeronave com equipamentos inoperantes. 
+1.4. Exames, testes e pesquisas 
+Em razão da degradação do sistema elétrico, decorrente do fogo que se iniciou no 
+interior da aeronave após o pouso com o trem de pouso recolhido, não foi possível realizar 
+testes funcionais do sistema para verificação de sua operação. 
+As bombas do sistema hidráulico foram submetidas a testes em bancada para 
+verificação de seu funcionamento, não sendo identificadas evidências de mau 
+funcionamento que pudessem ter contribuído para a ocorrência. 
+Apesar de não ter sido possível realizar testes funcionais no trem de pouso da 
+aeronave, em função da degradação do sistema elétrico, foram realizadas verificações 
+visuais nos componentes mecânicos e hidráulicos desse sistema, não tendo sido 
+encontradas evidências de mau funcionamento, tais como vazamentos, travamentos, 
+rompimentos, entre outros. 
+1.5. Informações meteorológicas 
+Não havia Meteorological Aerodrome Report (METAR – reporte meteorológico de 
+aeródromo) disponível no aeródromo em que ocorreu o acidente. Contudo, foi reportado 
+pelo PIC e por observadores em solo que, na hora da ocorrência, as condições 
+meteorológicas estavam propícias ao voo sob Visual Flight Rules (VFR – regras de voo 
+visual). 
+O PIC relatou ainda que, apesar de condições favoráveis ao voo sob VFR, havia 
+algumas nebulosidades na região da perna do vento do aeródromo e, visando manter-se 
+no circuito em Visual Meteorological Conditions (VMC – condições meteorológicas visuais), 
+precisou realizar o circuito de tráfego mais próximo do aeródromo do que de costume, de 
+forma a manter uma visualização constante da pista durante o circuito de tráfego. 
+1.6. Informações operacionais 
+Tratava-se de um voo local conduzido conforme o RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis.  
+A aeronave foi deslocada do Aeródromo Hercílio Luz (SBFL), Florianópolis, SC, para 
+SBLJ, no dia 02MAIO2023, para execução de serviços de inspeção por OM. 
+Após a finalização dos serviços, deveria ser realizado um voo de verificação por uma 
+tripulação da UAP e, na sequência, essa mesma tripulação deveria conduzir a aeronave 
+até Goiânia, GO, sob os requisitos do RBAC 90 – Operações Especiais de Aviação Pública, 
+Emenda nº 01. 
+Foi relatado que, no dia da ocorrência, havia poucos pilotos disponíveis na UAP para 
+realizar o voo até Goiânia em virtude de afastamentos de tripulantes por motivos de saúde, 
+licença paternidade ou envolvimentos em outras operações correntes. Devido a essa
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+6 de 17 
+situação, o piloto em instrução foi selecionado para realizar os voos, junto com o PIC, para 
+atendimento do requisito de tripulação mínima para aviões estabelecido no RBAC 90. 
+O RBAC 90, em sua subparte C, seção 90.21 – Requisitos gerais para tripulação, 
+trazia: 
+[...] 
+(f) Exceto como previsto nos parágrafos (g), (h) e (i) desta seção, a tripulação 
+operacional para aviões deverá ser composta por, no mínimo: 
+(1) 
+um piloto em comando, segundo a seção 90.23 deste Regulamento; 
+(2) 
+um piloto segundo em comando, segundo a seção 90.25 deste 
+Regulamento; 
+[...] 
+(i) As seguintes operações são regidas sob o RBAC n° 91, de forma que os 
+requisitos de tripulação devem observar o previsto naquele regulamento: 
+(1) voos de treinamento; 
+(2) voos de manutenção; 
+[...] 
+O PIC atendia aos requisitos estabelecidos na seção 90.23, Requisitos para exercício 
+da função de piloto em comando. 
+O RBAC 90, em sua seção 90.25, Requisitos para exercício da função de piloto 
+segundo em comando, trazia: 
+(a) São requisitos mínimos para exercício da função de piloto segundo em 
+comando em aeronaves certificadas com tripulação mínima de 1 (um) piloto 
+(single-pilot): 
+[...] 
+(4) ser detentor da habilitação de categoria, tipo e/ou classe válida, para 
+aeronave em que irá exercer a função; 
+[...] 
+Os relatos ainda deram conta de que a realização do voo de verificação com a 
+presença do piloto em instrução serviria para que ele ganhasse experiência e acumulasse 
+horas de voo. Além disso, tal prática era realizada visando economia de horas de voo pela 
+UAP. 
+Os pilotos chegaram ao aeródromo por volta das 13h00min (UTC) para a realização 
+do voo. Nessa ocasião, o piloto em instrução ocupou o assento dianteiro direito e exerceu 
+as funções de PM pela primeira vez. 
+O PIC ocupava o assento dianteiro esquerdo, exercendo a função de Pilot Flying (PF 
+– piloto que opera), sendo também responsável pela instrução de voo do outro piloto. 
+Os pilotos reportaram que os procedimentos de acionamento dos motores e 
+verificações antes da decolagem foram realizados conforme padronização da UAP, não 
+sendo detectada qualquer anormalidade, inclusive no recolhimento do trem de pouso após 
+a decolagem. 
+Foi relatado ainda que a tripulação manteve a escuta da frequência de coordenação 
+livre (123,450 MHz), utilizada em SBLJ, bem como da frequência 131,100 MHz do 
+Aeródromo Ricardo Sell Wagner – Regional da Serra Catarinense (SNCP), Correia Pinto, 
+SC, visando à segurança da aeronave, em razão da proximidade com SBLJ. Ainda 
+relataram que a frequência de SNCP estava com um forte ruído que atrapalhava a 
+comunicação entre os tripulantes.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+7 de 17 
+A decolagem foi realizada da pista 35 de SBLJ, e a aeronave entrou no circuito de 
+tráfego para realizar treinamento de toque e arremetida. 
+A lista de verificações da aeronave constante no Standard Operating Procedures 
+(SOP – procedimentos operacionais padrão) Nr 16, Operação Carajá, Emenda nº 02, 
+emitido pela UAP e em vigor na data do acidente, contemplava os procedimentos aplicáveis 
+às diversas fases do voo, incluindo a lista de verificações BEFORE LANDING (antes do 
+pouso).  
+Nessa lista, constava o item referente ao baixamento do trem de pouso, com 
+velocidade máxima de 154 kt, bem como a verificação do trem de pouso na posição 
+embaixo, por meio da indicação das três luzes verdes acesas, conforme Figura 2. 
+ 
+Figura 2 – Lista de verificações BEFORE LANDING do SOP Nr 16. 
+Já o Manual de Operação trazia a seguinte lista de verificações “ANTES DA 
+ATERRAGEM”: 
+ 
+Figura 3 – Lista de verificações “ANTES DA ATERRAGEM” do MO da aeronave. 
+O baixamento do trem de pouso em uma aeronave implica em reações mecânicas e 
+aerodinâmicas que podem ser percebidas pela tripulação. Entre essas, destacam-se os 
+ruídos provenientes do acionamento do sistema, o aumento do ruído aerodinâmico 
+decorrente do escoamento de ar ao redor dos trens de pouso e a redução da velocidade da 
+aeronave em função do incremento de arrasto. 
+Foi relatado que pouco antes do momento do toque, a tripulação verificou que as luzes 
+de indicação de posição do trem de pouso não estavam acesas. Contudo, a aeronave 
+estava muito próxima do solo e sem velocidade suficiente para realizar uma arremetida.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+8 de 17 
+Câmeras de segurança do aeródromo registraram o pouso. As imagens permitiram 
+observar que a aeronave realizou a aproximação final e tocou a pista com o trem de pouso 
+recolhido. 
+Foi possível observar, ainda, que mecânicos da aeronave, que acompanhavam o voo 
+a partir do solo, perceberam essa condição e correram em direção à pista, acenando para 
+a aeronave na tentativa de alertar os tripulantes. 
+ 
+Figura 4 – Imagem obtida de câmera de segurança do aeródromo mostrando o pouso da 
+aeronave (círculo vermelho) e mecânicos acenando para a aeronave (círculos amarelos). 
+O primeiro contato com a pista ocorreu por meio das hélices, a aproximadamente 500 
+metros da cabeceira 35, tendo a aeronave percorrido cerca de 230 metros em contato com 
+o solo até a parada total. O contato das hélices com o solo resultou em marcas na pista, 
+bem como em danos às hélices e à parte inferior da fuselagem. 
+ 
+Figura 5 – Vista da hélice direita da aeronave mostrando os danos causados pelo toque 
+com o solo.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+9 de 17 
+ 
+Figura 6 – Vista da parte inferior da fuselagem da aeronave mostrando os danos 
+causados pelo toque com o solo. 
+A tripulação relatou ter desligado bombas, geradores, luzes e baterias após a parada 
+da aeronave. 
+O atrito da fuselagem com o solo ocasionou um incêndio no seu interior, resultando 
+em danos à cabine, ao sistema elétrico e a alguns documentos da aeronave. 
+O Corpo de Bombeiros esteve presente no local para realizar a contenção do fogo. 
+Após a contenção do fogo, a aeronave foi içada e removida para um hangar em SBLJ, 
+com o objetivo de possibilitar a liberação das operações no aeródromo. Antes do içamento, 
+foi possível verificar que a seletora do trem de pouso estava na posição embaixo, não tendo 
+retornado à posição neutra. O içamento foi registrado em vídeo, sendo possível observar 
+que o trem de pouso baixou quando a aeronave foi erguida. 
+1.7. Informações adicionais 
+O Aeródromo SBLJ era público, possuía cabeceiras 17 e 35, com pista asfaltada de 
+1.532 m de comprimento por 30 m de largura, sendo compatível com a operação do tipo de 
+aeronave do acidente. 
+O Batalhão de Operações Aéreas (BOA) do Corpo de Bombeiros Militar do Estado de 
+Santa Catarina era responsável por operações aéreas de emergência e resgate, 
+conduzidas sob o RBAC 90. 
+O treinamento e elevação operacional dos seus tripulantes seguia um Programa de 
+Ascensão Técnica (PAT) e um Programa de Treinamento Operacional (PTO) que, conforme 
+o RBAC 90, requeriam aprovação da UAP e da ANAC. 
+O PTO para os pilotos de aeronaves de asa fixa era dividido em cinco estágios de 
+voo, começando pelo estágio Alpha, mais básico, indo até o estágio Echo, mais avançado. 
+Antes do início de cada estágio, era realizado um Conselho de Voo, no qual outros 
+tripulantes assessoravam o Comandante do BOA quanto à progressão dos pilotos para o 
+estágio seguinte. 
+Sobre o estágio Alpha, o foco central era garantir que o piloto em instrução atingisse 
+os requisitos mínimos de conhecimento técnico e proficiência prática, tornando-se capaz 
+de realizar manobras e procedimentos normais e de emergência de acordo com os padrões 
+de segurança do fabricante, da ANAC e da UAP. 
+O Programa trazia ainda o currículo de solo e de voo para o processo de treinamento 
+inicial para a obtenção da habilitação MLTE, no qual constavam a carga horária do curso,
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+10 de 17 
+os componentes curriculares, os assuntos que deveriam ser apresentados em solo e as 
+Fichas de Acompanhamento e Desempenho Teórico (FIADT) e de Voo (FIADV), que 
+continham os exercícios que deveriam ser contemplados em cada um desses voos. 
+O PTO não trazia em seu texto, ou nas FIADV, orientações sobre qual assento o piloto 
+em instrução e o instrutor deveriam ocupar, bem como não trazia orientações no tocante à 
+realização de voos locais ou em rota para o cumprimento das FIADV e seus exercícios. 
+O Programa estabelecia também os requisitos para que pilotos pudessem atuar como 
+instrutor de voo. Entre esses requisitos não se encontrava a necessidade de que o piloto 
+possuísse a habilitação INVA. 
+Na letra (f) da seção 90.241 do RBAC 90 havia a previsão de que a expedição da 
+habilitação de INVA dependia de requerimento da própria UAP:  
+90.241 Treinamento de instrutor: requisitos gerais 
+(a) Os programas de treinamento para instrutor de solo e instrutor de voo (em 
+aeronave e em FSTD) da UAP estarão sujeitos às aprovações da ANAC e os 
+procedimentos previstos na seção 90.155 deste Regulamento. 
+(b) Os programas de treinamento dos profissionais da UAP que irão ministrar 
+instruções para os treinamentos especiais não estarão sujeitos à aprovação da 
+ANAC. 
+(c) Não obstante o previsto na seção 90.253 deste Regulamento, no tocante ao 
+exame de observação de instrutor a cada 24 (vinte e quatro) meses, é facultada à 
+UAP a realização do treinamento periódico para instrutores. 
+(1) .... 
+(d) Conforme atribuição específica da UAP, os currículos de treinamento poderão 
+ser complementados com instruções de solo e de voo, exercícios práticos ou outros 
+procedimentos julgados pertinentes pelo órgão ou ente público. 
+(e) O instrutor de voo em aeronave e em FSTD poderá ministrar instrução prática 
+de voo em até dois modelos de aeronaves. 
+(f) A ANAC poderá expedir a habilitação relativa à operação de INVA/H, segundo o 
+RBAC nº 61, desde que o programa de treinamento da UAP esteja aprovado pela 
+ANAC e contenha os componentes curriculares, manobras e carga horária 
+estabelecidos em regramento específico da ANAC. 
+Entretanto, a seção 90.29, ao estabelecer os requisitos para exercer a função de 
+instrutor de voo, requeria a habilitação de INVA, conforme a seguir transcrito: 
+90.29  Requisitos do corpo docente da UAP 
+a).... 
+.... 
+d) São requisitos mínimos para exercício da função de instrutor de voo em aeronave: 
+(1) ser profissional de notória especialização no componente curricular em que irá 
+ministrar instrução, segundo este Regulamento; 
+(2) estar designado pelo órgão ou ente público para ministrar instrução; 
+(3) ser piloto em comando na aeronave em que irá ministrar instrução segundo a 
+seção 90.23 deste Regulamento; 
+(4) ter concluído o treinamento completo de instrutor da UAP, segundo a seção 
+90.243 deste Regulamento; 
+(5) estar com habilitação válida, na aeronave em que irá ministrar instrução; 
+(6) estar com habilitação IFRA/H válida, no caso de instruções IFRA/H; 
+(7) estar com habilitação INVA/H válida, no caso de instruções INVA/H; 
+(8) estar com habilitação PAGA/H válida, no caso de instruções PAGA/H; e
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+11 de 17 
+(9) estar com habilitação LPQA/H válida, no caso de instruções LPQA/H. 
+A excepcionalidade de uso de instrutor sem a habilitação de INVA estava descrita na 
+seção 90.153 do RBAC 90: 
+90.153 Regras especiais 
+(a) Além das UAP, as seguintes entidades estão aptas a realizar os treinamentos, 
+exames teóricos e práticos previstos neste Regulamento: 
+(1) CTAC certificados conforme o RBAC nº 142; 
+(2) CIAC certificados conforme o RBAC nº 141; (Redação dada pela Resolução nº 
+695, de 09.11.2022) 
+(3) o fabricante da aeronave; 
+(4) a UAP internacional; ou 
+(5) as Forças Armadas ou autoridade de investigação SIPAER. 
+(b) A UAP poderá utilizar como instrutores de solo e de voo militares das Forças 
+Armadas ou pilotos em comando com comprovada experiência e qualificados nos 
+termos do RBAC nº 61 caso tenha adquirido um novo modelo de aeronave ou inclua 
+uma nova operação. 
+(1) O prazo de que trata o parágrafo (b) desta seção não poderá exceder 6 (seis) 
+meses para instrutores estrangeiros, contados a partir da data de início do referido 
+treinamento. 
+De acordo com relatos e Atas dos Conselhos de Voo do BOA, os tripulantes 
+envolvidos no acidente eram reconhecidos como profissionais íntegros, tranquilos, 
+comprometidos e de fácil convivência, mantinham uma boa relação entre si e viviam um 
+período favorável em suas vidas pessoais. 
+O Relato de Aviação Civil (RELAC) nº 07/BOA/CBMSC/2023, emitido pelo BOA em 
+09JAN2023, tratava de uma situação de desbalanceamento de combustível nas asas após 
+manutenção. 
+Nesse contexto, foram recomendadas ações corretivas com vistas à mitigação do 
+risco, entre as quais se destacava a designação de pilotos experientes para a realização 
+de voos de retorno de manutenção e a execução de um voo local, em condições visuais, 
+no aeródromo do centro de manutenção. 
+O RBAC 90, em sua Subparte F, aeronaves, manutenção, manutenção preventiva, 
+reconstrução e alteração, trazia na seção 90.87, Equipamentos e instrumentos inoperantes, 
+o seguinte texto: 
+90.87 Equipamentos e instrumentos inoperantes 
+(a) As operações especiais de aviação pública deverão ser conduzidas por 
+aeronaves com todos os equipamentos e instrumentos operantes, exceto se 
+atendidos os requisitos para uso da MEL estabelecidos no RBAC nº 91. 
+Já o RBAC 91, em sua seção 91.213, Equipamentos e instrumentos inoperantes, 
+trazia os seguintes requisitos para o uso da MEL: 
+91.213 Equipamentos e instrumentos inoperantes 
+(a) Exceto como previsto no parágrafo (d) desta seção, somente é permitido decolar 
+com uma aeronave civil com equipamentos ou instrumentos instalados inoperantes 
+se as seguintes condições forem atendidas: 
+(1) exista a bordo da aeronave uma Lista de Equipamentos Mínimos (MEL) 
+desenvolvida pelo operador da aeronave; 
+(2) a MEL tenha sido aprovada pela ANAC. Essa aprovação pode ser requerida pelo 
+detentor do certificado de aeronavegabilidade da aeronave. Para efeitos legais, uma 
+MEL desenvolvida pelo operador e aprovada pela ANAC constitui um certificado 
+suplementar de tipo da aeronave;
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+12 de 17 
+(3) a MEL deve: 
+(i) ser preparada de acordo com as limitações especificadas no parágrafo (b) desta 
+seção; e 
+(ii) prover procedimentos e métodos para a operação da aeronave com 
+equipamentos e instrumentos inoperantes; 
+(4) os registros do livro de manutenção de bordo contenham informações ao piloto 
+sobre equipamentos e instrumentos inoperantes; e 
+(5) a aeronave seja operada segundo todas as condições aplicáveis e limitações 
+contidas na MEL. 
+[...] 
+2. ANÁLISE 
+O PIC possuía a licença de PCM e estava com a habilitação de MLTE e com o CMA 
+vigentes. Apesar de o RBAC 90 estabelecer como requisito a habilitação de INVA para que 
+pilotos pudessem atuar como instrutores de voo na UAP, o mesmo regulamento previa, em 
+caráter excepcional, a possibilidade de que pilotos sem essa habilitação pudessem ser 
+instrutores eventuais, em virtude de necessidade temporária de excepcional interesse 
+público. 
+Observou-se que o PTO da UAP não exigia a habilitação de INVA para a atuação 
+como instrutor, utilizando como prática recorrente uma condição prevista como excepcional 
+no regulamento. Essa condição evidenciou que os processos internos de instrução de voo 
+estavam inadequadamente estruturados em relação aos requisitos regulamentares 
+aplicáveis, que a UAP não assegurou que as atividades de instrução fossem conduzidas 
+em conformidade com esses requisitos e que o sistema de apoio à instrução de voo era 
+insuficiente para garantir o nível de qualificação necessário aos instrutores, podendo ter 
+contribuído para o acidente. 
+O piloto em instrução possuía a licença de PPR, seu CMA estava vigente e ele estava 
+em instrução para a obtenção da habilitação MLTE. 
+Verificou-se que a operação se tratava de um voo local de verificação realizado após 
+a manutenção, sob os requisitos do RBAC 91, Emenda nº 03, que exigia como tripulação 
+mínima apenas um piloto. 
+Contudo, a oportunidade do voo local para verificação foi aproveitada para que o piloto 
+em instrução ganhasse experiência e acumulasse horas, como em um voo de instrução. 
+Ocorre que, sendo a operação classificada como voo de verificação após manutenção, o 
+piloto em instrução não possuía a habilitação necessária para exercer função de tripulante 
+a bordo e, consequentemente, não poderia acumular horas de voo nessa condição.  
+Essa situação evidenciou uma inadequação no planejamento gerencial da UAP, no 
+tocante à alocação de recursos humanos para o desenvolvimento das atividades 
+operacionais, podendo ter contribuído para o acidente. 
+No que se refere à preparação do voo, os tripulantes informaram que os 
+procedimentos normais de verificação no solo foram realizados conforme a padronização 
+da UAP. 
+Conforme relatado e observado nos registros das câmeras de segurança do 
+aeródromo, as condições meteorológicas estavam acima das mínimas para a realização do 
+voo. Contudo, foi relatado que a aeronave realizou um circuito de tráfego mais próximo da 
+pista do que o habitual, em função da nebulosidade presente na perna do vento. 
+Essa alteração, caracterizada pela redução do circuito de tráfego, diminuiu o tempo 
+disponível para a realização das verificações necessárias antes do pouso, o que pode ter
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+13 de 17 
+interferido na execução dos procedimentos pela tripulação. Dessa forma, considerou-se 
+que a condição meteorológica presente influenciou a operação da aeronave, podendo ter 
+contribuído para a ocorrência. 
+O piloto em instrução possuía menos de 7 horas de experiência na aeronave, tendo 
+realizado voos nela em apenas outras duas ocasiões. Além disso, era a primeira vez que 
+ele ocupava o assento dianteiro direito e exercia as funções de PM. Sua experiência prévia 
+totalizava cerca de 37 horas de voo em aeronaves de trem de pouso fixo, realizadas, 
+aproximadamente, um ano antes da ocorrência. 
+Considerando esses aspectos, é possível considerar que a pouca experiência do 
+piloto em instrução, associada à limitada experiência em aeronaves de trem de pouso 
+retrátil, como o EMB-820C, e à inexperiência na função de PM, pode ter contribuído para a 
+não observância dos procedimentos normais de pouso, em especial no que se refere ao 
+baixamento e conferência do trem de pouso previsto na lista de verificações BEFORE 
+LANDING, podendo ter contribuído para a ocorrência. 
+Observou-se, ainda, que a mudança de posição do piloto em instrução para a cadeira 
+da direita, que até então havia exercido apenas a função de PF na cadeira da esquerda, 
+pode ter gerado um conflito de papéis, de forma que a divisão de tarefas entre instrutor e 
+piloto em instrução não tenha considerado adequadamente as limitações de conhecimento 
+do piloto em instrução em relação às atribuições do PM. Essa condição pode ter resultado 
+em insegurança e em uma execução inconsistente da lista de verificações. 
+Adicionalmente, essa divisão de tarefas pode ter contribuído para o aumento da carga 
+de trabalho do instrutor, que, ao mesmo tempo em que monitorava o desempenho do piloto 
+em instrução, precisava executar suas próprias atribuições, reduzindo o tempo disponível 
+para tarefas essenciais de verificação e controle. 
+Dessa forma, admitiu-se a possibilidade de que a atuação do piloto em instrução no 
+assento dianteiro direito, exercendo a função de PM sem familiarização prévia com a 
+posição, tenha impactado a dinâmica da equipe, comprometendo a adequada execução 
+das tarefas atribuídas e podendo ter contribuído para o acidente.  
+Observa-se ainda que a ausência de instruções claras sobre qual assento deveria ser 
+ocupado e quais funções deveriam ser realizadas pelos tripulantes, bem como qual tipo de 
+voo deveria ser realizado para o cumprimento de cada uma das FIADV, caracterizou uma 
+falha na elaboração do PTO. Apesar de não ter contribuído para a ocorrência, é importante 
+que a UAP elabore seu PTO com a exposição de tais informações de forma clara para 
+facilitar o aprendizado do piloto em instrução e garantir a padronização da instrução. 
+A tripulação relatou que, durante todo o voo, manteve a escuta da frequência livre e 
+da frequência de coordenação de SNCP, em razão da proximidade com o Aeródromo de 
+Lages, com o objetivo de incrementar a consciência situacional. 
+Contudo, a presença de ruído na frequência de SNCP pode ter se configurado como 
+fator de distração, interferindo na coordenação de cabine e na adequada execução das 
+verificações pertinentes ao voo, especialmente durante a fase de pouso, podendo ter 
+contribuído para a ocorrência. 
+O SOP da aeronave, emitido pela UAP, continha uma lista de verificações BEFORE 
+LANDING que incluía o baixamento do trem de pouso da aeronave, seguido da verificação 
+das três luzes verdes de indicação do trem de pouso embaixo. Por sua vez, o Manual de 
+Operação, emitido pelo fabricante, apresentava uma lista de verificações equivalente que, 
+além das luzes indicadoras, orientava a checagem da posição do trem de pouso do nariz 
+através do espelho localizado no lado direito da carenagem do motor esquerdo.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+14 de 17 
+Conforme observado nas imagens das câmeras de segurança do aeródromo, a 
+aeronave realizou a aproximação final e o toque na pista com o trem de pouso recolhido. 
+Nesse contexto, há a possibilidade de que a tripulação não tenha realizado o baixamento 
+do trem de pouso e a não realização dos cheques de aproximação e pouso impediu que a 
+ausência das três luzes verdes indicadoras da posição do trem baixado fosse identificada, 
+evidenciando uma inobservância dos procedimentos operacionais estabelecidos. 
+De forma semelhante, evidenciou-se que a verificação da posição do trem de pouso 
+do nariz por meio do espelho também não foi realizada, visto que esse procedimento 
+permitiria identificar que o trem não se encontrava abaixado, o que, em condições normais, 
+impediria o prosseguimento para o pouso. 
+Assim, observou-se que a ausência no SOP da UAP da orientação para a verificação 
+visual da posição do trem de pouso por meio do espelho, conforme previsto no MO do 
+fabricante, caracterizou uma falha em um sistema de apoio à operação. Essa falha 
+contribuiu para a ocorrência, ao retirar uma camada adicional de conferência após o 
+baixamento do trem de pouso. 
+Após a parada sobre a pista, iniciou-se um incêndio que foi combatido pelo Corpo de 
+Bombeiros. Os danos decorrentes do fogo atingiram o sistema elétrico da aeronave, o que 
+impossibilitou a realização de testes funcionais completos do sistema de trem de pouso. 
+Contudo, não foram identificados indícios de mau funcionamento mecânico ou 
+hidráulico do sistema de trem de pouso. Adicionalmente, as bombas do sistema hidráulico 
+foram submetidas a testes, não sendo identificadas evidências de mau funcionamento que 
+pudessem ter contribuído para a ocorrência.  
+Esses elementos afastaram a hipótese de falha sistêmica do trem de pouso, à exceção 
+da buzina de advertência, cuja inoperância já havia sido relatada. 
+No vídeo que registrou o içamento da aeronave, observou-se que, à medida que ela 
+era erguida, os trens de pouso se deslocavam para a posição embaixo. Verificou-se, ainda, 
+que a alavanca seletora do trem de pouso encontrava-se na posição embaixo, não tendo 
+retornado à posição neutra, como seria esperado em condições normais de operação do 
+sistema. 
+Dessa forma, diante da ausência de evidências de mau funcionamento, considerou-
+se que a alavanca seletora do trem de pouso foi movimentada para a posição embaixo em 
+momento posterior ao pouso. 
+De acordo com o RBAC 91, vigente à época da ocorrência, somente era permitido 
+decolar com uma aeronave civil com equipamentos ou instrumentos instalados inoperantes 
+se existisse uma MEL desenvolvida pelo operador e aprovada pela ANAC. 
+A MEL consistia em um documento que estabelecia quais equipamentos poderiam 
+estar inoperantes sob determinadas condições sem comprometer a segurança, de forma 
+que a aeronave pudesse ser despachada para o voo. No caso em questão, a aeronave não 
+possuía MEL publicada e aprovada, o que significava que somente poderia ser despachada 
+com todos os equipamentos operantes. 
+Conforme relatos, a buzina do trem de pouso não estava operante há algumas 
+semanas antes do voo. Esse dispositivo tinha a função de alertar a tripulação, por meio de 
+sinal sonoro, quanto à condição do trem de pouso, soando quando os manetes de potência 
+fossem reduzidos para valores inferiores a aproximadamente 78% de Ng, condição 
+compatível com a fase de aproximação para pouso, atuando como uma barreira adicional 
+de segurança destinada a evitar o pouso com o trem de pouso recolhido.  
+Caso estivesse em funcionamento, a buzina teria soado no momento da redução da 
+potência durante a aproximação, alertando a tripulação e possibilitando a adoção de ações
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+15 de 17 
+corretivas. A inoperância desse sistema eliminou uma camada adicional de alerta à 
+tripulação, e a ausência de serviços corretivos nesse componente evidenciou uma 
+inadequação na gestão das discrepâncias apresentadas pela aeronave, contribuindo para 
+o acidente. 
+A decisão de prosseguir na decolagem com um equipamento inoperante, sem o 
+amparo de uma MEL aprovada, evidenciou uma inadequada análise e escolha de 
+alternativas quanto à decisão de realizar ou não o voo, contribuindo para o acidente. 
+Embora não tenham sido encontrados registros da inoperância da buzina no diário de 
+bordo da aeronave, que havia sido danificado pelo fogo e pela espuma utilizada na 
+contenção do incêndio, os relatos indicavam que o problema estava presente há algumas 
+semanas, que já havia sido submetido a procedimento de manutenção corretiva sem 
+sucesso e que, mesmo assim, a aeronave foi liberada para voo pela UAP. Essa condição 
+evidenciou uma supervisão inadequada, por parte do operador, das atividades de 
+manutenção e operação da aeronave, contribuindo para o acidente. 
+O baixamento do trem de pouso em uma aeronave implica em reações mecânicas e 
+aerodinâmicas que podem ser percebidas pela tripulação de uma aeronave. Entre essas, 
+destacam-se os ruídos provenientes do acionamento do sistema, o aumento do ruído 
+aerodinâmico decorrente do escoamento de ar ao redor dos trens de pouso e a redução da 
+velocidade da aeronave em função do incremento de arrasto. 
+Contudo, a ausência desses estímulos não foi adequadamente percebida pela 
+tripulação, que realizou a aproximação e o pouso com o trem de pouso recolhido, 
+evidenciando um baixo nível de percepção situacional que contribuiu para o acidente. 
+Observou-se que não houve um gerenciamento adequado das tarefas entre os 
+tripulantes, de forma a garantir a verificação da configuração da aeronave antes do pouso. 
+Essa condição evidenciou a contribuição da coordenação de cabine para a ocorrência, 
+caracterizada pelo uso ineficiente dos recursos humanos disponíveis, em desacordo com 
+as práticas operacionais previstas. 
+Adicionalmente, o acúmulo de tarefas atribuídas ao PIC, incluindo a pilotagem da 
+aeronave, a condução da instrução, o monitoramento do voo, a atenção às comunicações 
+com interferência na frequência de SNCP e as demandas inerentes a um voo subsequente 
+à manutenção, pode ter contribuído para o aumento da carga de trabalho. 
+Nessas circunstâncias, denotou-se que a elevada carga de trabalho pode ter 
+prejudicado a atenção do PIC, reduzindo a possibilidade de uma resposta rápida e precisa 
+aos estímulos recebidos, favorecendo a ocorrência de lapsos e prejuízos na atenção 
+dividida que podem ter contribuído para a ocorrência. 
+O Relato de Aviação Civil emitido pelo Batalhão de Operações Aéreas recomendava 
+que fossem escalados pilotos experientes para realizar voos de retorno de manutenção e 
+que fosse realizado um voo local em condições visuais no aeródromo do centro de 
+manutenção. 
+Contudo, observou-se que tais recomendações não foram adotadas, de forma que o 
+primeiro voo após os serviços realizados na aeronave foi conduzido como voo de instrução, 
+com a participação de um piloto com pouca experiência na aeronave. Nessas 
+circunstâncias, a presença de um piloto mais experiente poderia ter atuado como uma 
+barreira adicional de segurança, contribuindo para a adequada execução dos 
+procedimentos operacionais e para a verificação da configuração da aeronave antes do 
+pouso. 
+Dessa forma, denotou-se uma supervisão inadequada, pela gerência da organização, 
+das atividades de planejamento no âmbito operacional, especialmente no que tange à
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+16 de 17 
+seleção de tripulantes para voos subsequentes a serviços de inspeção e manutenção, em 
+oposição às recomendações emitidas pela própria organização, podendo ter contribuído 
+para a ocorrência. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) os pilotos estavam com os CMA vigentes; 
+b) o PIC estava com a habilitação MLTE vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) o piloto em instrução estava realizando instrução para a obtenção da habilitação 
+MLTE; 
+e) o piloto em instrução possuía menos de 7 horas de experiência na aeronave; 
+f) o piloto em instrução estava realizando seu primeiro voo exercendo a função de PM 
+no assento dianteiro direito; 
+g) a aeronave estava com o CVA válido; 
+h) a aeronave estava dentro dos limites de peso e balanceamento; 
+i) as escriturações das cadernetas de célula, motores e hélices não estavam 
+atualizadas; 
+j) apesar de condições meteorológicas propícias ao voo sob VFR, o PIC relatou que 
+havia algumas nebulosidades na região da perna do vento do aeródromo;  
+k) a aeronave estava realizando seu primeiro voo após um serviço de inspeção e 
+manutenção; 
+l) o trem de pouso foi recolhido normalmente após a decolagem da aeronave; 
+m) foi relatado ruído em uma frequência que atrapalhava a comunicação entre os 
+tripulantes; 
+n) foi relatado que a buzina do trem de pouso não estava operante; 
+o) o RBAC 90 não permitia que fossem realizados voos com equipamentos inoperantes 
+a não ser que contemplado em uma MEL; 
+p) a UAP não emitiu uma MEL para a aeronave; 
+q) o pouso foi realizado com o trem de pouso recolhido; 
+r) houve fogo na aeronave após a sua parada, o que danificou seu sistema elétrico; 
+s) a lista de verificações BEFORE LANDING não contemplava o item de observação 
+do espelho para verificar a posição do trem de pouso do nariz; 
+t) não foi possível realizar um teste funcional do trem de pouso na aeronave em virtude 
+dos danos no sistema elétrico; 
+u) a UAP havia emitido recomendação de que serviços de manutenção e inspeção 
+deveriam ser seguidos de voo local por pilotos experientes; 
+v) não foram encontrados indícios de falha ou mau funcionamento do sistema do trem 
+de pouso; 
+w) a aeronave teve danos substanciais; e 
+x) os tripulantes saíram ilesos.
+
+A-075/CENIPA/2023 
+ 
+PT-VKG 
+05MAI2023 
+ 
+17 de 17 
+3.2 Fatores Contribuintes 
+- Atenção – contribuiu; 
+- Condições meteorológicas adversas – indeterminado; 
+- Coordenação de cabine – contribuiu; 
+- Percepção – contribuiu; 
+- Planejamento gerencial – indeterminado; 
+- Pouca experiência do piloto – indeterminando; 
+- Processo decisório – contribuiu; 
+- Sistemas de apoio – contribuiu;  
+- Sobrecarga de tarefas – indeterminado; e 
+- Supervisão gerencial – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-075/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 16/11/2026 
+Atuar junto à UAP do Corpo de Bombeiros Militar do Estado de Santa Catarina, a fim de 
+verificar o cumprimento dos requisitos estabelecidos no RBAC 90 e a necessidade de 
+revisão das normas internas, em especial as relativas ao Programa de Treinamento 
+Operacional (PTO) aprovado, à operação, à lista de verificações BEFORE LANDING e à 
+preservação das condições de aeronavegabilidade das aeronaves, com o objetivo de 
+contribuir para a melhoria continua da segurança operacional. 
+A-075/CENIPA/2023 – 02  
+       
+ 
+ 
+                    Emitida em: 16/11/2026 
+Divulgar os ensinamentos obtidos nesta investigação às UAP que operam aeronaves 
+multimotoras, a fim de que as lições aprendidas sejam utilizadas nos eventos internos de 
+promoção da segurança operacional. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Foi relatado que a UAP tomou medidas para que voos de verificação após 
+manutenção sejam realizados apenas com tripulantes experientes e não ocorram mais 
+casos de aproveitamento desse tipo de voo para realizar instrução. 
+ 
+Em 16 de novembro de 2026.

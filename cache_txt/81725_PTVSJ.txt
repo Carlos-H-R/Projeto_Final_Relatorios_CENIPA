@@ -1,0 +1,487 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+18JUN2023 
+- 
+20:00 (UTC) 
+ 
+SERIPA VI 
+ 
+A-104/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-NP] FALHA OU MAU FUNCIONAMENTO DE 
+SISTEMA/COMPONENTE E [RE] EXCURSÃO DE PISTA 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO ASSOCIAÇÃO 
+TOCANTINENSE DE AVIAÇÃO 
+(SWEJ) 
+ 
+PORTO NACIONAL 
+ 
+TO 
+ 
+10°10’59”S 
+048°32’60”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-VSJ 
+ 
+EMBRAER 
+ 
+EMB-810D 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+TOLEDO FIBRA TELECOMUNICAÇÕES LTDA. 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+1 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+2 de 10 
+1.1. Histórico do voo 
+A aeronave decolava do Aeródromo Associação Tocantinense de Aviação (SWEJ), 
+Porto Nacional, TO, com destino ao Aeródromo Clube Voart (SDVO), Araguaína, TO, por 
+volta das 20h00min (UTC), a fim de realizar voo privado, com um piloto a bordo. 
+Durante a corrida de decolagem, o piloto percebeu que havia uma anormalidade na 
+operação dos comandos de voo e iniciou uma abortiva. 
+Contudo, a aeronave veio a extrapolar o limite longitudinal da pista e a colidir contra a 
+cerca de delimitação do aeródromo. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Visão geral da aeronave no local da ocorrência. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com as habilitações de Avião Multimotor Terrestre (MLTE) e Voo 
+por Instrumentos – Avião (IFRA) vigentes. O seu Certificado Médico Aeronáutico (CMA) 
+estava vigente. 
+De acordo com os dados apurados na Carteira Individual de Voo (CIV) digital, 
+constantes no Sistema Integrado de Informações da Aviação Civil (SACI) da Agência 
+Nacional de Aviação Civil (ANAC), o piloto possuía 193 horas e 41 minutos de voo 
+registrados.  
+Ele declarou possuir, na data da ocorrência, cerca de 1.200 horas de voo totais, sendo, 
+aproximadamente, 400 horas de experiência no modelo deste acidente. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo.   
+1.3. Informações acerca da aeronave 
+A aeronave PT-VSJ era um EMB-810D, de Serial Number (SN – número de série) 
+810853, fabricada pela Embraer, em 1996, e estava inscrita na Categoria de Registro de 
+Serviços Aéreos Privados (TPP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido. 
+A aeronave estava com o peso estimado de 1.941 kg (4.279 lb) no momento da 
+ocorrência, sendo que o seu Peso Máximo de Decolagem (PMD) era de 2.155 kg. Ela 
+operava dentro dos limites de peso e balanceamento.
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+3 de 10 
+As cadernetas de célula, motores e hélices estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 16MAIO2023, pela 
+Organização de Manutenção (OM) Goiás Aviação Ltda. (COM 7505-06/ANAC), em Goiânia, 
+GO, estando com 18 horas e 12 minutos voados após a inspeção. 
+A última verificação da aeronave, para a renovação do CVA, foi realizada em 
+14DEZ2022, pela mesma OM, estando com 93 horas e 12 minutos voados após a 
+verificação. 
+O estabilizador horizontal do EMB-810D era do tipo inteiramente móvel, tendo um 
+compensador anti-servo montado no seu bordo de fuga, chamado (o conjunto) de 
+estabiprofundor. 
+O compensador era atuado por meio de um volante de comando entre as poltronas 
+dianteiras (manual) ou switch de acionamento no manche do piloto (elétrico), que também 
+era interruptor do AP, cuja função era atuar no comando do compensador do profundor, 
+eletricamente. 
+1.4. Exames, testes e pesquisas 
+Com a finalidade de identificar possíveis anormalidades no sistema de comandos de 
+voo, foram realizados exames, testes e pesquisas nos seguintes equipamentos: trim servo, 
+pitch servo, switch de acionamento do trim servo, componentes do Auto Pilot (AP – piloto 
+automático) e funcionamento geral do sistema (manual e elétrico). 
+Os dois servos que equipavam o sistema do AP e o seu computador encontravam-se 
+íntegros e com suas cablagens em bom estado, assim como todo o sistema manual e 
+demais componentes, com exceção do switch de acionamento do trim servo, que 
+apresentou mau funcionamento no teste, e a roldana que continha o cabo de acionamento 
+do trim servo, que estava com o ponto de ancoragem do cabo danificado (claramente por 
+ter sido forçado).  
+O referido switch possuía três posições DOWN, UP e NEUTRO, sendo que as duas 
+primeiras eram momentâneas e deviam retornar à posição NEUTRO, após cessar o 
+comandamento pelo piloto.  
+Durante os testes, verificou-se que o componente apresentava falhas momentâneas, 
+mantendo-se nas posições inicialmente comandadas, não retornando para a posição 
+esperada (NEUTRO), conforme Figura 2. 
+ 
+Figura 2 – Switch de acionamento do trim servo não retornando para a posição neutro 
+após comandamento e roldana danificada.
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+4 de 10 
+1.5. Informações meteorológicas 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+do Aeródromo Brigadeiro Lysias Rodrigues (SBPJ), Palmas, TO, distante 13 NM do local 
+do acidente trazia as seguintes informações: 
+METAR SBPJ 182000Z 09003KT 060V120 CAVOK 33/18 Q1013= 
+Verificou-se que as condições estavam acima das mínimas para a realização do voo, 
+com vento calmo, porém variável e temperatura de 33°C.  
+1.6. Informações operacionais 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis. Era a terceira 
+decolagem do dia e a aeronave havia pousado do último voo cerca de 40 minutos antes. 
+Apenas o piloto da aeronave estava a bordo. 
+O piloto relatou que antes da decolagem foram realizados todos os cheques previstos, 
+não tendo sido detectada qualquer anormalidade. Após esses procedimentos, o avião 
+iniciou a corrida de decolagem na cabeceira 29 de SWEJ.  
+Durante a corrida de decolagem, próximo à velocidade de rotação, o PIC foi 
+surpreendido com a resistência para comandar a coluna do manche para trás (cabrar).  
+Após algumas tentativas de insucesso para cabrar a aeronave, atuando no manche e 
+no compensador, o PIC teve a impressão de estar com os comandos do profundor travados. 
+Diante dessa situação, ele decidiu abortar a decolagem, com a redução dos manetes 
+de potência, a aplicação máxima dos freios e, posteriormente, o corte dos motores. 
+Durante a corrida de abortiva, já próximo ao final da pista, a aeronave efetuou uma 
+curva à esquerda, ultrapassando seu limite longitudinal, já com baixa energia, caindo em 
+um desnível do terreno e colidindo contra a cerca de delimitação do aeródromo, onde 
+ocorreu a parada total. 
+A partir de uma filmagem da decolagem do PT-VSJ, capturada por uma câmera de 
+vigilância, identificou-se uma possível sombra no estabiprofundor, que pôde mostrar uma 
+provável deflexão significativa da superfície do compensador anti-servo do profundor na 
+decolagem e abortiva. 
+ 
+Figura 3 – Imagem da corrida de decolagem do PT-VSJ. Em destaque, o 
+estabiprofundor. Verifica-se que o compensador anti-servo em posição ampla durante a 
+corrida de decolagem e abortiva.
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+5 de 10 
+O piloto negou que houvesse alguma trava dos controles de voo ativa para a 
+decolagem. Contudo, ele reportou que, cerca de três semanas antes desta ocorrência, o 
+AP havia se desconectado, com tendência a picar (fazendo com que a aeronave descesse) 
+e que nos dois voos do mesmo dia, o AP também havia desconectado durante o voo, com 
+a mesma tendência.  
+O gerenciamento dessa situação, por parte do piloto, foi a de não mais utilizar o AP 
+nas demais fases do voo, apenas durante o cruzeiro. 
+Durante a ação inicial de investigação, não foi identificado qualquer objeto estranho 
+ao sistema de comandos de voo da aeronave e AP, acionado através de comandos de 
+cabos, que poderia explicar a possível anormalidade do comando horizontal.  
+1.7. Informações adicionais 
+O Aeródromo SWEJ era privado e operava sob Visual Flight Rules (VFR – regras de 
+voo visual), em período diurno e noturno. A pista era de asfalto, com cabeceiras 11/29, 
+dimensões de 1.026 m x 20 m e elevação de 1.001 ft. 
+Ele possuía as distâncias declaradas iguais ao comprimento da pista de pouso e 
+decolagem. 
+O aeródromo não era dotado de zona de parada (stopway) ou zona desimpedida 
+(clearway) e possuía cabeceiras localizadas nas extremidades da pista (Figura 4). 
+ 
+Figura 4 – Visão geral do Aeródromo SWEJ. 
+Segundo o Manual de Operação do EMB-810D, Seção 5 – Desempenho, páginas 5-
+14 e 5-15, para as condições presentes no momento da ocorrência, a distância de 
+aceleração e parada para flapes 0° seria de 1.200 m e para flapes 25° seria de 790 m. 
+Em nota, o Manual ainda afirmava que as distâncias incluíam um tempo de 
+reconhecimento de falhas de 3 segundos (Figuras 5 e 6).
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+6 de 10 
+ 
+Figura 5 – Gráfico para distância de aceleração e parada para 0° de flapes.  
+Fonte: adaptado do Manual de Operação do EMB-810D, Seção 5 – Desempenho. 
+ 
+Figura 6 – Gráfico para distância de aceleração e parada para 25° de flapes. 
+Fonte: adaptado do Manual de Operação do EMB-810D, Seção 5 – Desempenho. 
+O mesmo Manual, na Seção 4 – Procedimentos Normais, afirmava que: 
+[...] 
+Os flapes devem estar a 0°, em uma decolagem normal. Em pistas curtas, quando 
+for necessária a menor corrida possível no solo na decolagem, e a maior distância 
+sobre obstáculos de 15 m (50 pés), recomenda-se ajustar os flapes em 25°. Não 
+havendo o problema de livramento de obstáculos, usam-se os flapes recolhidos (0°), 
+em decolagem normal.
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+7 de 10 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MLTE e IFRA, 
+bem como seu CMA, vigentes.  
+O PIC atendia aos requisitos regulamentares, estando, portanto, qualificado para a 
+realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+O piloto afirmou que estava realizando decolagem com flapes 10°, porém não havia 
+desempenho mapeado pelo fabricante para essa configuração, caracterizando 
+inadequadas aplicação dos comandos e avaliação de parâmetros por parte do piloto, 
+estando qualificado para operar a aeronave. Observou-se que a operação com flapes 25° 
+(definido como operação em pistas curtas) seria a mais adequada para aquela condição. 
+Como o piloto relatou ter realizado todos os cheques previstos antes da decolagem e 
+que não foi detectada qualquer anormalidade, é possível que tenha havido um 
+rebaixamento no processo de atenção ou lapsos associados a processos automáticos, pois 
+a atuação do compensador elétrico também movimentava o volante de comando manual 
+do compensador, o que poderia ser visualmente percebido. 
+Ademais, a percepção anterior de três instabilidades distintas no AP que 
+desconectava apresentando tendência a picar – tendeu a gerar uma habituação ao 
+comportamento anômalo do sistema.  
+Sob a ótica do aspecto psicológico de atitude, a estratégia de gerenciar a situação de 
+forma isolada, limitando o uso do equipamento à fase de cruzeiro em vez de seguir o fluxo 
+padrão para a tratativa da pane, configurou uma postura de complacência diante do risco 
+percebido.  
+Essa dinâmica de mitigação operacional informal, sem a devida constatação de seu 
+registro para intervenção técnica, pode ter postergado a resolução de uma condição latente 
+na aeronave, minimizando a aplicação das defesas organizacionais preventivas. Assim, é 
+possível que o fato de a etapa da ocorrência ser a terceira do dia, possa ter influenciado 
+nessa provável desatenção. 
+O insucesso da decolagem resultou na decisão de realizar a abortiva, a qual, se fosse 
+realizada dentro dos procedimentos e tempos médios corretos, seria possível dentro dos 
+limites da pista. Contudo, devido ao início tardio da abortiva, houve a saída de pista, o que 
+caracterizou, novamente, julgamento de pilotagem inadequado como fator contribuinte para 
+o acidente em tela. 
+Sobre isso, o Manual de Cálculo de Distâncias Declaradas, publicado em 2023 pela 
+ANAC, afirmava que os operadores aéreos deveriam avaliar, por exemplo, se a distância 
+para aceleração e parada (ASD) requeridas (desempenhadas) pela aeronave eram 
+menores que a Accelerate-Stop Distance Available (ASDA – distância disponível para a 
+aceleração e parada) da pista de decolagem, levando em consideração o peso da aeronave 
+na decolagem, as características físicas da pista, que era de 1.026 metros, e as condições 
+meteorológicas locais. 
+Ao optar pelo flapes 10° na localidade, o que não era previsto pelo fabricante da 
+aeronave, as margens de segurança foram reduzidas e não permitiram ao piloto qualquer 
+retardo em iniciar o procedimento de abortiva, evidenciando inadequada avaliação de 
+parâmetros de operação. O julgamento adotado, possivelmente, foi influenciado pelo 
+planejamento inadequado do voo, que não contemplou o cálculo de distância de aceleração 
+e parada, demonstrando a inobservância das operações e procedimentos, fato que também 
+contribuiu para esta ocorrência.
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+8 de 10 
+Além disso, é provável que tenham ocorrido falhas no processo decisório adotado, 
+caracterizadas pelo tempo entre o reconhecimento, a avaliação e o início da abortiva, na 
+tentativa de comandar a aeronave no sentido de cabrar, forçando o compensador anti-
+servo, que, possivelmente, estava em posição a picar, o que não permitiria o voo da 
+aeronave, causando, inclusive, danos visíveis na roldana que continha o cabo de 
+acionamento do trim servo. 
+Após a parada da aeronave, não foi percebido qualquer mau funcionamento nos 
+comandos de voo, nos testes que se sucederam, pois o atuador foi movimentado 
+novamente para a posição NEUTRO. 
+O mau funcionamento do switch de acionamento do trim servo, pode ser explicado 
+pela presença de sujidades no atuador e/ou perda parcial da capacidade elástica da mola 
+interna, culminando com o funcionamento impróprio. 
+Verificou-se que, conforme Manual de Serviço MS-810D/554, Capítulo 5, nas 
+inspeções de 500 horas era prevista a limpeza e a lubrificação do atuador do compensador 
+do estabiprofundor (que estava com 250 horas e 48 minutos voados após essa inspeção). 
+Nas inspeções de 100 horas, era previsto verificar a operação do sistema do compensador, 
+assim como a operação e o estado dos volantes de comando, coluna, roldanas, massa 
+centrífuga e cabos de comando.  
+Especificamente, quanto ao estabiprofundor, havia a previsão de checar o 
+funcionamento e o desgaste do mecanismo, inspecionando rolamentos e parafusos das 
+articulações, o que, conforme Ordem de Serviço da inspeção, foi realizado em 30FEV2023, 
+estando a aeronave com 69 horas e 30 minutos voados após essa inspeção. 
+Dessa forma, o acidente resultou de uma combinação de fatores operacionais e 
+técnicos, com a falha momentânea do switch de acionamento do trim servo, possivelmente, 
+causando a deflexão no sentido de picar, sendo determinante para a anomalia no controle 
+de arfagem. Sendo assim, o comprometimento do sistema de compensação impactou 
+diretamente a controlabilidade da aeronave durante a tentativa de decolagem.  
+O insucesso na tentativa de abortiva foi agravado pela escolha de flapes 10°, exigindo 
+uma resposta imediata e precisa para que a manobra pudesse ser eficaz. A demora na 
+execução da abortiva, associada à limitação da pista disponível, resultou em uma margem 
+de segurança insuficiente.  
+Esse cenário foi influenciado por um planejamento inadequado do voo, que não 
+considerou corretamente a distância de aceleração e parada para as variáveis presentes. 
+Esses fatores, combinados com falhas no processo decisório em um momento crítico, 
+configuraram o inadequado julgamento de pilotagem como um fator contribuinte para o 
+acidente. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações MLTE e IFRA vigentes; 
+c) o piloto estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motores e hélices estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;
+
+A-104/CENIPA/2023 
+ 
+PT-VSJ 
+18JUN2023 
+ 
+9 de 10 
+h) o piloto relatou ter realizado todos os cheques previstos antes da decolagem, não 
+sendo detectada qualquer anormalidade; 
+i) havia sombra no estabiprofundor, perceptível no vídeo disponibilizado; 
+j) em três oportunidades anteriores, o AP havia se desconectado, com tendência de 
+picar, quando em voo;  
+k) a aeronave realizou uma abortiva de decolagem; 
+l) a aeronave ultrapassou o limite longitudinal da pista 29 de SWEJ; 
+m) o switch de acionamento do trim servo apresentou mau funcionamento no teste; 
+n) a roldana que continha o cabo de acionamento do trim servo estava com o ponto de 
+ancoragem do cabo danificado; 
+o) a aeronave teve danos substanciais; e 
+p) o piloto saiu ileso. 
+3.2 Fatores Contribuintes 
+- Aplicação dos comandos – contribuiu; 
+- Atenção – indeterminado; 
+- Atitude – indeterminado; 
+- Julgamento de pilotagem – contribuiu; 
+- Manutenção da aeronave – indeterminado; 
+- Planejamento de voo – contribuiu; e 
+- Processo decisório – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-104/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 05/10/2026 
+Divulgar ao operador da aeronave os ensinamentos obtidos na presente investigação, a fim 
+de que os mesmos sejam utilizados na busca do aumento do nível de consciência 
+situacional dos seus tripulantes, durante a operação das suas aeronaves. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+O operador foi notificado verbalmente quanto à identificação do mau funcionamento, 
+assim como outros operadores que o SERIPA VI teve acesso desde então, também foram 
+orientados quanto às lições aprendidas adquiridas nesta ocorrência.
+
+A-104/CENIPA/2023
+PT-VSJ
+18JUN2023
+Em 5 de outubro de 2026.
+SIPaer
+0)
+0
+10 de 10
+KoMEM
+9
+8

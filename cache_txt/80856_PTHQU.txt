@@ -1,0 +1,561 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-083/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-HQU 
+MODELO: 
+206B 
+DATA: 
+12JUL2022
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+2 de 15 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+3 de 15 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-HQU, modelo 
+206B, ocorrido em 12JUL2022, tipificado como “[CFIT] Voo controlado contra o terreno”. 
+Durante o voo, a aeronave colidiu contra cabos de alta tensão de uma linha de 
+transmissão de energia, vindo a impactar, posteriormente, contra o terreno. 
+A aeronave ficou destruída. 
+O piloto e o passageiro sofreram lesões fatais. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação da aeronave, e do Transportation 
+Safety Board (TSB) – Canadá, Estado de fabricação do motor.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+4 de 15 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 6 
+1.2. Lesões às pessoas. ....................................................................................................... 6 
+1.3. Danos à aeronave. ........................................................................................................ 6 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 8 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................... 9 
+1.9. Comunicações. .............................................................................................................. 9 
+1.10. Informações acerca do aeródromo. ............................................................................. 9 
+1.11. Gravadores de voo. ..................................................................................................... 9 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 9 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 11 
+1.13.1. Aspectos médicos. ................................................................................................ 11 
+1.13.2. Informações ergonômicas..................................................................................... 11 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 11 
+1.14. Informações acerca de fogo. ..................................................................................... 11 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 11 
+1.16. Exames, testes e pesquisas. ..................................................................................... 11 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 11 
+1.18. Informações operacionais. ........................................................................................ 12 
+1.19. Informações adicionais. ............................................................................................. 12 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 13 
+3.1. Fatos. .......................................................................................................................... 14 
+3.2. Fatores contribuintes. .................................................................................................. 14
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+5 de 15 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+AIC 
+Aviso de Informação Aeronáutica 
+AIP 
+Aeronautical information Publication – publicação de informações 
+aeronáuticas 
+ANAC 
+Agência Nacional de Aviação Civil 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CA 
+Certificado de Aeronavegabilidade 
+CBA 
+Código Brasileiro de Aeronáutica 
+CMA 
+Certificado Médico Aeronáutico 
+COA 
+Certificado de Operador Aéreo 
+CTR-BV 
+Boa Vista Control Zone – zona de controle de Boa Vista 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+HMNT 
+Habilitação de classe Helicóptero Monomotor a Turbina 
+INVH 
+Habilitação de Instrutor de Voo – Helicóptero 
+IS 
+Instrução Suplementar 
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de aeródromo 
+NSCA 
+Norma de Sistema do Comando da Aeronáutica 
+PCH 
+Licença de Piloto Comercial – Helicóptero 
+PIC 
+Pilot in Command – piloto em comando 
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+RBHA 
+Regulamento Brasileiro de Homologação Aeronáutica 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SBBV 
+Designativo de localidade – Aeródromo Atlas Brasil Cantanhede, Boa 
+Vista, RR 
+SIC 
+Second in Command – segundo em comando 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SJRR 
+Seção Judiciária de Roraima 
+SN 
+Serial Number – número de série 
+TPX 
+Categoria de registro de aeronave de Transporte Aéreo Público não 
+Regular 
+UTC 
+Universal Time Coordinated – horário universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+6 de 15 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    206B 
+Operador: 
+Matrícula: PT-HQU 
+Particular 
+Fabricante:  Bell Helicopter 
+Ocorrência 
+Data/hora: 12JUL2022 - 10:40 (UTC) 
+Tipo(s):  
+Local:  Sítio próximo à Ponte do Água 
+Boa 
+[CFIT] Voo controlado contra o terreno  
+Lat. 02°43’42”N 
+Long. 060°48’46”W 
+Município - UF: Boa Vista – RR 
+1.1. Histórico do voo. 
+A aeronave decolou de local desconhecido, não havendo informações sobre o horário 
+de decolagem nem da finalidade do voo, com um piloto e um passageiro a bordo. 
+Durante o voo, a aeronave colidiu com cabos de alta tensão pertencentes a uma linha 
+de transmissão de energia elétrica e, em seguida, impactou contra o terreno em horário 
+estimado de 10h40min (UTC). 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+1 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave ficou destruída. O eixo do rotor de cauda desprendeu-se da aeronave, 
+sendo localizado a cerca de 30 metros da posição final dos destroços principais. 
+Os demais componentes da aeronave permaneceram concentrados nas proximidades 
+do ponto de parada final. 
+ 
+Figura 1 – Vista dos destroços da aeronave após a ocorrência.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+7 de 15 
+1.4. Outros danos. 
+Houve o rompimento de cabos de alta tensão e danos estruturais ao poste da linha de 
+transmissão (Figura 2). 
+ 
+Figura 2 – Danos no poste e ausência do cabo de alta tensão. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+965:46 
+Totais, nos últimos 30 dias 
+00:00 
+Totais, nas últimas 24 horas 
+00:00 
+Neste modelo de aeronave 
+00:00 
+Neste modelo, nos últimos 30 dias 
+00:00 
+Neste modelo, nas últimas 24 horas 
+00:00 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Helicóptero (PPH) em 2001. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía licença de Piloto Comercial – Helicóptero (PCH). No entanto, suas 
+habilitações para Helicóptero Monomotor a Turbina (HMNT) e Helicóptero Monomotor 
+Convencional (HMNC) encontravam-se fora do período de vigência desde setembro de 
+2020 e setembro de 2021, respectivamente. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Após a checagem das evidências, foi verificado que o piloto não atendia aos requisitos 
+regulamentares, não estando, portanto, qualificado para a realização do voo.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+8 de 15 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) fora do período de vigência 
+desde setembro de 2020. 
+1.6. Informações acerca da aeronave. 
+A aeronave, Serial Number (SN – número de série) 3655, foi fabricada pela Bell 
+Helicopter no ano de 1982 e encontrava-se inscrita na categoria de Serviços de Transporte 
+Aéreo Público não Regular (TPX). 
+A aeronave não possuía Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido. O último registro de inspeção necessária à verificação de sua condição de 
+aeronavegabilidade datava de 17JAN2012, encontrando-se, portanto, vencido desde então. 
+A existência de verificação de aeronavegabilidade era condição necessária para que 
+a aeronave se mantivesse aeronavegável e com o Certificado de Aeronavegabilidade (CA) 
+válido. De acordo com dados do Sistema Integrado de Informações da Aviação Civil (SACI) 
+da Agência Nacional de Aviação Civil (ANAC), o Código de Situação de Aeronavegabilidade 
+da aeronave PT-HQU era CX8 (Figura 3). 
+ 
+Figura 3 – Status do PT-HQU. 
+Fonte: adaptado SACI/ANAC. 
+A Instrução Suplementar (IS) nº 21.181-001, Revisão E, de 05AGO2020, vigente na 
+data da ocorrência, orientava sobre a validade do Certificado de Aeronavegabilidade (CA), 
+detalhando o significado dos códigos de situação de aeronavegabilidade. 
+Conforme essa norma, a letra “C” indicava que o CA da aeronave estava cassado ou 
+cancelado, devido à ausência de CVA válido, representada pelo número “8”. Já a letra “X” 
+indicava que a situação de aeronavegabilidade era de “Aeronave Interditada”. 
+A última transferência de propriedade da aeronave ocorreu em 23AGO2021. 
+Conforme informações constantes no processo de transferência, o PT-HQU foi adquirido 
+em condição desmontada, com inspeções vencidas, documentação irregular e 
+componentes ausentes, tendo o novo proprietário se responsabilizado pela regularização 
+da aeronave. 
+Segundo constava na Certidão de Propriedade e Ônus Reais, emitida pelo Registro 
+Aeronáutico Brasileiro (RAB), no dia 12NOV2021 foi inscrito o BLOQUEIO JUDICIAL da 
+aeronave de marcas PT-HQU pela 4ª Vara Federal Criminal da Seção Judiciária de Roraima 
+(SJRR), o que deferia sua INDISPONIBILIDADE. 
+A Comissão de Investigação SIPAER não obteve êxito no acesso às cadernetas de 
+célula e motor, o que impossibilitou a verificação da última inspeção realizada e do histórico 
+de manutenção da aeronave.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+9 de 15 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo Atlas Brasil Cantanhede (SBBV), Boa Vista, RR, distante 10 NM 
+do local do acidente traziam as seguintes informações: 
+METAR SBBV 121000Z 31004KT 9999 SCT012 BKN020 FEW025TCU 25/23 
+Q1012 
+METAR SBBV 121100Z 32004KT 9999 SCT015 SCT030 FEW035TCU 25/23 
+Q1013 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob Visual Flight Rules (VFR – regras de voo visual). 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Não houve comunicação com órgãos de controle. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços foram localizados a, aproximadamente, 10 NM ao Norte do Aeródromo 
+SBBV. 
+De acordo com as evidências físicas observadas no local do impacto, a aeronave 
+encontrava-se em voo no rumo 360° quando colidiu com uma linha de transmissão de 
+energia elétrica, situada em uma propriedade privada nas proximidades da Ponte do Água 
+Boa, na zona rural do município de Boa Vista, RR. 
+ 
+Figura 4 – Croqui da ocorrência. 
+Fonte: adaptado do Google Earth. 
+O cabo da linha de transmissão se rompeu após o impacto (Figura 5).
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+10 de 15 
+ 
+Figura 5 – Cabo de alta tensão rompido após o impacto da aeronave. 
+A aeronave colidiu contra árvores antes de sua parada total. 
+ 
+Figura 6 – Árvores em que aeronave colidiu. 
+O eixo do rotor de cauda foi localizado a cerca de 30 metros do local da concentração 
+dos destroços (Figura 7). 
+ 
+Figura 7 – Eixo do rotor de cauda.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+11 de 15 
+Os demais destroços foram encontrados concentrados nas proximidades da posição 
+final da aeronave. O grau de destruição da aeronave impediu a verificação de equipamentos 
+e instrumentos de cabine (Figura 8). 
+ 
+Figura 8 – Concentração de destroços do PT-HQU. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+Nada a relatar. 
+1.17. Informações organizacionais e de gerenciamento. 
+Não foi possível verificar o tipo de operação que a aeronave realizava. 
+Para operações na categoria TPX, o operador deveria ter um Certificado de Operador 
+Aéreo (COA), segundo a seção 119.5 – Certificações, Autorizações e Proibições, da 
+Emenda nº 06 do Regulamento Brasileiro da Aviação Civil (RBAC) 119 – “Certificação de 
+Transporte Aéreo Público”, vigente na data da ocorrência, que previa: 
+(a) Certificações 
+(1) Um operador aéreo deve obter um COA e respectivas especificações 
+operativas (EO) antes de iniciar as operações de transporte aéreo público (grifo 
+nosso). 
+[...]
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+12 de 15 
+(c) Proibições. 
+(1) É vedado realizar serviços de transporte aéreo público sem um apropriado 
+COA e respectivas EO emitidas segundo este regulamento (grifo nosso). 
+O operador da aeronave não possuía COA. 
+Por estar inscrita na categoria TPX, o operador deveria seguir os requisitos 
+estabelecidos no RBAC 135 – “Operações de Transporte Aéreo Público com Aviões com 
+Configuração Máxima Certificada de Assentos para Passageiros de até 19 Assentos e 
+Capacidade Máxima de Carga Paga de até 3.400 kg (7.500 lb), ou Helicópteros”. 
+Segundo o RBAC 135, na seção 135.25 – Requisitos das aeronaves, um detentor de 
+certificado somente poderia operar uma aeronave se: 
+(1) for registrada como aeronave civil no Registro Aeronáutico Brasileiro e transporte 
+um certificado de aeronavegabilidade apropriado e válido, emitido segundo os 
+RBAC aplicáveis, e (grifo nosso) 
+(2) estiver em condições aeronavegáveis e atender aos requisitos aplicáveis de 
+aeronavegabilidade dos RBAC, inclusive aqueles relativos à identificação e 
+equipamentos. 
+O mesmo RBAC, na seção 135.95, estabelecia o seguinte: 
+135.95 Tripulação e pessoal de solo: limitações de utilização 
+Um detentor de certificado somente pode utilizar os serviços de uma pessoa para 
+serviços no solo ou como tripulante se a pessoa executando esses serviços: 
+(a) for detentora de uma licença apropriada, com habilitações válidas (se 
+aplicável); (grifo nosso) 
+(b) for qualificada, segundo os RBAC ou RBHA aplicáveis, para a operação na qual 
+a pessoa está sendo utilizada; e 
+(c) for instruída em relação a suas obrigações e responsabilidades e da relação 
+entre elas e as operações de voo. 
+1.18. Informações operacionais. 
+A Comissão de Investigação SIPAER não teve acesso a qualquer informação que 
+pudesse esclarecer a origem, o destino ou a finalidade do voo. Não foi apresentado plano 
+de voo com a matrícula da aeronave nesta ocorrência. 
+Não foi possível verificar se a aeronave estava dentro dos limites de peso e 
+balanceamento especificados pelo fabricante. 
+1.19. Informações adicionais. 
+De acordo com o Aviso de Informação Aeronáutica (AIC) nº 16/17, de 04AGO2017, 
+publicado pelo Departamento de Controle do Espaço Aéreo (DECEA) e vigente na data da 
+ocorrência, era obrigatória a apresentação de plano de voo para operações em áreas 
+sujeitas a Serviço de Controle de Tráfego Aéreo (ATC) (Figura 9). 
+ 
+Figura 9 – Critérios de obrigatoriedade para apresentação de plano de voo. 
+Fonte: adaptado AIC N 16/17, 04AGO2017, DECEA.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+13 de 15 
+A ocorrência se deu dentro de espaço aéreo classe “D”, correspondente à Boa Vista 
+Control Zone (CTR-BV – zona de controle de Boa Vista), cujo centro estava localizado no 
+Aeródromo SBBV, com raio de 15 NM, estendendo-se do nível do solo até 3.500 ft (Figura 
+10). 
+ 
+Figura 10 – CTR Boa Vista. 
+Fonte: adaptado do AISWEB. 
+O espaço aéreo classe “D” previa a obrigatoriedade de comunicação-rádio bilateral 
+entre a aeronave e o órgão de controle da CTR, conforme estabelecido na Publicação de 
+Informações Aeronáuticas (AIP Brasil), emitida pelo DECEA, a qual tratava dos requisitos 
+para a utilização do espaço aéreo. 
+ 
+Figura 11 – Espaço aéreo classe “D”. 
+Fonte: adaptado AIP BRASIL, DECEA. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo de origem, destino e finalidade desconhecidos, sem plano de 
+voo conhecido ou aprovado, em descumprimento às exigências obrigatórias para operação 
+na localidade. 
+Durante o voo, a aeronave colidiu contra cabos de alta tensão de uma linha de 
+transmissão de energia e, em seguida, impactou contra o terreno. O helicóptero ficou 
+destruído e os dois ocupantes sofreram lesões fatais. 
+O PIC encontrava-se com as suas habilitações de HMNT, HMNC e o CMA fora do 
+período de vigência, caracterizando descumprimento aos requisitos do RBAC aplicável e 
+desqualificação para a realização do voo.
+
+A-083/CENIPA/2022 
+ 
+PT-HQU 
+12JUL2022 
+ 
+14 de 15 
+A aeronave encontrava-se interditada e não possuía um CVA válido, o que 
+caracterizava, em sua operação, o descumprimento dos regulamentos vigentes à época da 
+ocorrência. O operador não possuía COA, o que contrariava os regulamentos que não 
+permitiam a operação de aeronaves de categoria TPX sem que o operador tivesse esse 
+tipo de certificado. 
+A aeronave não possuía um plano de voo, porém era compulsória a sua apresentação 
+por se tratar de um voo realizado dentro de uma área controlada (espaço aéreo classe “D”). 
+Portanto, a operação em desacordo com as legislações aeronáuticas em vigor pode 
+implicar níveis de segurança abaixo dos mínimos aceitáveis estabelecidos pelo Estado 
+Brasileiro. 
+Ao se deixar de atender aos níveis mínimos de segurança definidos pelo Estado 
+Brasileiro, garantidos por meio do cumprimento dos Regulamentos Brasileiros de 
+Homologação Aeronáutica (RBHA) ou Regulamentos Brasileiros da Aviação Civil (RBAC), 
+podem-se criar condições inseguras latentes as quais deverão ser eliminadas ou mitigadas 
+por meio do cumprimento da própria regulamentação. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA fora do período de vigência; 
+b) o piloto estava com as habilitações de HMNT e HMNC fora do período de vigência; 
+c) o PIC não estava qualificado no tipo de voo; 
+d) a aeronave estava com o CVA vencido desde janeiro de 2012; 
+e) não foi possível verificar se a aeronave estava dentro dos limites de peso e 
+balanceamento; 
+f) não foram apresentadas as cadernetas de célula e motor; 
+g) as condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob VFR; 
+h) o operador não possuía COA; 
+i) não foi apresentado plano de voo; 
+j) o voo ocorreu em desacordo com os regulamentos e normas de tráfego aéreo; 
+k) o helicóptero colidiu com um cabo de transmissão de energia elétrica e, 
+posteriormente, contra o solo; 
+l) a aeronave ficou destruída; e 
+m) o PIC e o passageiro sofreram lesões fatais. 
+3.2. Fatores contribuintes. 
+Não há. 
+4.  RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar.
+
+A-083/CENIPA/2022
+PT-HQU
+12JUL2022
+Em 20 de julho de 2026.
+Aenen
+0
+0
+1
+15 de 15
+Koel
+3
+3

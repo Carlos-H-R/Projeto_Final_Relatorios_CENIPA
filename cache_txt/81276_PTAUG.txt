@@ -1,0 +1,541 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+28JAN2023 
+- 
+16:00 (UTC) 
+ 
+SERIPA IV 
+ 
+A-017/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LOC-I] PERDA DE CONTROLE EM VOO    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO ESTADUAL 
+GASTÃO MADEIRA (SDUB) 
+ 
+UBATUBA 
+ 
+SP 
+ 
+23°26’20”S 
+045°04’08”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-AUG 
+ 
+CESSNA AIRCRAFT 
+ 
+C170B 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+VISUAL PROPAGANDA AÉREA LTDA 
+ 
+SAE-AP 
+ 
+SAE 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+1 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+2 de 11 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Estadual Gastão Madeira (SDUB), Ubatuba, SP, 
+por volta das 17h00min (UTC), a fim de realizar voo local de aero publicidade, com um piloto 
+a bordo. 
+Após realizar o procedimento de engate da faixa, a aeronave colidiu com o cercado 
+do aeródromo e um poste de iluminação próximo à cabeceira 27. A parada final da aeronave 
+ocorreu em via pública localizada no prolongamento da pista (Figura 1). 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PT-AUG 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com a habilitação de Avião Monomotor Terrestre (MNTE) e seu 
+Certificado Médico Aeronáutico (CMA) vigentes. 
+A sua Caderneta Individual de Voo (CIV) física registrava um total de 781 horas, sendo 
+380 delas no modelo de aeronave desta ocorrência. Os últimos voos lançados na CIV física 
+ocorreram em 28JAN2023, data em que ocorreu o acidente. 
+A CIV digital, por sua vez, registrava um total de 561 horas e 05 minutos, sendo 420 
+delas no modelo de aeronave de que trata este relatório. 
+O Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, Emenda n° 13, que tratava 
+de licenças, habilitações e certificados para pilotos, vigente à época da ocorrência, em sua 
+seção 61.31, determinava que: 
+Todo titular de uma licença de piloto ou Certificado de Piloto Aerodesportivo (CPA) 
+deve registrar na sua CIV suas atividades de voo realizadas em aeronaves e em 
+Flight Simulation Training Device (FSTD) qualificados e aprovados pela ANAC; 
+Cada piloto deverá registrar as seguintes informações referentes ao voo e/ou 
+sessão de instrução de voo realizada: 
+[...] 
+(d) É da responsabilidade de cada piloto manter atualizados seus registros de voo, 
+bem como a veracidade de seu conteúdo. 
+A aeronave PT-AUG era operada pelo PIC desde 2021, sendo que os primeiros 
+registros de operação do modelo 170B ocorreram em 2019. Ele relatou que trabalhava há 
+cerca de 2 anos na empresa Visual Propaganda Aérea LTDA.
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+3 de 11 
+Os registros indicaram que o PIC tinha familiaridade com SDUB, tendo operado de 
+maneira frequente entre SDUB e os Aeródromos de Itanhaém (SDIM), SP, e Jacarepaguá-
+Roberto Marinho (SBJR), Rio de Janeiro, RJ. 
+Após a checagem das evidências, foi verificado que o PIC atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-AUG era um 170B, de Serial Number (SN – número de série) 26698, 
+foi fabricada pela Cessna Aircraft, em 1956, e estava inscrita na Categoria de Registro 
+Privada – Serviço Aéreo Especializado Público – Aeropublicidade (SAE-AP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas no 
+que se refere aos registros primários de manutenção, inspeção e revisão (Parte II). 
+A última inspeção da aeronave, do tipo “100 horas”, foi realizada em 19JAN2023 pela 
+Organização de Manutenção (OM) Visual Propaganda Aérea Eirelli, em Itanhaém, SP, 
+quando se registrou um total de 11.729 horas e 24 minutos totais de voo, não sendo 
+possível determinar com precisão as horas voadas após essa inspeção. 
+Na data do evento, conforme diário de bordo, a célula acumulava aproximadamente 
+11.734 horas totais de voo. Contudo, constatou-se que o preenchimento do diário de bordo 
+continha rasuras e apresentava discrepância de horas quando contrapostos aos registros 
+das cadernetas. 
+O motor que equipava a aeronave era um Lycoming, modelo O-360-A1D, SN L-3980-
+36, com 180 HP de potência e rotação máxima de 2.700 RPM. 
+1.4. Exames, testes e pesquisas 
+O motor do PT-AUG foi submetido a exames e testes nas instalações de uma empresa 
+de manutenção certificada em São José do Rio Preto, SP. A inspeção foi conduzida por 
+integrantes da Comissão de Investigação SIPAER e pelo proprietário da aeronave. 
+Inicialmente, constatou-se que o motor não apresentava danos severos decorrentes 
+do impacto contra o cercado e o poste de iluminação, tendo sido registrada apenas a ruptura 
+do tubo da vareta de nível do óleo lubrificante durante o exame externo. 
+Os sistemas de ignição e de combustível foram testados para verificar a regularidade 
+de seus funcionamentos. As velas de ignição apresentaram comportamento normal em 
+teste funcional, e os magnetos, quando girados manualmente, produziram o centelhamento 
+esperado. 
+No sistema de combustível, a inspeção do carburador não revelou a presença de 
+contaminantes no filtro de entrada ou na cuba. O sistema de injeção do carburador foi 
+validado mediante a ejeção de combustível no momento do acionamento da borboleta, o 
+que comprovou o funcionamento operacional do componente. 
+A análise da parte interna do motor incluiu a verificação do sistema de lubrificação e 
+a integridade dos componentes móveis. Os filtros de óleo primário e principal foram abertos, 
+não sendo encontrados indícios de limalha ou outras contaminações que pudessem 
+comprometer a lubrificação. 
+Durante verificações realizadas, observou-se um possível vazamento de compressão 
+no cilindro 02, ocasionado pelo acúmulo de resíduos de carbonização nas sedes das 
+válvulas de admissão e de escape (Figura 2).
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+4 de 11 
+ 
+Figura 2 – Carbonização depositada sobre a sede das válvulas de admissão e escape do 
+cilindro 02. 
+Contudo, a inspeção detalhada dos pistões, anéis de segmento, bielas, eixo de 
+manivelas e eixo de comando de válvulas não evidenciou anormalidades ou discrepâncias 
+mecânicas. 
+O exame das pás da hélice forneceu evidências materiais sobre a condição de 
+operação do motor no instante do acidente. Uma das pás exibiu dobramento voltado para 
+frente e fratura na extremidade, enquanto a outra apresentou dobramento para trás e riscos 
+transversais em seu extradorso. Tais características indicaram que o conjunto 
+motopropulsor possuía rotação e desenvolvia alguma parcela de potência no momento da 
+colisão com os obstáculos em SDUB. 
+1.5. Informações meteorológicas 
+O aeródromo SDUB não possuía serviço meteorológico. O PIC relatou que, instantes 
+antes do voo, o vento tinha intensidade de cerca de 10 kt e direção de 180º, com a 
+visibilidade maior de 10 km. 
+A estação meteorológica do INMET V0531 (Bairro Rio Escuro, Ubatuba, SP) 
+registrava a temperatura de 33º e vento com intensidade média de 2 kt em horários 
+próximos à ocorrência. 
+Portanto, constatou-se que as condições meteorológicas estavam acima dos mínimos 
+para a realização do voo. 
+1.6. Informações operacionais 
+Tratava-se de um voo de aeropublicidade conduzido conforme RBAC 91, Emenda nº 
+03, que estabelecia os Requisitos Gerais de Operação para Aeronaves Civis. O Serviço 
+Aéreo Especializado (SAE) de aeropublicidade estava previsto na Resolução 659, de 
+02FEV2022, da Agência Nacional de Aviação Civil (ANAC). 
+Segundo o Manual de Operações e Procedimentos para Voos de Aero Publicidade da 
+empresa, para se realizar a operação de aeropublicidade fazia-se necessário um piloto 
+devidamente treinado, uma aeronave preparada e homologada para o SAE e uma equipe 
+de solo devidamente treinada para a montagem e manuseio dos materiais de propaganda 
+aérea. 
+A jornada de trabalho do piloto começava com a apresentação, recebimento da 
+programação de voo para o dia, no mínimo 40 minutos antes da hora prevista para o voo,
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+5 de 11 
+com o preparo e execução das inspeções necessárias da aeronave, seguindo-se os 
+checklists do fabricante da aeronave e da empresa. 
+O piloto também deveria verificar toda a documentação da aeronave e se ela estava 
+liberada para o voo, além de inspecionar os equipamentos necessários à operação de 
+pescaria (engate da faixa) e reboque da faixa, como a fixação do banco do piloto e sistemas 
+de fixação/alijamento da garateia – tipo de anzol múltiplo formado por três ganchos unidos 
+por uma haste central. 
+Tanto o piloto como os auxiliares poderiam efetuar a colocação das garateias, ficando 
+sob a responsabilidade do piloto a sua verificação e aprovação para o voo (Figura 3). 
+ 
+Figura 3 – Procedimento de vistoria antes do voo. 
+Fonte: Manual de Operações da empresa 
+Após todas as verificações, era prevista a realização de um briefing, no qual seriam 
+analisadas as condições meteorológicas e operacionais em rota. 
+Concomitantemente ao procedimento de vistoria pré-voo, a equipe de solo deveria 
+preparar e montar as faixas que seriam rebocadas no dia. Nesse sentido, as equipes de 
+solo deveriam se deslocar para a área de pescaria. Tal procedimento era realizado para 
+içar a faixa ao voo, uma vez que a aeronave não decolava com a faixa amarrada, pois isso 
+acarretaria arrasto excessivo, capaz de impedir a decolagem. Geralmente, a pescaria era 
+feita na lateral da pista. 
+O procedimento previa a montagem de um “varal”, que consistia em duas hastes de 
+alumínio com 6 metros de altura e 6 metros de distância entre si, fixadas ao solo, com uma 
+bandeira de cor marcante em cada extremidade superior, ligadas por uma corda, na qual a 
+garateia presa ao avião através de um cabo iria “pescar” a corda da faixa (Figura 4).
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+6 de 11 
+ 
+Figura 4 – Montagem do “varal”. 
+Fonte: Manual de Operações da empresa 
+Com a equipe de solo pronta, a aeronave decolaria e, após atingir a altura de 
+segurança e em área desabitada, iniciaria a preparação da garateia, jogando-a para fora 
+da aeronave, visualizando a corda num ângulo de 45° por debaixo do profundor. 
+A aeronave deveria seguir para a perna do vento a 1.000 ft Above Ground Level (AGL 
+– acima do nível do solo) e, após a realização do checklist de segurança, seguido da 
+confirmação da equipe de solo via rádio, ingressaria na perna-base, mantendo 80 mph sem 
+uso de flaps, checando os instrumentos e área livre para a pescaria. O piloto então deveria 
+posicionar a aeronave, mantendo a velocidade constante e compatível para a pescaria 
+(Figura 5).
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+7 de 11 
+ 
+Figura 5 – Aeronave na final para pescaria da faixa. 
+Fonte: Manual de Operações da empresa 
+Na curta final, o manual destacava que a aeronave deveria acelerar para a potência 
+máxima, evitando ganhar altura para a garateia não errar o varal. Ao chegar à bandeira, o 
+piloto deveria cabrar a aeronave de forma firme e estabilizada, checando sua velocidade 
+para efetuar o nivelamento, que seria em torno de 70 mph, conforme Figura 6. 
+ 
+Figura 6 – Representação das etapas do procedimento de pescaria da faixa. 
+Fonte: Manual de Operações da empresa. 
+Feita a pescaria, o manual informava que o piloto deveria manter uma subida 
+constante e uma velocidade de segurança entre 60 e 70 mph, que seria mantida durante 
+toda a sua missão. Ao atingir a altitude de segurança de 500 ft AGL, o piloto checaria 
+visualmente as condições da faixa e também os parâmetros do motor, mantendo uma 
+altitude mínima de 1.000 ft AGL até atingir a orla marítima. 
+Em caso de pescaria malsucedida, comprovada pela equipe de solo via rádio ou 
+visualmente pelo piloto, o procedimento seria reingressar no circuito de tráfego, alijar a faixa 
+mal acoplada, se for o caso, e tentar uma nova pescaria. 
+Em se tratando de emergências com a faixa, existiam 4 possíveis cenários descritos 
+no Manual de Operações: parada total do motor na pescaria, parada total do motor sobre o 
+mar, parada total do motor sobre o continente e pane do desligador da faixa. 
+O referido Manual apresentava ações a serem adotadas em cada um desses casos. 
+Não havia procedimento previsto para a situação de perda parcial de potência.
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+8 de 11 
+No dia da ocorrência, o acidente foi registrado durante a segunda saída da aeronave. 
+O PIC relatou que todos os cheques previstos foram realizados sem a identificação de 
+anormalidades. No mesmo sentido, na primeira saída, também não houve intercorrência. 
+Após decolar da pista 09 de SDUB, a aeronave ingressou no circuito de tráfego e, 
+segundo relato do PIC, manteve cerca de 60 mph na perna do vento, de modo a 
+disponibilizar tempo para a preparação da faixa em solo. 
+O PIC relatou ter iniciado a aproximação final para a pescaria da faixa com velocidade 
+estimada entre 75 e 80 mph, sob condições de vento de través pela direita. Após o engate 
+da garateia no cabo da faixa, o PIC percebeu um leve tranco característico da pescaria e a 
+subsequente redução da velocidade aerodinâmica para valores situados entre 60 e 65 mph. 
+Durante o segmento de subida após a captura, a aeronave não apresentou o 
+desempenho necessário para ganhar altura e livrar os obstáculos à frente. O PIC informou 
+que os instrumentos de motor indicavam operação dentro da faixa verde, com mistura rica 
+e ar quente do carburador fechado, não sendo notada queda de rotação por minuto (RPM). 
+Diante da performance marginal e da proximidade com os limites do aeródromo, o PIC 
+decidiu pelo alijamento da faixa publicitária. Simultaneamente à liberação do dispositivo, o 
+PIC efetuou o comando de baixar os flapes para a posição de 20°, com o intuito de “tentar” 
+ganhar sustentação, porém não existia a previsibilidade de executar esse procedimento 
+durante essa fase do voo (Figura 7). 
+ 
+Figura 7 – Representação pictográfica da dinâmica do acidente 
+1.7. Informações adicionais 
+O Aeródromo SDUB era privado e operava sob Visual Flight Rules (VFR – regras de 
+voo visual) no período diurno. Possuía cabeceiras 09 e 27, com pista asfaltada de 940 m 
+de comprimento por 30 m de largura. 
+A empresa Visual Propaganda Aérea Ltda., proprietária e operadora da aeronave, era 
+uma prestadora de serviço aéreo especializado, com sede social na cidade de Poá, SP, 
+tendo acumulado mais de 39 anos de atividade no setor e mais de 58.000 horas de voo de 
+propaganda, conforme informações disponíveis em canais de comunicação da empresa.  
+Em sua estrutura, possuía 11 aviões próprios, todos Cessna 170, com 3 bases 
+operacionais nas cidades de Ubatuba/SP, Jacarépaguá/RJ e Itanhaém/SP, sua sede 
+principal, possuindo sua própria OM, certificada para serviços nas aeronaves da empresa, 
+hangar, salas e alojamentos.
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+9 de 11 
+O processo de autorização para as empresas que pretendiam atuar no mercado de 
+serviço aéreo público especializado era detalhado pela Instrução Suplementar (IS) nº 91-
+007 REV. B, emitida em 26ABR2019, que descrevia os critérios de conformidade exigidos 
+pela ANAC para a obtenção e manutenção da prerrogativa de exploração do serviço. 
+Em atendimento à letra “c” do item 5.5 da referida IS, a empresa possuía um Manual 
+de Gerenciamento da Segurança Operacional, mas não apresentou evidências de 
+funcionamento efetivo de gerenciamento de risco. 
+2. ANÁLISE 
+Tratava-se de uma operação de SAE-AP, prevista para ocorrer no litoral de São Paulo, 
+com decolagem a partir de SDUB, tendo a aeronave decolado às 15h53min (UTC). 
+O PIC possuía a licença de PCM e estava com a habilitação de MNTE, bem como seu 
+CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, portanto, qualificado 
+para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo, 
+não contribuindo para o ocorrido. 
+O voo destinava-se à realização de reboque de faixa de publicidade aérea no litoral 
+de São Paulo. Após a execução do circuito de tráfego padrão, o PIC realizou a manobra de 
+mergulho para a captura do dispositivo. 
+Embora a pescaria tenha ocorrido conforme o planejado, a aeronave não desenvolveu 
+o gradiente de subida esperado após o engate. 
+Nesse contexto, durante a análise realizada no motor Lycoming O-360-A1D, 
+constatou-se o acúmulo de resíduos de carbonização nas sedes das válvulas de admissão 
+e de escape, especificamente no cilindro número 02. 
+Tal condição pode ter comprometido a vedação plena da câmara de combustão, 
+resultando em uma perda de compressão identificada durante as verificações. Diante disso, 
+estabeleceu-se a hipótese de que essa condição pudesse ter reduzido a potência disponível 
+do motor, subtraindo a margem de segurança necessária para a fase de subida com o 
+arrasto adicional gerado pela faixa de publicidade. 
+Esse acúmulo de resíduos poderia estar associado a padrões operacionais de 
+utilização da mistura ar-combustível ou a eventuais lacunas nos processos de manutenção 
+preventiva, as quais não foram suficientes para detectar e sanar a carbonização antes que 
+esta afetasse o desempenho em voo. 
+Ao perceber a degradação de velocidade e a baixa taxa de ascensão, o PIC optou 
+pelo alijamento da faixa de publicidade para reduzir o arrasto. Simultaneamente à liberação 
+do dispositivo, procedeu-se à extensão dos flapes para a posição de 20°, sob a premissa 
+de que o incremento de sustentação auxiliaria no ganho de altitude. 
+Entretanto, a alteração da configuração da aeronave para uma posição de maior 
+arrasto em uma fase de baixa energia cinética e alta carga de trabalho era tecnicamente 
+inadequada. Diferente do esperado pelo PIC, a deflexão das superfícies hipersustentadoras 
+em um momento de recuperação de velocidade degradou a energia remanescente, 
+impedindo que a aeronave acelerasse e saísse da condição de voo crítica próxima ao solo. 
+A dinâmica do evento permitiu a construção da hipótese de que o acréscimo de arrasto 
+parasita tenha sobrepujado o ganho de sustentação pretendido pelo PIC. Nesse sentido, é 
+provável que a aeronave configurada com flapes em 20° não tenha obtido o desempenho 
+necessário para transpor os limites do aeródromo, associada a uma possível limitação de 
+potência do motor. O resultado foi a manutenção de uma trajetória baixa, culminando na
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+10 de 11 
+colisão com o cercado periférico e com um poste de iluminação pública nas proximidades 
+da cabeceira 27. 
+Ainda, a decisão de baixar os flapes para 20° como medida de "ganho" de sustentação 
+divergiu das práticas recomendadas para situações de baixa performance e arremetida, 
+evidenciando uma inadequada avaliação, por parte do piloto, de determinados parâmetros 
+relacionados à operação da aeronave e das consequências do aumento do arrasto em um 
+cenário de velocidade já degradada. 
+Analisando a sequência dos fatos que levaram à ocorrência, também não foi possível 
+descartar a hipótese de que não tenha sido aplicada a potência e velocidade necessárias 
+na fase final da pescaria. Uma vez sem a potência e/ou velocidade requeridas, ao capturar 
+a faixa, a aeronave não teria energia suficiente para subir e progredir em seu voo. 
+No tocante à manutenção da aeronave, a presença de resíduos de carbonização nas 
+sedes das válvulas do cilindro 02 configurou-se como um fator de influência indeterminada. 
+Embora os registros estivessem em conformidade, essa discrepância técnica poderia ter 
+reduzido a compressão interna e degradado a potência disponível, atuando de forma 
+sinérgica com a deficiência na aplicação de comandos. 
+Diante disso, a possível condição de potência degradada do conjunto motopropulsor, 
+somada à configuração aerodinâmica desfavorável imposta pelo PIC (flapes 20°), pode ter 
+exaurido a margem de segurança e impossibilitado a transposição dos obstáculos. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação MNTE vigente; 
+c) o piloto estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima dos mínimos para a realização do voo; 
+h) era o segundo voo do dia, para o mesmo tipo de missão e com o mesmo piloto; 
+i) após realizar o circuito de tráfego, o PIC iniciou o procedimento de engate da faixa 
+de publicidade; 
+j) após o engate da garateia, o PIC percebeu um leve tranco característico da pescaria 
+e a subsequente redução da velocidade aerodinâmica para valores situados entre 
+60 e 65 mph; 
+k) após o procedimento de pescaria, o PIC alijou a faixa e estendeu os flapes para 20°; 
+l) a aeronave colidiu com o cercado do aeródromo e um poste, vindo a parar em uma 
+via pública próxima à cabeceira 27; 
+m) a aeronave teve danos substanciais; e 
+n) o piloto saiu ileso. 
+3.2 Fatores Contribuintes 
+- Aplicação de comandos – contribuiu; 
+- Julgamento de pilotagem – contribuiu; e
+
+A-017/CENIPA/2023 
+ 
+PT-AUG 
+28JAN2023 
+ 
+11 de 11 
+- Manutenção da aeronave – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-017/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 21/08/2026 
+Atuar junto à empresa Visual Propaganda Aérea Ltda., no sentido de assegurar que os seus 
+processos de identificação de perigos, treinamento e padronização operacional 
+contemplem, de forma exaustiva, os procedimentos de gerenciamento de risco, emergência 
+e as manobras de recuperação de performance durante as operações de reboque de faixa, 
+com ênfase na correta gestão da configuração aerodinâmica da aeronave em condições de 
+baixa energia cinética. 
+A-017/CENIPA/2023 – 02  
+ 
+ 
+ 
+                    Emitida em: 21/08/2026 
+Atuar junto à Organização de Manutenção Visual Propaganda Aérea Ltda., a fim verificar 
+se os mecanismos de supervisão de manutenção de sua frota estão ocorrendo em 
+conformidade com a legislação em vigor, notadamente no que se refere a verificação de 
+compressão e estado interno das válvulas dos motores, de modo que as aeronaves possam 
+operar adequadamente dentro do regime de potência estabelecido em seus manuais. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 21 de agosto de 2026.

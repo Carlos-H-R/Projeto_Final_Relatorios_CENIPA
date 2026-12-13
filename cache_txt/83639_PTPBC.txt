@@ -1,0 +1,562 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+28FEV2024 
+- 
+11:30 (UTC) 
+ 
+SERIPA I 
+ 
+A-042/CENIPA/2024 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LOC-G] PERDA DE CONTROLE NO SOLO 
+[RE] EXCURSÃO DE PISTA 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA TAMBAÚ (SD8G) 
+ 
+ALENQUER 
+ 
+PA 
+ 
+01°36’53”S 
+054°32’51”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-PBC 
+ 
+CESSNA AIRCRAFT 
+ 
+208 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+SEC.DE EST.DE SEG.PUB.E DEFESA SOCIAL 
+ 
+ADE 
+ 
+POLICIAL 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+2 
+2 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+6 
+6 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+8 
+8 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+2 de 11 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Maestro Wilson Fonseca (SBSN), Santarém, PA, 
+com destino ao Aeródromo Fazenda Tambaú (SD8G), Alenquer, PA, por volta das 
+11h30min (UTC), a fim de realizar transporte de pessoal, com dois tripulantes e seis 
+passageiros a bordo. 
+Durante o pouso, ocorreu a perda de controle no solo e a saída da aeronave da pista. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PT-PBC. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Estava com as habilitações de Avião Monomotor Terrestre (MNTE) e Voo 
+por Instrumentos (IFRA), bem como o seu Certificado Médico Aeronáutico (CMA) vigentes. 
+Conforme os registros da Caderneta Individual de Voo (CIV) digital, o PIC possuía um 
+total de 1.646 horas e 01 minutos de voo, sendo 1.360 horas e 54 minutos no mesmo 
+modelo da aeronave da ocorrência e 846 horas e 28 minutos na aeronave envolvida no 
+acidente. 
+O piloto Second in Command (SIC – segundo em comando) possuía a licença de 
+PCM. Estava com as habilitações de MNTE e de Avião Multimotor Terrestre (MLTE), bem 
+como o seu CMA vigentes. 
+Conforme os registros de sua CIV digital, o SIC possuía um total de 872 horas e 55 
+minutos de voo, sendo 481 horas e 32 minutos no mesmo modelo da aeronave da 
+ocorrência e 329 horas e 45 minutos na aeronave envolvida na ocorrência. 
+A Comissão de Investigação SIPAER não obteve acesso às respectivas CIV físicas 
+da tripulação. 
+Verificou-se, ainda, que os pilotos atendiam aos requisitos do currículo de treinamento 
+periódico para pilotos, estabelecidos pelo operador em seu Programa de Treinamento 
+Operacional (PTO) vigente.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+3 de 11 
+Ambos os pilotos atendiam aos critérios de experiência recente para Visual Flight 
+Rules (VFR – regra de voo visual), estabelecidos na Seção 61.21 do Regulamento 
+Brasileiro da Aviação Civil (RBAC) n° 61, Emenda n° 14, de 09FEV2023, em vigor na 
+ocasião da ocorrência, intitulado “Licenças, habilitações e certificados para pilotos”. 
+Após a checagem das evidências, foi verificado que os pilotos atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. 
+O PIC era o Gestor de Segurança Operacional (GSO) da Unidade Aérea Pública 
+(UAP) à época do acidente e ambos os pilotos não haviam realizado pousos anteriores na 
+pista da ocorrência. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-PBC era um Cessna Aircraft, modelo 208, de Serial Number (SN – 
+número de série) 20800559, fabricada em 2014, inscrita na Categoria de Registro de 
+Administração Pública Estadual (ADE) e operada pela Secretaria de Estado de Segurança 
+Pública e Defesa Social do Estado do Pará. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido e, segundo 
+verificações realizadas pela Comissão de Investigação SIPAER, a aeronave operava dentro 
+dos limites de peso e balanceamento no momento da ocorrência. 
+Conforme documentação apresentada à Comissão de Investigação SIPAER, as 
+cadernetas de célula, hélice e motor da aeronave encontravam-se atualizadas antes da 
+última inspeção. 
+A última inspeção realizada foi do ponto de fixação da asa na fuselagem (Inspection 
+Document 5-15-MI – Fuselage for strut attach fitting and lugs 1/64"), em 24FEV2024, 
+estando a aeronave com 6.316 horas Time Since New (TSN – tempo desde novo). 
+A última inspeção mais abrangente foi do tipo “600 horas”, realizada em 08DEZ2023 
+por Organização de Manutenção (OM) certificada, estando a aeronave com 6.104 horas 
+TSN. 
+Quanto ao trem de pouso auxiliar, a última inspeção realizada de efetivo manuseio foi 
+a substituição do Conjunto de Trem do Nariz (Nose Landing Gear ASSY) e do Conjunto do 
+Garfo (Fork Assy), em 14ABR2014. Na data da ocorrência, esse componente estava com 
+uma disponibilidade de 35.464 pousos. 
+Sua última inspeção visual foi realizada em conjunto com a última inspeção da 
+aeronave, realizada em 24FEV2024, sendo a aeronave considerada aeronavegável. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações meteorológicas 
+Não havia Meteorological Aerodrome Report (METAR – reporte meteorológico de 
+aeródromo) disponível para a localidade. 
+O aeródromo mais próximo era o de SBSN, distante 50 NM do local do acidente. O 
+METAR apresentava a seguinte mensagem: 
+METAR SBSN 281100Z 19002KT 9999 FEW015 SCT073 BKN100 25/24 Q1013= 
+Segundo os relatos da tripulação, as condições meteorológicas estavam favoráveis 
+ao voo.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+4 de 11 
+1.6. Informações operacionais 
+Tratava-se de uma operação aérea para transporte e proteção de dignitários da 
+localidade de SBSN para SD8G, conduzido conforme RBAC 90, Emenda nº 01, de 
+09NOV2022, vigente no período do acidente, que estabelecia os Requisitos para 
+Operações Especiais de Aviação Pública. 
+A UAP responsável pela missão era o Grupamento Aéreo de Segurança Pública do 
+Pará (GRAESP). 
+Não havia procedimentos específicos ou diretrizes operacionais por parte da UAP que 
+padronizasse a operação no aeródromo onde ocorreu o acidente. Ademais, não existiam 
+cartas de aproximação, referências visuais de tráfego ou informações formalmente 
+documentadas acerca das condições e cuidados necessários à operação no local. 
+O Aeródromo SD8G era privado e operava VFR em período diurno. Possuía 
+cabeceiras 03 e 21, com pista de cascalho de 900m de comprimento por 18m de largura e 
+estava cadastrado segundo a Agência Nacional de Aviação Civil (ANAC) e o Departamento 
+de Controle do Espaço Aéreo (DECEA). 
+A Portaria Nº 4.891/SIA, de 27ABR2021, que concedeu a inscrição do aeródromo nos 
+registros da ANAC, orientava que: 
+Art. 4º O interessado pelo aeródromo deve garantir que as informações prestadas 
+a respeito das características da infraestrutura correspondam à situação do 
+aeródromo, a fim de manter sua inscrição cadastral atualizada na ANAC. 
+Ressalta-se que o portal de Serviço de Informação Aeronáutica (AISWEB) não 
+apresentava as restrições observadas pela tripulação durante a operação. 
+Conforme dados levantados, as informações acerca das condições da pista eram 
+transmitidas de maneira informal por outros pilotos da UAP, que já haviam operado na 
+localidade por meio de aeronaves de asas rotativas, e por um caseiro, também piloto, que 
+prestava serviços gerais no aeródromo. 
+O piloto relatou que, para o planejamento do voo, utilizou as informações constantes 
+no AISWEB e relatos obtidos junto a terceiros. No entanto, não havia dados atualizados 
+acerca das condições da pista. 
+Segundo seu relato, durante os procedimentos de pré-voo, taxiamento e corrida de 
+decolagem em SBSN, não foram observadas quaisquer discrepâncias quanto à condição 
+dos trens de pouso da aeronave. 
+A rota de chegada à localidade ocorreu por meio do setor leste da pista em virtude 
+das informações acerca da existência de morros nas proximidades, não sendo realizado 
+um cruzamento sobre a vertical da pista. 
+Relatou, ainda, que a cabeceira recomendada por terceiros para pouso seria a 
+cabeceira 03. Contudo, durante a chegada à localidade, observou morros e linhas de alta 
+tensão próximos a esta cabeceira, optando por realizar o pouso na cabeceira 21.  
+A aproximação final para a pista foi realizada na configuração para pouso curto 
+conforme Pilot’s Operating Handbook (POH – manual de operação do piloto) da aeronave, 
+com flaps full e 85 kt de velocidade na aproximação e com um eixo ligeiramente à esquerda 
+do eixo central, em virtude da presença de uma caixa d’água próxima à cabeceira 21.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+5 de 11 
+  
+Figura 2 – Caixa d’água localizada próxima à cabeceira 21. 
+Segundo relato do PIC, que atuava como Pilot Flyng (PF – piloto voando), o toque 
+ocorreu à esquerda do eixo central da pista, pouco após o início da cabeceira selecionada, 
+em função das condições aparentemente degradadas do pavimento. O primeiro contato 
+com o solo foi realizado pelo trem de pouso principal direito, seguido pelo trem principal 
+esquerdo e, por fim, pelo trem de pouso auxiliar. 
+Após o toque, a aeronave percorreu uma região da pista com a presença de buracos, 
+e pouco tempo depois, a tripulação ouviu um ruído compatível com um impacto da aeronave 
+contra obstáculos presentes no solo. 
+Na sequência desse evento, a aeronave passou a derivar para a esquerda. O PIC 
+aplicou pedal e freio direito na tentativa de retornar ao eixo da pista, contudo, não obteve a 
+resposta esperada. 
+Em seguida, o trem de pouso auxiliar colapsou, resultando na colisão da parte frontal 
+da aeronave com o solo. A aeronave continuou seu deslocamento até a parada total, 
+ultrapassando a lateral esquerda da pista, nas proximidades de uma cerca e orientada para 
+a proa 149º após a parada total. 
+ 
+Figura 3 – Croqui do acidente.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+6 de 11 
+As informações obtidas durante a ação inicial indicaram a existência de danos 
+substanciais na hélice, motor, fuselagem e trem de pouso, com destaque para o colapso do 
+conjunto do trem auxiliar. 
+Inicialmente, observou-se marcações na pista condizentes com o deslocamento do 
+trem de pouso auxiliar. Essas marcações indicaram uma trajetória que passou por uma 
+região degradada da pista com a presença de buracos (Figura 4) e pedras (Figura 5). 
+ 
+Figura 4 -Trajetória da aeronave na pista após o pouso. 
+ 
+Figura 5 – Na imagem 1, observa-se pedras próximas às marcações da trajetória do trem 
+auxiliar. Na imagem 2, observa-se as pedras de maneira aproximada, com marcações 
+condizentes com um impacto.  
+Após a região com maior incidência de pedras, houve o desprendimento do garfo do 
+trem auxiliar. A Figura 6 indica o local da queda do garfo do trem auxiliar.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+7 de 11 
+ 
+Figura 6 – Na imagem 1, verifica-se o garfo do trem e parada final da aeronave. Na 
+imagem 2, observa-se o garfo do trem auxiliar sobre a pista. Na imagem 3 a região de 
+ruptura do garfo do trem auxiliar de maneira aproximada. 
+A Comissão de Investigação SIPAER identificou que as marcações observadas no 
+garfo do trem de pouso auxiliar apresentavam características compatíveis com uma ruptura 
+súbita e de superfície grosseira, típicas de um mecanismo de falha por sobrecarga. 
+Logo após à localização do garfo do trem de pouso auxiliar, observou-se marcações 
+na pista condizentes com o contato do Cargo Pood com o solo. 
+1.7. Informações adicionais 
+O GRAESP possuía uma estrutura interna destinada a implementar ações e 
+operações aéreas de Segurança Pública e Defesa Civil do Estado, promovendo a 
+integração e otimização dos meios aéreos disponíveis no Sistema Estadual de Segurança 
+Pública e Defesa Social. 
+A Organização atuava sob as regras estabelecidas no RBAC 90 e possuía um efetivo 
+composto por integrantes do Corpo de Bombeiros Militar, das Polícias Civil e Militar, bem 
+como de outros colaboradores vinculados ao Governo do Estado. 
+A UAP possuía Manual de Operações (MOP), Manual de Gerenciamento da 
+Segurança Operacional (MGSO) e Programa de Treinamento Operacional (PTO) para 
+estabelecer as diretrizes das operações da Unidade, as quais estavam atualizados no 
+período do acidente. 
+A UAP não possuía Standard Operating Procedure (SOP – procedimentos 
+operacionais padronizados) na época do acidente. 
+A cerca do sistema de manuais da UAP, a Seção 90.101 do RBAC 90 previa que: 
+90.101 Requisitos gerais 
+(a) O sistema de manuais da UAP deverá ser composto pelas seguintes 
+publicações: 
+(1) MOP, segundo a subparte I deste Regulamento; 
+(2) programa de treinamento; 
+(3) SOP, segundo a subparte J deste Regulamento; 
+(4) MGSO, segundo a subparte K deste Regulamento; 
+(5) MEL, se aplicável, nos termos da seção 90.87 deste Regulamento; e 
+(6) outros manuais e publicações a critério da UAP. 
+O MOP, Revisão Nº 1, de 04JAN2024, apresentado à Comissão de Investigação 
+SIPAER, encontrava-se estruturado em quatro unidades: Sistema de Manuais, Estrutura 
+Organizacional, Tripulação e Segurança Operacional.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+8 de 11 
+Essa documentação possuía caráter predominantemente organizacional e conceitual, 
+não contemplando, de forma detalhada, procedimentos operacionais específicos aplicáveis 
+à atividade aérea. 
+Não foram identificadas orientações padronizadas para a realização de operações em 
+pistas não operadas previamente pela UAP, pistas curtas ou locais não cadastrados, 
+conforme previsto no RBAC 90. 
+Quanto à aplicabilidade do MOP, a Seção 90.111 do RBAC 90 versava que: 
+90.111 Requisitos gerais 
+(a) O MOP deverá: 
+(1) ser um mecanismo de padronização para o alcance do desempenho da 
+segurança operacional da UAP; 
+(2) ser aprovado pelo gestor da UAP; 
+(3) prover instruções detalhadas das atividades da UAP, com orientações relativas 
+à segurança operacional; 
+(4) ser aplicado com consistência e uniformidade dentro da UAP; 
+(5) incentivar o reporte de discrepâncias, melhorias, atualizações, melhores práticas 
+para a implantação e revisão desta publicação; 
+(6) ser integrado ao SGSO do órgão ou ente público; e 
+(7) ser utilizado durante os treinamentos. 
+(b) Ações ou operações previstas em outras publicações da UAP poderão integrar 
+um MOP. 
+(c) O conteúdo do MOP deverá observar as especificidades operacionais, 
+atribuições do órgão ou ente público, o tipo de pessoal envolvido e a característica 
+da frota da UAP. 
+O PTO, Revisão Nº 1, de 20JAN2022, encontrava-se formalmente estruturado, 
+contemplando tipos de treinamento, currículos, cargas horárias, critérios de avaliação e 
+controle de registros, além de treinamentos por modelo de aeronave e treinamentos 
+especiais. 
+O documento previa treinamentos inicial, periódico, de elevação de nível e de 
+transição entre modelos, bem como instrução para instrutores e operadores aerotáticos. De 
+modo geral, incluía conteúdos de doutrinamento institucional, conhecimentos operacionais, 
+Crew Resource Menagement (CRM – gerenciamento de recurso de equipe/tripulação), 
+procedimentos técnicos, conhecimento da aeronave e treinamento prático em voo. 
+O MGSO apresentado, Revisão Nº 4, de 24AGO2023, contemplava os componentes 
+do Safety Menagement System (SMS – sistema de gerenciamento da segurança 
+operacional), incluindo política e objetivos de segurança operacional, gerenciamento de 
+riscos, garantia e promoção da segurança operacional. 
+O documento previa, para fins de execução operacional, processos de identificação 
+de perigos, análise e avaliação de riscos e implementação de medidas mitigadoras, além 
+de atividades como treinamentos, auditorias e divulgação de eventos afetos à segurança 
+operacional. 
+Não foram identificadas evidências documentais que demonstrassem a aplicação dos 
+processos de gerenciamento de risco previstos no MGSO, especialmente no que se refere 
+à identificação de perigos e à mitigação de riscos associados à realização de operações 
+em pistas não previamente operadas.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+9 de 11 
+2. ANÁLISE 
+Os tripulantes atendiam aos requisitos regulamentares, estando, portanto, 
+qualificados para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo, 
+não contribuindo para a ocorrência. 
+A aeronave estava dentro dos limites de peso e balanceamento, bem como não houve 
+indícios de falha técnica preexistente de aeronavegabilidade que tivesse contribuído com a 
+ruptura do garfo do trem auxiliar após o pouso. 
+Embora a recomendação de terceiros fosse a utilização da cabeceira 03 de SD8G 
+para pouso, o PIC optou por realizar o pouso na cabeceira 21, mesmo com a presença de 
+uma caixa d’água na lateral direita e uma condição aparentemente degradada no início da 
+pista.  
+Essa opção demonstrou dificuldades para perceber, analisar, escolher alternativas e 
+agir adequadamente, o que caracterizou uma fragilidade do processo decisório que resultou 
+em um toque na extremidade esquerda da pista, onde havia irregularidades e obstáculos 
+que causaram a fratura do trem de pouso auxiliar e a subsequente excursão da pista. 
+A UAP ainda não havia operado naquela localidade com aeronaves de asa fixa e não 
+havia cartas de aproximação, referências visuais de tráfego, procedimentos específicos ou 
+informações formalmente documentadas sobre as condições e cuidados necessários à 
+operação no local. 
+As informações disponíveis à tripulação foram obtidas por meio de dados constantes 
+no AISWEB e de relatos de terceiros, sem que houvesse informações atualizadas sobre as 
+condições reais da pista. 
+Dessa forma, o desconhecimento das condições operacionais do circuito de tráfego 
+para pouso e das condições físicas da pista, bem como a não realização de uma passagem 
+sobre a pista para poder verificar essas condições, apontaram para um trabalho inadequado 
+de planejamento do voo, o que contribui para o desfecho da ocorrência. 
+No âmbito organizacional, verificou-se que a UAP possuía MOP, PTO e MGSO 
+vigentes, porém não dispunha de SOP à época da ocorrência e o MOP não era claro quanto 
+aos procedimentos específicos a serem realizados durante as operações. 
+Além disso, não foram apresentados registros formais da realização de um 
+gerenciamento de risco prévio para a operação em SD8G, conforme previsto no MGSO da 
+UAP, especialmente quanto à identificação de perigos e mitigação de riscos associados à 
+operação em pistas críticas não previamente operadas pela Unidade. 
+O RBAC 90 previa que o MOP e os SOP da UAP atuassem como mecanismos de 
+padronização e suporte à segurança operacional, bem como que o gerenciamento de risco 
+fosse integrado às operações. 
+Nesse contexto, a supervisão gerencial inadequada nas atividades de planejamento 
+e execução operacional pode ter contribuído para o evento, na medida em que não 
+assegurou a implementação adequada dos mecanismos de padronização e segurança 
+previstos no RBAC 90. 
+As evidências colhidas no crash site, incluindo as marcações na pista, a presença de 
+pedras com marcas compatíveis com o impacto, a localização do garfo do trem auxiliar e 
+as características da fratura, evidenciaram interação da aeronave com irregularidades na 
+superfície da pista durante a corrida após o pouso.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+10 de 11 
+Apesar de não haver restrições no AISWEB para operação na pista, as condições da 
+pista como buracos, pedras de tamanho potencialmente danosos a aeronaves, linhas de 
+alta tensão e caixa d’água nas proximidades da pista, indicaram perigos na infraestrutura 
+aeroportuária que não foram tratados ou relatados por meio adequado aos aeronavegantes  
+Sobre o assunto, vale ressaltar que a Portaria Nº 4.891/SIA, de 27ABR2021, da 
+ANAC, que registrou a pista, informa que o interessado do aeródromo é o responsável por 
+manter as condições da pista atualizadas junto à ANAC. 
+Essas condições físicas e operacionais do aeródromo indicaram que a infraestrutura 
+aeroportuária também contribuiu para os danos após o pouso e a perda de controle da 
+aeronave.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) os pilotos estavam com os CMA vigentes; 
+b) o PIC estava com as habilitações MNTE e IFRA vigentes; 
+c) o SIC estava com as habilitações MNTE e MLTE vigentes; 
+d) os pilotos estavam qualificados para o tipo de voo; 
+e) a aeronave estava com o CVA válido; 
+f) a aeronave estava dentro dos limites de peso e balanceamento; 
+g) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+h) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+i) os pilotos não haviam operado anteriormente na pista da ocorrência; 
+j) as informações acerca das condições da pista foram obtidas através da AISWEB e 
+relatos junto a terceiros; 
+k) não foi identificado um gerenciamento de risco em acordo com o MGSO da UAP 
+para a missão em específico; 
+l) a UAP não possuía SOP à época do acidente; 
+m) havia buracos e pedras com tamanhos relevantes à operação aérea na pista; 
+n) houve a ruptura do garfo do trem de pouso auxiliar durante a corrida após o pouso; 
+o) a aeronave teve danos substanciais; e 
+p) a tripulação e os passageiros saíram ilesos. 
+3.2 Fatores Contribuintes 
+- Infraestrutura aeroportuária – contribuiu;  
+- Planejamento de voo – contribuiu; 
+- Processo decisório – contribuiu; e  
+- Supervisão gerencial – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade.
+
+A-042/CENIPA/2024 
+ 
+PT-PBC 
+28FEV2024 
+ 
+11 de 11 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-042/CENIPA/2024 – 01  
+ 
+ 
+ 
+                    Emitida em: 08/10/2026 
+Atuar junto à Unidade Aérea Pública da Secretaria de Segurança Pública do Estado do 
+Pará, a fim de que o operador demonstre que os seus mecanismos de supervisão gerencial 
+garantam níveis aceitáveis de segurança operacional, particularmente no que concerne ao 
+gerenciamento do risco em operações conduzidas em aeródromos privados. 
+A-042/CENIPA/2024 – 02  
+ 
+ 
+ 
+                    Emitida em: 08/10/2026 
+Atuar junto à Unidade Aérea Pública da Secretaria de Segurança Pública do Estado do 
+Pará, a fim de que haja uma reestruturação no sistema de manuais de maneira que o 
+Manual de Operações possua mais clareza quanto aos procedimentos específicos a serem 
+realizados, bem como haja a confecção e consolidação de um Standard Operating 
+Procedure para o detalhamento das nuances de cada operação, conforme estabelecido no 
+RBAC 90. 
+A-042/CENIPA/2024 – 03  
+ 
+ 
+ 
+                    Emitida em: 08/10/2026 
+Atuar junto ao operador do Aeródromo SD8G no sentido de orientá-lo a atualizar as 
+informações quanto às condições operacionais e obstáculos presentes nas proximidades 
+do aeródromo, em consonância com o que consta em seu registro junto à ANAC. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 8 de outubro de 2026.

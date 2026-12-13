@@ -1,0 +1,1497 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-134/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PS-MEK 
+MODELO: 
+AS-365 N2 
+DATA: 
+25NOV2022
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+2 de 33 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+3 de 33 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PS-MEK, modelo 
+AS-365 N2, ocorrido em 25NOV2022, tipificado como “[UIMC] IMC não intencional e [CFIT] 
+Voo controlado contra o terreno”. 
+Durante o voo em rota, a aeronave entrou inadvertidamente em condições 
+meteorológicas adversas e colidiu contra o terreno. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões graves e o passageiro lesões fatais.  
+Houve a designação de Representante Acreditado do Bureau d'Enquêtes et 
+d'Analyses pour la Sécurité de l'Aviation Civile (BEA) – França, Estado de fabricação da 
+aeronave.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+4 de 33 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 7 
+1.2. Lesões às pessoas. ....................................................................................................... 7 
+1.3. Danos à aeronave. ........................................................................................................ 7 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 8 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 8 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 8 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 9 
+1.6. Informações acerca da aeronave. ................................................................................. 9 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................. 12 
+1.9. Comunicações. ............................................................................................................ 12 
+1.10. Informações acerca do aeródromo. ........................................................................... 13 
+1.11. Gravadores de voo. ................................................................................................... 13 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 13 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 16 
+1.13.1. Aspectos médicos. ................................................................................................ 16 
+1.13.2. Informações ergonômicas..................................................................................... 20 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 20 
+1.14. Informações acerca de fogo. ..................................................................................... 21 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 21 
+1.16. Exames, testes e pesquisas. ..................................................................................... 21 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 21 
+1.18. Informações operacionais. ........................................................................................ 25 
+1.19. Informações adicionais. ............................................................................................. 29 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 29 
+3.1. Fatos. .......................................................................................................................... 30 
+3.2. Fatores contribuintes. .................................................................................................. 31
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+5 de 33 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+AC 
+Advisory Circular – circular informativa 
+AGL 
+Above Ground Level – acima do nível do solo 
+ANAC 
+Agência Nacional de Aviação Civil 
+CB 
+Nuvem Cumulonimbus 
+CBMTO 
+Corpo de Bombeiros Militar do Tocantins 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CIMAER 
+Centro Integrado de Meteorologia Aeronáutica 
+CFIT 
+Controled Flight Into Terrain – voo controlado contra o terreno 
+CIV 
+Caderneta Individual de Voo 
+CMA 
+Certificado Médico Aeronáutico 
+COA 
+Certificado de Operador Aéreo 
+CTP 
+Caixa de Transmissão Principal 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+EO 
+Especificação Operativa 
+FAA 
+Federal Aviation Administration 
+FIR 
+Flight Information Region – região de informação de voo 
+FSF 
+Flight Safety Foundation 
+GOES 
+Geostationary Satellite Server – satélite geoestacionário operacional 
+ambiental 
+GPS 
+Global Positioning System – sistema de posicionamento global 
+HMLT 
+Habilitação de classe Helicóptero Multimotor 
+HMNC 
+Habilitação de classe Helicóptero Monomotor Convencional 
+HMNT 
+Habilitação de classe Helicóptero Monomotor a Turbina 
+IFR 
+Instrument Flight Rules – regras de voo por instrumentos 
+IFRH 
+Habilitação de Voo por Instrumentos – Helicóptero 
+IMC 
+Instrument Meteorological Conditions – condições de voo por 
+instrumentos  
+LABDATA 
+Laboratório de Leitura e Análise de Dados de Gravadores de Voo do 
+CENIPA 
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de aeródromo 
+MGO 
+Manual Geral de Operações 
+PIC 
+Pilot in Command – piloto em comando 
+PLH 
+Licença de Piloto de Linha Aérea – Helicóptero 
+PMERJ 
+Polícia Militar do Estado do Rio de Janeiro 
+PMTO 
+Polícia Militar do Tocantins 
+PPH 
+Licença de Piloto Privado – Helicóptero 
+PTO 
+Programa de Treinamento Operacional
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+6 de 33 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+RELPREV 
+Relato de Prevenção 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SAE 
+Categoria de Registro de aeronave de Serviço Aéreo Especializado 
+Público 
+SAMU 
+Serviço de Atendimento Móvel de Urgência 
+SBBH 
+Designativo de localidade – Aeródromo Pampulha – Carlos Drummond 
+de Andrade, Belo Horizonte, MG 
+SBBR 
+Designativo de localidade – Aeródromo Presidente Juscelino Kubitschek, 
+Brasília, DF 
+SBIH 
+Designativo de localidade – Aeródromo Itaituba, PA 
+SBJR 
+Designativo de localidade – Aeródromo Jacarepaguá - Roberto Marinho, 
+Rio de Janeiro, RJ 
+SBPJ 
+Designativo de localidade – Aeródromo Brigadeiro Lysias Rodrigues, 
+Palmas, TO 
+SIGWX 
+Significant Weather Chart – carta de tempo significativo 
+SMS 
+Sistema de Gerenciamento da Segurança Operacional  
+SPECI 
+Aviation Selected Special Weather Report – informe meteorológico 
+aeronáutico especial selecionado 
+TCU 
+Towering Cumulus – cumulus encastelados 
+TPX 
+Categoria de Registro de aeronave de Transporte Aéreo Público não 
+Regular 
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VMC 
+Visual Meteorological Conditions – condições meteorológicas visuais
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+7 de 33 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    AS-365 N2 
+Operador: 
+Matrícula: PS-MEK 
+Ambipar Flyone Serviço Aéreo 
+Especializado, Comércio e Serviços 
+S.A. 
+Fabricante:  Eurocopter France 
+Ocorrência 
+Data/hora: 25NOV2022 - 17:53 (UTC) 
+Tipo(s):  
+Local:  Zona Rural 
+[UIMC] IMC não intencional   
+[CFIT] Voo controlado contra o terreno  
+Lat. 10°50’18”S 
+Long. 048°18’05”W 
+Município - UF: Porto Nacional – TO 
+1.1. Histórico do voo. 
+A aeronave decolou de uma área não cadastrada no Estádio de Futebol São Salvador 
+Futebol Clube, no município de São Salvador do Tocantins, TO, com destino ao Aeródromo 
+Brigadeiro Lysias Rodrigues (SBPJ), Palmas, TO, às 17h03min (UTC), a fim de realizar um 
+voo de translado, com um piloto e um passageiro a bordo. 
+Após 50 minutos de voo, a aeronave se deparou com condições meteorológicas 
+adversas, vindo a colidir contra o solo. 
+ 
+Figura 1 – Vista da aeronave no local da ocorrência. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+1 
+- 
+Graves 
+1 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais em toda a sua extensão, incluindo cabine, painel 
+de instrumentos, motores, fuselagem, transmissão principal, cone de cauda, rotor principal 
+e rotor de cauda. 
+A transmissão principal, o rotor principal e o rotor de cauda se separaram do restante 
+da aeronave. 
+1.4. Outros danos. 
+Não houve.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+8 de 33 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+3.500:00 
+Totais, nos últimos 30 dias 
+09:23 
+Totais, nas últimas 24 horas 
+08:03 
+Neste modelo de aeronave 
+219:39 
+Neste modelo, nos últimos 30 dias 
+09:23 
+Neste modelo, nas últimas 24 horas 
+08:03 
+Obs.: os dados relativos às horas totais voadas foram obtidos por meio de declaração 
+do piloto, uma vez que os registros da Caderneta Individual de Voo (CIV) digital estavam 
+desatualizados. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Helicóptero (PPH) na Escola de Pilotagem de Maricá, RJ, em 2005. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto de Linha Aérea – Helicóptero (PLH) e estava com 
+as habilitações de Helicóptero Monomotor Convencional (HMNC), Helicóptero Monomotor 
+a Turbina (HMNT) e Helicóptero Multimotor (HMLT) vigentes.  
+O PIC estava com a sua habilitação de Voo por Instrumentos – Helicóptero (IFRH) 
+fora do período de vigência desde março de 2016. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital encontravam-se desatualizados. No entanto, por meio de 
+documentos emitidos por dois empregadores anteriores e os fornecidos pelo próprio piloto, 
+foi possível verificar que ele havia realizado o curso de familiarização teórica para o 
+helicóptero AS365 nos anos de 2006 e 2007, bem como treinamento em simulador de voo 
+nos anos de 2012 e 2013.  
+Segundo relato do piloto, ele havia acumulado um total aproximado de 3.500 horas de 
+voo em helicópteros. Grande parte do seu histórico operacional apresentado à Comissão 
+de Investigação SIPAER se desenvolveu na aviação de segurança pública e na aviação 
+offshore.  
+Apesar de os registros constantes na CIV digital estarem desatualizados, a Comissão 
+considerou que o PIC atendia aos critérios estabelecidos na Seção 61.21, Emenda nº 13, 
+Subparte A, do Regulamento Brasileiro de Aviação Civil (RBAC) nº 61, vigente à época, 
+referente à experiência recente, em razão dos voos realizados nos últimos noventa dias, de 
+acordo com o registrado no diário de bordo da aeronave. 
+A Comissão identificou que o PIC havia sido contratado pelo operador há cerca de 
+três meses e não havia cumprido o Programa de Treinamento Operacional (PTO) da 
+empresa, conforme estabelecido na Seção 135.343, Emenda 12, Subparte H, do RBAC 
+135 – Operações de Transporte Aéreo Público com Aviões com Configuração Máxima 
+Certificada de Assentos para Passageiros de até 19 Assentos e Capacidade Máxima de 
+Carga Paga de até 3.400 kg (7.500 lb), ou Helicópteros. 
+Após a checagem das evidências, foi verificado que o piloto não atendia aos requisitos 
+regulamentares, não estando, portanto, qualificado para a realização do voo.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+9 de 33 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, modelo AS-365 N2, Serial Number (SN – número de série) 6407, foi 
+fabricada pela Eurocopter France em 1991 e estava inscrita como Múltipla Categoria 
+(TPX/SAE-AC/E/F/I/N/P/R). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+A aeronave era homologada para a operação sob Instrument Flight Rules (IFR – 
+regras de voo por instrumentos) no período diurno e noturno. 
+As cadernetas de célula e motores estavam com as escriturações atualizadas. 
+As últimas inspeções da aeronave, dos tipos “10h, 15h, 25h e 50h”, foram realizadas 
+em 11NOV2022 pela organização de manutenção Flyone Serviço Aéreo Especializado 
+Comércio e Serviços Eireli, no Rio de Janeiro, RJ. Até o dia 24NOV2022, a aeronave não 
+havia realizado qualquer voo após a inspeção. 
+1.7. Informações meteorológicas. 
+Nos dias que antecederam o acidente, a rota planejada foi afetada por condições 
+meteorológicas adversas, que interferiram diretamente no cumprimento do voo. Durante o 
+dia 24NOV2022, observou-se a atuação de um sistema frontal na região Sudeste, o que 
+resultou na formação de núcleos convectivos isolados e bandas de nebulosidade sobre a 
+área de operação da aeronave. 
+As imagens do satélite GOES-16, entre 15h00min e 21h00min (UTC), indicaram o 
+desenvolvimento de um sistema convectivo com núcleo intenso sobre a região de São 
+Salvador do Tocantins, TO. Sua característica arredondada e desenvolvimento vertical 
+profundo com temperaturas de brilho que atingiram -70°C representaram a severidade 
+associada, tendo favorecido a ocorrência de intensas rajadas de vento, trovões, granizos e 
+descargas elétricas (Figura 2). 
+ 
+Figura 2 – Imagens do satélite GOES-16 infravermelho, canal 13, das A) 12h00min (UTC), B) 15h00min 
+(UTC), C) 18h00min (UTC) e D) 21h00 (UTC).  
+Fonte: Centro Integrado de Meteorologia Aeronáutica (CIMAER).
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+10 de 33 
+A Significant Weather Chart (SIGWX – carta de tempo significativo) da superfície ao 
+FL250 das 18h00min (UTC) do dia 24NOV2022 (válida das 15h00min às 21h00min (UTC) 
+do mesmo dia) indicava, para as regiões de SBJR, SBBH, SBBR e a localidade de São 
+Salvador do Tocantins, TO, a presença de nuvens Towering Cumulus (TCU – cumulus 
+encastelados) e pancadas de chuva, com bases em torno de 2.000 ft. Também havia a 
+presença de nuvens Cumulonimbus (CB) isoladas, com bases em aproximadamente 3.500 
+ft, caracterizando a atuação de instabilidades atmosféricas significativas ao longo da rota 
+pretendida pela aeronave (Figura 3). 
+   
+Figura 3 – Carta SIGWX das 18h00min (UTC) do dia 24NOV2022.  
+Fonte: CIMAER. 
+No dia 25NOV2022, data da ocorrência, imagens do satélite GOES-16, a partir das 
+13h00min (UTC), indicaram céu nublado com topo baixo sobre a região de São Salvador 
+do Tocantins, TO. Entre 14h00min (UTC) e 15h00min (UTC), observou-se a formação de 
+nebulosidade organizada com presença de núcleos isolados de TCU. Às 16h00min (UTC), 
+houve o desenvolvimento de células convectivas intensas, com núcleos bem definidos, 
+associados a temperaturas de brilho próximas de -70°C, indicando forte desenvolvimento 
+vertical e com características associadas a ventos fortes com rajadas e chuvas intensas.  
+Às 17h00min (UTC), as células convectivas evoluíram rapidamente para a formação 
+de uma linha de instabilidade de grande extensão horizontal. Às 18h00min (UTC), a linha 
+de instabilidade manteve sua intensificação e deslocamento, caracterizando condições 
+meteorológicas adversas ao longo da região da rota pretendida (Figura 4).
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+11 de 33 
+ 
+Figura 4 – Imagens do satélite GOES-16, canal 13 (temperatura de brilho realçada) das 
+A) 13h00min (UTC), B) 14h00min (UTC), C) 15h00min (UTC), D) 16h00min (UTC), E) 
+17h00min (UTC) e F) 18h00min (UTC).  
+Fonte: CIMAER. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) de SBPJ, distante 33 NM do local do acidente, mostraram a evolução e o 
+desenvolvimento da nebulosidade a partir das 16h00min (UTC), com pancadas de chuva 
+nas vizinhanças e grandes cumulus.  
+Às 18h20min (UTC), a estação meteorológica emitiu um Aviation Selected Special 
+Weather Report (SPECI – informe meteorológico aeronáutico especial selecionado), 
+relatando a ocorrência de céu nublado a 2.500 ft e restrição de visibilidade a 1.000 metros 
+devido à trovoada com chuva forte. Nesse intervalo de tempo, a velocidade do vento 
+alcançou picos de até 14 kt. 
+METAR SBPJ 251300Z 36005KT 9999 FEW009 SCT013 BKN025 25/23 Q1014= 
+METAR SBPJ 251400Z 34005KT 9999 FEW013 SCT025 26/23 Q1013= 
+METAR SBPJ 251500Z 32005KT 9999 SCT025 BKN100 27/23 Q1013= 
+METAR SBPJ 251600Z 01006KT 9999 VCSH FEW027 FEW030TCU BKN100 
+28/23 Q1011=
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+12 de 33 
+METAR SBPJ 251700Z 35004KT 9999 -RA SCT027 FEW030TCU SCT080 28/24 
+Q1010= 
+METAR SBPJ 251800Z 07003KT 9999 VCSH SCT027 FEW030TCU SCT080 27/23 
+Q1009= 
+SPECI SBPJ 251820Z 21014KT 1000 +TSRA BKN025 FEW027CB OVC070 24/24 
+Q1009= 
+SPECI SBPJ 251835Z 16008KT 3000 -TSRA FEW009 SCT025 FEW027CB 
+OVC070 24/24 Q1009 RERA= 
+SPECI SBPJ 251840Z 16006KT 5000 -TSRA FEW009 SCT025 FEW027CB 
+OVC070 24/24 Q1009= 
+A SIGWX da superfície ao FL250, das 18h00min (UTC) do dia 25NOV2022 (válida 
+das 15h00min (UTC) às 21h00min (UTC) do mesmo dia), previa para a região da ocorrência 
+CB, com base a 3.000 ft, tendo constituído uma área com CB isolados. 
+ 
+Figura 5 – Carta SIGWX das 18h00min (UTC) dia 25NOV2022. 
+Também havia, para a região do acidente, a Significant Meteorological Information 
+(SIGMET – informação meteorológica significativa) nº 20 válida entre 17h25min (UTC) e 
+19h30min (UTC), emitida pela Flight Information Region (FIR – região de informação de 
+voo) Brasília, que previa trovoadas embutidas com topo no FL450.  
+Diante das informações meteorológicas, o CIMAER concluiu que a região Centro-Sul 
+do estado de Tocantins apresentava condições meteorológicas adversas para a aviação, o 
+que poderia representar fatores limitantes ao voo em condições visuais. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+13 de 33 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+Apesar da inexistência de requisitos, a aeronave dispunha de um sistema de 
+rastreamento por satélite, denominado SpiderTracks. O Manual Geral de Operações (MGO) 
+do operador, Revisão 8, de 20ABR2022, trazia em sua seção 3.3.4.1 – Localização de Voo 
+o seguinte:  
+Para a localização e acompanhamento dos voos é utilizado o sistema de 
+monitoramento da aeronave em tempo real: SpiderTracks. 
+O sistema SpiderTracks é uma ferramenta de rastreamento por satélite, onde o 
+módulo a bordo da aeronave emite informações de posição via satélite e o módulo 
+instalado em solo (Coordenação de Voo) recebe essas informações. 
+Essas informações são apresentadas em um monitor, indicando o deslocamento 
+e/ou a posição da aeronave em um mapa. 
+O recurso do SpiderTracks que mostra, em tempo real, as informações do voo é o 
+"Flight Following”. 
+O módulo do SpiderTracks a bordo da aeronave deverá ser acionado pela 
+tripulação. A partir daí o sistema passa a emitir informações de posição. A 
+responsabilidade de garantir a carga da bateria em todo o voo é da tripulação. 
+Essas informações de posição são recebidas pela Coordenação de Voo e por todas 
+as demais pessoas autorizadas. O equipamento embarcado possui a capacidade 
+de transmitir e receber mensagens de texto. 
+O equipamento funcionou normalmente, transmitiu os dados de posição, velocidade e 
+altitude informadas pelo Global Positioning System (GPS – sistema de posicionamento 
+global) referentes aos voos do dia anterior e do dia da ocorrência, os quais foram 
+encaminhados ao Laboratório de Leitura e Análise de Dados de Gravadores de Voo 
+(LABDATA) do Centro de Investigação e Prevenção de Acidentes Aeronáuticos (CENIPA) 
+para leitura e análise. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços foram localizados em uma área plana a, aproximadamente, 876 ft de 
+altitude, na zona rural de Porto Nacional, TO, distante 33 NM de SBPJ. 
+Ao analisar os destroços e locais de choque, estimou-se que a aeronave tenha 
+impactado contra o solo em atitude cabrada, com inclinação lateral esquerda de 6º, 
+velocidade de 85 kt, em uma trajetória de descida (glide slope) aproximada de 29º entre o 
+penúltimo ponto registrado pelo SpiderTracks e o ponto de primeiro impacto, com razão de 
+afundamento superior a 4.000 ft/min. A aeronave encontrava-se com os trens de pouso 
+recolhidos no momento da ocorrência. 
+A distribuição dos destroços foi do tipo linear (Figura 6).
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+14 de 33 
+  
+Figura 6 – Croqui de distribuição linear dos destroços. A linha azul liga os pontos 
+registrados pelo SpiderTracks.  
+Fonte: adaptado do Google Earth. 
+A cauda da aeronave foi a primeira parte a impactar contra o solo, resultando em 
+enrugamento do cone de cauda e fraturas no rotor principal. Após esse primeiro impacto, a 
+aeronave voltou momentaneamente ao ar e percorreu aproximadamente 55 metros até 
+colidir o nariz e a parte de baixo da fuselagem contra o terreno, em atitude de inclinação 
+lateral para a esquerda (Figuras 7 e 8).  
+ 
+Figura 7 – Primeiro impacto da cauda da aeronave contra o solo.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+15 de 33 
+ 
+Figura 8 – Segundo impacto da aeronave contra o solo. 
+Após o segundo impacto, a aeronave arrastou-se pelo solo por aproximadamente 28 
+metros e colidiu frontalmente contra um barranco de terra com cerca de 1 metro de altura. 
+A cabine e o painel de instrumentos sofreram danos substanciais em decorrência desse 
+choque (Figura 9). Na sequência, a aeronave capotou e continuou a se arrastar por mais 
+71 metros até atingir sua posição final de parada. 
+ 
+Figura 9 – Vista dos danos no nariz e na cabine da aeronave. 
+A transmissão principal se desprendeu da aeronave e parou a 12 metros da fuselagem 
+(crash site) e a 59 metros do barranco (Figura 10). A fuselagem estava a aproximadamente 
+151 metros do primeiro impacto.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+16 de 33 
+ 
+Figura 10 – Transmissão principal separada da fuselagem após o acidente. 
+O rotor de cauda, separado da aeronave, foi localizado a cerca de 266 metros do 
+primeiro impacto e a 117 metros do crash site (Figura 11). 
+ 
+Figura 11 – Rotor de cauda a 266 metros do primeiro impacto. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Considerando que a parte final do voo foi realizada sob condições meteorológicas 
+adversas e levando-se em conta a possibilidade de degradação das referências visuais 
+durante a fase crítica da ocorrência, faz-se pertinente apresentar considerações sobre os 
+aspectos fisiológicos relacionados à desorientação espacial. 
+Orientação Espacial 
+Em condições normais, os seres humanos são capazes de orientar-se por meio de 
+informações de três sistemas sensoriais especializados: 
+a) sistema visual;
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+17 de 33 
+b) sistema vestibular (órgãos do equilíbrio localizados no ouvido interno); e 
+c) sistema proprioceptivo. 
+Esses três sistemas dependem de vários receptores sensoriais para coletar 
+referências e, em seguida, enviar essas informações para o cérebro, que agrega os dados 
+recebidos em um único modelo de orientação. Em condições normais, esse mecanismo é 
+altamente preciso. 
+A informação integrada é usada para determinar nossa posição dentro de um sistema 
+fixo de coordenadas fornecido pela superfície da Terra como referência horizontal, do 
+mesmo modo que a força da gravidade nos fornece referência vertical. 
+Os três sistemas possuem níveis de importância diferentes no que concerne ao 
+fornecimento de informações de orientação. 
+O sistema visual é o mais importante dos três, fornecendo cerca de 80% da 
+informação de orientação. Em condições nas quais indicações visuais são escassas ou 
+ausentes, tais como em condições meteorológicas degradadas ou à noite, até 80% da 
+informação de orientação normal pode ser perdida. 
+Os 20% restantes são divididos igualmente entre os sistemas vestibular e 
+proprioceptivo. Ambos são propensos a ilusões e a interpretações errôneas. Logo, são 
+menos precisos. Na escassez ou ausência de sinalização visual, os seres humanos são 
+forçados a confiar nos 20% restantes das informações de orientação. 
+O sistema vestibular é composto por dois componentes importantes: os canais 
+semicirculares e os órgãos otolíticos. 
+Existem três canais semicirculares em cada ouvido que, em termos funcionais, 
+operam como três pares correspondentes, em cada um dos três eixos primários de 
+movimento. 
+Os canais em cada ouvido são perpendiculares uns aos outros e funcionam como 
+acelerômetros angulares. Significativamente, eles têm um limiar de estimulação de 2°/seg. 
+Abaixo disso, eles não são capazes de detectar movimento angular. Isso é de crucial 
+importância no cenário da aviação, pois caso o movimento seja realizado - intencionalmente 
+ou não - numa taxa de aceleração angular inferior a esse limite, os canais não o registrarão. 
+Existem dois órgãos otolíticos em cada ouvido, um no plano vertical e o outro no plano 
+horizontal. Esses órgãos funcionam como acelerômetros lineares e, sob condições 
+normais, o otolítico vertical sinaliza o efeito do campo gravitacional da Terra. 
+O sistema vestibular é extremamente importante para a orientação espacial humana. 
+Ele executa uma série complexa de funções de integração de acelerações angulares e 
+lineares, por intermédio de suas inúmeras conexões neurais com os olhos e os centros 
+motores de coordenação no cérebro, ajudando a regular a postura, a manter o equilíbrio e 
+a ativar a coordenação e a visão durante o movimento. 
+O sistema proprioceptor consiste em sensores de pressão em todo o corpo, 
+especialmente nas articulações, tendões, ligamentos, músculos e pele. Em condições 
+normais, a pressão exercida sobre determinado conjunto de receptores de pressão contribui 
+para o senso geral de orientação. 
+Todas essas informações sensoriais são enviadas constantemente ao cérebro para 
+processamento, a fim de manter sentido exato de orientação em relação ao plano da 
+superfície da Terra e o plano vertical gravitacional. 
+É importante lembrar que esses sistemas, dos quais os humanos dependem tanto, 
+não são projetados para operar no ambiente tridimensional de voo. Nesse ambiente, por 
+vezes, é necessário operar independentemente de indicações visuais normais, seja em
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+18 de 33 
+condições de mau tempo, de voo noturno ou baixa visibilidade, ficando o piloto exposto às 
+limitações fisiológicas dos sistemas de orientação humana. 
+Desorientação Espacial 
+De forma geral, Desorientação Espacial é a percepção equivocada da posição e do 
+movimento do corpo no espaço. 
+No cenário da aviação, tal situação é definida por Benson (1988)1: 
+Desorientação espacial é um termo usado para descrever uma variedade de 
+incidentes que ocorrem em voo, onde o piloto não consegue detectar corretamente 
+a posição, movimento ou atitude de seu avião ou de si mesmo dentro do sistema de 
+coordenadas fixo fornecido pela superfície da Terra e a gravidade. Além disso, os 
+erros de percepção pelo piloto de sua posição, movimento ou atitude com respeito 
+a sua aeronave, ou de sua própria aeronave em relação a outras aeronaves, pode 
+também ser abraçado dentro de uma definição mais ampla de desorientação 
+espacial em voo. 
+Mudanças da aceleração linear, da aceleração angular, bem como da gravidade são 
+detectadas pelos receptores dos sistemas vestibular e proprioceptivo, sendo comparadas, 
+no cérebro, com as informações visuais. Qualquer diferença ou discrepância entre os 
+estímulos sensoriais provenientes dos sistemas visual, vestibular e proprioceptivo pode 
+acarretar uma incompatibilidade sensorial, podendo produzir ilusões e levar à 
+Desorientação Espacial. 
+Portanto, as ilusões perceptivas decorrentes da desorientação espacial podem 
+comprometer a percepção de altura, distância e orientação angular da aeronave em relação 
+ao terreno. As ilusões visuais, em particular, resultam da ausência ou alteração de 
+referências visuais externas e são especialmente críticas durante transições entre Visual 
+Meteorological Conditions (VMC – condições meteorológicas visuais) e Instrument 
+Meteorological Conditions (IMC – condições de voo por instrumentos), podendo induzir o 
+piloto a realizar correções inadequadas na trajetória de voo vertical ou na navegação 
+horizontal. Essas ilusões podem afetar diretamente o processo de decisão quanto ao 
+momento e à razão de descida para atingir uma altitude mínima segura, de forma a manter 
+a operação dentro das condições adequadas ao voo visual. 
+Além das ilusões, situações como sobrecarga de trabalho na cabine, estresse, 
+condições meteorológicas adversas, alternância entre voo visual e por instrumentos e falta 
+de treinamento adequado, também podem contribuir para o processo de Desorientação 
+Espacial. 
+Rotina e condições gerais do piloto no dia que antecedeu ao acidente 
+Na aviação civil brasileira, a jornada dos tripulantes era regulada pela Lei Nº 13.475, 
+de 28AGO2017, cujos aspectos aplicáveis ao tripulante do PS-MEK são transcritos a seguir:  
+Lei Nº 13.475, de 28 de agosto de 2017 
+Dispõe sobre o exercício da profissão de tripulante de aeronave, denominado 
+aeronauta; 
+Art. 1º Esta Lei regula o exercício das profissões de piloto de aeronave, comissário 
+de voo e mecânico de voo, denominados aeronautas. 
+... 
+Art. 2º O piloto de aeronave e o mecânico de voo, no exercício de função específica 
+a bordo de aeronave, de acordo com as prerrogativas da licença de que são 
+titulares, têm a designação de tripulante de voo. 
+... 
+                                                          
+1 BENSON, A. J. Spatial disorientation - general aspects. In: ERNSTING, J.; KING, P. (ed.). Aviation Medicine. 2. ed. London: 
+Butterworths, 1988.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+19 de 33 
+Art. 15. Tripulação simples é a constituída de uma tripulação mínima acrescida, 
+quando for o caso, dos tripulantes necessários à realização do voo. 
+... 
+Art. 30. Denomina-se hora de voo ou tempo de voo o período compreendido desde 
+o início do deslocamento, quando se tratar de aeronave de asa fixa, ou desde a 
+partida dos motores, quando se tratar de aeronave de asa rotativa, até o momento 
+em que, respectivamente, se imobiliza a aeronave ou se efetua o corte dos motores, 
+ao término do voo (“calço a calço”). 
+... 
+Art. 32. Aos tripulantes empregados nos serviços aéreos definidos nos incisos II, III, 
+IV e V do caput do art. 5º são assegurados os seguintes limites de horas de voo em 
+uma mesma jornada de trabalho: 
+IV - 8 (oito) horas de voo, na hipótese de integrante de tripulação de helicópteros. 
+... 
+Art. 35. Jornada é a duração do trabalho do tripulante de voo ou de cabine, contada 
+entre a hora da apresentação no local de trabalho e a hora em que ele é encerrado. 
+§ 1º A jornada na base contratual será contada a partir da hora de apresentação do 
+tripulante no local de trabalho. 
+§ 2º Fora da base contratual, a jornada será contada a partir da hora de 
+apresentação do tripulante no local estabelecido pelo empregador. 
+§ 3º Nas hipóteses previstas nos §§ 1º e 2º deste artigo, a apresentação no 
+aeroporto ou em outro local estabelecido pelo empregador deverá ocorrer com 
+antecedência mínima de 30 (trinta) minutos da hora prevista para o início do voo. 
+§ 4º A jornada será considerada encerrada 30 (trinta) minutos após a parada final 
+dos motores, no caso de voos domésticos, e 45 (quarenta e cinco) minutos após a 
+parada final dos motores, no caso de voos internacionais. 
+... 
+Art. 37. Aos tripulantes de voo ou de cabine empregados nos serviços aéreos 
+definidos nos incisos II, III, IV e V do caput do art. 5º são assegurados os seguintes 
+limites de jornada de trabalho:           
+I - 11 (onze) horas, se integrantes de uma tripulação mínima ou simples; (grifo 
+nosso) 
+... 
+Art. 40. Os limites da jornada de trabalho poderão ser ampliados em 60 (sessenta) 
+minutos, a critério exclusivo do comandante da aeronave, nos seguintes casos: 
+I - inexistência, em local de escala regular, de acomodações apropriadas para o 
+repouso da tripulação e dos passageiros; 
+II - espera demasiadamente longa, fora da base contratual, em local de espera 
+regular intermediária, ocasionada por condições meteorológicas desfavoráveis e 
+trabalho de manutenção não programada; 
+III - por imperiosa necessidade, entendida como a decorrente de catástrofe ou 
+problema de infraestrutura que não configure caso de falha ou falta administrativa 
+da empresa. 
+... 
+Art. 46. Repouso é o período ininterrupto, após uma jornada, em que o tripulante 
+fica desobrigado da prestação de qualquer serviço. 
+... 
+Art. 48. O tempo mínimo de repouso terá duração relacionada ao tempo da jornada 
+anterior, observando-se os seguintes limites: 
+II - 16 (dezesseis) horas de repouso, após jornada de mais de 12 (doze) horas e até 
+15 (quinze) horas;
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+20 de 33 
+Considerando-se a rotina operacional no dia anterior à ocorrência, observou-se que a 
+jornada do tripulante correspondeu os dados constantes da Tabela 1 abaixo. Para o 
+cômputo do horário do início da jornada, foi considerado o horário que, de acordo com o 
+piloto, houve a apresentação no local de trabalho. 
+Para o cômputo do tempo de voo, foram analisados os horários registrados pelo 
+SpiderTracks e considerados os primeiros pontos gravados imediatamente após o início do 
+táxi e o último ponto antes da parada da aeronave, acrescidos de 5 e 3 minutos, 
+respectivamente, considerando que os motores foram acionados e cortados nesses 
+intervalos.  
+ 
+Tabela 1 – Análise da jornada de trabalho do tripulante do PS-MEK.  
+Fonte: dados registrados pelo SpiderTracks e relatos do piloto. 
+No dia anterior à ocorrência, a jornada de trabalho do PIC foi extrapolada em cinco 
+minutos, já considerando a ampliação de até sessenta minutos prevista no Art. 40 da Lei nº 
+13.475/2017. Ressalta-se que o pouso em São Salvador do Tocantins, TO, não estava 
+previsto no planejamento inicial, tendo sido realizado em razão das condições 
+meteorológicas adversas e da proximidade do horário do pôr do sol. No momento do pouso, 
+a aeronave ainda se encontrava a aproximadamente uma hora de voo do aeródromo de 
+destino (SBPJ). 
+Apesar da constatação de que o tempo de descanso entre as jornadas correspondeu 
+a 17 horas e 11 minutos, não foi possível determinar se o tripulante teve o repouso 
+adequado na noite anterior ao acidente. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O piloto envolvido na ocorrência possuía ampla experiência na aviação de segurança 
+pública e na aviação offshore, com histórico operacional em diversos modelos de 
+helicópteros e aproximadamente 3.500 horas de voo, sendo cerca de 220 horas no modelo. 
+Segundo os entrevistados, era considerado um profissional experiente, minucioso e 
+calmo, com histórico de atuação sob condições meteorológicas adversas. Havia ingressado 
+na empresa há cerca de três meses antes do acidente e, conforme relatos, não havia 
+realizado os treinamentos iniciais previstos nos programas do operador. 
+Durante a investigação, foram relatadas divergências entre o piloto e o proprietário da 
+empresa, incluindo um episódio ocorrido no dia anterior à ocorrência, quando o proprietário 
+o contatou para tratar sobre um pouso realizado com o trem de pouso recolhido. Também 
+foram reportadas, por colaboradores, situações recorrentes de comportamento autoritário 
+por parte da direção da empresa. 
+Os relatos obtidos indicaram que o estado emocional do piloto e de outros pilotos da 
+companhia era frequentemente colocado à prova diante do relacionamento conflituoso com 
+a alta direção. 
+Local
+Horário 
+(UTC)
+Local
+Horário 
+(UTC)
+Etapa
+Total na 
+jornada
+Horário Início 
+(UTC)
+Horário Término 
+(UTC)
+Total
+SBJR
+11:17
+SBBH
+13:33
+02:16
+SBBH
+14:53
+SBBR
+17:55
+03:02
+SBBR
+19:32
+SST
+21:20
+01:48
+SST
+15:29
+SST
+15:39
+00:10
+SST
+16:54
+ACIDENTE
+XXX
+00:59
+Tempo de descanso entre jornadas
+17:11
+14:59
+XXX
+XXX
+XXX
+2
+25/11/2025
+24/11/2025
+1
+07:06
+09:45
+21:50
+12:05
+Jornada
+Data
+Partida
+Corte
+Tempo de voo
+Jornada de Trabalho
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+21 de 33 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+A primeira ação de resgate das vítimas foi realizada por pessoas que se encontravam 
+nas proximidades do local do acidente, as quais acionaram os órgãos de emergência.  
+As vítimas foram localizadas fora da aeronave. Não foi possível confirmar se 
+utilizavam os cintos de segurança no momento do impacto. 
+O piloto foi encontrado consciente com lesões graves e o passageiro foi localizado 
+inconsciente. Ambos receberam os primeiros atendimentos no local e foram removidos ao 
+Hospital Regional de Porto Nacional. 
+Em decorrência dos traumas sofridos no acidente, o passageiro evoluiu a óbito horas 
+após o atendimento. 
+1.16. Exames, testes e pesquisas. 
+Nada a relatar. 
+1.17. Informações organizacionais e de gerenciamento. 
+O operador era uma sociedade anônima, certificada para prestação de serviços de 
+táxi-aéreo e locação de aeronaves com tripulação. Atuava também no serviço de 
+manutenção de aeronaves e a sua sede principal era localizada no Rio de Janeiro, RJ. 
+A empresa operava segundo os requisitos estabelecidos no RBAC 135. 
+Na data do acidente, o correspondente Certificado de Operador Aéreo (COA), número 
+2005-12-3CIE-01-03, emitido em 05JUL2022, encontrava-se válido. 
+De acordo com a Especificação Operativa (EO), Revisão 50, de 05JUL2022, a 
+empresa estava autorizada a realizar o tipo de voo que culminou no acidente. 
+O PTO do operador, Revisão 10, de 15JUN2022, trazia em seu Termo de 
+Comprometimento:  
+A Flyone Serviço Aéreo Especializado Eireli, representada por seu Administrador 
+Responsável compromete-se em garantir que nenhuma pessoa poderá 
+desempenhar as funções de Tripulante da Empresa, bem como Instrutor ou 
+Examinador Credenciado, a menos que tenha completado, com aproveitamento 
+satisfatório, o treinamento requerido para o exercício da função descrito neste 
+Programa de Treinamento Operacional – PTO, elaborado de acordo com as normas 
+e legislação aplicáveis e as condições do COA e das Especificações Operativas. 
+Ainda de acordo com o PTO, Revisão 10, de 15JUN2022, da empresa:  
+Cada tripulante deverá completar com aproveitamento todos os itens aplicáveis do 
+Programa de Treinamento conforme aqui se encontra especificado. As matérias de 
+solo terão exames de competência. As manobras de voo deverão ser treinadas até 
+se conseguir obter os mínimos de proficiência requerida na execução e aceitáveis 
+pelo RBAC 61 e pelas normas de operação da Empresa para a função a bordo. 
+Programas de treinamento aplicáveis a mais de uma aeronave ou mais de uma 
+função a bordo, e que tenham sido satisfatoriamente completados durante 
+treinamentos anteriores para outra aeronave ou função a bordo não precisam ser 
+repetidos em treinamentos subsequentes, a exceção dos treinamentos periódicos. 
+O item 5.2 – NORMAS E PROCEDIMENTOS SOBRE O PROGRAMA DE 
+TREINAMENTO do PTO, Revisão 10, de 15JUN2022, trazia:  
+O Programa de Treinamento, conforme aprovado pela ANAC, é de cumprimento 
+obrigatório para todos os tripulantes da FLYONE. O responsável final pelo fiel 
+cumprimento do estabelecido neste Programa é o Piloto Chefe, supervisionado pelo
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+22 de 33 
+Diretor de Operações, podendo delegar funções que não à aplicação e 
+acompanhamento do presente. 
+O Manual Geral de Operações (MGO) da empresa, Revisão 8, de 20ABR2022, trazia 
+em seu item 2.2.2 - Definição de responsabilidades – cargos de gestão: 
+[...] 
+Diretor de Operações 
+[...] 
+As principais atribuições do Diretor de Operações são: 
+ 
+Prover pessoal treinado, qualificado e capacitado considerando os 
+requisitos do Programa de Treinamentos da empresa. 
+ 
+Elaboração e revisão do Programa de Treinamento Operacional, 
+responsável por cumprir com a legislação aplicável e as condições do COA 
+e especificações operativas, bem como o comprometimento na adoção e 
+execução. 
+Gerente de Operações 
+[...] 
+As principais atribuições são: 
+[...] 
+ 
+Supervisionar o cumprimento do programa de treinamento de pilotos. 
+[...] 
+Piloto Chefe 
+São deveres e responsabilidades do Piloto Chefe: 
+[...] 
+ 
+Assegurar que a documentação de treinamento esteja corretamente 
+preenchida e seja direcionada para a pessoa correta. 
+ 
+Comunicar informações de treinamento e padronização ao setor de 
+operações. 
+[...] 
+Gestor de Segurança Operacional 
+[...] 
+ 
+Assegurar que todo o pessoal da organização envolvido em atividades com 
+impacto na segurança operacional cumpra com os requisitos aplicáveis e 
+critérios internos de competência, experiência e treinamento para o 
+exercício de suas prerrogativas e responsabilidades. 
+Assistente de Operações 
+[...] 
+Os deveres e responsabilidades do Assistente de Operações são as seguintes: 
+[...] 
+ 
+Planejamento dos Treinamentos. 
+[...] 
+ 
+Controle de Vencimentos de treinamentos. 
+[...] 
+ 
+Emitir certificados de treinamentos realizados pela Flyone. 
+O MGO da empresa, Revisão 8, de 20ABR2022, trazia em seu item 3.3.2.2:
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+23 de 33 
+A Flyone possui um sistema que acusa com antecedência qualquer irregularidade 
+com as qualificações do tripulante, permitindo que somente sejam incluídos na 
+escala mensal se estiverem com todos os treinamentos, qualificações e CMA em 
+dia. 
+O Analista de Operações deverá, ainda, manter um controle atualizado das 
+qualificações, treinamentos e exames relativos aos tripulantes. 
+Ainda de acordo com o MGO, Revisão 8, de 20ABR2022, em seu item 4.1.3 – Critérios 
+para comandante: 
+Para que um piloto seja considerado Comandante, é necessário que sua indicação 
+tenha sido aprovada pelo Diretor de Operações, que conheça este MGO, que tenha 
+cumprido com aproveitamento o que estabelece o programa de treinamento para a 
+aeronave e para a função a bordo, desde que sejam respeitados os mínimos 
+previstos no RBAC 135 e atendam aos requisitos estabelecidos pelo contratante 
+(grifo nosso). 
+O item 4.2.1 do referido MGO, Revisão 8, de 20ABR2022, estabelecia: 
+4.2 - Critérios para Composição de Tripulação 
+[...] 
+4.2.1 Generalidades 
+A tripulação mínima requerida nunca deverá ser inferior ao especificado no 
+Certificado de Aeronavegabilidade da aeronave e deve seguir os critérios 
+apresentados a seguir: 
+[...] 
+A tripulação deve cumprir os requisitos de certificação médica e de licenças e estar 
+com os treinamentos válidos conforme o Programa de Treinamento Operacional 
+aprovado pela ANAC (grifo nosso). 
+Já o RBAC 135, emenda nº 12, vigente à época do acidente, trazia em sua seção 
+135.345 – Requisitos de treinamento inicial e periódico para tripulantes, as seguintes 
+informações: 
+Um detentor de certificado somente pode utilizar uma pessoa e uma pessoa 
+somente pode trabalhar como tripulante em operação segundo este Regulamento 
+se esse tripulante tiver completado, dentro dos 12 meses calendários que precedem 
+essa operação, as apropriadas fases do programa de treinamento inicial ou 
+periódico estabelecido para o tipo de função que a pessoa vai executar. 
+O MGO, Revisão 8, de 20ABR2022, no item 11.1 – “Planejamento de voo, expressava 
+as seguintes informações: 
+[...] 
+É obrigação legal do Comandante conferir todas as informações apresentadas nos 
+planejamentos recebidos, levando em consideração todos os fatores intervenientes, 
+principalmente aspectos relativos à infraestrutura aeronáutica e meteorologia. Após 
+a conferência do planejamento, o documento deve ser assinado demonstrando sua 
+aprovação. Caso haja inconsistência nas informações, o Comandante deverá 
+retificar o documento ou solicitar novo planejamento à Coordenação de Voo, 
+contendo as retificações. Uma via do planejamento final assinado deve permanecer 
+em solo. 
+Ainda, o MGO, Revisão 8, de 20ABR2022, item 11.1.2 – “Antes do voo”, destacava 
+que: 
+Todos os tripulantes da Flyone devem entender que é imprescindível o 
+conhecimento das condições meteorológicas reinantes nos aeródromos de partida, 
+destino e alternativa para a realização ou não do voo. 
+Já o item 11.1.5 – “Informações Meteorológicas” do MGO, Revisão 8, de 20ABR2022, 
+informava:
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+24 de 33 
+A consulta às previsões meteorológicas deverá ser feita através dos órgãos oficiais. 
+Entretanto, para voos VFR, o Comandante poderá considerar suas próprias 
+observações ou observações de outros Pilotos. 
+Sempre que, durante o voo, forem encontradas condições meteorológicas 
+potencialmente perigosas e irregularidades em auxílio de comunicação ou 
+navegação cuja divulgação o Comandante julgar essencial para a segurança de 
+voo, ele deverá informar o órgão ATS apropriado tão cedo quanto possível. 
+Além disso, o item 11.1.7 do MGO, Revisão 8, de 20ABR2022 – “Limitações para 
+operações VFR”, expressava: 
+Nenhum Piloto da Flyone pode operar um helicóptero sob regras VFR, a menos que 
+tenha referências visuais da superfície. 
+[...] 
+A operação de aeronaves da Flyone transportando passageiros, em voo VFR em 
+rota, somente poderá ser executada se as formações meteorológicas abaixo do 
+nível de voo não obstruírem mais de 50% da área de visão do Comandante, que 
+seja mantida uma separação de nuvens (ou formações meteorológicas de 
+opacidade equivalente) de 1500 m horizontalmente e 300 m (1000 pés) 
+verticalmente. 
+Visibilidade - A operação VFR somente poderá ocorrer quando puderem ser 
+cumpridas as seguintes condições simultânea e continuamente: 
+[...] 
+3. Fora do espaço aéreo controlado, acima de 3000 pés de altitude ou 1000 pés de 
+altura sobre o terreno, o que resultar maior: (grifo nosso) 
+I. Manter-se em condições de visibilidade de voo iguais ou superiores a 3000 m; 
+II. Permanecer, no mínimo, a 1500m horizontalmente e 500 pés verticalmente de 
+nuvens ou qualquer outra formação meteorológica de opacidade equivalente; e 
+III. Manter referência com solo ou água, de modo que as formações meteorológicas, 
+abaixo do nível de voo, não obstruam mais da metade da área de visão do piloto. 
+IV. Fora do espaço aéreo controlado, abaixo de 3000 pés de altitude ou 1000 pés 
+de altura sobre o terreno, o que resultar maior: 
+V. Manter-se em condições de visibilidade de voo iguais ou superiores a 1000 m, 
+desde que a velocidade de voo seja suficiente para ser visto e evitado o tráfego ou 
+qualquer obstáculo com tempo suficiente para se prevenir uma colisão; e 
+VI. Permanecer afastado de nuvens e manter referência com solo ou água. 
+Por fim, o item 11.4.4 – “Pouso de Precaução” do MGO, Revisão 8, de 20ABR2022, 
+trazia as seguintes informações: 
+Caso durante o voo, o Comandante tome conhecimento de alguma condição 
+adversa que impeça a continuidade segura do voo, tais como: formações 
+meteorológicas severas, irregularidades de funcionamento em facilidades de 
+comunicações de solo ou de navegação aérea ou circunstância de aeródromo ou 
+heliponto que possa constituir risco para a segurança da operação, deverá optar por 
+aeródromos alternativos ou retorno a seu último aeródromo de decolagem, 
+aguardando até que tais condições sejam corrigidas ou deixem de existir. 
+O Coordenador de Voo, responsável por emitir o planejamento de voo, dispunha das 
+informações meteorológicas na data anterior ao acidente e no dia da ocorrência em 
+questão. Além disso, o piloto também tinha informações de que a rota se encontrava com 
+meteorologia adversa e, mesmo assim, iniciou a jornada.  
+Foi levantado pela Comissão de Investigação SIPAER que, na véspera do acidente, 
+o piloto, enquanto cumpria a rota do Aeródromo Presidente Juscelino Kubitschek (SBBR), 
+Brasília, DF, para o Aeródromo Brigadeiro Lysias Rodrigues (SBPJ), Palmas, TO, ao se 
+deparar com condições meteorológicas adversas, não retornou ao aeródromo de origem 
+nem realizou pouso em aeródromo alternativo conforme preconizava o MGO da empresa.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+25 de 33 
+Optou por realizar um pouso de precaução em um campo de futebol localizado ao longo da 
+rota, no município de São Salvador do Tocantins, TO.  
+De acordo com as informações obtidas, o Coordenador de Voo era o responsável pelo 
+monitoramento das missões. Apesar de o MGO da empresa estabelecer mínimos 
+meteorológicos para a realização de voos VFR, a decisão e a responsabilidade de 
+prosseguir ou não com o voo recaíam sobre o PIC. 
+Não foram encontrados indícios de excesso de escalas de trabalho para o tripulante 
+da aeronave envolvida na ocorrência. No entanto, segundo informações obtidas, havia, por 
+parte da alta direção da empresa, pressão para o cumprimento dos voos dentro dos prazos 
+estabelecidos. 
+Durante a investigação, foram relatadas à Comissão dificuldades na consolidação de 
+uma cultura de reporte voluntário na organização, com baixa adesão ao preenchimento de 
+Relato de Prevenção (RELPREV) e percepção de uma mentalidade de segurança 
+operacional pouco desenvolvida. 
+Ainda com base nos relatos obtidos, verificou-se a existência de uma cultura 
+organizacional, por parte da alta direção da empresa, de orientação informal aos 
+colaboradores para que evitassem o reporte de panes e falhas. 
+De acordo com as informações colhidas durante as entrevistas, havia entre os 
+colaboradores a percepção de que a segurança operacional não era tratada com a devida 
+seriedade pela gestão. 
+Por fim, foi mencionado que não havia um relacionamento harmonioso entre o 
+proprietário da empresa e os demais pilotos, sendo frequentes as críticas direcionadas ao 
+piloto envolvido na ocorrência, inclusive com o uso de expressões de cunho depreciativo. 
+1.18. Informações operacionais. 
+A aeronave havia sido contratada para prestar apoio a um órgão governamental, tendo 
+como local de início do serviço o Aeródromo de Itaituba (SBIH), PA. O voo no local estava 
+previsto para iniciar no dia 26NOV2022, sendo que o translado da aeronave deveria ocorrer 
+em dois dias, com início em 23NOV2022. De acordo com os relatos obtidos, havia pressão 
+organizacional para que a missão fosse executada conforme o cronograma estabelecido, 
+com ênfase no cumprimento do prazo de início das atividades. 
+A jornada do tripulante teve início com um dia de atraso. A primeira decolagem ocorreu 
+em 24NOV2022, por volta das 11h25min (UTC), a partir do Aeródromo de Jacarepaguá – 
+Roberto Marinho (SBJR), Rio de Janeiro, RJ, com destino ao Aeródromo Pampulha – 
+Carlos Drummond de Andrade (SBBH), Belo Horizonte, MG, onde foi realizado um pouso 
+intermediário para abastecimento por volta das 13h30min (UTC). 
+O trecho entre SBJR e SBBH estava previsto para iniciar às 09h45min (UTC), 
+conforme relato do piloto, mas houve atraso no seu início, e previa uma duração 
+aproximada de 1 hora e 30 minutos. No entanto, em razão das condições meteorológicas 
+adversas e dos desvios realizados ao longo da rota, o voo foi cumprido em 2 horas e 5 
+minutos. 
+A aeronave decolou de SBBH por volta das 15h03min (UTC) com destino a SBBR, a 
+fim de realizar outro pouso intermediário para abastecimento, onde pousou por volta das 
+17h52min (UTC). Durante esse trecho, conforme relato do piloto, a aeronave apresentou 
+uma pane no sistema de piloto automático. Após o pouso e contato com a equipe de 
+manutenção da empresa, foi autorizada a continuidade da missão. 
+Em SBBR, houve novo atraso na decolagem, dessa vez em razão da não autorização 
+do plano de voo. Assim, a aeronave decolou por volta das 19h37min (UTC), com destino a 
+SBPJ.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+26 de 33 
+Devido às condições meteorológicas adversas ao longo da rota e à proximidade do 
+horário do pôr do sol na localidade, 21h23min (UTC), a aeronave realizou um pouso de 
+precaução às 21h18min (UTC) em local não cadastrado, no Estádio de Futebol São 
+Salvador Futebol Clube, localizado no município de São Salvador do Tocantins, TO, onde 
+efetuou o pernoite. 
+Verificou-se, ainda, com o auxílio dos dados de GPS, que a partir de uma distância 
+aproximada de 40 NM do local de pouso, a aeronave passou a operar a baixa altura, 
+mantendo-se, na maior parte da rota, entre 200 e 300 ft acima do terreno. 
+Os aeródromos de origem, pousos intermediários e destino operavam VFR e IFR, 
+diurno e noturno. Não havia qualquer tipo de auxílio à navegação aérea no local onde foi 
+realizado o pouso. 
+ 
+Figura 12 – Rota planejada (SBBR-SBPJ) e rota executada (SBBR-São Salvador do 
+Tocantins, TO).  
+Fonte: SpiderTrack e adaptado do Google Earth. 
+Ao efetuar o primeiro pouso no estádio de futebol, o piloto foi alertado pelo passageiro, 
+que era mecânico contratado pelo operador, porém sem função a bordo, que o pouso foi 
+realizado com o trem de pouso recolhido. De imediato, o piloto decolou novamente a 
+aeronave, comandou o baixamento do trem de pouso e efetuou o pouso normalmente. O 
+pouso com o trem de pouso recolhido danificou duas antenas no dorso da aeronave.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+27 de 33 
+ 
+Figura 13 – Pouso no Estádio de Futebol São Salvador Futebol Clube (inicialmente com 
+o trem de pouso recolhido e posteriormente com o trem de pouso baixado).  
+Fonte: Internet. 
+No dia 25NOV2022, em virtude dos danos nas antenas, o piloto atrasou a decolagem 
+até que obtivesse autorização da equipe de manutenção do operador para decolar.  
+Tão logo obteve a autorização, o PIC iniciou os preparativos para a decolagem com 
+destino a SBPJ, mesmo com as condições meteorológicas degradadas ao longo da rota. A 
+decolagem do estádio de futebol foi realizada às 16h59min (UTC) com o combustível 
+remanescente do último abastecimento. 
+Considerando a altitude do terreno e os dados obtidos pelo SpiderTracks, a aeronave 
+percorreu o último segmento do voo a cerca de 500 ft Above Ground Level (AGL – acima 
+do nível do solo), por vezes indo abaixo de 350 ft. 
+Conforme relato do piloto, ao se deparar com condições meteorológicas adversas e 
+ingressar inadvertidamente em IMC, ele reduziu a velocidade e realizou uma curva 
+acentuada à esquerda, com o objetivo de evitar formações rochosas situadas à direita da 
+rota e sair das condições adversas (Figura 14).
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+28 de 33 
+ 
+Figura 14 – Trajetória final e representação das velocidades registradas.  
+Fonte: dados do SpiderTracks adaptados do Google Earth.  
+Durante a redução de velocidade e curva, houve uma variação de 108 kt para 55 kt 
+em um intervalo de 15 segundos, seguida de uma aceleração para 95 kt em 9 segundos, 
+levando-se em consideração o penúltimo ponto registrado pelo sistema SpiderTracks. 
+Durante essa aceleração, a aeronave perdeu 429 ft (Figura 15).  
+Ademais, a aeronave voava na proa 356° antes da realização da curva e, pelo registro 
+do penúltimo ponto, estava com a proa 204°, realizando uma variação de proa de 154° em 
+9 segundos, com elevada razão de curva, superior a 17° por segundo.  
+O último ponto registrado pelo SpiderTracks ocorreu às 17h53min56s (UTC), em uma 
+posição situada entre o ponto de primeiro impacto identificado no terreno e o local final dos 
+destroços (crash site), com altitude do terreno de 876 ft, velocidade de 80 kt e proa de 186°. 
+Esse registro foi efetuado quando a aeronave já havia colidido contra o solo e se encontrava 
+em processo de desaceleração, condizente com o observado no terreno pela equipe de 
+investigação. 
+ 
+Figura 15 – A nálise da altitude e velocidade.  
+Fonte: dados do SpiderTracks. 
+Moradores das proximidades do local do acidente informaram que viram a aeronave 
+voando a baixa altura e ouviram, em seguida, um forte estrondo. Pouco tempo depois, eles 
+localizaram os destroços, o piloto e o passageiro gravemente feridos e acionaram as 
+equipes de resgate. 
+Considerando as duas pessoas a bordo e a quantidade de combustível remanescente, 
+concluiu-se que o helicóptero estava dentro dos limites de peso e balanceamento.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+29 de 33 
+A Comissão de Investigação SIPAER não identificou quaisquer evidências de falha ou 
+mau funcionamento de sistemas e/ou componentes da aeronave que pudessem ter afetado 
+o seu desempenho ou o controle em voo. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo para transladar a aeronave, com origem no Rio de Janeiro, RJ, 
+e destino ao município de Itaituba, PA, onde estava previsto o início do apoio a um órgão 
+governamental em 26NOV2022. O deslocamento teve início no dia 24NOV2022, com um 
+dia de atraso em relação ao planejamento original, sendo executado em etapas, com 
+pousos intermediários para abastecimento ao longo da rota. 
+Esse atraso no cronograma pode ter gerado uma pressão implícita para o 
+cumprimento da programação, favorecendo uma postura mais permissiva em relação à 
+continuidade do voo, mesmo diante de condições adversas. Tal cenário pode ter sido 
+intensificado pela percepção de cobrança por parte da gestão, conforme relatos obtidos 
+durante a investigação. 
+Apesar de o MGO do operador informar que possuía um sistema que acusava com 
+antecedência qualquer irregularidade com as qualificações do tripulante, o PIC não havia 
+cumprido o PTO da empresa e por isso não estava qualificado para o voo. 
+Na véspera do acidente, diante da deterioração das condições meteorológicas e da 
+proximidade do pôr do sol, o piloto optou por realizar um pouso de precaução em um campo 
+de futebol localizado no município de São Salvador do Tocantins, TO.  
+Durante o pouso, o piloto efetuou o primeiro toque sem baixar o trem de pouso, sendo 
+necessária uma nova decolagem para o baixamento do trem, com um segundo pouso 
+posterior. Verificou-se, ainda, que no trecho anterior ao pouso, a aeronave operou a baixa 
+altura sobre o terreno, mantendo-se entre 200 ft e 300 ft na maior parte da rota. 
+Essa conduta demonstrou uma atitude de inobservância com operações e 
+procedimentos que contrariou o previsto no MGO do operador, o qual estabelecia os 
+critérios e procedimentos a serem adotados em situações de alternância ou interrupção do 
+voo. Tal decisão pode ter sido influenciada pela ausência de familiaridade com o referido 
+manual, uma vez que o piloto não havia concluído o Programa de Treinamento inicial da 
+empresa.  
+No dia da ocorrência, as informações meteorológicas disponíveis indicavam que o voo 
+seria realizado em região sob influência de instabilidade atmosférica significativa. Apesar 
+dos indícios de deterioração do tempo ao longo da rota, a aeronave decolou e prosseguiu 
+em direção a SBPJ, operando a baixa altura na tentativa de manter contato visual com o 
+solo, evidenciando assim posturas inadequadas como a inobservância com os 
+procedimentos de segurança.  
+Além disso, a experiência do PIC em voos sob condições climáticas adversas pode 
+ter gerado um excesso de confiança quanto à operação a ser realizada. 
+Os dados obtidos trouxeram relatos da existência de pressão por parte da empresa 
+para o cumprimento dos voos, o que pode ter interferido no processo decisório do piloto ao 
+optar por realizá-lo, mesmo diante das condições meteorológicas adversas. Tal cenário, 
+aliado ao pouco tempo de trabalho do piloto na organização, pode ter estimulado uma
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+30 de 33 
+postura voltada ao cumprimento da tarefa, comprometendo sua capacidade de análise 
+crítica frente aos elementos operacionais envolvidos.  
+Além disso, a pressão organizacional para o cumprimento dos voos dentro dos prazos 
+estabelecidos somada ao relacionamento conflituoso do piloto com a alta direção podem 
+ter levado a um estado emocional caracterizado por ansiedade, tensão e estresse, o que, 
+por sua vez, pode ter afetado negativamente o desempenho do tripulante.  
+A decisão de manter o voo sob essas condições, mesmo sendo necessário voar a 
+baixa altura para se manter sob condições de voo visual, indicou que houve uma avaliação 
+inadequada dos riscos, influenciada tanto pela necessidade de atender ao cronograma 
+quanto por características do ambiente organizacional, denotando uma postura de desvio 
+em relação às normas de segurança.  
+Durante os momentos finais do voo, o sistema de rastreamento registrou a execução 
+de uma curva à esquerda, com significativa redução de velocidade, seguida de aceleração 
+e posterior perda de altitude, evidenciando uma incorreta aplicação dos comandos de voo, 
+o que contribuiu para o impacto contra o terreno. A curva ocorreu em região sob influência 
+de nuvens convectivas, o que corroborou o relato do piloto de ter ingressado 
+inadvertidamente em IMC.  
+Nessa situação, ilusões visuais podem ter contribuído para a ocorrência de uma 
+possível desorientação espacial, comprometendo o reconhecimento, a organização das 
+informações e a interpretação adequada das sensações oriundas dos estímulos externos. 
+Tal condição pode ter induzido o piloto a uma percepção distorcida do ambiente, resultando 
+na manutenção de voo em atitude inadequada até o impacto contra o terreno. 
+Apesar da experiência do piloto, a decisão de prosseguir o voo em condições adversas 
+indicou uma avaliação imprecisa do contexto operacional. Essa percepção equivocada da 
+criticidade da situação pode ter sido um fator limitante para a escolha de alternativas mais 
+conservadoras, como o retorno ou o pouso em local seguro. 
+O histórico de relacionamento conturbado entre o piloto e a alta direção da empresa, 
+combinado com a pressão percebida para o cumprimento do cronograma do voo, pode ter 
+influenciado o julgamento do piloto e contribuído para a tomada de decisão de prosseguir 
+com o voo, mesmo diante da deterioração das condições externas. 
+Adicionalmente, a investigação revelou a existência de um ambiente organizacional 
+caracterizado por relações interpessoais conflituosas e fragilidade na cultura de segurança 
+operacional. O não cumprimento do PTO, a baixa adesão ao reporte voluntário e a 
+orientação informal para não registrar falhas ou panes indicaram uma estrutura gerencial 
+permissiva e tolerante a desvios. 
+Essa configuração organizacional pode ter contribuído para a existência de estados 
+emocionais interiores negativos e afetado o julgamento do piloto, reduzindo sua capacidade 
+de avaliar adequadamente os riscos e reforçando uma tendência à continuidade do voo, 
+mesmo diante de ameaças operacionais concretas. 
+Por fim, não foram identificadas falhas técnicas ou evidências de mau funcionamento 
+de sistemas da aeronave que tenham contribuído diretamente para a ocorrência. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações HMNC, HMNT e HMLT vigentes; 
+c) a habilitação de IFRH do piloto estava vencida desde março de 2016;
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+31 de 33 
+d) o PIC não cumpriu o programa de treinamento previsto no PTO da empresa; 
+e) o piloto não estava qualificado, mas possuía experiência no tipo de voo; 
+f) a aeronave estava com o CVA válido; 
+g) a aeronave estava dentro dos limites de peso e balanceamento; 
+h) as escriturações das cadernetas de célula e motores estavam atualizadas; 
+i) as condições meteorológicas não estavam favoráveis à realização do voo visual; 
+j) no trecho SBBR-SBPJ, o piloto efetuou pouso de precaução em área não cadastrada 
+na cidade de São Salvador do Tocantins, TO; 
+k) a aeronave pousou com o trem de pouso recolhido no Estádio de Futebol São 
+Salvador Futebol Clube;  
+l) ao ser alertado, o piloto decolou novamente, baixou o trem e realizou novo pouso; 
+m) a aeronave teve duas antenas do dorso danificadas em virtude do pouso com o trem 
+de pouso recolhido; 
+n) a aeronave pernoitou no estádio; 
+o) após a decolagem do estádio para SBPJ, a aeronave adentrou inadvertidamente em 
+IMC; 
+p) a aeronave colidiu contra o solo em área rural; 
+q) a aeronave teve danos substanciais;  
+r) o piloto sofreu lesões graves e o passageiro fatais. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – contribuiu. 
+A curva acentuada à esquerda realizada nos momentos finais do voo, com elevada 
+razão de curva, significativa variação de velocidade e perda de altitude voando a baixa 
+altura evidenciaram uma incorreta aplicação dos comandos de voo, contribuindo para o 
+impacto contra o terreno. 
+- Atitude – contribuiu. 
+A decisão de voar em área sob condições meteorológicas adversas, assim como a 
+operação a baixa altura na tentativa de manter contato visual com o solo são ações que 
+refletiram posturas inadequadas por parte do PIC, como inobservância de normas e 
+procedimentos de segurança e excesso de confiança, haja vista a sua experiência 
+profissional anterior em realizar voos sob condições climáticas desfavoráveis. 
+- Capacitação e treinamento – indeterminado. 
+A não realização do Programa de Treinamento inicial da empresa pode ter levado a 
+uma falta de familiaridade do tripulante com o MGO do operador, o qual estabelecia os 
+critérios e procedimentos a serem adotados em situações de alternância ou interrupção de 
+voo, o que pode ter influenciado a escolha inadequada de prosseguir o voo sob condições 
+adversas e a baixa altura. 
+- Condições meteorológicas adversas – contribuiu. 
+Conforme as informações meteorológicas e os relatos dos observadores, as 
+condições meteorológicas não eram propícias à realização do voo sob VMC. Considerando 
+que o piloto não estava habilitado para voar sob IMC, ele optou por voar a baixa altura na 
+tentativa de manter contato visual com o terreno.
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+32 de 33 
+Ao se diminuir a separação vertical com o solo, as margens de segurança para a 
+condução do voo seguro foram reduzidas, o que contribuiu para o impacto com o solo. 
+- Cultura organizacional – indeterminado. 
+Conforme relatos, a organização apresentava deficiências na gestão da segurança 
+operacional, incluindo falhas na implementação de programas de treinamento, ausência de 
+estímulo ao reporte voluntário e tolerância a desvios operacionais. Essa configuração 
+organizacional pode ter afetado negativamente o julgamento do piloto, reduzindo sua 
+capacidade de avaliar adequadamente os riscos e reforçando uma tendência à 
+continuidade do voo, mesmo diante de ameaças operacionais concretas.  
+- Desorientação – indeterminado. 
+Durante a execução de curva a baixa altura, sob condições meteorológicas adversas 
+e sem referências visuais confiáveis, é possível que o piloto tenha experimentado uma 
+desorientação espacial, podendo ter comprometido a sua capacidade de interpretar 
+corretamente a atitude da aeronave. 
+- Estado emocional – indeterminado. 
+Os problemas de relacionamento relatados entre o piloto e a alta direção, bem como 
+a pressão por parte da empresa para o cumprimento dos voos, podem ter contribuído para 
+a existência de estados emocionais interiores de ansiedade, tensão e estresse, que por sua 
+vez podem ter afetado negativamente seu processo decisório e desempenho operacional. 
+- Julgamento de pilotagem – contribuiu. 
+A decisão de prosseguir no voo sob condições meteorológicas adversas até um 
+momento onde não era mais possível regressar ou efetuar um pouso de precaução, 
+culminando em um voo sem referências visuais, levou a aeronave a colidir contra o terreno 
+em voo controlado. 
+- Motivação – indeterminado. 
+Os dados obtidos trouxeram relatos da existência de pressão por parte da empresa 
+para o cumprimento de voos, o que pode ter interferido no processo decisório do piloto ao 
+optar por realizar o voo da ocorrência, mesmo diante das condições meteorológicas 
+adversas. Tal cenário, aliado ao pouco tempo de trabalho do piloto na organização, pode 
+ter elevado a sua motivação com vistas ao cumprimento da tarefa, comprometendo sua 
+capacidade de análise crítica frente aos elementos operacionais envolvidos.  
+- Percepção – indeterminado. 
+É possível que, no momento da realização da curva que antecedeu o impacto contra 
+o solo, o piloto tenha se equivocado quanto à interpretação dos referenciais externos, 
+devido à presença de formações de nuvens baixas e à degradação das condições visuais. 
+Essa limitação perceptiva pode ter comprometido a sua consciência situacional e levado à 
+adoção de comandos de voo inadequados ou intempestivos, resultando na manutenção de 
+voo em atitude inadequada até o impacto contra o terreno. 
+- Planejamento de voo – contribuiu. 
+Houve uma inadequação durante o planejamento de voo no que tange à falta de uma 
+avaliação criteriosa das condições meteorológicas durante a rota. 
+- Processo decisório – contribuiu. 
+Os dados indicaram que a empresa exercia pressão pelo cumprimento dos voos e 
+que, aliado ao pouco tempo de trabalho do piloto na organização, favoreceu uma postura 
+voltada a cumprir a tarefa mesmo sob condições meteorológicas adversas. Nesse contexto,
+
+A-134/CENIPA/2022 
+ 
+PS-MEK 
+25NOV2022 
+ 
+33 de 33 
+a decisão de executar o voo refletiu uma avaliação inadequada dos riscos, demonstrando 
+fragilidades na capacidade de analisar e agir diante das informações disponíveis. 
+- Processos organizacionais – indeterminado. 
+A ausência de monitoramento por parte da empresa no que diz respeito às 
+qualificações do tripulante e ao cumprimento do PTO refletiu uma ineficiência na gestão de 
+pessoas e processos organizacionais importantes à manutenção da segurança 
+operacional, o que resultou em um planejamento de voo com um tripulante que não estava 
+qualificado para tal, podendo esse fato ter contribuído para o acidente. 
+- Relações interpessoais – indeterminado. 
+Os conflitos interpessoais existentes entre o piloto e a alta direção da empresa podem 
+ter impactado negativamente a estabilidade emocional e a tomada de decisões do piloto 
+frente à situação de meteorologia adversa. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-134/CENIPA/2022 - 01                                            Emitida em: 29/12/2025 
+Atuar junto à Ambipar Flyone Serviço Aéreo Especializado, Comércio e Serviços S.A. a fim 
+de certificar-se de que aquele operador atende aos requisitos estabelecidos no RBAC 135, 
+em especial em relação ao seu Programa de Treinamento e aos Elementos previstos na 
+estrutura do seu Sistema de Gerenciamento da Segurança Operacional (SMS).  
+A-134/CENIPA/2022 - 02                                            Emitida em: 29/12/2025 
+Divulgar os ensinamentos colhidos na presente investigação às empresas certificadas para 
+operarem helicópteros segundo os requisitos estabelecidos no RBAC 135, a fim de que 
+esses operadores divulguem, nos seus eventos internos de promoção da segurança 
+operacional, os riscos decorrentes da operação com meteorologia adversa, assim como a 
+necessidade do cumprimento dos requisitos estabelecidos, em especial, a obrigatoriedade 
+da realização do Programa de Treinamento Operacional e a melhoria contínua da cultura 
+de segurança operacional. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 29 de dezembro de 2025.

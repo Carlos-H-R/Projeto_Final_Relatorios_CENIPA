@@ -1,0 +1,535 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+22FEV2023 
+- 
+18:20 (UTC) 
+ 
+SERIPA V 
+ 
+A-036/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA SANTANA 
+ 
+SÃO BORJA 
+ 
+RS 
+ 
+28°53’26”S 
+056°13’15”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-UNS 
+ 
+NEIVA 
+ 
+EMB-202 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+AERO AGRÍCOLA BUTUÍ LTDA. – ME 
+ 
+S11 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+1 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+2 de 11 
+1.1. Histórico do voo 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Paulo 
+Streck, São Borja, RS, por volta das 18h15min (UTC), com destino à área de pouso para 
+uso aeroagrícola da Fazenda Dom Herni, São Borja, RS, a fim de realizar um voo de 
+translado, com um piloto a bordo. 
+Durante o voo, houve perda de potência do motor, levando o piloto a realizar um pouso 
+de emergência em uma lavoura de arroz. A aeronave pilonou durante a corrida após o 
+toque. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) - Estados Unidos, Estado de fabricação do motor. 
+ 
+Figura 1 – Registro da situação final do PT-UNS. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Ele estava com as habilitações de Avião Monomotor Terrestre (MNTE) e 
+Piloto Agrícola – Avião (PAGA) fora da vigência desde fevereiro de 2017. O seu Certificado 
+Médico Aeronáutico (CMA) estava fora da vigência desde 14MAR2018. 
+O PIC obteve a licença de Piloto Privado – Avião (PPR) em 1988 e a de PCM em 
+1992. Apurou-se que ele atuava em operações aeroagrícolas desde então, contando com 
+experiência de voo nos modelos EMB-200, EMB-201 e EMB-202, bem como na região onde 
+ocorreu o acidente. 
+A sua Caderneta Individual de Voo (CIV) digital registrava um total de 64 horas e 24 
+minutos, sendo 58 horas e 24 minutos delas no modelo de aeronave envolvido nesta 
+ocorrência. O último voo consignado na CIV digital do PIC datava de 28JAN2015.  
+A análise dos registros da CIV digital do PIC não permitiu verificar o atendimento aos 
+requisitos de experiência recente previstos no Regulamento Brasileiro da Aviação Civil 
+(RBAC) nº 61, Emenda nº 14, que tratava das Licenças, habilitações e certificados para 
+pilotos, referentes aos voos realizados nos noventa dias anteriores ao acidente. 
+Após a avaliação das evidências disponíveis, verificou-se que o PIC não atendia aos 
+requisitos regulamentares, não estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-UNS era um EMB-202 “Ipanema”, de Serial Number (SN – número de 
+série) 200857, fabricado pela Neiva em 2002, e estava inscrita na Categoria de Registro 
+Privada Serviço Aéreo Especializado Público – Aeroagrícola (operando c/ etanol) (S11).
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+3 de 11 
+A 
+aeronave 
+operava 
+com 
+Autorização 
+Especial 
+de 
+Voo 
+(AEV) 
+n° 
+139/2021/GTOM/GGAC/SPO, certificada na categoria restrita, equipada com motor 
+convencional utilizando Álcool Etílico Hidratado Combustível, seguindo os preceitos da 
+Instrução Suplementar (IS) 137.201-001. 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice não estavam com as escriturações 
+atualizadas. A última inspeção da aeronave, do tipo “100 horas”, foi realizada em 
+21JAN2023 pela Organização de Manutenção (OM) MASA – Mecânica Aeronáutica 
+Santiago Ltda., Santiago, RS, estando com 18 horas e 40 minutos voados após a inspeção. 
+A aeronave era equipada com um motor Lycoming IO-540-K1J5D, SN L-28542-48A, 
+de seis cilindros, movido a Álcool Etílico Hidratado Carburante (AEHC), com 300 HP de 
+potência e rotação máxima de 2.700 RPM. O motor acumulava 3.109 horas e 40 minutos 
+de operação. 
+1.4. Exames, testes e pesquisas 
+O motor da aeronave e seus componentes foram avaliados em OM certificada pela 
+ANAC, com o objetivo de verificar as condições de funcionamento. 
+ 
+Figura 2 – Registro da vista lateral direita do motor. 
+Inicialmente, a servoinjetora de combustível foi submetida a testes de bancada para 
+avaliação dos parâmetros de regulagem de mistura (Figura 3).
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+4 de 11 
+ 
+Figura 3 – Registro do teste funcional da servoinjetora de combustível. 
+A comparação dos resultados obtidos com os valores de referência definidos pelo 
+fabricante da aeronave evidenciou que a servoinjetora de combustível apresentava 
+parâmetros de regulagem fora das especificações. Os ensaios em bancada indicaram uma 
+condição de mistura rica acima dos limites estabelecidos. 
+A inspeção física da servoinjetora revelou a instalação de uma mola de regulagem da 
+vazão de baixa rotação com aproximadamente 5 mm de comprimento. Entretanto, a 
+configuração prevista pelo fabricante estabelecia a utilização de uma mola com 10 mm 
+(Figura 4). 
+ 
+Figura 4 – Mola de regulagem da vazão de baixa da servoinjetora de combustível com 
+dimensão fora da especificação do fabricante. 
+Na sequência, foram realizados testes de compressão nos cilindros do motor. Os 
+resultados evidenciaram que o cilindro nº 3 apresentava valores de compressão inferiores 
+aos observados nos demais cilindros. Após a desmontagem e inspeção detalhada do 
+componente, foi identificada uma trinca na estrutura do cilindro nº 3 (Figura 5).
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+5 de 11 
+ 
+Figura 5 – Vista aproximada da trinca observada no cilindro nº 3 do motor. 
+1.5. Informações meteorológicas 
+A imagem de satélite no espectro infravermelho referente ao dia 22FEV2023, às 
+17h40min (UTC), sugeria a possibilidade de formações meteorológicas nas proximidades 
+do local da ocorrência no momento do acidente (Figura 6). 
+ 
+Figura 6 – Imagem do espectro infravermelho para o dia 22FEV2023, às 17h40min 
+(UTC). 
+Fonte: Rede de Meteorologia do Comando da Aeronáutica (REDEMET). 
+No entanto, foi relatado pelo PIC e por observadores em solo que, no horário da 
+ocorrência, não havia restrições de teto ou de visibilidade para operação sob Visual Flight 
+Rules (VFR – regras de voo visual). 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto.   
+1.6. Informações operacionais 
+Tratava-se de voo de translado conduzido sob as regras do RBAC nº 91, Emenda n° 
+05, que tratava dos Requisitos Gerais de Operação para Aeronaves Civis.  
+No dia anterior ao acidente, a aeronave decolou do aeródromo de São Borja (SSSB), 
+RS, com destino à área de pouso para uso agrícola da Fazenda Paulo Streck. Ao longo 
+daquele dia, foram realizados voos locais a partir daquela área de pouso para a aplicação 
+de defensivos agrícolas em uma fazenda da região. 
+No dia seguinte, data do acidente, o PIC, que também atuava como gestor operacional 
+da empresa operadora da aeronave, decolou da área de pouso da Fazenda Paulo Streck,
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+6 de 11 
+às 18h15min (UTC), com destino à área de pouso da Fazenda Dom Herni, a fim de realizar 
+um voo de translado. 
+Segundo o relato do PIC, cerca de cinco minutos após a decolagem, voando a baixa 
+altura, o motor da aeronave perdeu potência, o que resultou em um pouso de emergência, 
+conforme trajetória descrita na Figura 7. 
+ 
+Figura 7 – Trajetória da aeronave.  
+Fonte: adaptado do Google Earth. 
+Os vestígios observados no sítio da ocorrência, aliados ao exame dos destroços, 
+indicaram que a aeronave manteve a controlabilidade até o instante do choque com o 
+terreno. Após o toque inicial, ela percorreu aproximadamente 25 m sobre a superfície, 
+capotando em seguida devido às condições irregulares do solo. 
+De acordo com os dados fornecidos, a aeronave decolou com um peso de 1.226,41 
+kg. O Peso Máximo de Decolagem (PMD) estabelecido pelo fabricante era de 1.800 kg. 
+Dessa forma, verificou-se que o avião operava dentro dos limites de peso e balanceamento. 
+1.7. Informações adicionais 
+Informações organizacionais e de gerenciamento 
+O operador da aeronave era uma empresa certificada para prestação de serviço 
+aeroagrícola segundo os requisitos estabelecidos no RBAC nº 137, Emenda 04, que tratava 
+da Certificação e Requisitos Operacionais: operações aeroagrícolas. 
+Na data do acidente, o seu Certificado de Operador Aéreo (COA) número 2012-10-
+5IFN-03-00, emitido em 16OUT2012, encontrava-se válido.
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+7 de 11 
+De acordo com as Especificações Operativas (EO), o operador estava autorizado pela 
+ANAC a realizar os seguintes tipos de operações aeroagrícolas: aplicação de líquidos, 
+aplicação de sólidos, combate a incêndios e povoamento de águas.  
+Sobre o tema gerenciamento do risco no âmbito dos operadores aeroagrícolas, o 
+RBAC 137 estabelecia: 
+137.215 Gerenciamento de risco 
+(a) O operador aeroagrícola é responsável pelo gerenciamento do risco das 
+operações, pela identificação de perigos e adoção das respectivas mitigações. 
+Instrução Suplementar (IS) da ANAC  
+A IS Nº 137.201-001, Revisão D, de 01OUT2021, cujo título era “Uso de etanol em 
+aviões agrícolas”, vigente à época da conversão do motor da aeronave para AEHC, trazia 
+as seguintes recomendações: 
+[...] 
+5.7 Recomendações 
+5.7.1 Uma possível forma simplificada de alteração para o uso do etanol num motor 
+aeronáutico convencional é mediante o aumento da vazão de combustível com a 
+recalibração do sistema de combustível do motor e alteração nos avanços de 
+ignição, não sendo recomendado um aumento da taxa de compressão. 
+5.7.2 Esta recalibração do sistema de combustível pode ser feita através de ajuste 
+da pressão da bomba mecânica e, se necessário, da injetora ou do carburador. A 
+alteração dos diâmetros dos calibradores do carburador, da injetora e dos bicos 
+injetores poderá ser necessária. A referida recalibração pode implicar na 
+substituição dos indicadores de fluxo de combustível. 
+[...] 
+Em relação às licenças e certificados, o RBAC 91 estabelecia os seguintes requisitos:   
+91.5 Requisitos para tripulações 
+(a) É permitida a operação de uma aeronave civil registrada no Brasil somente se: 
+(1) a tripulação do voo estiver em conformidade com a tripulação mínima da 
+aeronave, conforme estabelecida no seu certificado de aeronavegabilidade; 
+(2) o operador designar um piloto para atuar como piloto em comando; e 
+(3) 
+a 
+operação 
+for 
+conduzida 
+por 
+tripulantes 
+adequadamente 
+licenciados/certificados e habilitados para a aeronave segundo o RBAC nº 61 ou 
+RBHA 63, ou RBAC que vier a substituí-lo, para a função que exercem a bordo, com 
+experiência recente, e detentores de certificados médicos aeronáuticos (CMA) 
+válidos, emitidos em conformidade com o RBAC nº 67. 
+Em 06FEV2019, a mesma aeronave teve um acidente durante um voo de aplicação 
+de defensivos agrícolas. No Relatório Final A-028/CENIPA/2019 constava que, durante as 
+investigações, foi verificado que o PIC não possuía as licenças e certificados necessários 
+para a realização daquele tipo de operação.  
+Na época, foi emitida a seguinte Recomendação de Segurança para a ANAC: 
+Atuar junto à Aero Agrícola Butuí Ltda., no sentido de que aquele operador 
+demonstre que os seus mecanismos de supervisão gerencial garantem a 
+adequação das licenças e habilitações dos tripulantes empregados nas operações 
+comerciais de suas aeronaves aos regulamentos aplicáveis. 
+Em resposta, a ANAC informou que atuou junto ao operador e considerou a 
+Recomendação de Segurança cumprida, registrando a seguinte informação no documento 
+enviado:   
+O setor competente da ANAC considerou que a empresa atuou satisfatoriamente 
+na melhoria dos mecanismos de supervisão gerencial, a fim de garantir a adequação
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+8 de 11 
+das licenças e habilitações dos tripulantes empregados nas operações comerciais 
+de suas aeronaves aos regulamentos aplicáveis e prevenir a recorrência desse tipo 
+de acidente. 
+2. ANÁLISE 
+Tratava-se de um voo de translado realizado segundo os requisitos do RBAC 91, sob 
+condições visuais, no qual havia apenas o piloto a bordo. 
+A aeronave encontrava-se com o CVA válido e operava dentro dos limites de peso e 
+balanceamento estabelecidos pelo fabricante. 
+Não foram identificados elementos que permitissem associar a ocorrência a condições 
+meteorológicas adversas, uma vez que as informações disponíveis indicaram condições 
+compatíveis com a realização do voo sob regras visuais. 
+Conforme o relato do PIC, aproximadamente cinco minutos após a decolagem, 
+quando a aeronave voava a baixa altura, ocorreu perda de potência do motor, situação que 
+o levou a executar um pouso de emergência em uma lavoura de arroz. 
+A reduzida altura de voo existente no momento da anormalidade limitou 
+significativamente o tempo disponível para avaliação da situação e para a escolha de uma 
+área adequada para o pouso de emergência. Nessas circunstâncias, as possibilidades de 
+recuperação do voo ou de alcance de uma área mais favorável tornaram-se restritas. 
+A análise do local da ocorrência e dos destroços demonstrou que a aeronave esteve 
+sob controle até o contato com o terreno. Após o toque inicial, ela percorreu 
+aproximadamente 25 metros até pilonar em razão das características irregulares da 
+superfície.  
+Os exames realizados em organização de manutenção revelaram discrepâncias 
+capazes de comprometer o desempenho do motor. Os testes de bancada efetuados na 
+servoinjetora de combustível evidenciaram parâmetros de regulagem de mistura acima dos 
+limites previstos pelo fabricante da aeronave. Durante a inspeção do componente, verificou-
+se também a instalação de uma mola de regulagem da vazão de baixa com comprimento 
+inferior ao especificado pelo fabricante. 
+A aeronave operava com motor convertido para utilização de Álcool Etílico Hidratado 
+Carburante (AEHC), condição que exigia ajustes específicos do sistema de alimentação de 
+combustível para assegurar o fornecimento de uma mistura ar-combustível adequada. 
+Nesse contexto, a identificação de parâmetros fora dos limites estabelecidos e de 
+componente divergente da configuração prevista indicou que o sistema não se encontrava 
+integralmente ajustado conforme os padrões de referência. 
+Vale destacar que uma mistura excessivamente rica poderia reduzir a eficiência da 
+combustão e comprometer a potência efetivamente desenvolvida pelo motor. Embora tal 
+condição não implicasse necessariamente em parada do funcionamento, ela poderia 
+resultar em degradação do desempenho. 
+Adicionalmente, os ensaios de compressão efetuados nos cilindros evidenciaram 
+valores abaixo dos parâmetros esperados no cilindro nº 3. Após a desmontagem do 
+componente, foi identificada a presença de uma trinca. Contudo, não foi possível 
+estabelecer as circunstâncias ou o momento em que se iniciou a formação da trinca no 
+cilindro nº 3. 
+A presença dessa trinca favorecia o vazamento dos gases gerados durante a 
+combustão, reduzindo a pressão efetiva no interior do cilindro e, consequentemente, a 
+potência produzida. Essa condição também contribuía para a diminuição da eficiência do 
+motor e para a deterioração de seu desempenho operacional.
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+9 de 11 
+Embora a falha isolada de um único cilindro dificilmente produzisse perda completa 
+de potência em um motor de seis cilindros, a combinação da baixa compressão observada 
+no cilindro nº 3 com a mistura excessivamente rica identificada na servoinjetora constituía 
+um cenário compatível com uma redução significativa da potência disponível. 
+Dessa forma, as evidências obtidas apontaram para um processo de degradação do 
+desempenho do motor, sem que fosse possível determinar, individualmente, a participação 
+exata de cada discrepância observada. Contudo, ambas contribuíram para reduzir a 
+capacidade de geração de potência do motor. 
+No campo operacional, verificou-se que o PIC estava com as habilitações e CMA fora 
+do prazo de vigência, assim como não foi possível comprovar o atendimento aos requisitos 
+de experiência recente previstos na regulamentação vigente. Entretanto, não foram 
+identificados elementos que permitissem relacionar diretamente essas condições ao 
+acidente.  
+Não obstante, o fato de o PIC atuar como gestor operacional da empresa operadora 
+da aeronave demonstrou a adoção de posturas inadequadas como complacência e 
+inobservância com operações e procedimentos, assim como a fragilidade da cultura de 
+segurança operacional, especialmente se for considerado que a empresa tinha em seu 
+histórico um outro acidente, ocorrido em 06FEV2019, pois a investigação dessa ocorrência 
+mostrou que o PIC não possuía as licenças e certificados necessários para a realização 
+daquele tipo de operação. 
+Nesse cenário, a realização do voo por um piloto que não atendia aos requisitos 
+regulamentares evidenciou deficiência dos mecanismos de supervisão gerencial e de 
+gerenciamento do risco adotados pelo operador.  
+Também foi constatado que as cadernetas de célula, motor e hélice da aeronave não 
+se encontravam atualizadas. Embora não tenha sido possível estabelecer relação direta 
+entre essa condição e a ocorrência, a ausência de registros adequados reduziu a 
+rastreabilidade das intervenções de manutenção e dificultou o acompanhamento histórico 
+das condições de aeronavegabilidade do avião. 
+Assim, as evidências levantadas indicaram que a ocorrência esteve associada à 
+redução do desempenho do motor, compatível com as discrepâncias identificadas no 
+sistema de alimentação de combustível e no cilindro nº 3. A perda de potência 
+experimentada em voo, associada ao voo a baixa altura, levou à realização de um pouso 
+de emergência em área inadequada, culminando com os danos à aeronave. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o PIC estava com o CMA fora do período de vigência;  
+b) o PIC estava com as habilitações de MNTE e PAGA fora do período de vigência; 
+c) o PIC possuía experiência no tipo de voo, porém não estava qualificado; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) a aeronave operava com motor convertido para utilização de Álcool Etílico Hidratado 
+Carburante (AEHC);
+
+A-036/CENIPA/2023 
+ 
+PT-UNS 
+22FEV2023 
+ 
+10 de 11 
+i) tratava-se de um voo de translado, realizado segundo os requisitos do RBAC 91 sob 
+condições visuais; 
+j) conforme relato do PIC, aproximadamente cinco minutos após a decolagem, quando 
+a aeronave voava a baixa altura, ocorreu perda de potência do motor, situação que 
+o levou a executar pouso de emergência em lavoura de arroz; 
+k) após o toque inicial, a aeronave percorreu aproximadamente 25 metros até pilonar 
+em razão das características irregulares da superfície;  
+l) os testes de bancada efetuados na servoinjetora de combustível evidenciaram 
+parâmetros de regulagem de mistura acima dos limites previstos pelo fabricante da 
+aeronave; 
+m) durante a inspeção da servoinjetora de combustível, verificou-se a instalação de uma 
+mola de regulagem da vazão de baixa com comprimento inferior ao especificado pelo 
+fabricante; 
+n) os testes de compressão realizados nos cilindros identificaram valores reduzidos no 
+cilindro nº 3;  
+o) constatou-se a existência de uma trinca no cilindro nº 3 após a sua desmontagem; 
+p) a aeronave teve danos substanciais; e 
+q) o PIC saiu ileso. 
+3.2 Fatores Contribuintes 
+- Manutenção da aeronave – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-036/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 21/09/2026 
+Reforçar a atuação junto à Aero Agrícola Butuí Ltda., no sentido de que aquele operador 
+demonstre que os seus mecanismos de gerenciamento de risco e supervisão gerencial 
+garantem o cumprimento dos requisitos estabelecidos em relação às licenças e certificados 
+dos tripulantes, assim como ao correto controle de aeronavegabilidade de suas aeronaves, 
+a fim de contribuir para o aumento da segurança operacional da empresa. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar.
+
+A-036/CENIPA/2023
+PT-UNS
+22FEV2023
+Em 21 de setembro de 2026.
+SIPaer
+0)
+0
+11 de 11
+KoMEM
+9
+8

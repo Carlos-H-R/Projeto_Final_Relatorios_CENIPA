@@ -1,0 +1,1106 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-080/CENIPA/2016 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-EMR 
+MODELO: 
+S-76A 
+DATA: 
+28ABR2016
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+2 de 29 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+3 de 29 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-EMR, modelo S-
+76A, ocorrido em 28ABR2016, tipificado como “[SCF-NP] Falha ou mau funcionamento de 
+sistema/componente”. 
+Durante um voo de transporte de passageiros em operação offshore, houve o 
+acendimento da luz de alarme de fogo no motor direito. O piloto cortou o motor e decidiu 
+retornar para o Aeródromo de Campos, em voo monomotor. No regresso, a tripulação teve 
+dificuldades para manter o voo com o motor remanescente e efetuou um pouso brusco de 
+emergência em um terreno descampado. 
+A aeronave teve danos substanciais. 
+Todos os ocupantes saíram ilesos. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) - Estados Unidos, Estado de projeto da aeronave.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+4 de 29 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 7 
+1.2. Lesões às pessoas. ....................................................................................................... 7 
+1.3. Danos à aeronave. ........................................................................................................ 7 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 8 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 8 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 8 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 8 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ...................................................................................... 10 
+1.8. Auxílios à navegação. ................................................................................................. 10 
+1.9. Comunicações. ............................................................................................................ 10 
+1.10. Informações acerca do aeródromo. ........................................................................... 11 
+1.11. Gravadores de voo. ................................................................................................... 11 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 12 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 15 
+1.13.1. Aspectos médicos. ................................................................................................ 15 
+1.13.2. Informações ergonômicas..................................................................................... 15 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 15 
+1.14. Informações acerca de fogo. ..................................................................................... 15 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 15 
+1.16. Exames, testes e pesquisas. ..................................................................................... 15 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 18 
+1.18. Informações operacionais. ........................................................................................ 18 
+1.19. Informações adicionais. ............................................................................................. 24 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 24 
+3.1. Fatos. .......................................................................................................................... 27 
+3.2. Fatores contribuintes. .................................................................................................. 28
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+5 de 29 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ASL 
+Above Sea Level - acima do nível do mar 
+ANAC 
+Agência Nacional de Aviação Civil 
+APP-ME 
+Controle de Aproximação de Macaé 
+ATP 
+Acceptance Test Procedure - procedimento de teste de aceitação 
+BROC 
+Best Rate Of Climb - melhor razão de subida 
+CA 
+Certificado de Aeronavegabilidade 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CMA 
+Certificado Médico Aeronáutico 
+CP 
+Classe de Performance 
+CVR 
+Cockpit Voice Recorder - gravador de voz da cabine 
+DCTA 
+Departamento de Ciência e Tecnologia Aeroespacial 
+GPS 
+Global Positioning System - sistema de posicionamento global 
+HMLT 
+Habilitação de classe de Helicóptero Multimotor 
+IFRH 
+Habilitação de Voo por Instrumentos - Helicóptero 
+IR 
+Infrared - infravermelho 
+LABDATA 
+Laboratório de Leitura e Análise de Dados de Gravadores de Voo 
+MEL 
+Minimum Equipament List - lista de equipamentos mínimos 
+MPO 
+Manual de Padronização de Operação 
+NM 
+Nautical Miles - milhas náuticas 
+NR 
+Rotação do Rotor Principal 
+NTSB 
+National Transportation Safety Board 
+OEI 
+One Engine Inoperative - um motor inoperante  
+PCH 
+Licença de Piloto Comercial - Helicóptero 
+PIC 
+Pilot in Command - piloto em comando 
+PLH 
+Licença de Piloto de Linha Aérea - Helicóptero 
+PMD 
+Peso Máximo de Decolagem 
+PPH 
+Licença de Piloto Privado - Helicóptero 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+SBCP 
+Designativo de localidade - Aeródromo Bartolomeu Lisandro, Campos 
+dos Goytacazes, RJ 
+SBFS 
+Designativo de localidade - Heliponto Farol de São Tomé, Campos dos 
+Goytacazes, RJ 
+SBME 
+Designativo de localidade - Aeródromo de Macaé, RJ 
+SIC 
+Second in Command - piloto segundo em comando 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+6 de 29 
+SERIPA III 
+Terceiro Serviço Regional de Investigação e Prevenção de Acidentes 
+Aeronáuticos 
+TPX 
+Categoria de Registro de Serviço de Transporte Aéreo Público não 
+Regular 
+UTC 
+Universal Time Coordinated - tempo universal coordenado
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+7 de 29 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    S-76A 
+Operador: 
+Matrícula: PR-EMR 
+Atlas Táxi Aéreo Ltda. 
+Fabricante:  Sikorsky Aircraft 
+Ocorrência 
+Data/hora: 28ABR2016 - 13:40 (UTC) 
+Tipo(s):  
+Local:  Próximo ao Aeródromo SBCP 
+[SCF-NP] Falha ou mau 
+funcionamento de sistema / 
+componente  
+ 
+Lat. 21°47’08”S 
+Long. 041°18’39”W 
+Município - UF: Campos dos Goytacazes 
+- RJ 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo de Macaé (SBME), RJ, às 12h55min (UTC), com 
+destino à Unidade Marítima SS-62, na Bacia de Campos, Campos dos Goytacazes, RJ, a 
+fim de transportar pessoal, com dois pilotos e nove passageiros a bordo. 
+Com cerca de vinte minutos de voo, ocorreu o acendimento da luz de fogo no motor 
+direito. A tripulação decidiu cortar o motor direito e prosseguir para o Aeródromo Bartolomeu 
+Lisandro (SBCP), Campos dos Goytacazes, RJ. 
+Durante o voo monomotor para SBCP, a aeronave desceu de 4.500 ft para 500 ft 
+Above Sea Level (ASL - acima do nível do mar). Após o cruzamento da linha do litoral, a 
+tripulação não conseguiu manter o voo nivelado e, ao cruzar 200 ft, decidiu realizar um 
+pouso de emergência em terreno não preparado, a cerca de 4 NM de SBCP.  
+ 
+Figura 1 - Vista lateral da aeronave após o pouso de emergência. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+2 
+9 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais na junção do cone de cauda com a cabine, no 
+trem de pouso, além de perfuração no tanque de combustível. 
+1.4. Outros danos. 
+Não houve.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+8 de 29 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+7.000:00 
+820:00 
+Totais, nos últimos 30 dias 
+36:00 
+13:05 
+Totais, nas últimas 24 horas 
+00:50 
+00:50 
+Neste tipo de aeronave 
+5.200:00 
+442:15 
+Neste tipo, nos últimos 30 dias 
+36:00 
+10:40 
+Neste tipo, nas últimas 24 horas 
+00:50 
+00:50 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros do 
+operador. 
+1.5.2. Formação. 
+O Piloto em Comando (PIC) realizou o curso de Piloto Privado - Helicóptero (PPH) na 
+escola Master de Aviação Ltda., São Paulo, SP, em 2004. 
+O Piloto Segundo em Comando (SIC) realizou o curso de Piloto Privado - Helicóptero 
+(PPH) na Helimax Escola de Aviação Civil Ltda., SP, em 2011. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto de Linha Aérea - Helicóptero (PLH) e estava com 
+as habilitações de aeronave tipo SK76 (que incluía o modelo S-76A), de classe de 
+Helicóptero Multimotor (HMLT) e de Voo por Instrumentos - Helicóptero (IFRH) em vigor. 
+O SIC possuía a licença de Piloto Comercial - Helicóptero (PCH) e estava com as 
+habilitações de aeronave tipo SK76 (que incluía o modelo S-76A), de classe de Helicóptero 
+Multimotor (HMLT) e de Voo por Instrumentos - Helicóptero (IFRH) em vigor. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os pilotos estavam qualificados e possuíam experiência no tipo de voo. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) em vigor. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de número de série 76006, foi fabricada pela Sikorsky Aircraft, em 1978, 
+e estava inscrita na Categoria de Registro de Serviço de Transporte Aéreo Público não 
+Regular (TPX). 
+O Certificado de Aeronavegabilidade (CA) estava válido. 
+As cadernetas de célula e motores estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “25 horas”, foi realizada em 11ABR2016 pela 
+Organização de Manutenção do próprio operador, em Macaé, RJ, estando com 27 horas e 
+18 minutos voados após a inspeção. 
+A última inspeção mais abrangente da aeronave, do tipo “1.500 horas”, foi realizada 
+em 18JUL2015 pela Organização de Manutenção do próprio operador, em Macaé, RJ, 
+estando com 111 horas e 18 minutos voados após a inspeção. 
+A fiação elétrica utilizada na fabricação das aeronaves S-76A possuía cablagem do 
+tipo kapton. Esse tipo de isolamento era um complexo de poliamida fabricado na década 
+de 1960, o qual possuía características de resistência à temperatura elevada.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+9 de 29 
+Tais características eram desejáveis na certificação de grandes aeronaves, e, por 
+isso, esse tipo de material foi largamente utilizado nas décadas de 1970 e 1980 por grandes 
+fabricantes de aeronaves, incluindo BOEING, AIRBUS, SIKORSKY, dentre outros. 
+Sistema de detecção de fogo no motor. 
+A aeronave estava equipada com um sistema de detecção de fogo nos motores, 
+composto por dois detectores infravermelhos e uma unidade amplificadora em cada motor. 
+Os detectores estavam instalados nas seções dianteira e traseira de cada 
+compartimento do motor (Figura 2) e transmitiam um sinal para a unidade amplificadora em 
+caso de fogo no compartimento do motor. 
+ 
+Figura 2 - Detectores do sistema de detecção e alarme de fogo nos motores. 
+Após o recebimento do sinal, a unidade amplificadora comandava o acendimento da 
+luz de alarme (warning light - vermelha) #1 e #2 ENG FIRE PRESS TONE OFF no painel 
+de alarmes, além de transmitir um sinal sonoro contínuo para o fone de ouvido dos pilotos 
+e de acender a luz de alarme na alavanca em T (T-handle) do quadrante do motor afetado, 
+identificado com a inscrição N° 1 FIRE ou N° 2 FIRE. 
+O sinal sonoro contínuo podia ser redefinido (resetado) para outras emergências ao 
+pressionar o pushbutton correspondente à luz de alarme FIRE-PRESS TO RESET TONE. 
+Porém, as luzes de alarme FIRE e da T-handle permaneceriam acesas até que o fogo fosse 
+extinto. 
+O sistema ainda possuía um circuito de teste quanto à operação; no entanto, o referido 
+circuito não testava o funcionamento dos detectores infravermelhos, apenas a continuidade 
+elétrica e acendimento das luzes do sistema (Figura 3). 
+ 
+Figura 3 - Painel do sistema de detecção/extinção de fogo no motor da aeronave S-76A. 
+Sistema de extinção de fogo no motor. 
+Um sistema de extinção de fogo estava instalado no compartimento de cada motor. 
+DETECTOR DIANTEIRO 
+DETECTOR TRASEIRO
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+10 de 29 
+O agente extintor era armazenado em dois recipientes pressurizados que ficavam em 
+um compartimento atrás de cada motor. 
+Cada recipiente possuía duas válvulas de descarga, uma principal e outra reserva, as 
+quais liberavam o agente extintor no compartimento do motor selecionado. A válvula de 
+descarga principal liberava o agente no respectivo compartimento do motor, enquanto a 
+válvula de descarga reserva liberava o agente no compartimento do motor oposto. 
+O compartimento do motor que receberia o agente era selecionado ao puxar a T-
+handle apropriada no quadrante de controle do extintor de cada motor. 
+1.7. Informações meteorológicas. 
+As condições meteorológicas estavam acima das mínimas para a operação sob as 
+regras do tipo de voo proposto. 
+As condições reinantes em SBME indicavam temperatura de 24°C, visibilidade acima 
+de 10 km, nublado (5 a 7/8), com base em 9.000 ft (BKN090), enquanto o vento era contínuo 
+em cerca de 10 kt e direção aproximada de 210°. 
+A aeronave PR-EMR, durante o voo de SBME para a plataforma SS62, quando 
+manteve proa magnética variando de 118º a 127º, não esteve sujeita à incidência de raios 
+solares na entrada de ar do motor direito, o qual estava nas sombras, em função do horário 
+do voo realizado, até o ponto de retorno, e da trajetória realizada. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+De acordo com as transcrições dos áudios de comunicação entre o PR-EMR e os 
+órgãos de controle, verificou-se que, durante o voo, a tripulação tinha dificuldades em 
+manter a proa correta das aerovias para o destino. 
+Em diversos momentos, o Centro de Controle de Aproximação de Macaé (APP-ME) 
+alertou a aeronave sobre a trajetória de voo, a qual se mostrava divergente das rotas de 
+navegação para aquele trecho. 
+Conforme relato da tripulação, a origem da dificuldade da aeronave em manter as 
+proas corretas dessas rotas era o mau funcionamento do equipamento Global Positioning 
+System (GPS - sistema de posicionamento global) instalado na aeronave. 
+A aeronave continuou recebendo informações de proa do APP-ME, enquanto a 
+tripulação tentava solucionar o problema técnico. O APP-ME recomendou, inclusive, o 
+regresso da aeronave, caso o GPS não estivesse funcionando adequadamente. 
+Em seguida, houve solicitação da tripulação ao APP-ME, às 13h18min05seg (UTC), 
+para regressar para SBME a 500 ft de altura sobre o mar, em função do acendimento de 
+uma luz de emergência. 
+Durante o voo de retorno, houve dificuldade de comunicação entre a aeronave PR-
+EMR e os órgãos de controle, sendo necessário o auxílio de outras aeronaves na região, 
+as quais retransmitiam as mensagens do APP-ME para o PR-EMR, e vice-versa. 
+Com 
+a 
+comunicação 
+restabelecida, 
+houve 
+solicitação 
+da 
+tripulação, 
+às 
+13h23min29seg (UTC), para alternar o destino para SBCP e, ainda, o questionamento da 
+proa ideal. 
+Logo após o cruzamento da aeronave pela linha do litoral, às 13h30min54seg (UTC), 
+o APP-ME perdeu o contato RADAR e todas as tentativas de comunicação realizadas pelos 
+órgãos de controle, a partir desse momento, não obtiveram sucesso.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+11 de 29 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo.  
+1.11. Gravadores de voo. 
+A aeronave estava equipada com um Cockpit Voice Recorder (CVR - gravador de voz 
+da cabine), Part Number (PN - número de peça) 89094-003211, Serial Number (SN - 
+número de série) A01248, fabricado pela Penny and Giles. 
+O gravador de voz foi encaminhado ao Laboratório de Leitura e Análise de Dados de 
+Gravadores de Voo (LABDATA) do Centro de Investigação e Prevenção de Acidentes 
+Aeronáuticos (CENIPA), onde foi realizado o download dos dados. Entretanto, não foi 
+possível validar os dados, pois o CVR não estava funcionando no momento da ocorrência. 
+A Minimum Equipament List (MEL - lista de equipamentos mínimos) da aeronave, 
+documentação que descrevia os equipamentos mínimos necessários para despacho, 
+estabelecia que o CVR poderia estar inoperante, desde que fosse realizado o reparo ou 
+substituição em três dias de voo (Figura 4). 
+ 
+Figura 4 - Lista de Equipamentos Mínimos da aeronave S-76A. 
+À época do acidente, o Regulamento Brasileiro da Aviação Civil (RBAC) n° 135 - 
+“Requisitos Operacionais: Operações Complementares e por Demanda”, o qual detalhava 
+os requisitos de operação para o transporte de passageiros sob demanda, incluindo os voos 
+offshore, estabelecia, na seção 135.151(a)(2), que um gravador de voz deveria estar em 
+operação continuamente desde o início da execução da lista de verificação antes do voo, 
+até o término do checklist após o voo, conforme segue abaixo:
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+12 de 29 
+RBAC 135 -Requisitos Operacionais: Operações Complementares e por Demanda 
+135.151 Gravador de voz na cabine 
+(a). Ninguém pode operar um Multimotor, avião ou helicóptero, com motores 
+propelidos a turbina, tendo uma configuração para passageiros de seis ou mais 
+assentos e para o qual são requeridos dois pilotos pelas regras de certificação ou 
+de operação, a menos que ele seja equipado com um gravador de voz aprovado na 
+cabine dos pilotos que: 
+(2) seja operado continuamente desde o início do “checklist” (lista de verificação), 
+antes do voo, até o término da “checklist” após o voo. 
+1.12. Informações acerca do impacto e dos destroços. 
+A aeronave PR-EMR realizou um pouso de emergência fora de aeródromo. 
+Durante a coleta de evidências no local da ocorrência, foi possível identificar danos 
+na estrutura da aeronave, na junção do cone de cauda com a cabine, no trem de pouso 
+principal, além de perfuração no tanque de combustível (Figuras 5 a 7). 
+ 
+Figura 5 - Danos no trem de pouso principal direito da aeronave. 
+ 
+Figura 6 - Danos na junção do cone de cauda com a cabine da aeronave.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+13 de 29 
+ 
+Figura 7 - Danos no trem de pouso principal esquerdo da aeronave. 
+Os danos encontrados na aeronave eram compatíveis com um pouso brusco, 
+agravado pelo desnível do terreno. Ademais, o enrugamento identificado no lado esquerdo 
+da junção do cone de cauda com a cabine também era condizente com um deslocamento 
+lateral da cauda do helicóptero, no sentido horário em torno do eixo vertical da aeronave, 
+no momento do pouso. 
+A Comissão de Investigação constatou, ainda, que a aeronave apresentava muitas 
+evidências de salinização e poeira, e que o estado geral da fiação elétrica da aeronave, em 
+especial aquela localizada no compartimento interno do motor, apresentava partes sem 
+isolamento adequado (Figura 8).
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+14 de 29 
+ 
+Figura 8 - Fiação elétrica do detector dianteiro, localizado no compartimento do motor, 
+com isolamento inadequado. 
+Constatou-se que era possível iluminar o detector traseiro do sistema de detecção de 
+fogo, ao se posicionar uma lanterna na entrada de ar do motor (Figuras 9 e 10). 
+ 
+Figura 9 - Detector traseiro do sistema de detecção de fogo sendo iluminado por uma 
+lanterna posicionada na entrada de ar do motor.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+15 de 29 
+ 
+Figura 10 - Detalhe do detector traseiro do sistema de detecção de fogo sendo iluminado 
+por uma lanterna posicionada na entrada de ar do motor. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho dos tripulantes. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Não houve evidência de que questões de ordem psicológica tenham afetado o 
+desempenho dos tripulantes. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após a parada da aeronave. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+Motor da aeronave. 
+O motor esquerdo da aeronave foi analisado e testado na sede do fabricante, na 
+presença de investigadores da Comissão de Investigação (Figura 11).
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+16 de 29 
+ 
+Figura 11 - Motor esquerdo da aeronave no recebimento para realização de testes na 
+sede do fabricante. 
+A análise concluiu que não foram encontradas evidências de falha ou mau 
+funcionamento do motor esquerdo da aeronave. 
+Apesar de terem sido encontradas discrepâncias na inspeção de recebimento, antes 
+da realização dos testes, nenhuma dessas condições foi suficiente para impactar 
+negativamente o desempenho do motor no teste em bancada. 
+Por fim, a Comissão de Investigação concluiu que todas as evidências disponíveis 
+eram consistentes com um motor capaz de produzir potência máxima de decolagem e em 
+condição de voo monomotor, assim como para responder aos comandos da cabine de 
+pilotagem. 
+Análise dos detectores. 
+Os detectores do motor direito da aeronave (Figura 12) foram analisados no 
+Departamento de Ciência e Tecnologia Aeroespacial (DCTA). 
+ 
+Figura 12 - Detectores dianteiro e traseiro enviados para análise. 
+A análise identificou que os cabos dos detectores apresentavam camada externa, de 
+cor amarelada, desgastada ou removida em muitas partes de sua extensão, e com 
+diferenças na coloração dos cabos. Essa diferença era consequência, em grande parte, de 
+descolamentos de pequenas áreas da resina que recobria os fios metálicos. (Figura 13).
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+17 de 29 
+ 
+Figura 13 - Fiação sem camada amarela e com diferentes tonalidades da resina 
+protetora dos fios metálicos. 
+Não foram observados sinais da ocorrência de arc tracking, de dano por fogo ou 
+superaquecimento (bolhas, material fundido ou carbonizado) ou sinais de exposição dos 
+fios metálicos. 
+Arc tracking é o fenômeno que transforma um material plástico não condutor em um 
+material condutor, por meio de um processo de degradação da superfície. 
+Vários pesquisadores propõem diferentes teorias sobre como o arc tracking pode 
+ocorrer, mas todos concordam que a superfície do polímero pode quebrar a ponto de se 
+tornar condutora. Quando isto ocorre, existe um potencial de aquecimento por resistência 
+do polímero que pode causar ignição. 
+Exames e testes no sistema de detecção. 
+Na presença da Comissão de Investigação, os seguintes componentes do sistema de 
+detecção foram examinados e testados na sede do fabricante: os dois amplificadores, 
+sendo um de cada motor, e os dois detectores, dianteiro e traseiro, do motor direito. 
+Os quatro componentes passaram por testes de continuidade e de Infrared (IR - 
+infravermelho), momento em que não foram encontradas anormalidades nos resultados. 
+Em seguida, os detectores foram submetidos ao Acceptance Test Procedure (ATP - 
+procedimento de teste de aceitação) que incluía o teste de chama, além do teste de luz 
+solar. Os dois detectores, dianteiro e traseiro, tiveram resultados satisfatórios em todos os 
+testes (Figuras 14 e 15).
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+18 de 29 
+ 
+Figura 14 - Teste de chama dos detectores. 
+ 
+Figura 15 - Teste de luz solar nos detectores, em diferentes posições. 
+Testes adicionais, além dos constantes do ATP, foram realizados no detector dianteiro 
+para checar se era possível o acionamento do alarme sob condições mais extremas, bem 
+acima dos valores estabelecidos no ATP. 
+Os investigadores concluíram que, com um ângulo muito estreito e com valores muito 
+acima da certificação, era possível disparar o alarme. 
+Os investigadores constataram, ainda, a possibilidade de a luz solar ter atingido o 
+detector traseiro, uma vez que é do conhecimento dos técnicos do fabricante o potencial do 
+detector responder à luz avermelhada do nascer e do pôr-do-sol. 
+Ademais, todos os componentes foram submetidos a testes de umidade, em câmaras 
+controladas, com resultados satisfatórios. 
+Com base nos resultados dos testes, não foi possível identificar quaisquer falhas ou 
+suscetibilidades em quaisquer dos componentes que poderiam ter causado o acionamento 
+inadvertido do alarme em voo. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+A aeronave realizava um voo offshore de transporte de passageiros, de SBME para a 
+Unidade Marítima SS62, na Bacia de Campos, Campos dos Goytacazes, RJ. 
+A tripulação guarneceu no horário adequado e realizou todos os procedimentos e 
+cheques previstos no Manual de Padronização de Operação (MPO) da aeronave S-76A,
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+19 de 29 
+produzido pela empresa, momento em que não foram identificadas discrepâncias, com 
+exceção do CVR da aeronave. 
+De acordo com a tripulação e com técnicos de manutenção da empresa, o CVR não 
+havia passado no teste do equipamento, durante a realização do cheque ANTES DA 
+PARTIDA. Entretanto, consideraram que havia três dias de tolerância, de acordo com a 
+MEL (Figura 4), para que fosse realizado o reparo do equipamento. Assim, a tripulação 
+prosseguiu com os preparativos para a realização do voo. 
+A aeronave PR-EMR era certificada como Categoria A, pois era um helicóptero 
+multimotor capaz de operar usando dados de decolagem e pouso programados sob um 
+conceito que garantia, durante uma falha de um dos motores, a capacidade de desempenho 
+adequada para continuar um voo seguro ou realizar um procedimento de rejeição da 
+decolagem com segurança. 
+Por outro lado, helicópteros, monomotores ou multimotores que não cumpriam com 
+as exigências e padrões da Categoria A eram denominados como helicópteros Categoria 
+B, pois não possuíam garantias da capacidade de continuar o voo com segurança no evento 
+de falha de um motor, e um pouso forçado seguro seria necessário. 
+A empresa utilizava o conceito de operação “Categoria A” ou “Categoria B”, ao invés 
+de utilizar Classes de Performance 1 e 2. Nesse contexto, quando a empresa se utilizava 
+da nomenclatura “Categoria A”, estava se referindo a Classe de Performance 1 (CP1). De 
+forma análoga, quando utilizava “Categoria B”, referia-se a Classe de Performance 2 (CP2). 
+As Classes de Performance, segundo o RBAC 01 - “Definições, regras de redação e 
+unidades de medida para uso nos normativos da ANAC”, eram definidas como: 
+Classe de Performance 1 (CP1) - Quando um helicóptero tem performance 
+suficiente para, no caso de falha de um dos motores, pousar em uma área de 
+rejeição de decolagem pré-determinada ou continuar o voo em segurança até um 
+local apropriado para o pouso. Há garantia de integridade da tripulação, dos 
+passageiros e da aeronave; 
+Classe de Performance 2 (CP2) - Quando um helicóptero tem performance 
+suficiente para continuar o voo no caso de falha de um dos motores, exceto quando 
+essa falha ocorre antes de um ponto pré-definido durante a decolagem ou antes do 
+pouso, após os quais, um pouso forçado venha a ser necessário. Há garantia de 
+integridade da tripulação e dos passageiros. 
+A aeronave estava dentro dos limites de peso e balanceamento estipulados pelo 
+fabricante. A decolagem foi realizada com 10.420 libras de peso, frente ao limite de 10.500 
+libras de Peso Máximo de Decolagem (PMD), tanto para uma operação de CP1 como para 
+operação de CP2, a despeito da diferença de nomenclatura utilizada (Figura 16). 
+ 
+Figura 16 - Tabela de PMD ao nível do mar da aeronave S-76A (valores em libras).
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+20 de 29 
+Não foram identificadas outras anormalidades e a decolagem da aeronave ocorreu 
+sem quaisquer intercorrências às 12h55min (UTC). Porém, no início do voo em rota, já 
+sobre o mar, ocorreu mau funcionamento no GPS, o que causou dificuldade em manter a 
+proa correta das aerovias para o destino. 
+Em seguida, com cerca de 20 minutos de voo, já com a aeronave nivelada a 4.500 ft, 
+com cerca de 125 kt de velocidade de cruzeiro, houve o acendimento da luz de alarme 
+WARNING, associado ao aviso #2 ENG FIRE PRESS TONE OFF, e o alarme sonoro 
+correspondente a fogo. 
+Nesse momento, a tripulação realizou os procedimentos previstos na Lista de 
+Verificações de Emergência do MPO e executou o corte do motor direito. Destaca-se que 
+a Lista de Verificações de Emergência era uma tradução do Manual de Voo do fabricante. 
+O Manual de Voo do fabricante, Parte I, Seção III, “Procedimentos de Emergência”, 
+exigia a confirmação da existência de fogo, observando sinais de fumaça, odores e 
+indicações erráticas do motor. Caso o fogo fosse confirmado, deveria ocorrer o corte do 
+motor e o estabelecimento de um voo monomotor seguro (Figura 17). 
+Por outro lado, o MPO do operador estabelecia como itens de memória (inseridos na 
+parte interna de um retângulo) algumas ações a serem realizadas pela tripulação, mas sem 
+deixar claro que os itens 4 e 5, que efetivamente resultariam no corte do motor, somente 
+deveriam ser realizados com a confirmação de fogo, no item 3 (Figura 18). 
+ 
+Figura 17 - Procedimento de Emergência do Manual de Voo do fabricante para fogo do 
+motor, com destaque para a necessidade de confirmação de fogo no motor antes de 
+efetuar o corte do motor.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+21 de 29 
+ 
+Figura 18 - Procedimento de Emergência do MPO do operador para fogo do motor, com 
+destaque para os itens de memória de confirmação de fogo e corte do motor. 
+Após o corte do motor, não houve necessidade de completar os procedimentos 
+previstos no MPO, com o uso dos extintores de incêndio, conforme itens 6 e 7, pois a 
+indicação de fogo cessou. De acordo com a tripulação, os parâmetros do motor 
+remanescente eram adequados. 
+Em seguida, a tripulação decidiu abortar o transporte de passageiros até o destino e 
+regressar para SBME.  
+Entretanto, o aeródromo mais próximo, a partir daquele ponto de retorno, era Farol de 
+São Tomé (SBFS), distante 21 NM. Porém, a tripulação afirmou que havia a necessidade 
+de realização de um pouso corrido sobre a pista no destino, o que ficaria inviável em SBFS, 
+pois o aeródromo não possuía pista de pouso e decolagem, apenas helipontos. 
+Naquele instante, SBME estava a cerca de 43 NM a partir do ponto de retorno e o 
+Aeródromo SBCP encontrava-se a 44 NM de distância. Diante daquela situação, a 
+tripulação decidiu prosseguir para SBCP, visto que a trajetória de retorno sobrevoaria 
+menos tempo sobre o mar, em comparação com o percurso até SBME (Figura 19).
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+22 de 29 
+ 
+Figura 19 - Croqui com a rota pretendida, o ponto de retorno e as distâncias para os 
+aeródromos mais próximos. Fonte: adaptado Google Earth. 
+No voo de regresso, a tripulação iniciou uma descida com razão de 700 ft/min. Em 
+seguida, houve redução da razão de descida para 500 ft/min, até atingir 500 ft ASL. Após 
+o nivelamento a 500 ft ASL, houve redução da velocidade até 74 kt. 
+O PIC afirmou que reduziu a velocidade, pois, de acordo com o seu entendimento e 
+experiência pregressa, em caso de falha de um dos motores, a velocidade de Best Rate Of 
+Climb (BROC - melhor razão de subida) deveria ser buscada sempre. 
+O MPO da empresa estipulava, na seção B, os procedimentos para falhas no sistema 
+motopropulsor. O item B.2 estabelecia os procedimentos para a perda de um dos motores, 
+enquanto o item B.2.6 detalhava os procedimentos caso essa perda ocorresse em voo 
+(Figura 20). 
+ 
+Figura 20 - Procedimento para falha do motor em voo. 
+Os procedimentos memorizados previstos no MPO para o voo monomotor da 
+aeronave S-76A estabeleciam que o coletivo deveria ser reduzido para a potência máxima 
+contínua em condição One Engine Inoperative (OEI - um motor inoperante), a velocidade 
+mínima deveria ser a BROC ou acima e a rotação do rotor principal (NR) deveria ser 
+ajustada.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+23 de 29 
+BROC é a velocidade de melhor razão de subida ou velocidade na qual a potência 
+requerida para se manter o voo nivelado é menor; correspondente a 74 kt, ao nível do mar, 
+para esse modelo de aeronave. 
+ 
+Figura 21 - Limites de operação do motor e da transmissão principal. 
+O MPO descrevia, ainda, na seção B.2.5, que, em caso de falha do motor na 
+decolagem, com a decisão de prosseguir após rodar, ao final dos procedimentos, a 
+velocidade deveria ser acelerada até atingir a BROC, mantendo essa velocidade durante a 
+subida (Figura 22). 
+ 
+Figura 22 - Procedimentos para falha de motor na decolagem com o prosseguimento 
+após rodar. 
+O treinamento de emergências do S-76A não era realizado em simulador, pois, na 
+época da ocorrência, não havia nenhuma empresa que possuísse tal dispositivo de 
+treinamento para o modelo da aeronave em tela.  
+Devido a essa particularidade, os treinamentos de emergências ocorriam de forma 
+simulada na aeronave em que se contemplava a “busca” da velocidade BROC para o voo 
+monomotor, logo após a decolagem. 
+Além disso, não foram encontradas evidências de que os procedimentos de falha do 
+motor em voo de cruzeiro e o voo monomotor em rota eram treinados de forma simulada, 
+nem havia o gerenciamento da energia disponível em voo monomotor.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+24 de 29 
+Após a aeronave passar pela linha do litoral, a tripulação reportou que teve a sensação 
+de perda de potência no motor remanescente, pois havia dificuldade em manter os 500 ft 
+de altura, mesmo com a aplicação de potência adicional. 
+Em seguida, a tripulação visualizou prédios e obstáculos nas redondezas da cidade e 
+tentou ganhar altura, o que resultou em redução da velocidade para valores abaixo da 
+BROC. 
+Quando o PIC percebeu que a velocidade da aeronave estava próxima a 40 kt, com 
+cerca de 200 ft de altura, decidiu baixar o trem de pouso e realizar o pouso em um 
+descampado, local em que houve um toque brusco contra o terreno e consequentes danos 
+à aeronave. 
+1.19. Informações adicionais. 
+Durante as entrevistas realizadas, foram encontradas evidências de que um acidente 
+anterior, na década de 1980, tenha influenciado o comportamento da tripulação. 
+No acidente em questão, o helicóptero incendiou-se em voo e foi pilotado em uma 
+severa condição de emergência. Nesse evento, o piloto executou uma autorrotação com 
+sucesso, pousando o helicóptero no mar, com o uso de flutuadores. 
+No decorrer do procedimento, o piloto ficou gravemente queimado, mas conseguiu 
+protagonizar as ações de salvamento dos demais ocupantes da aeronave, inflando um bote 
+salva-vidas e resgatando os sobreviventes náufragos. 
+Segundo a tripulação, para a maioria dos pilotos que tenha tomado conhecimento do 
+acidente, as lesões graves foram causadas pelo tempo gasto durante a autorrotação 
+completa, em função da elevada altura em que a aeronave se encontrava, até o pouso no 
+mar e posterior evacuação da aeronave. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+A aeronave PR-EMR realizava um voo offshore de transporte de passageiros, de 
+SBME para a Unidade Marítima SS62, com dois pilotos e nove passageiros a bordo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo 
+proposto, e a aeronave estava com as escriturações e as tarefas de manutenção 
+atualizadas. 
+Os pilotos estavam qualificados e possuíam experiência na rota a ser voada. 
+Durante a realização dos procedimentos e cheques previstos no MPO, a tripulação 
+identificou que o CVR não estava em funcionamento. Consideraram, entretanto, que o voo 
+poderia ser realizado, pois a MEL estabelecia que o CVR poderia estar inoperante, desde 
+que fosse realizado o reparo, ou substituição, em três dias de voo de tolerância. 
+Após a conclusão dos preparativos previstos, não foram identificadas outras 
+anormalidades. Com isso, a aeronave decolou sem intercorrências, dentro dos limites de 
+peso e balanceamento estipulados pelo fabricante, uma vez que estava abaixo do PMD, 
+tanto para uma operação de CP1, como para operação de CP2. 
+No início do voo em rota sobre o mar, com 4.500 ft de altura e cerca de 125 kt de 
+velocidade, a aeronave apresentou mau funcionamento no GPS, o que causou dificuldade 
+em manter a proa correta das aerovias para o destino. Em função disso, houve a 
+necessidade de o APP-ME alertar a aeronave sobre a trajetória de voo divergente para 
+aquele trecho, bem como transmitir informações corretas de proa para o destino.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+25 de 29 
+Com cerca de 20 minutos de voo, enquanto a tripulação ainda tentava solucionar o 
+problema técnico do GPS, possivelmente avaliando a necessidade de regressar ao 
+aeródromo de origem, houve o acendimento da luz de alarme WARNING, associada ao 
+aviso #2 ENG FIRE PRESS TONE OFF e o alarme sonoro correspondente a fogo. 
+Em seguida, os procedimentos previstos na Lista de Verificações de Emergência do 
+MPO foram realizados pela tripulação, culminando com o corte do motor direito, sem a 
+confirmação prévia da existência de fogo, apesar da exigência de observar sinais de 
+fumaça, odores e indicações erráticas do motor antes de realizar o corte, prevista nos 
+Procedimentos de Emergência do Manual de Voo do fabricante. 
+A atuação da tripulação em relação à emergência pode ter sido prejudicada pela carga 
+de trabalho existente na cabine, em função do mau funcionamento do GPS e das 
+constantes indagações do APP-ME.  
+Com relação aos sistemas de apoio, concluiu-se que a tradução do Manual do 
+fabricante para o MPO contribuiu com o acidente, pois a Lista de Verificações definia itens 
+de memória, sem deixar claro que o corte do motor somente deveria ser realizado após a 
+confirmação de fogo. 
+Após o corte do motor, não houve necessidade de utilização dos extintores de 
+incêndio, visto que a indicação de fogo cessou. Ademais, os parâmetros do motor 
+remanescente eram adequados. 
+Em seguida, os procedimentos memorizados do MPO para falha do motor em voo 
+foram concluídos pela tripulação, com a redução do coletivo para potência máxima contínua 
+OEI e o ajuste da NR. Não havia a necessidade de ajustar a velocidade, uma vez que ela 
+já se encontrava acima de 74 kt, ou seja, acima da BROC, conforme previsto no MPO. 
+Com o voo monomotor configurado, inicialmente, a tripulação solicitou ao APP-ME 
+regressar para SBME e descer para 500 ft de altura sobre o mar.  
+Nesse voo de regresso, é provável que a decisão da tripulação em descer para 500 ft 
+ASL tenha sido influenciada por um acidente anterior ocorrido na década de 1980, em que 
+houve fogo em voo, pois, à época, acreditava-se que as lesões graves sofridas pelo piloto 
+daquele acidente tenham sido causadas pelo tempo gasto durante a autorrotação completa, 
+em função da elevada altura em que a aeronave se encontrava, até o pouso no mar e 
+evacuação da aeronave. 
+A tripulação verificou também que SBFS, distante 21 NM, era o aeródromo mais 
+próximo. Porém, como havia a necessidade de realizar um pouso corrido, essa opção foi 
+descartada pela tripulação, uma vez que o aeródromo não possuía pista de pouso e 
+decolagem, apenas helipontos. 
+Durante o voo de retorno, a comunicação entre o APP-ME e a aeronave ficou 
+prejudicada, em função da baixa altura em que se encontrava. A comunicação ocorreu com 
+o auxílio de outras aeronaves presentes na região, que retransmitiam as mensagens do 
+órgão de controle para o PR-EMR e vice-versa. Quando a comunicação entre o PR-EMR e 
+o APP-ME foi reestabelecida, houve a solicitação da tripulação para alternar SBCP, além 
+da proa ideal para aquele novo destino. 
+SBME estava a cerca de 43 NM a partir daquele ponto de retorno e o Aeródromo 
+SBCP encontrava-se a 44 NM de distância. A decisão de prosseguir para SBCP baseou-
+se no fato de que a trajetória de retorno sobrevoaria menos tempo o mar, em comparação 
+com o percurso até SBME, destacando, assim, a preocupação da tripulação em ter opções 
+de pouso em terra, caso a situação se deteriorasse, em comparação com um pouso no mar 
+e seus consequentes desdobramentos.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+26 de 29 
+Após o nivelamento em 500 ft sobre o mar, houve redução da velocidade para 74 kt. 
+Nesse instante, o PIC afirmou que reduziu a velocidade, pois, de acordo com o seu 
+entendimento e experiência pregressa, em caso de falha de um dos motores, a BROC 
+deveria ser buscada sempre. 
+De fato, o MPO descrevia essa exigência, mas apenas para o caso de falha do motor 
+na decolagem com a decisão de prosseguir após rodar, quando a velocidade deveria ser 
+acelerada até atingir a BROC, além de ser mantida durante a subida. 
+No evento em análise, a velocidade da aeronave já se encontrava acima de 74 kt e 
+não havia a necessidade de reduzir a velocidade até a BROC, a despeito de ela exigir 
+menos potência requerida, visto que qualquer erro de gerenciamento de energia, altura e 
+velocidade durante a emergência, que causasse a redução da velocidade para valores 
+abaixo de 74 kt, poderia deixar a situação ainda mais crítica. 
+O modelo da aeronave não possuía simulador de voo para treinamento de 
+emergências e a Comissão de Investigação não encontrou evidências de que a empresa 
+operadora da aeronave realizasse treinamento de emergências relacionadas à falha de um 
+dos motores em fase de voo distinta da decolagem.  
+Dessa forma, a falta de treinamento para o evento de falha de um dos motores em 
+voo de cruzeiro e de voo monomotor em rota caracterizou uma deficiência no processo de 
+capacitação e treinamento, pois não ofereceu a plenitude dos conhecimentos e habilidades 
+necessários ao gerenciamento da condição vivenciada. 
+O PIC relatou que, ao cruzar o litoral, ingressando no continente em direção a SBCP, 
+teve a sensação de perda de potência no motor remanescente, pois enfrentava dificuldade 
+em manter o voo nivelado. É provável que tenha ocorrido perda gradual de altura da 
+aeronave, sem que o piloto tenha percebido, devido à alta carga de trabalho e preocupação 
+em manter a velocidade BROC. 
+Destaca-se, porém, que o motor remanescente foi analisado e testado na sede do 
+fabricante, na presença de investigadores da Comissão de Investigação, momento em que 
+não foram encontradas evidências de falha ou mau funcionamento do componente. As 
+análises e testes concluíram que todas as evidências disponíveis eram consistentes com 
+um motor capaz de produzir potência máxima de decolagem e em condição de voo 
+monomotor. 
+Instantes mais tarde, a tripulação visualizou prédios e obstáculos nas redondezas da 
+cidade e tentou ganhar altura, o que resultou em redução da velocidade para valores abaixo 
+da BROC. 
+Concluiu-se, portanto, que a aplicação da BROC não deu margem efetiva de 
+segurança, seja em altura ou velocidade, durante o gerenciamento de energia em 
+emergência. 
+Quando o PIC, por fim, percebeu que a velocidade da aeronave estava próxima de 40 
+kt, decidiu baixar o trem de pouso e realizar o pouso em uma área descampada, a cerca de 
+4 NM de SBCP, que culminou em danos substanciais na aeronave, mas sem lesões aos 
+ocupantes. Os danos encontrados na aeronave, no local do acidente, eram consistentes 
+com um pouso duro (hard landing), que fora agravado pelo desnível do terreno. 
+A Comissão de Investigação constatou, ainda, muitas evidências de salinização, 
+poeira e isolamento inadequado da fiação elétrica, principalmente aquela localizada no 
+compartimento interno do motor. A fiação em questão era dos cabos dos detectores, a qual 
+possuía cablagem do tipo kapton, com características de resistência à temperatura elevada, 
+mas suscetível à ocorrência de arc tracking. Essa fiação apresentava camada externa 
+amarelada desgastada ou removida em muitas partes de sua extensão e com diferenças
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+27 de 29 
+na coloração dos cabos, causada pelo descolamento de pequenas áreas da resina que 
+recobria os fios metálicos. 
+Contudo, após análises no DCTA, não foram observados sinais de arc tracking, de 
+dano pelo fogo ou superaquecimento (bolhas, material fundido ou carbonizado) ou sinais 
+de exposição dos fios metálicos. 
+A Comissão de Investigação identificou, ainda, que era possível iluminar o detector 
+traseiro do sistema de detecção de fogo, ao se posicionar uma lanterna na entrada de ar 
+do motor. 
+Em função disso, foi considerada a hipótese de acionamento do alarme de fogo por 
+iluminação do detector traseiro pela luz solar, considerando o conhecimento dos técnicos 
+do fabricante sobre o potencial do detector responder à luz avermelhada do nascer e do 
+pôr-do-sol. Entretanto, essa hipótese foi descartada por duas constatações: 
+- a primeira baseava-se no fato de que, durante o voo de SBME para a plataforma 
+SS62, quando manteve proa magnética variando de 118° a 127°, a aeronave não 
+estava sujeita à incidência de raios solares na entrada de ar do motor direito, o qual 
+estava nas sombras, em função do horário do voo e trajetória realizada; e 
+- a segunda considerava o resultado dos testes e análises no sistema de detecção, 
+visto que, mesmo após passarem por testes de continuidade, de ATP, de luz solar, 
+de chama e de umidade, não foi possível identificar quaisquer falhas ou 
+suscetibilidades em quaisquer dos componentes que poderiam ter causado o 
+acionamento inadvertido do alarme em voo. 
+Por fim, considerando o acionamento do alarme em voo e o fato de não terem sido 
+observadas evidências de fogo no motor em voo, não foi possível concluir o motivo do 
+acionamento inadvertido do alarme. 
+Entretanto, questões operacionais, envolvendo a atuação da tripulação frente à 
+emergência e o gerenciamento do voo monomotor, além da supervisão gerencial, 
+relacionada ao treinamento e à tradução do manual de voo, contribuíram para a sequência 
+de eventos que culminaram com o acidente. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) em vigor; 
+b) os pilotos estavam com as habilitações SK76, HMLT e IFRH em vigor; 
+c) os pilotos estavam qualificados e possuíam experiência no tipo de voo; 
+d) a aeronave estava dentro dos limites de peso e balanceamento; 
+e) as cadernetas de célula e motores estavam atualizadas; 
+f) as condições meteorológicas estavam acima das mínimas para a realização do 
+voo; 
+g) o CVR não estava funcionando no momento da ocorrência; 
+h) a aeronave realizava um voo de transporte offshore de passageiros, de SBME 
+para a Unidade Marítima SS62; 
+i) com cerca de 20 minutos de voo, houve o acendimento da luz de alarme 
+WARNING, associada ao aviso #2 ENG FIRE PRESS TONE OFF e o alarme 
+sonoro correspondente a fogo;
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+28 de 29 
+j) após o acionamento do alarme, a tripulação realizou os procedimentos previstos 
+no MPO e executou o corte do motor direito; 
+k) a lista de verificações de emergência do operador era uma tradução do manual 
+de voo do fabricante; 
+l) o manual de voo do fabricante enfatizava a confirmação da existência de fogo, 
+observando sinais de fumaça, odores e indicações erráticas do motor, antes de 
+realizar o corte do motor; 
+m) o MPO do operador não deixava claro que o corte do motor somente deveria ser 
+realizado após a confirmação de fogo; 
+n) após o corte do motor, a tripulação decidiu regressar para SBCP; 
+o) os procedimentos memorizados previstos no MPO para o voo monomotor da 
+aeronave estabeleciam que a velocidade mínima deveria ser a BROC; 
+p) no voo de regresso, a tripulação desceu para 500 ft ASL e reduziu a velocidade 
+para 74 kt que correspondia a velocidade BROC da aeronave, ao nível do mar; 
+q) próximo de SBCP, houve redução da velocidade para valores abaixo da BROC; 
+r) quando a velocidade estava próxima a 40 kt, com cerca de 200 ft de altura, a 
+tripulação decidiu baixar o trem de pouso e realizar o pouso em um descampado, 
+4 NM de SBCP; 
+s) não foram encontradas evidências de fogo no motor em voo ou após a parada da 
+aeronave; 
+t) exames e testes no sistema de detecção de fogo concluíram que não foi possível 
+identificar quaisquer falhas ou suscetibilidades que pudessem causar o 
+acionamento inadvertido do alarme em voo; 
+u) o treinamento de emergências do S-76A não era realizado em simulador; 
+v) o treinamento de emergências nessa aeronave contemplava a “busca” da 
+velocidade BROC para o voo monomotor, logo após a decolagem; 
+w) o treinamento de emergências do operador não contemplava a emergência de 
+falha do motor em voo de cruzeiro e o voo monomotor em rota, bem como o 
+gerenciamento da energia disponível; 
+x) a análise do motor esquerdo da aeronave concluiu que todas as evidências 
+disponíveis eram consistentes com um motor capaz de produzir potência máxima 
+de decolagem e em condição de voo monomotor; 
+y) a aeronave teve danos substanciais; e  
+z) todos os ocupantes saíram ilesos. 
+3.2. Fatores contribuintes. 
+- Capacitação e treinamento - contribuiu. 
+O insuficiente treinamento para o evento de falha de um dos motores em voo de 
+cruzeiro e de voo monomotor em rota representou uma falha no processo de capacitação 
+e treinamento, pois não ofereceu a plenitude dos conhecimentos e habilidades necessários 
+ao gerenciamento da condição vivenciada. 
+- Julgamento de pilotagem - contribuiu. 
+A decisão da tripulação de descer para 500 ft ASL e reduzir a velocidade para a BROC 
+contribuiu com o acidente, visto que não permitiu uma margem efetiva de segurança, em 
+altura e velocidade, durante o gerenciamento de energia em emergência.
+
+A-080/CENIPA/2016 
+ 
+PR-EMR 
+28ABR2016 
+ 
+29 de 29 
+- Manutenção da aeronave - indeterminado. 
+Apesar de não ter sido possível concluir a origem do acionamento inadvertido do 
+alarme de fogo, foram encontradas evidências de salinização, poeira e isolamento 
+inadequado da fiação elétrica do sistema de detecção, bem como a presença de desgaste 
+acentuado da sua camada externa em muitas partes de sua extensão, denotando falhas 
+nos procedimentos de manutenção. 
+- Sistemas de Apoio - contribuiu. 
+A tradução do Manual do fabricante para o MPO definia itens de memória, sem deixar 
+claro que o corte do motor somente deveria ser realizado após a confirmação de fogo. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-080/CENIPA/2016 - 01                                             Emitida em: 20/05/2025 
+Divulgar os ensinamentos contidos na presente investigação às empresas que realizam 
+operação offshore segundo o RBAC 135, com o intuito de alertar os operadores sobre a 
+necessidade de discutir questões envolvendo as emergências relacionadas à falha de um 
+dos motores em qualquer momento do voo, não se limitando, apenas, à fase após a 
+decolagem. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Em 16DEZ2016, após auditoria, a ANAC suspendeu cautelarmente, por meio da 
+Portaria nº 3.751/SPO, o Certificado de Homologação de Empresa de Transporte Aéreo da 
+empresa Atlas Táxi Aéreo Ltda. 
+Em 08MAR2024, por meio da Portaria nº 14.043, a ANAC tornou pública a revogação 
+do COA da empresa Atlas Táxi Aéreo Ltda., conforme item 5.6.2 da Instrução Suplementar 
+119-004J: 
+5.6.2 Revogação do COA por parte da ANAC 
+5.6.2.1 A ANAC poderá revogar o COA de uma empresa de transporte aéreo por 
+uma das seguintes razões: 
+a) a empresa se mantiver com o COA suspenso por período superior a 360 dias. Se 
+ao término desse período houver um processo de revogação da suspensão em 
+curso, deverá ser aguardada a decisão final; ou 
+b) perda da prerrogativa para exploração de serviço aéreo de que trata a Resolução 
+nº 659, de 2 de fevereiro de 2022. 
+ 
+Em 20 de maio de 2025.

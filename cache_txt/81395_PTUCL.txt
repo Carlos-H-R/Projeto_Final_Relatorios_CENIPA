@@ -1,0 +1,439 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-048/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-UCL 
+MODELO: 
+EMB 201A 
+DATA: 
+22MAR2023
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+2 de 11 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+3 de 11 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-UCL, modelo 
+EMB 201A, ocorrido em 22MAR2023, tipificado como “[LALT] Operação a baixa altitude”. 
+Durante a realização de operação aeroagrícola, a aeronave colidiu contra a plantação, 
+atingindo, na sequência, o solo. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões leves.  
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação do motor.
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+4 de 11 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 5 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 5 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 5 
+1.5.2. Formação. ................................................................................................................ 5 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 6 
+1.6. Informações acerca da aeronave. ................................................................................. 6 
+1.7. Informações meteorológicas. ........................................................................................ 6 
+1.8. Auxílios à navegação. ................................................................................................... 7 
+1.9. Comunicações. .............................................................................................................. 7 
+1.10. Informações acerca do aeródromo. ............................................................................. 7 
+1.11. Gravadores de voo. ..................................................................................................... 7 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 7 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................... 8 
+1.13.1. Aspectos médicos. .................................................................................................. 8 
+1.13.2. Informações ergonômicas....................................................................................... 8 
+1.13.3. Aspectos Psicológicos. ........................................................................................... 8 
+1.14. Informações acerca de fogo. ....................................................................................... 9 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ..................... 9 
+1.16. Exames, testes e pesquisas. ....................................................................................... 9 
+1.17. Informações organizacionais e de gerenciamento. ..................................................... 9 
+1.18. Informações operacionais. .......................................................................................... 9 
+1.19. Informações adicionais. ............................................................................................... 9 
+1.20. Utilização ou efetivação de outras técnicas de investigação. ...................................... 9 
+3.1. Fatos. .......................................................................................................................... 10 
+3.2. Fatores contribuintes. .................................................................................................. 11
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+5 de 11 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    EMB 201A 
+Operador: 
+Matrícula: PT-UCL 
+Particular 
+Fabricante:  Neiva 
+Ocorrência 
+Data/hora: 22MAR2023 – 16:30 (UTC) 
+Tipo(s):  
+Local:  Faz. Nossa Senhora do 
+Caravaggio 
+[LALT] Operação a baixa altitude   
+Lat. 12°54’22”S 
+Long. 055°18’26”W 
+Município – UF: Nova Ubiratã – MT 
+1.1. Histórico do voo. 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Nossa 
+Senhora do Caravaggio, Nova Ubiratã, MT, por volta das 16h20min (UTC), a fim de realizar 
+voo de aplicação de defensivo agrícola, com um piloto a bordo.  
+Durante a segunda passagem, a aeronave colidiu contra a plantação, atingindo o solo 
+na sequência. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. Houve a perda do trem de pouso principal, danos 
+à hélice e ao nariz da aeronave. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+1.580:51 
+Totais, nos últimos 30 dias 
+68:00 
+Totais, nas últimas 24 horas 
+04:42 
+Neste modelo de aeronave 
+531:36 
+Neste modelo, nos últimos 30 dias 
+68:00 
+Neste modelo, nas últimas 24 horas 
+04:42 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) na Volare Escola de Aviação Civil, Londrina, PR, em 2015. 
+No ano de 2018, obteve sua habilitação de Piloto Agrícola – Avião (PAGA).
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+6 de 11 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial – Avião (PCM) e estava com as 
+habilitações de Avião Monomotor Terrestre (MNTE) e PAGA vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV eletrônica indicaram que o piloto operava a aeronave EMB 201A, 
+de matrícula PT-UCL, desde janeiro de 2022. Nos trinta dias anteriores ao acidente, realizou 
+21 voos e 151 pousos com a aeronave. 
+Grande parte de seu histórico operacional se desenvolveu como piloto agrícola, tendo 
+acumulado um total de 530 horas de voo, apenas como operador dessa aeronave. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 200564, foi fabricada pela 
+Indústria Aeronáutica Neiva, em 1986, e estava inscrita na Categoria de Registro de 
+Serviços Aéreos Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido e ela possuía 
+uma Autorização Especial de Voo (AEV) para uso de etanol. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 15MAR2023 por 
+pessoal habilitado, estando com 10 horas e 42 minutos voados após a inspeção. 
+A última verificação para a revalidação do CVA da aeronave foi realizada em 
+16DEZ2022 pela Organização de Manutenção Norte Sul Manutenção e Componentes 
+Aeronáuticos Eireli, em Sinop, MT, estando com 312 horas e 6 minutos voados após a 
+inspeção. 
+A aeronave estava equipada com um Differential Global Positioning System (DGPS – 
+sistema diferencial de posicionamento global), sistema de navegação e controle de 
+aplicação de insumos para pulverização. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo Regional de Sorriso Adolino Bedin (SBSO), Sorriso, MT, distante 
+33 NM do local da ocorrência traziam as seguintes informações no espaço de tempo que 
+compreendeu a ocorrência: 
+METAR SBSO 221600Z 04008KT 9999 SCT020 SCT100 28/25 Q1014 
+METAR SBSO 221700Z 05006KT 9999 SCT020 FEW025TCU SCT100 28/24 
+Q1013 
+As mensagens mostravam que às 16h00min (UTC) o vento era de 040° com 8 kt de 
+intensidade, a visibilidade era maior que 10 km, havia nuvens esparsas a 2.000 ft e 10.000 
+ft de altura, temperatura de 28°C, ponto de orvalho de 25°C e ajuste de altímetro 1.014 hPa. 
+Às 17h00min (UTC), as condições se mantiveram aproximadamente constantes, o 
+vento era de 050° com 6 kt de intensidade, a visibilidade era maior que 10 km, havia nuvens 
+esparsas a 2.000 ft e 10.000 ft de altura, além de poucas nuvens a 2.500 ft com presença 
+de Towering Cumulus, temperatura de 28°C, ponto de orvalho de 24°C e ajuste de altímetro 
+1.013 hPa.
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+7 de 11 
+A Significant Weather Chart (SIGWX – carta meteorológica significativa), válida até 
+23MAR2023 às 12h00min (UTC), mostrava que a região tinha presença de Cumulus 
+Nimbus isolados embutidos com base a 3.000 ft de altura. 
+Segundo observadores, as condições meteorológicas eram superiores às mínimas 
+necessárias ao voo em Visual Meteorological Conditions (VMC – condições meteorológicas 
+visuais). 
+De acordo com o piloto, houve a ocorrência de rajadas de vento durante o voo. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+O impacto deixou um rastro retilíneo na plantação no sentido de voo da aeronave. 
+ 
+Figura 1 – Rastro da colisão na plantação. 
+Antes da parada completa, o trem de pouso e o sistema de pulverização foram 
+seccionados e a aeronave girou no seu eixo vertical cerca de 100° à esquerda.
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+8 de 11 
+ 
+Figura 2 – Destroços da aeronave. 
+Uma das pás da hélice apresentava dobramento para frente e as demais para trás, 
+com torção a partir de uma posição próxima ao seu ponto médio. Os danos nas pás da 
+hélice eram compatíveis com um motor que desenvolvia potência no momento do impacto 
+contra o solo. 
+ 
+Figura 3 – Hélice da aeronave. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Os elementos de investigação relacionados aos aspectos psicológicos estão 
+consolidados nos dados factuais do item 1.18 (Informações Operacionais). Essa
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+9 de 11 
+abordagem foi adotada porque nessa ocorrência os fatores humanos e operacionais 
+estiveram intrinsecamente relacionados, sendo que as evidências psicológicas emergiram 
+organicamente do contexto operacional documentado. Dessa forma, mantê-las vinculadas 
+aos demais fatos contribuirá para a compreensão integral do acidente. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+O motor da aeronave, modelo Lycoming IO-540-K1H5, SN L-29489-48A, foi analisado 
+pela Comissão de Investigação, não tendo sido observados indícios de perda de potência 
+ou falha mecânica. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+Tratava-se de um voo para a realização de aplicação de defensivos a partir da área 
+de pouso para uso aeroagrícola da Fazenda Nossa Senhora do Caravaggio, sendo operado 
+sob os requisitos do Regulamento Brasileiro da Aviação Civil (RBAC) n° 137, Emenda n° 3 
+– Certificação e Requisitos Operacionais: Operações Aeroagrícolas. 
+A primeira decolagem do dia ocorreu às 11h00min (UTC), tendo sido voadas, desde 
+então, 4 horas e 42 minutos em dois voos. Todos os voos anteriores ao acidente seguiram 
+o mesmo perfil de operação naquela localidade. 
+No voo do acidente, a aeronave decolou por volta das 16h20min (UTC). Foi realizada 
+uma primeira aplicação e, na sequência, uma curva de reversão para a aplicação no sentido 
+oposto.  
+Conforme o piloto relatou, durante a segunda passagem de aplicação (tiro), 
+aproximadamente 800 metros após seu início, ocorreu uma perda súbita de altura que 
+resultou no impacto do trem de pouso contra a plantação e, em seguida, no choque com o 
+terreno. 
+A velocidade média de 120 mph era empregada durante os tiros. Foi estimado que, a 
+essa velocidade, os 800 metros desde o seu início, teriam sido percorridos em cerca 15 
+segundos. 
+Não foi observada pelo piloto a ocorrência de falha ou mau funcionamento do motor. 
+O peso da aeronave no momento do acidente era de, aproximadamente, 1.500 kg, 
+estando dentro dos limites de peso e balanceamento. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Nossa 
+Senhora do Caravaggio, a fim de realizar operação aeroagrícola.
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+10 de 11 
+As condições meteorológicas eram favoráveis ao voo sob condições visuais, porém o 
+piloto reportou a ocorrência de rajadas de vento durante a operação. 
+O voo transcorria normalmente até que, durante a segunda aplicação, a aeronave 
+colidiu contra a plantação e, após, com o terreno. 
+Ao colidir o trem de pouso contra a plantação, houve um aumento do atrito, fazendo 
+com que a aeronave assumisse uma atitude picada, vindo o nariz a chocar-se contra o solo. 
+A aeronave deixou um rastro retilíneo na plantação no sentido do voo, evidenciando 
+que a colisão ocorreu com asas niveladas e com baixa razão de descida. 
+A análise realizada no motor não encontrou evidências de perda de potência ou falha 
+mecânica. Ademais, o piloto reportou que não observou a ocorrência de falha ou mau 
+funcionamento do motor. 
+Uma das pás da hélice apresentava dobramento para a frente e as demais para trás, 
+com torção a partir de uma posição próxima ao seu ponto médio. Considerando que a 
+aeronave assumiu uma atitude picada, condizente com o início de um movimento de 
+pilonamento, as duas pás com torção para trás teriam sido comprimidas e rotacionadas 
+para trás pelo avanço contra o terreno. Dessa forma, dada a mecânica do acidente e as 
+evidências físicas observadas na hélice, foi possível concluir que a colisão ocorreu com alta 
+RPM, descartando a possibilidade de falha do motor em voo. 
+Foram então formuladas duas hipóteses para a colisão com o terreno: a 
+desestabilização do perfil de voo da aeronave em decorrência de rajadas de vento ou uma 
+desatenção momentânea em relação ao monitoramento da altura e/ou atitude da aeronave. 
+Rajadas de vento podem ter provocado uma perda súbita de altura, resultando no 
+contato inicial do trem de pouso com a plantação e, subsequentemente, no impacto com o 
+terreno. Entretanto, para que esse efeito tenha sido determinante, é provável que a 
+aeronave já estivesse operando em altura reduzida, sem margem suficiente para 
+recuperação antes da colisão. Essa condição configuraria uma avaliação inadequada da 
+altura do voo e um uso inapropriado dos comandos por parte do piloto. 
+Por outro lado, considerando uma velocidade média de 120 mph durante o tiro, os 800 
+metros de percurso seriam cobertos em aproximadamente 15 segundos. Nesse breve 
+intervalo, a atenção do piloto pode ter sido desviada para atividades internas à nacele, como 
+o ajuste do equipamento DGPS, resultando na perda de monitoramento da altura e atitude 
+da aeronave, o que pode ter levado a uma percepção atrasada dos estímulos, 
+comprometendo negativamente o tempo de reação do PIC. Consequentemente, a 
+aeronave pode ter assumido uma atitude picada não comandada, iniciando uma descida 
+até a colisão inicial com a plantação. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com as habilitações MLTE e PAGA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) a aeronave realizava a aplicação de defensivos agrícolas;
+
+A-048/CENIPA/2023 
+ 
+PT-UCL 
+22MAR2023 
+ 
+11 de 11 
+i) durante a segunda passagem, a aeronave colidiu contra a plantação e, em seguida, 
+com o solo;  
+j) a aeronave teve danos substanciais; e 
+k) o PIC sofreu lesões leves. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – indeterminado. 
+É possível que a aeronave estivesse operando em altura reduzida, sem margem 
+suficiente para a recuperação de uma perda súbita de altura antes da colisão. Essa 
+condição configuraria um uso inadequado dos comandos por parte do piloto. 
+- Atenção – indeterminado. 
+Considerou-se a possibilidade de redução na capacidade de resposta rápida e precisa 
+aos estímulos em função de fixação de atenção em alguma ação no interior da nacele como 
+ajustes no equipamento DGPS, resultando na perda de monitoramento da altura e atitude 
+da aeronave. 
+- Condições meteorológicas adversas – indeterminado. 
+Rajadas de vento podem ter provocado uma perda súbita de altura, resultando no 
+contato inicial do trem de pouso com a plantação e, subsequentemente, no impacto com o 
+terreno. 
+- Julgamento de pilotagem – indeterminado. 
+É possível que tenha havido uma inadequada avaliação quanto à altura de aplicação, 
+não sendo possível evitar a colisão contra a plantação após uma perda súbita de altura. 
+- Percepção – indeterminado. 
+A possível desatenção do PIC ao monitoramento da altura e da atitude da aeronave 
+pode ter contribuído para que ele tomasse consciência dos estímulos presentes no meio de 
+forma tardia, comprometendo o seu tempo de reação. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 15 de outubro de 2026.

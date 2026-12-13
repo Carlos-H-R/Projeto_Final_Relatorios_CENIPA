@@ -1,3 +1,11 @@
+"""Etapa 2 do pipeline (Estágio 1): recorte narrativo, embeddings BERTimbau e clusterização.
+
+Lê os textos em cache gerados por ``1-Extracao.py``, extrai as seções
+"1.1. Histórico do voo" e "2. Análise", gera embeddings densos por documento
+com o modelo BERTimbau (usando janelas deslizantes + mean pooling) e agrupa os
+relatórios via K-Means com seleção de K pelo Silhouette Score (cosseno).
+"""
+
 import re
 from pathlib import Path
 
@@ -11,13 +19,14 @@ from sklearn.preprocessing import normalize
 from transformers import AutoModel, AutoTokenizer
 
 # --- CONFIGURAÇÕES ---
-PASTA_CACHE_TXT = Path("./cache_txt")
-MODELO_BERT = "neuralmind/bert-base-portuguese-cased"
-CHUNK_SIZE = 400
-OVERLAP = 50
+PASTA_CACHE_TXT = Path("./cache_txt")  # Entrada gerada por 1-Extracao.py
+MODELO_BERT = "neuralmind/bert-base-portuguese-cased"  # BERTimbau (português)
+CHUNK_SIZE = 400   # Tokens úteis por janela (abaixo do limite de 512 do BERT)
+OVERLAP = 50       # Sobreposição entre janelas consecutivas para manter contexto
 K_ESCOLHIDO = None  # Defina um inteiro (ex: 5) ou deixe None para escolher pelo melhor Silhouette
-SEED = 42
+SEED = 42          # Semente fixa para reprodutibilidade do K-Means
 
+# Lista enxuta de stopwords em português usada apenas na extração de termos TF-IDF dos clusters
 STOPWORDS_PT = [
     "a", "à", "ao", "aos", "as", "às", "com", "como", "da", "das", "de", "do",
     "dos", "e", "em", "entre", "era", "foi", "foram", "há", "isso", "mais",
@@ -27,12 +36,17 @@ STOPWORDS_PT = [
     "um", "uma", "uns", "umas", "durante", "após", "antes", "sobre", "até",
 ]
 
-
+# --- EXPRESSÕES REGULARES PARA RECORTE DAS SEÇÕES NARRATIVAS ---
+# Captura "1.1. Histórico do voo" até a próxima subseção (1.2..1.9 em relatórios completos)
+# ou diretamente até "2. ANÁLISE" (em Relatórios Finais Simplificados).
 REGEX_HISTORICO = re.compile(
     r"(?im)^\s*1[.,]1[.,]?\s*hist[oó]rico\s+do\s+voo[.,]?[ \t]*\r?\n(.*?)"
     r"(?=^\s*(?:1[.,][2-9]\b|2[.,]?\s*(?:an[aá]lise|\S+\s*\(\s*coment[aá]rios\s*/\s*pesquisas\s*\))))",
     re.DOTALL,
 )
+
+# Captura "2. ANÁLISE" (incluindo "(Comentários / Pesquisas)" e pequenas falhas de OCR)
+# até o início da seção "3. CONCLUSÕES".
 REGEX_ANALISE = re.compile(
     r"(?im)^\s*2[.,]?\s*(?:an[aá]lise[.,]?(?:\s*\(\s*coment[aá]rios\s*/\s*pesquisas\s*\))?"
     r"|\S+\s*\(\s*coment[aá]rios\s*/\s*pesquisas\s*\))[ \t]*\r?\n(.*?)"
@@ -64,6 +78,7 @@ def _extrair_melhor_secao(padrao: re.Pattern, texto_bruto: str) -> str:
 
 
 def extrair_narrativa_txt(txt_path: Path) -> dict:
+    """Lê um relatório em texto e retorna o Histórico, a Análise e o texto combinado."""
     texto_bruto = txt_path.read_text(encoding="utf-8", errors="ignore")
 
     hist = _extrair_melhor_secao(REGEX_HISTORICO, texto_bruto)
@@ -71,7 +86,7 @@ def extrair_narrativa_txt(txt_path: Path) -> dict:
     texto_final = f"{hist}\n{analise}".strip()
 
     return {
-        "arquivo": f"{txt_path.stem}.pdf",
+        "arquivo": f"{txt_path.stem}.pdf",  # Mantém o nome do PDF original como identificador
         "historico": hist,
         "analise": analise,
         "texto_combinado": texto_final,
@@ -82,11 +97,17 @@ def extrair_narrativa_txt(txt_path: Path) -> dict:
 def gerar_embedding_documento(
     texto: str, tokenizer, model, device: str, chunk_size: int = 400, overlap: int = 50
 ) -> np.ndarray:
-    """Segmenta em janelas deslizantes e aplica mean pooling nos embeddings do BERTimbau."""
+    """Segmenta em janelas deslizantes e aplica mean pooling nos embeddings do BERTimbau.
+
+    Como relatórios do CENIPA ultrapassam o limite de 512 tokens do BERT, o documento
+    é dividido em janelas sobrepostas; cada janela gera um vetor médio dos tokens e
+    o vetor final do documento é a média de todas as janelas.
+    """
     token_ids = tokenizer.encode(texto, add_special_tokens=False)
     if not token_ids:
         return np.zeros(model.config.hidden_size, dtype=np.float32)
 
+    # Cria janelas deslizantes de tamanho `chunk_size` avançando de `step` em `step`
     step = chunk_size - overlap
     chunks = [
         token_ids[i : i + chunk_size]
@@ -99,6 +120,7 @@ def gerar_embedding_documento(
 
     with torch.no_grad():
         for chunk in chunks:
+            # Adiciona tokens especiais [CLS] e [SEP] exigidos pela arquitetura BERT
             ids = torch.tensor([[cls_id] + chunk + [sep_id]], device=device)
             mask = torch.ones_like(ids, device=device)
             outputs = model(input_ids=ids, attention_mask=mask)
@@ -110,6 +132,7 @@ def gerar_embedding_documento(
 
 
 def main():
+    """Executa o Estágio 1: extração de seções, vetorização BERTimbau, K-Means e TF-IDF."""
     # 1. Extração do Corpus (a partir do cache gerado por 1-Extracao.py)
     txts = sorted(PASTA_CACHE_TXT.glob("*.txt"))
     if not txts:
@@ -121,7 +144,7 @@ def main():
     registros = [extrair_narrativa_txt(p) for p in txts]
     df = pd.DataFrame(registros)
 
-    # Filtra relatórios válidos (com narrativa extraída suficiente)
+    # Filtra relatórios válidos (com narrativa extraída suficiente para análise semântica)
     df_validos = df[df["chars"] >= 300].reset_index(drop=True)
     print(f"Relatórios encontrados: {len(df)} | Válidos para o pipeline: {len(df_validos)}")
     if len(df_validos) < 6:
@@ -140,7 +163,7 @@ def main():
         for txt in df_validos["texto_combinado"]
     ])
 
-    # Normalização L2 (equivale à distância do cosseno no K-Means)
+    # Normalização L2: torna a distância euclidiana no K-Means equivalente à distância do cosseno
     embeddings_norm = normalize(embeddings, norm="l2")
 
     # 3. Escolha de K por Silhouette Score (entre 3 e 7 clusters)
@@ -156,17 +179,18 @@ def main():
         if sil > melhor_sil:
             melhor_k, melhor_sil = k, sil
 
+    # Usa K manual se configurado; caso contrário, adota o K de maior Silhouette
     k_final = K_ESCOLHIDO if K_ESCOLHIDO else melhor_k
     print(f"\nSelecionado K={k_final} (Silhouette={melhor_sil:.4f})")
 
     km_final = KMeans(n_clusters=k_final, random_state=SEED, n_init=20)
     df_validos["cluster"] = km_final.fit_predict(embeddings_norm)
 
-    # 4. Termos mais representativos por cluster (via TF-IDF) para nomeação manual
+    # 4. Termos mais representativos por cluster (via TF-IDF) para nomeação manual dos fatores
     vec = TfidfVectorizer(
-        max_df=0.85,
-        min_df=2,
-        ngram_range=(1, 2),
+        max_df=0.85,        # Ignora termos presentes em mais de 85% dos relatórios
+        min_df=2,           # Exige ocorrência em pelo menos 2 documentos
+        ngram_range=(1, 2), # Considera unigramas e bigramas
         stop_words=STOPWORDS_PT,
     )
     X_tfidf = vec.fit_transform(df_validos["texto_combinado"])
@@ -181,7 +205,7 @@ def main():
         pct = 100 * len(idx) / len(df_validos)
         print(f"Cluster C{c} | {len(idx)} docs ({pct:.1f}%) | Termos: {top_termos}")
 
-    # 5. Salva artefatos para o Estágio 2 (Classificadores)
+    # 5. Salva artefatos consumidos pelo Estágio 2 (3-Classifcacao.py)
     df_validos.to_csv("corpus_clusterizado.csv", index=False)
     np.save("embeddings_bertimbau.npy", embeddings_norm)
     print("\nArquivos salvos: corpus_clusterizado.csv e embeddings_bertimbau.npy")

@@ -1,0 +1,718 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-128/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-JRS 
+MODELO: 
+AT-402B 
+DATA: 
+15NOV2022
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+2 de 16 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+3 de 16 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-JRS, modelo AT-
+402B, ocorrido em 15NOV2022, tipificado como “[LOC-G] Perda de controle no solo e [RE] 
+Excursão de pista”.  
+Durante a corrida de decolagem, a aeronave não conseguiu sustentar o voo, retornou 
+à área de pouso, ultrapassou os limites da cabeceira oposta e desviou à esquerda. 
+Constatou-se que o centro de gravidade do avião estava fora do envelope de voo e 
+que ele não foi adequadamente configurado para a decolagem. 
+A aeronave teve danos substanciais. 
+O piloto saiu ileso.  
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) - Canadá, Estado de projeto/fabricação do motor da aeronave.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+4 de 16 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 6 
+1.2. Lesões às pessoas. ....................................................................................................... 6 
+1.3. Danos à aeronave. ........................................................................................................ 6 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ........................................................................................ 8 
+1.8. Auxílios à navegação. ................................................................................................... 8 
+1.9. Comunicações. .............................................................................................................. 8 
+1.10. Informações acerca do aeródromo. ............................................................................. 8 
+1.11. Gravadores de voo. ..................................................................................................... 8 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 8 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................... 9 
+1.13.1. Aspectos médicos. .................................................................................................. 9 
+1.13.2. Informações ergonômicas..................................................................................... 10 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 10 
+1.14. Informações acerca de fogo. ..................................................................................... 10 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 10 
+1.16. Exames, testes e pesquisas. ..................................................................................... 10 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 10 
+1.18. Informações operacionais. ........................................................................................ 10 
+1.19. Informações adicionais. ............................................................................................. 13 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 13 
+3.1. Fatos. .......................................................................................................................... 14 
+3.2. Fatores contribuintes. .................................................................................................. 15
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+5 de 16 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+AFM 
+Airplane Flight Manual - manual de voo do avião 
+ANAC 
+Agência Nacional de Aviação Civil 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CG 
+Centro de Gravidade  
+CIV 
+Caderneta Individual de Voo  
+CMA 
+Certificado Médico Aeronáutico  
+COA 
+Certificado de Operador Aéreo  
+CVA 
+Certificado de Verificação de Aeronavegabilidade  
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+DGPS 
+Differential Global Positioning System - sistema de posicionamento 
+global diferencial 
+EO 
+Especificação Operativa  
+FAP 
+Ficha de Avaliação de Piloto  
+MGSO 
+Manual de Gerenciamento da Segurança Operacional  
+MLTE 
+Habilitação de Classe Avião Multimotor Terrestre  
+MNTE 
+Habilitação de Classe Avião Monomotor Terrestre  
+OM 
+Organização de Manutenção  
+PAGA 
+Habilitação de Piloto Agrícola - Avião  
+PCM 
+Licença de Piloto Comercial - Avião  
+PIC 
+Pilot in Command - piloto em comando 
+PPR 
+Licença de Piloto Privado - Avião  
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RBAC 
+Regulamento Brasileiro da Aviação Civil  
+SAE-AG 
+Categoria de Registro Privada - Serviço Aéreo Especializado Público 
+Aeroagrícola  
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SN 
+Serial Number - número de série 
+TSB 
+Transportation Safety Board  
+UTC 
+Universal Time Coordinated - tempo universal coordenado
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+6 de 16 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    AT-402B 
+Operador: 
+Matrícula: PR-JRS 
+SRR Aviação Agrícola Eireli ME 
+Fabricante:  Air Tractor 
+Ocorrência 
+Data/hora: 15NOV2022 - 18:30 (UTC) 
+Tipo(s):  
+Local:  Fazenda 5 Estrelas 
+[LOC-G] Perda de controle no solo   
+[RE] Excursão de pista   
+Lat. 09°23’25”S 
+Long. 051°43’31”W 
+Município - UF: São Félix do Xingu - PA 
+1.1. Histórico do voo. 
+A aeronave iria decolar de uma área de pouso para uso aeroagrícola na Fazenda 5 
+Estrelas, São Félix do Xingu, PA, por volta das 18h30min (UTC), a fim de executar 
+pulverização com defensivo agrícola, com um piloto a bordo. 
+Durante a corrida de decolagem, o avião não conseguiu sustentar o voo, retornou à 
+área de pouso, ultrapassou os limites da cabeceira oposta e desviou à esquerda. 
+ 
+Figura 1 - Aeronave no local do acidente. 
+ 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+1 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. 
+Houve danos à hélice, ao trem de pouso e às asas. Os tanques de combustível 
+também foram danificados e seu conteúdo vazou, contudo não houve incêndio.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+7 de 16 
+1.4. Outros danos. 
+As cercas que delimitavam a área de pouso e decolagem e as pastagens que a 
+rodeavam foram danificadas.  
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+1.282:45 
+Totais, nos últimos 30 dias 
+21:09 
+Totais, nas últimas 24 horas 
+05:00 
+Neste tipo de aeronave 
+616:22 
+Neste tipo, nos últimos 30 dias 
+21:09 
+Neste tipo, nas últimas 24 horas 
+05:00 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto e do diário de bordo da aeronave.  
+1.5.2. Formação. 
+O Piloto in Command (PIC - piloto em comando) realizou o curso de Piloto Privado - 
+Avião (PPR) no Aeroclube de Araraquara, SP, em 2007.  
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial - Avião (PCM) e estava com as 
+habilitações de Avião Monomotor Terrestre (MNTE), Avião Multimotor Terrestre (MLTE) e 
+Piloto Agrícola - Avião (PAGA) em vigor.  
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o piloto operava a aeronave modelo AT-
+402B desde setembro de 2018. Nos últimos trinta dias, ele havia realizado 21 horas e 52 
+minutos de voo no PR-JRS. 
+De acordo com as informações colhidas, o PIC possuía experiência nos seguintes 
+modelos de aeronaves: AB-115 Aero Boero, Piper PA-28, Baron 95-B55, Citabria Explorer 
+7GCBC, Piper PA-25-235, EMB-810D Seneca III, EMB 202 Ipanema, EMB 203 Ipanema, 
+EMB 201A Ipanema, Robinson R22 e Robinson R44. 
+As Fichas de Avaliação de Piloto (FAP) fornecidas por ele não revelaram deficiências 
+na condução da aeronave durante os voos de verificação de proficiência. 
+O PIC estava qualificado e possuía experiência no tipo de voo.  
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) em vigor.  
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN - número de série) 402B-1455, foi fabricada pela 
+Air Tractor, em 2021, e estava inscrita na Categoria de Registro Privada - Serviço Aéreo 
+Especializado Público Aeroagrícola (SAE-AG). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “300 horas”, foi realizada, em 03NOV2022, 
+pela Organização de Manutenção (OM) ABA Manutenção de Aeronaves Ltda. COM nº
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+8 de 16 
+200601-04/ANAC, em Barreiras, BA. Nessa data, o avião estava com 262 horas e 40 
+minutos totais de voo. 
+O diário de bordo da aeronave registrava um total de 282 horas e 50 minutos até a 
+data da ocorrência. 
+1.7. Informações meteorológicas. 
+Não havia informações meteorológicas disponíveis no local nem aeródromos nas 
+proximidades que dispusessem de serviço para fornecer esses dados.  
+De acordo com relatos do piloto e de observadores locais, as condições 
+meteorológicas eram favoráveis ao voo visual. 
+Uma imagem da aeronave colhida após o acidente corroborava os relatos sobre a 
+meteorologia no momento da ocorrência. 
+ 
+Figura 2 - Imagem da aeronave momentos após a ocorrência. 
+Dessa forma, concluiu-se que as condições meteorológicas estavam acima das 
+mínimas para a realização da operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu em uma área de pouso para uso aeroagrícola da Fazenda 5 
+Estrelas. 
+A área era de terra, com cabeceiras 03/21, dimensões de 850 x 20 m e elevação de 
+1.100 ft.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados.  
+1.12. Informações acerca do impacto e dos destroços. 
+Evidências mostraram que a aeronave havia tentado decolar no sentido 210°. Ela foi 
+encontrada a, aproximadamente, 300 metros à frente da extremidade da área de pouso 
+oposta à da decolagem. 
+O trem de pouso principal esquerdo estava quebrado, separado da estrutura e os 
+pneus dos outros trens haviam estourado.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+9 de 16 
+A asa direita teve danos substanciais. Seu bordo de ataque estava amassado e 
+perfurado e sua ponta estava rasgada devido ao impacto com as cercas.  
+Houve, também, amassamentos significativos no flape e no aileron dessa asa (Figura 
+3). 
+ 
+Figura 3 - Imagem mostrando o flape e o aileron da asa direita. 
+A asa esquerda apresentava danos leves.  
+Os flapes estavam em cima, posição que correspondia à do comando na cabine. Os 
+compensadores se encontravam em posição neutra. 
+O manete de potência estava recuado e o de controle da hélice avançado. 
+A seletora de combustível estava fechada. 
+A hélice teve suas pás curvadas e a ponta de uma delas foi seccionada, indicando 
+que o motor da aeronave desenvolvia potência no momento do acidente (Figura 4). 
+ 
+Figura 4 - Pás da hélice entortadas e uma delas seccionada na ponta. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+10 de 16 
+Nada a relatar.  
+1.13.2. Informações ergonômicas. 
+Nada a relatar.  
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar.  
+1.14. Informações acerca de fogo. 
+Não houve fogo.  
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar.  
+1.16. Exames, testes e pesquisas. 
+Nada a relatar.  
+1.17. Informações organizacionais e de gerenciamento. 
+O piloto era sócio proprietário da empresa operadora da aeronave e prestava serviços 
+de pulverização para três clientes, a partir da área de pouso da fazenda onde ocorreu o 
+acidente. 
+A SRR Aviação Agrícola Eireli ME era certificada para operações aeroagrícolas e 
+atuava segundo o Regulamento Brasileiro da Aviação Civil (RBAC) nº 137, Emenda 04, que 
+tratava da Certificação e Requisitos Operacionais: operações aeroagrícolas. 
+De acordo com a Especificação Operativa (EO), Revisão 1, de 18AGO2021, a 
+empresa estava autorizada a realizar aplicação de líquidos, sólidos e executar combate a 
+incêndios.  
+Na data do acidente, o correspondente Certificado de Operador Aéreo (COA), número 
+2019-09-60FP-04-00, emitido em 30SET2019, encontrava-se válido. 
+A empresa possuía um Gerente de Segurança Operacional e foi apresentado o 
+Manual de Gerenciamento da Segurança Operacional (MGSO) vigente à época do 
+acidente.  
+1.18. Informações operacionais. 
+Tratava-se de um voo de aplicação de defensivos agrícolas conduzido sob os 
+requisitos estabelecidos pelo RBAC 137 no qual havia apenas o piloto a bordo. 
+O PIC relatou que, na data da ocorrência, havia realizado voos de pulverização pela 
+manhã e que o voo no qual ocorreu este acidente foi o primeiro da tarde. Ele informou que 
+realizou a inspeção pré-voo com a aeronave abastecida. 
+Segundo seu relato, durante a decolagem, o avião saiu do solo brevemente e logo 
+retornou à área de pouso, excedendo os seus limites pela cabeceira oposta. No trajeto, a 
+aeronave atravessou duas cercas que delimitavam as áreas adjacentes e parou 
+completamente após cruzar uma via de acesso, em uma área de pastagem (Figura 5).
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+11 de 16 
+ 
+Figura 5 - Croqui do acidente com o PR-JRS. 
+Fonte: adaptado Google Earth. 
+O PIC também relatou que, durante a decolagem, ao retirar a bequilha do solo, ajustou 
+o Differential Global Positioning System (DGPS - sistema de posicionamento global 
+diferencial) da aeronave para configurar a rota de aplicação, complementando que essa 
+ação resultou em uma breve distração. 
+A área de pouso da fazenda possuía 850 metros de extensão, uma dimensão 
+compatível com o tipo de aeronave utilizado na operação planejada. A decolagem e o pouso 
+só eram realizados no rumo 210°, devido aos obstáculos presentes no sentido oposto. Vale 
+destacar que o vento predominante para essa opção era de cauda. 
+Um auxiliar monitorava as condições climáticas, como direção e intensidade do vento, 
+temperatura e umidade, utilizando uma ferramenta específica. Os parâmetros máximos 
+aceitáveis para o tipo de produto utilizado eram 8 km/h para intensidade do vento, 30°C 
+para a temperatura e 70% de umidade.  
+Segundo esse auxiliar, as condições estavam dentro desses limites e adequadas para 
+a operação. Contudo, não foi possível verificar o tipo, condição ou precisão do equipamento 
+utilizado. 
+O PIC relatou que não houve indícios de falhas técnicas no funcionamento do avião. 
+O voo planejado teria uma duração entre 2h30min e 3h, exigindo um maior carregamento 
+de produto para pulverização. 
+De acordo com informações do operador, o peso da aeronave era de 3.453,8 kg, 
+superando o peso máximo de decolagem permitido em operação normal, que era de 
+3.175,0 kg.  
+O suplemento do Airplane Flight Manual (AFM - manual de voo do avião) Suplement 
+nº 02-0147, Rev IR, de 07ABR2016, oferecia requisitos e orientações para operar o AT-
+402B com peso acima do limite certificado (3.175,0 kgf), permitindo que proprietários ou 
+operadores utilizassem a aeronave com excesso de peso (até 4.159,0 kgf) para operações 
+agrícolas no Brasil. 
+Esse suplemento orientava a seguinte sequência de ações para decolagens com 
+excesso de peso: 
+- 
+baixar os flapes para a posição de 20° (primeira marca); 
+- 
+segurar os freios e aplicar lentamente a potência máxima (dentro dos limites de 
+torque e temperatura); 
+- 
+soltar os freios e permitir que a aeronave acelerasse;
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+12 de 16 
+- 
+deixar a cauda subir e realizar uma decolagem convencional; 
+- 
+após a decolagem, não retrair os flapes até atingir pelo menos 87 KCAS (100 
+mph CAS); 
+- 
+consultar as tabelas de subida na Seção 4 para determinar a melhor velocidade 
+de subida para o peso da aeronave; 
+- 
+ajustar o Trim Lever para a subida e monitorar os limites de temperatura e 
+torque; e 
+- 
+reduzir a RPM da hélice para, aproximadamente, 2.100 RPM durante a subida. 
+Quando os flapes estão ajustados adequadamente, eles aumentam a sustentação da 
+aeronave e permitem que ela decole em uma velocidade mais baixa, o que é vantajoso em 
+pistas curtas ou quando se opera com o excesso de peso admissível no caso das operações 
+agrícolas com o modelo AT-402B.  
+Já com os flapes recolhidos (0°), o avião necessita atingir uma velocidade mais alta 
+para gerar a mesma sustentação, o que resulta em uma maior distância de decolagem. 
+Assim, em condições normais, os flapes deveriam estar recolhidos, enquanto para 
+operações agrícolas com excesso de peso, a posição recomendada seria de 20°, conforme 
+indicado no suplemento. Segundo o PIC, ele havia decolado com os flapes previstos para 
+a operação. 
+Sobre os limites de Centro de Gravidade (CG), a documentação técnica do avião 
+estabelecia o seguinte: 
+Faixa operacional normal certificada: 
+- 
+44,5 cm a 61,0 cm para 3.175 kg (+17,5 pol. a +24,0 pol. a 7.000 lb); e 
+- 
+44,5 cm a 71,1 cm para 2.903 kg (+17,5 pol. a +28,0 pol. a 6.400 lb). 
+Faixa de Excesso de Peso para Operações Agrícolas: 
+- 
+44,5 cm a 71,1 cm para 4.159 kg (+17,5 pol. a +28,0 pol. a 9.170 lb). 
+Com base nas informações fornecidas pelo operador, os dados de carregamento da 
+aeronave eram os seguintes (Tabela 1): 
+Item 
+Weight (kgf) 
+Arm (CM) 
+Moment  
+(kgf) x (CM) 
+CG 
+ANV 
+2.014,80 
+61,00 
+122.902,80 
+ 
+Piloto 
+86,00 
+187,96 
+16.164,56 
+ 
+Combustível 
+320,00 
+83,82 
+26.822,40 
+ 
+Carga 
+Hopper 
+1.033,00 
+-63,50 
+-65.595,50 
+ 
+Total 
+3.453,80 
+ 
+100.294,26 
+29,04 
+Tabela 1 - Tabela de peso e balanceamento no momento da decolagem. 
+A análise dos dados calculados pela Comissão de Investigação SIPAER referentes 
+ao peso no momento do acidente, incluindo o peso do tripulante, a quantidade de 
+combustível e a carga no hopper, indicou que o PR-JRS estava fora do limite dianteiro de 
+CG permitido, pois, para operações agrícolas com excesso de peso, a faixa de CG era 
+definida entre 44,5 cm e 71,1 cm e o valor obtido para o momento do acidente foi 29,04 cm 
+(Figura 7).
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+13 de 16 
+ 
+Figura 6 - Representação gráfica da posição estimada do CG da aeronave antes do 
+acidente. 
+Fonte: adaptado do AFM Suplement (AT-402B), nº 02-0147. 
+Segundo relatos, de maneira geral, o cálculo da posição do CG da aeronave não era 
+realizado para as operações da empresa. 
+Dessa forma, concluiu-se que, durante a decolagem, a aeronave estava fora do 
+envelope de operação no que concerne ao posicionamento do CG recomendado pelo 
+fabricante. 
+1.19. Informações adicionais. 
+Nada a relatar.  
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve.  
+2. ANÁLISE. 
+Tratava-se de uma operação de pulverização de defensivos agrícolas conduzida sob 
+os requisitos estabelecidos pelo RBAC 137, sendo a primeira decolagem do período da 
+tarde no dia do acidente. 
+Considerando o relato do PIC de que não observou falhas no equipamento durante a 
+tentativa de decolagem, bem como as evidências observadas nas pás da hélice de que o 
+motor do avião desenvolvia potência no momento do acidente, concluiu-se que não houve 
+qualquer mau funcionamento da aeronave ou de seus sistemas que possa ter contribuído 
+para esta ocorrência. 
+Por outro lado, tendo em vista que a análise dos dados de peso e balanceamento 
+revelou que o CG da aeronave estava fora do envelope de operação, verificou-se que sua 
+posição à frente do limite dianteiro impactou negativamente a sustentação do voo durante 
+a decolagem, dificultando a elevação do nariz. 
+Essa circunstância caracterizou uma inadequação nos trabalhos de preparação para 
+o voo, especificamente no que concerne à verificação da posição do centro de gravidade 
+em relação aos parâmetros estabelecidos em publicação técnica da aeronave, o que 
+contribuiu para a ocorrência em tela.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+14 de 16 
+Vale ressaltar que, segundo relatos, de maneira geral, o cálculo da posição do CG da 
+aeronave não era realizado para as operações da empresa.  
+Nesse cenário, verificou-se a existência de percepções equivocadas sobre a 
+relevância de um procedimento operacional importante que demonstravam fragilidade ou 
+ausência de uma cultura de segurança adequada, circunstância que teve participação neste 
+acidente. 
+Essa cultura de não realização de cálculo da posição do CG das aeronaves 
+demonstrou uma ineficiência no suporte organizacional, bem como uma falha no 
+delineamento e acompanhamento de procedimentos organizacionais importantes à 
+manutenção da segurança das operações, o que contribuiu para o acidente em estudo. 
+O AFM Suplement nº 02-0147 informava que, para operações agrícolas com excesso 
+de peso, a posição recomendada dos flapes durante decolagens era de 20°. No contexto 
+da ocorrência em tela, em que pese a declaração do PIC de que ele havia decolado com 
+os flapes previstos para a operação, durante a ação inicial de investigação foi verificado 
+que eles estavam na posição 0°. Assim, concluiu-se que, de fato, a aeronave não estava 
+adequadamente configurada para as condições presentes naquele momento. 
+Dessa forma, tendo em vista que o voo teria uma duração entre 2h30min e 3h, 
+exigindo um maior carregamento de produto para pulverização e de combustível, e que o 
+peso da aeronave calculado pela Comissão de Investigação SIPAER era de 3.453,8 kg, 
+valor que superava o peso máximo de decolagem permitido em operação normal, concluiu-
+se que os trabalhos de preparação para o voo não contemplaram a ênfase necessária à 
+configuração do avião para a decolagem, o que contribuiu para este acidente. 
+Nesse contexto, observou-se que a gerência da organização falhou em realizar uma 
+supervisão adequada das atividades de planejamento e de execução, no âmbito 
+operacional, o que permitiu a operação da aeronave fora do limite de peso e balanceamento 
+e em uma configuração destoante daquela prevista em manual. 
+É possível que a dinâmica do voo aeroagrícola, caracterizada pela realização de 
+diversas decolagens por dia e pela repetição de procedimentos automatizados tenha 
+resultado em um rebaixamento no nível da atenção do piloto e provocado desatenção e 
+lapsos associados a processos automáticos, particularmente no que concerne à 
+configuração do avião para aquela decolagem, circunstância que também pode ter 
+concorrido para este acidente. 
+Por fim, considerando que a decolagem é uma fase crítica do voo, o fato de o PIC ter 
+declarado que ao retirar a bequilha do solo ajustou o DGPS para configurar a rota de 
+aplicação demonstrou uma atitude complacente, que resultou em uma breve distração, o 
+que também pode ter contribuído para a perda de controle da aeronave.  
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) o piloto estava com o CMA em vigor; 
+b) o piloto estava com as habilitações MNTE e PAGA em vigor; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava fora dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+15 de 16 
+h) durante a corrida de decolagem, o avião não conseguiu sustentar o voo, retornou à 
+área de pouso, ultrapassou os limites da cabeceira oposta e desviou à esquerda; 
+i) os cálculos realizados pela Comissão de Investigação SIPAER referentes ao peso 
+no momento do acidente indicaram que o PR-JRS estava fora do limite dianteiro da 
+faixa de CG permitida; 
+j) o peso de decolagem da aeronave era de 3.453,8 kg, superando o peso máximo 
+permitido em operação normal, que era de 3.175,0 kg; 
+k) o AFM Suplement nº 02-0147 oferecia requisitos e orientações para operar o AT-
+402B com peso acima do limite certificado, permitindo que proprietários ou 
+operadores utilizassem a aeronave com excesso de peso para operações agrícolas 
+no Brasil; 
+l) esse suplemento orientava que, para decolagens com excesso de peso, os flapes 
+fossem posicionados em 20°; 
+m) durante a ação inicial de investigação, observou-se que os flapes estavam em cima, 
+posição que correspondia à do comando na cabine; 
+n) a aeronave teve danos substanciais; e 
+o) o PIC saiu ileso. 
+3.2. Fatores contribuintes. 
+- 
+Atenção - indeterminado. 
+É possível que a dinâmica do voo aeroagrícola, caracterizada pela realização de 
+diversas decolagens por dia e pela repetição de procedimentos automatizados tenha 
+resultado em um rebaixamento no nível da atenção do piloto e provocado desatenção e 
+lapsos associados a processos automáticos, particularmente no que concerne à 
+configuração do avião para aquela decolagem, circunstância que pode ter concorrido para 
+este acidente. 
+- 
+Atitude - indeterminado. 
+Considerando que a decolagem é uma fase crítica do voo, o fato de o PIC ter 
+declarado que ao retirar a bequilha do solo ajustou o DGPS para configurar a rota de 
+aplicação demonstrou uma atitude complacente, que resultou em uma breve distração, o 
+que também pode ter contribuído para a perda de controle da aeronave.  
+- 
+Cultura organizacional - contribuiu. 
+O cálculo da posição do CG da aeronave não era realizado para as operações da 
+empresa, em função de percepções equivocadas sobre a relevância de um procedimento 
+operacional importante, demonstrando fragilidade ou ausência de uma cultura de 
+segurança adequada, circunstância que teve participação neste acidente. 
+- 
+Planejamento de voo - contribuiu. 
+Tendo em vista que a análise dos dados de peso e balanceamento revelou que o CG 
+da aeronave estava fora do envelope de operação, verificou-se que sua posição à frente do 
+limite dianteiro impactou negativamente a sustentação do voo durante a decolagem, 
+dificultando a elevação do nariz. 
+Essa circunstância caracterizou uma inadequação nos trabalhos de preparação para 
+o voo, especificamente no que concerne à verificação da posição do centro de gravidade 
+em relação aos parâmetros estabelecidos em publicação técnica da aeronave, o que 
+contribuiu para a ocorrência em tela.
+
+A-128/CENIPA/2022 
+ 
+PR-JRS 
+15NOV2022 
+ 
+16 de 16 
+Da mesma forma, a conclusão de que, de fato, a aeronave não estava 
+adequadamente configurada para as condições presentes naquele momento, indicou que 
+os trabalhos de preparação para o voo não contemplaram a ênfase necessária à 
+configuração do avião para a decolagem, circunstância que também teve participação neste 
+acidente. 
+- 
+Processos organizacionais - contribuiu. 
+A cultura de não realização de cálculo da posição do CG das aeronaves demonstrou 
+uma ineficiência no suporte organizacional, bem como uma falha no acompanhamento de 
+procedimentos organizacionais importantes à manutenção da segurança das operações, o 
+que contribuiu para o acidente em estudo. 
+- 
+Supervisão gerencial - contribuiu. 
+Observou-se que a gerência da organização falhou em realizar uma supervisão 
+adequada das atividades de planejamento e de execução, no âmbito operacional, o que 
+permitiu a operação da aeronave em uma configuração destoante daquela prevista em 
+manual, circunstância que também teve participação na ocorrência em tela. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-128/CENIPA/2022 - 01                                             Emitida em: 15/08/2025 
+Atuar junto à SRR Aviação Agrícola Eireli - ME, no sentido de que aquele operador 
+demonstre que os seus mecanismos de supervisão gerencial asseguram a segurança das 
+operações conduzidas pelos pilotos nas aeronaves da empresa, em especial no que 
+concerne ao planejamento dos voos e à promoção de uma cultura de segurança.  
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar.  
+Em 15 de agosto de 2025.

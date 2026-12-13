@@ -1,0 +1,878 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-042/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PS-VAC 
+MODELO: 
+SR22 
+DATA: 
+11MAR2023
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+2 de 30 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+3 de 30 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PS-VAC, modelo 
+SR22, ocorrido em 11MAR2023, tipificado como “[SCF-PP] Falha ou mau funcionamento 
+do motor”. 
+Após a decolagem, ocorreu a falha do motor. O piloto acionou o Cirrus Airframe 
+Parachute System (CAPS) e a aeronave aterrou em uma região rural. 
+A aeronave teve danos substanciais. 
+O piloto e os passageiros saíram ilesos. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação da aeronave e do motor.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+4 de 30 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ...................................................................................... 10 
+1.8. Auxílios à navegação. ................................................................................................. 10 
+1.9. Comunicações. ............................................................................................................ 10 
+1.10. Informações acerca do aeródromo. ........................................................................... 11 
+1.11. Gravadores de voo. ................................................................................................... 11 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 13 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 14 
+1.13.1. Aspectos médicos. ................................................................................................ 14 
+1.13.2. Informações ergonômicas..................................................................................... 14 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 14 
+1.14. Informações acerca de fogo. ..................................................................................... 14 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 14 
+1.16. Exames, testes e pesquisas. ..................................................................................... 15 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 24 
+1.18. Informações operacionais. ........................................................................................ 24 
+1.19. Informações adicionais. ............................................................................................. 28 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 28 
+3.1. Fatos. .......................................................................................................................... 29 
+3.2. Fatores contribuintes. .................................................................................................. 29
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+5 de 30 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    SR22 
+Operador: 
+Matrícula: PS-VAC 
+Volare Equipamentos Aéreos S.A. 
+Fabricante:  Cirrus Design 
+Ocorrência 
+Data/hora: 11MAR2023 – 14:45 (UTC) 
+Tipo(s):  
+Local:  Sítio Conquista 
+[SCF-PP] Falha ou mau 
+funcionamento do motor  
+Lat. 19°54'56''S 
+Long. 043°44'22''W 
+Município – UF: Sabará – MG 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo da Pampulha, Carlos Drummont de Andrade 
+(SBBH), Belo Horizonte, MG, com destino ao Aeródromo Caratinga (SNCT), Ubaporanga, 
+MG, por volta das 14h35min (UTC), a fim de realizar um voo privado de transporte de 
+pessoal com um piloto e cinco passageiros a bordo.  
+Após a decolagem, com cerca de 10 NM, ocorreu a falha do motor e o acionamento 
+do CAPS. 
+ 
+Figura 1 – Imagem da aeronave com o CAPS acionado. 
+Fonte: imagem cedida por observador. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+1 
+5 
+- 
+1.3. Danos à aeronave. 
+Em função do acionamento do CAPS, ocorreram esforços na estrutura da aeronave 
+correspondentes a danos substanciais. 
+Os demais sistemas da aeronave não sofreram danos e permaneceram preservados.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+6 de 30 
+ 
+Figura 2 – Imagem da aeronave após a aterragem. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+2.332:10 
+Totais, nos últimos 30 dias 
+19:42 
+Totais, nas últimas 24 horas 
+02:42 
+Neste tipo de aeronave 
+1.097:00 
+Neste tipo, nos últimos 30 dias 
+19:42 
+Neste tipo, nas últimas 24 horas 
+02:42 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) na Star Flight, MG, em 2012. 
+No ano de 2015, ele concluiu o curso para obter a licença de Piloto Comercial – Avião 
+(PCM). 
+Em 2021, passou a realizar voos com helicópteros, obtendo a licença de Piloto Privado 
+– Helicóptero (PPH) e Piloto Comercial – Helicóptero (PCH). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PCM e estava com as habilitações de Avião Monomotor 
+Terrestre (MNTE) e Voo por Instrumentos – Avião (IFRA) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros obtidos através do Sistema Integrado da Aviação Civil (SACI) indicaram 
+que o PIC possuía 1.097 horas de voo nesse modelo de aeronave e contava com uma 
+experiência de mais de 2.332 horas totais de voo. 
+Nessas condições, voou os seguintes modelos de aeronave de asa fixa: Cirrus SR22, 
+Beechcraft Baron BE58, Seneca PA34, Cessna 172, 206, 210, dentre outras.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+7 de 30 
+Apesar de ter iniciado voos em aeronaves de asas rotativas a partir de 2021, o piloto 
+continuou a operar regularmente aeronaves de asa fixa, mantendo sua familiaridade com 
+ambas as categorias. 
+O PIC estava qualificado e possuía experiência no tipo de voo.  
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificados Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 8966, foi fabricada pela Cirrus 
+Design, em 2022, e estava inscrita na Categoria de Registro de Serviços Aéreos Privados 
+(TPP). 
+ 
+ 
+Figura 3 – Dimensões da aeronave. 
+Fonte: Airplane Flight Manual (AFM – manual de voo da aeronave). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+Essa aeronave havia sido adquirida diretamente da fábrica pelo operador. No 
+momento do acidente, ela possuía apenas 43 horas e 36 minutos de voo desde a 
+fabricação, sendo o voo em questão o primeiro com passageiros após a conclusão dos 
+procedimentos de nacionalização. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 25JAN2023 pela 
+Organização de Manutenção (OM) América do Sul, em Sorocaba, SP, estando com 39 
+horas e 54 minutos totais de operação. 
+Foi realizada a inspeção do Mandatory Service Bulletin (MSB – boletim de serviço 
+mandatório) 23-01A em 16FEV2023 na OM Aristek, em São Paulo, SP, estando com 40 
+horas e 12 minutos totais de operação. 
+- Grupo propulsor da aeronave e sistema de combustível. 
+A aeronave era equipada com um motor fabricado pela Continental Motors, modelo 
+IO-550-N, SN 1044110. Esse motor funcionava à pistão com seis cilindros opostos 
+horizontalmente, possuía injeção direta de combustível e oferecia uma potência nominal de 
+310 HP a 2.700 RPM. O combustível utilizado era Gasolina de Aviação (AVGAS).
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+8 de 30 
+Para a alimentação do motor, cada asa da aeronave possuía um tanque de 
+combustível instalado. Uma válvula seletora possibilitava a escolha do tanque de onde o 
+combustível seria consumido. Após a válvula seletora, ele era conduzido por meio de uma 
+bomba auxiliar elétrica. Posteriormente, passava pelo gascolator, que tinha a finalidade de 
+filtrar partículas e realizar a separação da água. Por fim, era direcionado para a bomba 
+mecânica, que operava em sincronia com a rotação do motor, conduzindo-o até a 
+distribuidora, a qual estava conectada aos cilindros do motor. 
+A função da bomba auxiliar elétrica era executar o escorvamento e suprimir a 
+formação de vapores no combustível, não tendo, portanto, a finalidade de substituir a 
+bomba mecânica na tarefa de impulsionar o combustível para o motor.  
+A Figura 4 retirada do AFM, versão A, Seção 7, pág. 7-41, emitido pelo fabricante em 
+06OUT2020, ilustra o sistema de combustível da aeronave. 
+ 
+ 
+Figura 4 – Esquema do sistema de combustível do SR22. 
+Fonte: AFM. 
+- Mandatory Service Bulletin (MSB) 23-01A. 
+Um boletim de serviço de aplicação mandatória foi emitido pelo fabricante do motor e 
+aprovado pela Federal Aviation Administration (FAA) no dia 13FEV2023, aproximadamente 
+um mês antes do acidente.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+9 de 30 
+Três dias após a emissão, dia 16FEV2023, ocorreu a primeira atualização. Foram 
+acrescentados mais números de séries. Assim, mais aeronaves foram atingidas por esse 
+boletim de serviço. 
+Esse documento tratava sobre uma inspeção mandatória para verificar a correta 
+instalação dos contrapesos nos virabrequins, pois o fabricante do motor identificou que em 
+alguns casos ocorreu uma falha de montagem, onde um ou mais anéis de retenção de 
+contrapeso não foram instalados corretamente. Essa condição poderia permitir que o 
+contrapeso se afastasse do virabrequim, resultando em danos catastróficos ao motor. 
+Na aeronave em tela, a inspeção foi realizada em 16FEV2023 em um dos dois centros 
+de serviço da Cirrus no Brasil, conforme o registro primário na caderneta de motor abaixo 
+(Figura 5). 
+ 
+Figura 5 – Registro primário de inspeção na caderneta de motor. 
+Fonte: caderneta do motor do PS-VAC (adaptado). 
+- Cirrus Airframe Parachute System (CAPS). 
+A aeronave era equipada com um sistema de emergência projetado para garantir a 
+descida controlada e a segurança dos ocupantes em situações de emergência, por meio 
+do acionamento de um paraquedas instalado diretamente na sua célula. 
+O CAPS era um dispositivo de segurança que utilizava um paraquedas, ativado por 
+um foguete de propelente sólido, para reduzir a velocidade de queda da aeronave.  
+O sistema consistia em uma caixa que abrigava tanto o paraquedas quanto o foguete, 
+instalada logo atrás do compartimento de bagagem. A liberação do paraquedas seguia uma 
+sequência controlada por fitas, responsáveis por regular a inflação do velame. Um arnês de 
+três pontos conectava o paraquedas à estrutura da fuselagem, assegurando a ligação 
+eficaz entre a aeronave e o sistema de paraquedas.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+10 de 30 
+ 
+Figura 6 – Registro do CAPS da aeronave PS-VAC acionado. 
+Fonte: imagem cedida por observador. 
+ 
+Figura 7 – Aeronave no solo com o CAPS acionado. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) de SBBH, distante 10 NM do local do acidente traziam as seguintes 
+informações: 
+METAR SBBH 111400Z 11105KT 9999 BKN030 BKN100 26/17 Q1019 
+METAR SBBH 111500Z 01002KT 9999 BKN035 BKN100 27/17 Q1018 
+Verificou-se que as condições estavam acima das mínimas para a realização do voo, 
+com visibilidade acima de 10 km, céu nublado a 3.000 ft e 10.000 ft e o vento com direção 
+080° e intensidade de 5 kt. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+11 de 30 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+A aeronave estava equipada com um Recoverable Data Module (RDM-300), Part 
+Number (PN – número de peça) 153510-000064, SN 002901, fabricado pela Appareo 
+Systems. 
+O equipamento foi encaminhado ao Laboratório de Leitura e Análise de Dados de 
+Gravadores de Voo (LABDATA) do CENIPA, onde foi realizado o download dos dados com 
+sucesso. O equipamento funcionou normalmente e continha dados relativos ao voo da 
+ocorrência, assim, o voo da ocorrência pode ser recriado digitalmente com os parâmetros 
+registrados em tempo real pelo equipamento. 
+ 
+Figura 8 – RDM sendo analisado no LABDATA. 
+Conforme os dados levantados, às 14h35min35s, a aeronave estava com uma razão 
+de subida de 533 ft/min, ultrapassando 6.816 ft de altitude. Desde a decolagem até esse 
+momento, todos os parâmetros do motor estavam dentro dos limites estabelecidos pelo 
+fabricante sem variações significativas.  
+Logo em seguida, os seguintes parâmetros do motor apresentaram variação: 
+- a Exhaust Gas Temperature (EGT – temperatura dos gases de exaustão), de todos 
+os cilindros decresceu simultaneamente; 
+- a Cylinder Head Temperature (CHT – temperatura da cabeça do cilindro) diminuiu; 
+- a potência do motor reduziu para 0%; 
+- o fluxo de combustível caiu para 0 gp/h; e 
+- a indicação de RPM reduziu de 2.600 para, aproximadamente, 2.000 e começou a 
+variar conforme a razão de descida da aeronave. 
+A Figura 9 apresenta os principais dados de motor com base no voo completo e os 
+dados anemométricos de altitude e velocidade para fins de referência. 
+Estão representados os seguintes eventos em horário UTC:
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+12 de 30 
+- às 14h28min30s – corrida de decolagem (RPM máxima);  
+- às 14h35min37s – queda abrupta de parâmetros de motor; 
+- às 14h37min31s – acionamento do CAPS; e 
+- às 14h39min08s – último dado gravado. 
+ 
+Figura 9 – Parâmetros registrados pelo RDM. 
+Na sequência da queda dos parâmetros do motor, a aeronave retornou em direção à 
+pista de decolagem, até que às 14h37min31s (UTC), o CAPS foi acionado.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+13 de 30 
+ 
+Figura 10 – Trajetória final do voo destacando os momentos anteriores e posteriores à 
+falha do motor, azul e vermelho respectivamente. 
+1.12. Informações acerca do impacto e dos destroços. 
+A aeronave foi localizada a aproximadamente 10 NM de SBBH. 
+Observadores, utilizando aparelhos celulares, registraram em vídeo a aeronave em 
+trajetória descendente com o auxílio do paraquedas, até sua aterrissagem no solo. 
+A aeronave tocou o solo em um terreno plano, com pouca presença de vegetação 
+baixa, nas proximidades de uma estrada de fazenda. As coordenadas do local onde ela foi 
+encontrada eram 19°54'56"S / 043°44'22"W, com uma altitude de 2.625 ft. 
+ 
+Figura 11 – Fotografia aérea da posição final da aeronave. 
+A alça de acionamento do sistema CAPS estava puxada, assim como o CAPS estava 
+acionado e se encontrava projetado para fora da célula da aeronave.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+14 de 30 
+ 
+Figura 12 – Alça do sistema CAPS acionada. 
+Com relação à hélice da aeronave, não foram observados indícios de impacto com o 
+solo, e todas as pás apresentavam-se em boas condições, sugerindo que o motor não 
+estava em funcionamento no momento da aterrissagem. Essa hipótese foi corroborada pela 
+ausência de sons característicos de motor nas filmagens registradas por observadores 
+externos. 
+A aeronave encontrava-se com os flapes recolhidos, posição condizente com a 
+configuração da alavanca de comando desse sistema na cabine de pilotagem. Os 
+comandos de voo estavam livres e respondiam adequadamente aos respectivos 
+comandamentos. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho do piloto. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Não houve evidência de que questões de ordem psicológica tenham afetado o 
+desempenho do piloto. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Os ocupantes saíram da aeronave pelas portas normais de acesso auxiliadas pelo 
+próprio piloto. 
+O piloto reportou a condição de emergência para o Controle de Aproximação de Belo 
+Horizonte (APP-BH) e informou sua posição, permitindo que o Corpo de Bombeiros fosse 
+acionado e localizasse a aeronave em pouco tempo. 
+Todos os ocupantes saíram ilesos.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+15 de 30 
+1.16. Exames, testes e pesquisas. 
+Para viabilizar a análise da aeronave, preservando os seus componentes e sistemas, 
+um centro de serviço homologado pelo fabricante desse modelo, devidamente 
+acompanhado por técnicos da Comissão de Investigação SIPAER, utilizou os 
+procedimentos previsto no Airplane Maintenance Manual (AMM – manual de manutenção 
+da aeronave) de 23DEZ2016, em especial os procedimentos de desmontagem do conjunto 
+de asas estabelecidos no capítulo 57-10 – Wing Structure, pág. 1 a 11. 
+ 
+Figura 13 – À esquerda, imagem estabelecida pelo fabricante e, à direita, a aeronave 
+com os procedimentos executados.  
+Fonte: AMM. 
+A seguir, a aeronave teve suas superfícies e acessos lacrados pelos técnicos da 
+Comissão de Investigação SIPAER e foi transladada para um local de armazenamento 
+adequado que viabilizasse a análise dos destroços. 
+ 
+Figura 14 – Transporte e armazenamento da aeronave. 
+- Análise do motor. 
+O motor da aeronave foi segregado e enviado para as dependências da Continental 
+Aerospace Technologies para ser analisado em conjunto com os membros da Comissão 
+de Investigação SIPAER.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+16 de 30 
+ 
+Figura 15 – Motor preservado para análise junto ao fabricante. 
+- Pesquisas relacionadas ao MSB 23-01A. 
+Considerando que a aeronave havia passado por uma intervenção de manutenção 
+apenas 3 horas e 24 minutos antes do voo em questão para a execução do referido MSB, 
+e levando-se em conta que o documento foi atualizado três dias após sua publicação, 
+surgiram questionamentos sobre a efetividade da inspeção ou se ela seria suficiente para 
+evitar o problema. 
+Dessa forma, investigadores da Comissão e do fabricante do motor realizaram uma 
+inspeção detalhada e confirmaram que o MSB 23-01A foi cumprido conforme os padrões 
+estabelecidos e aprovados pela FAA. Ademais, constatou-se que a posição dos 
+contrapesos nos virabrequins, problema abordado pelo MSB, não contribuiu para a cadeia 
+de eventos que resultou neste acidente. 
+- Inspeção anterior ao giro do motor. 
+Com vistas a efetuar um giro no motor em bancada de testes, foi realizada uma 
+inspeção preliminar nos seus componentes. Como era um motor novo, a maior parte dos 
+componentes ainda possuía os lacres originais de fábrica.  
+Foi verificada a compressão dos cilindros, tanto frios quanto quentes, e os valores 
+encontrados estavam dentro dos padrões normais estabelecidos pelo fabricante.  
+No entanto, a calagem dos magnetos foi verificada e apresentou indicações 
+ligeiramente fora dos limites. O limite estabelecido era de 23° e o verificado foi de 25°. No 
+entanto, vale ressaltar que esse limite era o valor que deveria ser regulado na fábrica ou 
+em procedimentos de manutenção, sendo usual essa pequena variação durante a operação 
+da aeronave. Sendo assim, esse fator não contribuiu para a falha do motor. 
+Da mesma forma, o conjunto do manete de aceleração, a válvula de controle de 
+combustível e a válvula dosadora de combustível foram inspecionados e desmontados, não 
+sendo encontradas anormalidades nesses componentes. 
+Durante a remoção da bomba acionada pelo motor (Engine Driven Fuel Pump, PN 
+655921-6A1, SN B22FA193), constatou-se que o eixo de acoplamento da bomba estava 
+seccionado. Além disso, verificou-se que a bomba não girava livremente, com o eixo 
+travado no rolamento de apoio.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+17 de 30 
+ 
+Figura 16 – Engine Driven Fuel Pump seccionado. 
+De acordo com o Engine Component Information Sheet, essa bomba estava instalada 
+no motor desde a montagem feita pela fábrica no dia 26AGO2022. 
+ 
+Figura 17 – Registro da Fuel Pump instalada desde fábrica. 
+Fonte: Engine Component Information Sheet. 
+Como nenhum outro problema foi identificado, a bomba de combustível foi substituída 
+por uma nova unidade (PN 655921-4A1, SN B18HA1293), a fim de possibilitar a realização 
+do teste de giro do motor em bancada. 
+ 
+Figura 18 – Motor com a bomba de combustível substituída.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+18 de 30 
+- Giro do motor em bancada. 
+Uma vez que o único componente com falha foi identificado e substituído, foi possível 
+realizar o giro do motor em bancada, com o objetivo de verificar a existência de outras 
+possíveis anomalias. Para isso, o motor foi instalado no banco de prova número 43, nas 
+dependências do fabricante, com uma hélice de testes. 
+ 
+Figura 19 – Motor instalado em bancada. 
+O motor apresentou uma partida imediata e sem dificuldades na primeira tentativa, 
+com a rotação se mantendo estável e sem flutuações. A rotação foi gradualmente 
+aumentada em etapas, iniciando com 1.200 RPM, onde foi mantida por cinco minutos para 
+aquecimento. Após estabilização, a aceleração foi ajustada para 1.600 RPM, mantida por 
+mais cinco minutos, e sucessivamente avançada para 2.100 RPM e 2.450 RPM, seguindo 
+o mesmo procedimento de estabilização de cinco minutos em cada estágio.  
+Finalmente, o manete foi levado à posição de plena potência, onde permaneceu por 
+mais cinco minutos para estabilização. O motor também foi submetido a testes rápidos, com 
+a aceleração passando de marcha lenta a máxima potência por cinco vezes consecutivas, 
+sem apresentar falhas, hesitação ou queda de potência. 
+Durante toda a fase de ensaio, o motor respondeu de forma adequada, com 
+acelerações consistentes e sem interrupções, demonstrando sua capacidade de atingir a 
+potência nominal esperada. 
+Foram registrados os seguintes parâmetros no Engine Operational Test Log:
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+19 de 30 
+ 
+Figura 20 – Engine Operational Test Log. 
+Fonte: Continental Aerospace Technologies. 
+- Análise da Engine Driven Fuel Pump. 
+A Engine Driven Fuel Pump (bomba de combustível acionada pelo motor) era um 
+acessório que tinha a função de fornecer combustível ao motor. Acionada mecanicamente, 
+a bomba operava em conjunto com uma bomba auxiliar elétrica, garantindo um fluxo 
+contínuo de combustível. 
+A bomba elétrica, no entanto, não era projetada para manter o motor em 
+funcionamento de forma prolongada. Sua função era realizar o escorvamento e prevenir a 
+formação de vapores no sistema de combustível. Dessa forma, a Engine Driven Fuel Pump 
+era crucial para o funcionamento do motor, pois sua falha resultaria na interrupção do 
+fornecimento de combustível, o que implicaria na parada do motor. 
+Para o funcionamento conjunto com o motor, a bomba era conectada a ele por meio 
+de um eixo de acoplamento. 
+ 
+Figura 21 – Pontos de acoplamento do eixo seccionado da bomba.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+20 de 30 
+Foi constatado que a Engine Driven Fuel Pump instalada no motor apresentava o eixo 
+de acoplamento seccionado. Após a desmontagem da bomba, verificou-se que um 
+travamento no rolamento de apoio ocasionou o bloqueio do eixo, e a rotação contínua do 
+motor resultou na ruptura do eixo de acoplamento. 
+A bucha de revestimento desse rolamento foi identificada com o PN 646185 pelo 
+fabricante. Ela foi seccionada em duas partes a fim de se avaliar o que teria ocasionado o 
+seu travamento. 
+ 
+Figura 22 – Bucha de revestimento do eixo de acoplamento seccionada para análise. 
+Fonte: Continental Aerospace and Technologies. 
+Em seguida, foram selecionadas sete áreas desse componente para análise com um 
+Scanning Electron Microscope (SEM – microscópio eletrônico de varredura), com o objetivo 
+de verificar a presença de materiais estranhos incrustados nas ranhuras e avaliar a 
+composição do material depositado por meio de Espectroscopia de Raios X por Dispersão 
+de Energia (EDS). 
+Localização 1 – o final das marcas circunferenciais na face interna e próximo à 
+extremidade. 
+ 
+Figura 23 – Dados da análise da Localização 1. 
+Fonte: Continental Aerospace and Technologies.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+21 de 30 
+Localização 2 – o final das marcas circunferenciais (diferente da Localização 1) no 
+diâmetro interno. 
+ 
+Figura 24 – Dados da análise da Localização 2. 
+Fonte: Continental Aerospace and Technologies. 
+Localização 3 – o final das marcas circunferenciais (diferente das Localizações 1 e 2) 
+no diâmetro interno. 
+ 
+Figura 25 – Dados da análise da Localização 3. 
+Fonte: Continental Aerospace and Technologies.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+22 de 30 
+Localização 4 – resíduos incomuns encontrados na superfície do diâmetro interno. 
+ 
+Figura 26 – Dados da análise da Localização 4. 
+Fonte: Continental Aerospace and Technologies. 
+Localização 5 – resíduos incomuns encontrados na superfície do diâmetro interno. 
+ 
+Figura 27 – Dados da análise da Localização 5. 
+Fonte: Continental Aerospace and Technologies.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+23 de 30 
+Localização 6 – resíduos incomuns encontrados na superfície do diâmetro interno. 
+ 
+Figura 28 – Dados da análise da Localização 6. 
+Fonte: Continental Aerospace and Technologies. 
+Localização 7 – resíduos incomuns encontrados na superfície do diâmetro interno. 
+ 
+Figura 29 – Dados da análise da Localização 7. 
+Fonte: Continental Aerospace and Technologies. 
+Com base nos dados analisados, a presença de chumbo e brometo identificados pode 
+ser atribuída ao combustível utilizado no motor (gasolina de aviação), o que poderia explicar 
+sua detecção na bucha. De acordo com o fabricante, o eixo da bomba era composto 
+predominantemente de ferro, o que também explicaria a presença desse elemento na
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+24 de 30 
+bucha. No entanto, a detecção de alumínio não era esperada, visto que esse material não 
+fazia parte das características físicas dos componentes envolvidos. Isso pode indicar a 
+existência de Foreign Object Debris (FOD – detritos de objeto estranho), resultando no 
+travamento do eixo. 
+- Análise do Gascolator. 
+De acordo com o fabricante da aeronave, existiam duas possibilidades para que um 
+FOD fosse identificado no interior da Engine Driven Fuel Pump. A primeira hipótese era que 
+o FOD estivesse presente no combustível que circulava internamente pela bomba. A 
+segunda possibilidade era que o FOD tivesse sido introduzido durante o processo de 
+fabricação ou montagem do componente. 
+Para verificar a primeira hipótese, foi realizada a análise do gascolator da aeronave, 
+que estava localizado antes da Engine Driven Fuel Pump. Além de realizar a separação da 
+água presente no combustível, o gascolator tinha como função filtrar detritos provenientes 
+do sistema de combustível. 
+O gascolator foi analisado por investigadores da Comissão, com a participação de 
+representantes de um centro de serviço homologado pelo fabricante da aeronave. O 
+componente foi desmontado e, após análise, constatou-se que estava íntegro, 
+apresentando condições adequadas para filtrar qualquer possível FOD proveniente do 
+combustível da aeronave. Não foram encontrados agentes contaminantes retidos no 
+elemento filtrante. 
+ 
+Figura 30 – Gascolator. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+A aeronave seria utilizada de forma privada, conforme a sua categoria, para transporte 
+de pessoal, operando segundo os requisitos estabelecidos no Regulamento Brasileiro da 
+Aviação Civil (RBAC) n° 91 – Requisitos gerais de operação para aeronaves civis. O voo 
+em questão envolvia uma rota de aproximadamente 105 NM, entre SBBH e SNCT, que 
+seria cumprida em cerca de 45 minutos. 
+O peso básico operacional da aeronave era de 2.345 lb e havia 270 lb de combustível 
+remanescente. Acrescidos o peso da tripulação, passageiros e bagagens, o seu peso total 
+foi calculado em 3.530 lb e o Peso Máximo de Decolagem (PMD) estipulado pelo fabricante 
+era de 3.600 lb. 
+Além do PIC, havia cinco passageiros a bordo. Embora o AFM estabelecesse um 
+limite para quatro passageiros, havia dois passageiros que eram bebês e viajavam no colo 
+de seus responsáveis, não ocupando assentos. Dessa forma, a aeronave operava dentro 
+dos limites de peso e balanceamento estabelecidos pelo fabricante. 
+Por volta de 10 minutos após a decolagem de SBBH, a aeronave estava cruzando, 
+aproximadamente, a altitude de 6.800 ft, quando ocorreu uma falha súbita do motor. Nesse
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+25 de 30 
+contexto, o RDM registrou a aeronave em curva para a esquerda, em direção à pista de 
+SBBH, com uma redução de velocidade indicada para aproximadamente 95 kt, valor 
+próximo à velocidade de máximo planeio estipulada pelo fabricante (92 kt). 
+O AFM, na Seção 3 – Emergency Procedures, página 3-12, descrevia os 
+procedimentos estabelecidos pelo fabricante nesse tipo de emergência (Figura 31). 
+ 
+Figura 31 – Procedimento de falha do motor em voo. 
+Fonte: AFM. 
+Segundo o relato do PIC, sua intenção inicial era tentar o retorno para SBBH enquanto 
+executava os demais procedimentos. Uma vez que as tentativas de reacendimento do 
+motor não surtiram efeito, o procedimento de emergência direcionava para a realização de 
+um pouso de emergência ou para o acionamento do CAPS. Inicialmente, o PIC tinha como 
+objetivo regressar ao aeroporto de origem; no entanto, ele percebeu que a razão de planeio 
+não seria suficiente para alcançar a pista. 
+Ainda conforme informações do PIC, ele verificou que a aeronave sobrevoava uma 
+região cujo relevo não era favorável para um pouso de emergência, devido à presença de 
+diversas elevações no terreno. Essa condição pôde ser confirmada por meio da observação 
+de imagens de satélite disponíveis na internet.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+26 de 30 
+ 
+Figura 32 – Imagem da região na qual ocorreu a falha do motor. 
+Fonte: Google Earth. 
+Assim, conforme registrado pelo RDM, às 14h37min31s (UTC), a uma altitude de 
+5.320 ft, o PIC optou por realizar o procedimento CAPS Deployment, estabelecido no AFM, 
+Seção 3 – Emergency Procedures, página 3-42 (Figura 33).
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+27 de 30 
+ 
+Figura 33 – CAPS Deployment (editado). 
+Fonte: AFM.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+28 de 30 
+O procedimento consistia em remover a proteção e acionar o punho com uma 
+velocidade máxima de 140 kt. No acidente em tela, o acionamento ocorreu com uma 
+velocidade indicada de cerca de 96 kt. Após isso, o PIC informou a situação de emergência 
+utilizando o termo MAYDAY no canal do APP-BH e executou os demais procedimentos 
+descritos. 
+É importante destacar que a observação, NOTE, descrita nesse procedimento previa 
+alguns cenários para o acionamento do CAPS, incluindo o pouso em local inapropriado, 
+conforme destacado na Figura 33. 
+1.19. Informações adicionais. 
+O fabricante do motor, Continental Aerospace and Technologies, foi questionado 
+sobre a existência de outros casos de ruptura do eixo de acoplamento da Engine Driven 
+Fuel Pump. A resposta foi de que o acidente em questão foi o primeiro registro dessa 
+ocorrência. Adicionalmente, ele verificou os motores montados com as bombas 
+provenientes do mesmo lote do componente analisado e não identificou quaisquer 
+problemas.  
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo privado de transporte de pessoal entre SBBH e SNCT. O piloto 
+estava devidamente qualificado e possuía experiência nesse tipo de operação. As 
+condições meteorológicas eram favoráveis à realização do voo. 
+A aeronave estava sendo operada dentro dos limites de peso e balanceamento 
+estipulados pelo fabricante. 
+Cerca de 10 minutos após a decolagem de SBBH, ocorreu a falha súbita do motor, 
+em uma distância que impossibilitava o retorno ao aeródromo de origem. As tentativas de 
+reacendimento do motor não foram bem-sucedidas. O PIC executou corretamente os 
+procedimentos de falha de motor em voo, porém não obteve sucesso. Como a região era 
+desfavorável para um pouso de emergência, o CAPS foi acionado e, logo após, a aeronave 
+aterrou em uma região rural. 
+Com relação à aeronave, verificou-se que ela possuía pouco mais de 43 horas de voo 
+totais, sendo recém-adquirida pelo operador. Ela havia cumprido os procedimentos de 
+nacionalização e passou por uma inspeção prevista no boletim de serviço (MSB 23-01A) 
+emitido pelo fabricante do motor. 
+Esse boletim de serviço foi emitido em resposta a casos de danos catastróficos em 
+motores, decorrentes de uma instalação incorreta dos contrapesos no virabrequim. Dada a 
+proximidade temporal entre a falha do motor e a inspeção realizada (pouco mais de 3 horas 
+de voo após a inspeção), investigou-se uma possível relação com o acidente. No entanto, 
+concluiu-se que as circunstâncias abordadas no boletim não contribuíram para a cadeia de 
+eventos desta ocorrência, e que a aeronave cumpriu corretamente as exigências 
+estabelecidas pelo MSB. 
+A análise do motor constatou o seccionamento do eixo de acoplamento entre a Engine 
+Driven Fuel Pump e o conjunto motopropulsor, interrompendo abruptamente o fluxo de 
+combustível e causando a falha súbita do motor.  
+Como o sistema de combustível foi inspecionado e apresentou integridade e 
+capacidade de filtragem de um FOD antes que ele chegasse até a bomba e a bomba nunca 
+havia sido submetida a manutenção desde sua instalação na fábrica, é possível que o FOD 
+estivesse presente nesse componente desde o seu processo de fabricação ou de sua
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+29 de 30 
+montagem desde a fábrica. Todavia, não foi possível realizar uma pesquisa suficientemente 
+robusta no histórico de fabricação da bucha e nem do eixo com o propósito de verificar a 
+aderência das peças produzidas aos requisitos de fabricação. 
+Após a substituição da bomba defeituosa, o motor apresentou valores dentro dos 
+limites estabelecidos pelo fabricante durante o giro em bancada. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com as habilitações de MNTE e IFRA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) após a decolagem, ocorreu a falha do motor; 
+i) o CAPS foi acionado dentro dos procedimentos estabelecidos pelo fabricante; 
+j) a aeronave aterrou em uma região rural; 
+k) a análise do motor indicou o seccionamento do eixo de acoplamento da Engine 
+Driven Fuel Pump, que impedia que o motor fosse suprido de combustível;  
+l) havia um FOD entre o eixo de acoplamento e a bucha de revestimento da bomba; 
+m) após a substituição da bomba defeituosa, o motor apresentou valores dentro dos 
+limites estabelecidos pelo fabricante durante o giro em bancada; 
+n) a aeronave teve danos substanciais; e 
+o) o PIC e os passageiros saíram ilesos. 
+3.2. Fatores contribuintes. 
+- Fabricação – indeterminado. 
+Foi identificada a presença de alumínio entre a bucha de revestimento e o eixo da 
+Engine Driven Fuel Pump, o que causou o travamento do eixo e o seu posterior 
+seccionamento. É possível que esse FOD estivesse presente desde o momento da 
+fabricação ou da montagem dos componentes da bomba. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”.
+
+A-042/CENIPA/2023 
+ 
+PS-VAC 
+11MAR2023 
+ 
+30 de 30 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-042/CENIPA/2023 – 01                                           Emitida em: 22/10/2026 
+Atuar junto à Continental Aerospace and Technologies no sentido de verificar se o processo 
+de controle de qualidade da produção dos componentes internos das Engine Driven Fuel 
+Pumps, do motor modelo IO-550-N, está adequado de forma a evitar a presença de FOD 
+desde o momento da fabricação até a montagem dos componentes da bomba. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 22 de outubro de 2026.

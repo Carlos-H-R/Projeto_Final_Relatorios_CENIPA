@@ -1,0 +1,1814 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-087/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PP-JMA 
+MODELO: 
+A109E 
+DATA: 
+05AGO2022
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+2 de 41 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+3 de 41 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PP-JMA, modelo 
+A109E, ocorrido em 05AGO2022, tipificado como “[CFIT] Voo controlado contra o terreno”. 
+Durante o voo em rota, a aeronave colidiu contra um morro localizado no conjunto de 
+montanhas da Serra da Cantareira, no município de Caieiras, área limítrofe com a zona 
+norte da cidade de São Paulo, SP. 
+A aeronave ficou destruída. 
+Os dois tripulantes tiveram lesões fatais. 
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) - Canadá, Estado de projeto dos motores. 
+Houve a designação de Representante Acreditado da Agenzia Nazionale per la 
+Sicurezza del Volo (ANSV) - Itália, Estado de projeto da aeronave.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+4 de 41 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 8 
+1.2. Lesões às pessoas. ....................................................................................................... 8 
+1.3. Danos à aeronave. ........................................................................................................ 8 
+1.4. Outros danos. ................................................................................................................ 8 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 9 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 9 
+1.5.2. Formação. ................................................................................................................ 9 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 9 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 9 
+1.5.5. Validade da inspeção de saúde. ............................................................................ 11 
+1.6. Informações acerca da aeronave. ............................................................................... 11 
+1.7. Informações meteorológicas. ...................................................................................... 12 
+1.8. Auxílios à navegação. ................................................................................................. 18 
+1.9. Comunicações. ............................................................................................................ 18 
+1.10. Informações acerca do aeródromo. ........................................................................... 18 
+1.11. Gravadores de voo. ................................................................................................... 18 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 18 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 20 
+1.13.1. Aspectos médicos. ................................................................................................ 20 
+1.13.2. Informações ergonômicas..................................................................................... 23 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 23 
+1.14. Informações acerca de fogo. ..................................................................................... 24 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 24 
+1.16. Exames, testes e pesquisas. ..................................................................................... 24 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 24 
+1.18. Informações operacionais. ........................................................................................ 25 
+1.19. Informações adicionais. ............................................................................................. 30 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 32 
+3.1. Fatos. .......................................................................................................................... 38 
+3.2. Fatores contribuintes. .................................................................................................. 39
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+5 de 41 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+AD WRNG 
+Aviso de Aeródromo 
+AFIS 
+Serviço de Informação de Voo de Aeródromo 
+AIC 
+Circular de Informação Aeronáutica 
+ANAC 
+Agência Nacional de Aviação Civil 
+ARSO 
+Atividade de Risco à Segurança Operacional na Aviação Civil 
+ATS 
+Air Traffic Service - serviço de tráfego aéreo 
+CAvPM 
+Comando de Aviação da Polícia Militar do Estado de São Paulo 
+CBA 
+Código Brasileiro de Aeronáutica 
+CEL 
+Célula 
+CFIT 
+Controlled Flight Into Terrain - voo controlado contra o terreno 
+CG 
+Centro de Gravidade 
+CIV 
+Caderneta Individual de Voo 
+CMA 
+Certificado Médico Aeronáutico 
+CRM 
+Crew Resource Management - gerenciamento de recursos da 
+cabine/tripulação 
+CTA 
+Caminhão Tanque Abastecedor 
+CTR 
+Control Zone - zona de controle 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+CVR 
+Cockpit Voice Recorder - gravador de voz de cabine 
+DCU 
+Data Collection Unit - unidade de coleta de dados 
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+DLA 
+Delay - mensagem de atraso 
+EET 
+Estimated Elapsed Time - tempo estimado decorrido  
+EGPWS 
+Enhanced Ground Proximity Warning System - sistema de aviso de 
+proximidade do solo 
+EPHN 
+Habilitação de Tipo Embraer Phenom 
+EPTA 
+Estação Prestadora de Serviços de Telecomunicações e Tráfego Aéreo 
+ETSP 
+Exame Toxicológico de Substâncias Psicoativas 
+FAP 
+Fichas de Avaliação do Piloto 
+FCA 
+Frequências de Coordenação entre Aeronaves 
+FDR 
+Flight Data Recorder - gravador de dados de voo 
+FMS 
+Flight Management System - sistema de gerenciamento de voo 
+GMP 
+Grupo Motopropulsor 
+GNSS 
+Global Navigation Satellite System - sistema mundial de navegação por 
+satélite 
+GPS 
+Global Positioning System - sistema de posicionamento global 
+HMLT 
+Habilitações de classe Helicóptero Multimotor
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+6 de 41 
+HMNC 
+Habilitações de classe Helicóptero Monomotor Convencional 
+HMNT 
+Habilitações de classe Helicóptero Monomotor a Turbina 
+ICA 
+Instrução do Comando da Aeronáutica 
+ICAO 
+International Civil Aviation Organization - organização da aviação civil 
+internacional 
+IFR 
+Instrument Flight Rules - regras de voo por instrumentos 
+IFRA 
+Habilitação de Voo por Instrumentos - Avião 
+IFRH 
+Habilitação de Voo por Instrumentos - Helicóptero 
+IMC 
+Instrument Meteorological Conditions - condições de voo por instrumentos 
+INPE 
+Instituto Nacional de Pesquisas Espaciais 
+INVH 
+Habilitação de Instrutor de Voo - Helicóptero 
+IR 
+Infrared - infravermelho 
+IS 
+Instrução Suplementar 
+METAR 
+Meteorological Aerodrome Report - reporte meteorológico de aeródromo 
+MGB 
+Main Gear Box - caixa de transmissão principal 
+PCM 
+Licença de Piloto Comercial - Avião 
+PF 
+Pilot Flying - piloto que opera 
+PIC 
+Pilot In Command - piloto em comando 
+PLH 
+Licença de Piloto de Linha Aérea - Helicóptero 
+PPR 
+Licença de Piloto Privado - Avião 
+QAV 
+Querosene de Aviação 
+QNH 
+Pressão reduzida ao nível do mar pelo gradiente vertical da atmosfera 
+padrão 
+RAB  
+Registro Aeronáutico Brasileiro 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+REA 
+Rotas Especiais de Aeronaves em Voo Visual 
+REDEMET 
+Rede de Meteorologia do Comando da Aeronáutica 
+REH 
+Rota Especial de Helicópteros 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SBBP 
+Designativo de localidade - Aeródromo Estadual Arthur Siqueira, 
+Bragança Paulista, SP 
+SBGR 
+Designativo de localidade - Aeródromo Governador André Franco 
+Montoro, Guarulhos, SP 
+SBJD 
+Designativo de localidade - Aeródromo Comandante Rolim Adolfo Amaro, 
+Jundiaí, SP 
+SBMT 
+Designativo de localidade - Aeródromo Campo de Marte, São Paulo, SP 
+SBSP 
+Designativo de localidade - Aeródromo Congonhas - Deputado Freitas 
+Nobre, São Paulo, SP 
+SD2H 
+Designativo de localidade - Aeródromo Torre Jequitibá, São Paulo, SP 
+SDE9 
+Designativo de localidade - Heliponto Fazenda ACF, Extrema, MG 
+SIC 
+Second In Command - piloto segundo em comando 
+SN 
+Serial Number - número de série
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+7 de 41 
+SIGWX 
+Cartas de Tempo Significativo 
+SPECI 
+Aviation Selected Special Weather Report - informe meteorológico 
+aeronáutico especial selecionado 
+TAF 
+Terminal Aerodrome Forecast - previsão meteorológica de aeródromo 
+TAWS 
+Terrain Awareness Warning System - sistema de reconhecimento e 
+alerta de terreno 
+TCAS 
+Traffic Collision Avoidance System - sistema de prevenção de colisão em 
+voo 
+TMA-RJ 
+Área de Controle Terminal do Rio de Janeiro 
+TMA-SP 
+Área de Controle Terminal de São Paulo 
+TPP 
+Categoria de Registro de Serviços Aéreos Privados 
+UTC 
+Universal Time Coordinated - tempo universal coordenado 
+VFR 
+Visual Flight Rules - regras de voo visual 
+VMC 
+Visual Meteorological Conditions - condições meteorológicas visuais 
+WS WRNG 
+Windshear Warning - aviso de cortante de vento
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+8 de 41 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    A109E 
+Operador: 
+Matrícula: PP-JMA 
+Majan Participações Ltda. 
+Fabricante:  Agusta 
+Ocorrência 
+Data/hora: 05AGO2022 - 21:03 (UTC) 
+Tipo(s):  
+Local:  Serra da Cantareira 
+[CFIT] Voo controlado contra o terreno  
+Lat. 23°24’58”S 
+Long. 046°42’31”W 
+Município - UF: Caieiras - SP 
+1.1. Histórico do voo. 
+A aeronave decolou do Heliponto Helicidade (SIBH), São Paulo, SP, com destino ao 
+Heliponto Fazenda ACF (SDE9), Extrema, MG, às 20h58min (UTC), a fim de transladar o 
+helicóptero para pegar um passageiro no destino, com dois pilotos a bordo. 
+Durante o voo em rota, a aeronave colidiu contra um morro localizado no conjunto de 
+montanhas da Serra da Cantareira, no município de Caieiras, SP, área limítrofe com a zona 
+norte da cidade de São Paulo, SP. 
+ 
+Figura 1 - Registro da aeronave instantes antes da decolagem de SIBH.  
+Fonte: Helicidade. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+2 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave ficou destruída. 
+1.4. Outros danos. 
+Não houve.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+9 de 41 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+2.080:04 
+2.835:03 
+Totais, nos últimos 30 dias 
+20:03 
+DESC 
+Totais, nas últimas 24 horas 
+DESC 
+DESC 
+Neste tipo de aeronave 
+1.008:37 
+582:54 
+Neste tipo, nos últimos 30 dias 
+20:03 
+00:00 
+Neste tipo, nas últimas 24 horas 
+DESC 
+DESC 
+Obs.: os dados relativos às horas de voo do Pilot In Command (PIC - piloto em 
+comando) foram obtidos por meio da sua Caderneta Individual de Voo (CIV) digital no 
+Sistema Integrado de Informações da Aviação Civil (SACI) da Agência Nacional de Aviação 
+Civil (ANAC) e do único diário de bordo apresentado à Comissão de Investigação. Os dados 
+do Second In Command (SIC - piloto segundo em comando) foram obtidos por meio da sua 
+CIV digital também no sistema SACI da ANAC. 
+1.5.2. Formação. 
+O PIC realizou o curso de Piloto Privado - Helicóptero (PPH) na escola ABC FLY em 
+Santo André, SP, em 1999, e obteve sua licença em 09FEV2000. Posteriormente, obteve 
+a licença de Piloto Comercial - Helicóptero (PCH) em 04AGO2000 e a de Piloto de Linha 
+Aérea - Helicóptero (PLH) em 04JUL2012. 
+O SIC realizou o curso de PPH no Aeroclube de São José do Rio Preto, SP, e obteve 
+sua licença em 29JAN2007. Posteriormente, obteve a licença de PCH em 05NOV2008 e a 
+de PLH em 08MAIO2012. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença PLH e estava com as habilitações de classe Helicóptero 
+Multimotor (HMLT), Helicóptero Monomotor Convencional (HMNC), Helicóptero Monomotor 
+a Turbina (HMNT) e Voo por Instrumentos - Helicóptero (IFRH) em vigor. 
+O SIC possuía as licenças de PLH e Piloto Comercial - Avião (PCM). Suas habilitações 
+de classe HMLT, HMNC e HMNT, Voo por Instrumentos - Avião (IFRA), IFRH e Instrutor de 
+Voo - Helicóptero (INVH) estavam em vigor. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Em consulta à ANAC, o PIC obteve a habilitação do modelo A109 em 25SET2008. 
+Em 2012, a referida habilitação A109 foi alterada para o designativo A19S. A 
+habilitação A19S foi revalidada pelo piloto nos anos de 2014 e 2015. 
+Em 18MAR2016, em virtude da publicação da Emenda 06 do Regulamento Brasileiro 
+da Aviação Civil (RBAC) n° 61, algumas habilitações de tipo deixaram de existir e 
+converteram-se automaticamente em habilitação de classe. A habilitação A19S passou a 
+corresponder a um modelo específico de aeronave classe, sob designativo HMLT. 
+Diferentemente de habilitações de tipo que possuíam um ano de validade, as habilitações 
+de classe possuíam validade de 2 anos. 
+Assim, como o PIC já possuía habilitação de tipo A19S, a Agência o considerou 
+endossado em todos os modelos de aeronave que já tivesse voado dentro da respectiva 
+habilitação de tipo, conforme estipulado pela Instrução Suplementar (IS) n° 61-006. 
+IS Nº 61-006 
+5.4.16 Endosso para modelo específico de aeronave classe - 61.199(b)(1)
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+10 de 41 
+[...]  
+Regra de transição: 
+Os pilotos cujas habilitações de tipo tenham sido convertidas em habilitações de 
+classe por ocasião da Emenda 06 ao Regulamento Brasileiro da Aviação Civil 
+(RBAC) nº 61, consideram-se endossados em todos os modelos de aeronave que 
+já tenham voado dentro dessa habilitação de tipo. 
+A fim de revalidar a habilitação HMLT, o PIC realizou exames de proficiência no 
+modelo A109E, na aeronave de matrícula PP-JMA, nos anos de 2017, 2019 e 2021, 
+estando sua habilitação em vigor até julho de 2023. 
+Quanto ao SIC, a ANAC informou que ele obteve a habilitação de tipo A109 em 
+14OUT2009. Em 2012, a habilitação A109 foi alterada para o designativo A19S. A 
+habilitação de tipo A19S foi então revalidada pelo piloto em 2013, 2014 e 2015. Com a 
+conversão para habilitação de classe, ele revalidou sua HMLT em 2017, ano em que 
+constava o último registro de operação em uma aeronave A109E (PP-JMA).  
+Em 2019 e 2021, revalidou sua HMLT em aeronaves Bell 429, estando sua habilitação 
+HMLT em vigor até janeiro de 2023. 
+Embora a CIV digital do PIC não tenha evidenciado a experiência recente exigida pelo 
+RBAC 61, com o último registro datado de 19JUL2021, a análise do Diário de Bordo 
+demonstrou que ele havia acumulado 45 horas e 59 minutos de voo nos últimos 90 dias. 
+Mediante o exposto, entendeu-se que o PIC estava qualificado e possuía experiência 
+para o tipo de operação sob Visual Flight Rules (VFR - regras de voo visual). 
+Os registros da CIV digital indicaram que o PIC operava a aeronave A109E, matrícula 
+PP-JMA, desde novembro de 2010, e que a operação em SIBH era frequente para ele. De 
+acordo com informações do Diário de Bordo, o PIC operou em SIBH em doze oportunidades 
+nos trinta dias anteriores ao acidente em questão. 
+Os registros mostraram também que, durante seu tempo de contrato com o operador, 
+que se estendeu de novembro de 2010 até a data do acidente, o piloto acumulou um total 
+de 544 horas de voo, das quais 503 foram na função de PIC. 
+O histórico operacional do PIC incluía o voo nos seguintes modelos de aeronaves: 
+Eurocopter EC 120 Colibri (EC20) e o Agusta A109E (A19S). Além disso, possuía as 
+habilitações fora do período de vigência para o Bell Helicopters 222 (BH22), Eurocopter 
+AS350 (H350), Robinson R22 (R22) e Robinson R44 (R44). 
+As Fichas de Avaliação do Piloto (FAP) fornecidas pela ANAC não revelaram 
+deficiências na condução da aeronave durante os voos de verificação. Na FAP do último 
+exame de proficiência da habilitação HMLT, realizado em uma aeronave do modelo A109E 
+em 19NOV2021, ficou registrado que o piloto apresentou proficiência e domínio adequados 
+do equipamento, conforme atestado pelo examinador. 
+Os registros da CIV digital do SIC indicaram que, embora ele tenha acumulado uma 
+quantidade significativa de registros de voo para o modelo A109, a operação da aeronave 
+A109E, matrícula PP-JMA, foi limitada, com o primeiro registro ocorrido em julho de 2015. 
+A análise também revelou que SIBH não era um destino frequente para ele. 
+De acordo com os dados da CIV digital, o SIC possuía registros de voo desde abril de 
+2006. Durante esse período, o tripulante acumulou um total de 1.974 horas de voo em 
+outras aeronaves, das quais 1.338 foram na função de PIC. 
+Os registros também mostraram que, em sua trajetória operacional, o SIC voou os 
+seguintes modelos de aeronaves: Robinson R22 (R22), R44 (R44), R66 (R66), Eurocopter 
+AS350 (H350), Agusta Bell 206 (BH06), Beechcraft King Air F90 (BE9F), Beechcraft 90
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+11 de 41 
+Series (BE90), Textron Super King Air (BE20), Embraer EMB-500, Phenom 100 (EPHN) e 
+Agusta A109E (A19S). 
+As FAP disponibilizadas pela ANAC não apontaram deficiências do SIC na condução 
+da aeronave durante os voos de verificação. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) em vigor. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN - número de série) 11792, foi fabricada pela Agusta 
+(atualmente Leonardo S.p.A.), no ano de 2010, estava inscrita na Categoria de Registro de 
+Serviços Aéreos Privados (TPP) e era operada pela Majam Participações Ltda. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula e motores estavam com as escriturações atualizadas. A 
+aeronave contabilizava 2.837 horas totais de voo desde a sua fabricação. 
+A última inspeção da aeronave, do tipo “30 dias/50 horas”, foi realizada em 
+16JUL2022, na localidade de São Paulo, SP, por um mecânico habilitado em Célula (CEL) 
+e Grupo Motopropulsor (GMP), estando a aeronave na data do acidente com, 
+aproximadamente, 3 horas voadas após a inspeção. 
+A última inspeção mais abrangente da aeronave, para a revalidação do CVA/200 
+horas, foi realizada em 16FEV2022 em Organização de Manutenção (OM) certificada, em 
+Carapicuíba, SP, estando com 81 horas e 40 minutos voados após a inspeção. 
+O PP-JMA era um helicóptero bimotor leve, equipado com 2 motores turboeixo Pratt 
+& Whitney Canada PW206C. O motor esquerdo, SN BC0832, e o motor direito, SN BC0807, 
+possuíam um total de 2.837 horas, conforme contabilizado nas cadernetas de motores até 
+o mês anterior ao acidente. 
+A última inspeção abrangente realizada nos motores foi uma inspeção de 200 
+horas/12 meses, feita em 16MAR2022 pela mesma OM certificada, em Carapicuíba, SP, 
+estando a aeronave à época com 2.756 horas e 36 minutos voados. 
+A aeronave possuía configuração de 8 assentos, 2 na cabine dos pilotos e 6 na cabine 
+de passageiros. Ela era certificada para operação com um piloto (single pilot), a partir do 
+assento da direita. Além disso, era certificada e tinha autorização para voo IFR noturno. 
+O PP-JMA era equipado com transponder, radar meteorológico, Global Positioning 
+System (GPS - sistema de posicionamento global), piloto automático, radar altímetro com 
+alerta de altitude (Figura 2) e Traffic Collision Avoidance System (TCAS - sistema de 
+prevenção de colisão em voo). No entanto, não dispunha de sistema de alerta de 
+proximidade com o solo como o Enhanced Ground Proximity Warning System (EGPWS - 
+sistema de aviso de proximidade do solo) e/ou Terrain Awareness Warning System (TAWS 
+- sistema de reconhecimento e alerta de terreno).
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+12 de 41 
+ 
+Figura 2 - Sistema de radar altímetro.  
+Fonte: manual da aeronave. 
+1.7. Informações meteorológicas. 
+Para fins de análise das variáveis meteorológicas do local do acidente e em rota, foram 
+coletadas informações Meteorological Aerodrome Report (METAR - reporte meteorológico 
+de aeródromo) e Aviation Selected Special Weather Report (SPECI - informe meteorológico 
+aeronáutico especial selecionado) de aeródromos próximos. 
+Para a coleta das informações meteorológicas, foram considerados os seguintes 
+aeródromos: 
+- Estadual Arthur Siqueira (SBBP), Bragança Paulista, SP; 
+- Governador André Franco Montoro (SBGR), Guarulhos, SP; 
+- Comandante Rolim Adolfo Amaro (SBJD), Jundiaí, SP; 
+- Campo de Marte (SBMT), São Paulo, SP; e 
+- Congonhas - Deputado Freitas Nobre (SBSP), São Paulo, SP. 
+Entre os aeródromos considerados, SBMT possuía a maior proximidade com o local 
+da ocorrência, conforme visualizado na Figura 3. 
+ 
+Figura 3 - Pictorial contendo os aeródromos mais próximos do local do acidente (ACDT). 
+Fonte: adaptado de https://www.windy.com/.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+13 de 41 
+As informações meteorológicas disponíveis em SBMT, SBSP e SBGR, distantes 
+respectivamente 6,8 NM, 13 NM e 13 NM do local do acidente, traziam as seguintes 
+informações disponíveis aos pilotos, antes da decolagem de que trata este relatório: 
+METAR SBMT 052000Z 13005KT 9999 SCT019 BKN080 17/15 Q1017 
+METAR SBSP 052000Z 16007KT 9999 SCT006 BKN007 BKN100 16/15 Q1018 
+METAR SBGR 052000Z 15004KT 060V190 5000 BR VCSH BKN009 BKN011 16/14 
+Q1017 
+As informações atualizadas das 21h00min (UTC), poucos minutos antes da 
+decolagem do PP-JMA apresentaram as seguintes condições meteorológicas: 
+METAR SBMT 052100Z 17010KT 2000 RA VCTS BKN011 SCT019 FEW050CB 
+BKN080 15/14 Q1018 
+METAR SBSP 052100Z 19014KT 5000 RA SCT001 OVC003 15/14 Q1019 
+METAR SBGR 052100Z 17005KT 9000 BKN011 17/14 Q1018 
+Após o horário do acidente que se deu às 21h03min (UTC), ainda é possível 
+mencionar a emissão de mensagens do tipo SPECI devido às variações significativas das 
+condições meteorológicas entre os intervalos das observações regulares: 
+SPECI SBMT 052117Z 15008KT 9999 SCT009 BKN015 BKN080 15/15 Q1018 
+RERA 
+SPECI SBMT 052145Z 14008KT 9999 BKN009 BKN017 15/14 Q1019 RERA 
+SPECI SBSP 052126Z 17012KT 9000 SCT004 OVC005 14/14 Q1019 RERA 
+Além das acima, destaca-se também as informações meteorológicas de SBBP e de 
+SBJD. 
+METAR SBBP 052000Z 18009KT 9999 SCT043 BKN100 23/13 Q1017 
+METAR SBBP 052100Z 15008KT 9999 SCT046 BKN100 19/13 Q1017 
+SPECI SBBP 052145Z 15011KT 9999 FEW046 BKN100 18/13 Q1018 
+METAR SBJD 052000Z 13009KT 100V160 9999 FEW040 BKN100 21/14 Q1015 
+METAR SBJD 052100Z 14011KT 9999 FEW040 BKN100 20/14 Q1016 
+SPECI SBJD 052145Z 14011KT 9999 SCT035 BKN100 19/14 Q1017 
+É importante destacar que as formações reportadas nas mensagens METAR/SPECI 
+são informadas de acordo com a altura das suas bases em relação ao solo (Figura 4). 
+Portanto, mesmo que as formações estejam em um mesmo nível, sua altura real depende 
+do relevo. 
+ 
+Figura 4 – Ilustração de formações em um mesmo plano com referências de alturas 
+diferentes, nas mensagens de METAR/SPECI, dependendo do aeródromo (AD). 
+Fonte: Silva, Hiremar A.J.S.1 
+                                                          
+1 Imagem elaborada por Silva, Hiremar A.J.S. exclusivamente para o relatório final PP-JMA (CENIPA, Brasília, 2025).
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+14 de 41 
+Os dados de Radiossondagem de SBMT não foram considerados, pois o lançamento 
+ocorreu pouco mais de 2 horas e 40 minutos após o acidente, sendo assim, anacrônicos. 
+As imagens de satélite analisadas foram apenas na frequência do Infravermelho (IR - 
+Infrared), tendo em vista que as imagens na frequência do visível não possibilitavam a 
+visualização da região, devido à ausência de luminosidade do horário. Portanto, foram 
+verificadas as imagens das 20h30min (UTC) e 21h00min (UTC), conforme as Figuras 5 e 
+6, respectivamente. A Figura 7 mostra a legenda de cores por temperatura. 
+ 
+Figura 5 - Imagem satélite das 20h30min (UTC), disponível às 20h39min (UTC).  
+Fonte: Instituto Nacional de Pesquisas Espaciais (INPE). 
+ 
+Figura 6 - Imagem satélite das 21h00min (UTC), disponível às 21h09min (UTC).  
+Fonte: INPE. 
+ 
+Figura 7 - Legenda de cores, por temperatura, referente às imagens de satélite por IR. 
+Baseado no ANEXO C da Instrução do Comando da Aeronáutica (ICA) 105-15/2021 
+(Figura 8), as imagens de RADAR (Figuras 9 a 12) de interesse dessa investigação podem 
+ser analisadas de acordo com a intensidade da precipitação.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+15 de 41 
+ 
+Figura 8 - Intensidade de precipitação (chuvisco ou chuva).  
+Fonte: ICA 105-15/2021. 
+Na sequência de imagens, que seguem a cada 10 minutos, das 20h40min (UTC) às 
+21h10min (UTC), apresentou-se uma precipitação se deslocando no sentido de oeste (W) 
+para leste (E). Nas Figuras 9 e 10 foram visíveis precipitações leves a moderadas, na rota 
+entre o Heliponto Helicidade e o local do acidente. Nas imagens seguintes (Figuras 11 e 
+12), não houve mais detecção de água precipitável. A Figura 13 mostra a Legenda de 
+Refletividade (relação de cores com a intensidade de precipitação). 
+ 
+Figura 9 - Imagem das 20h40min (UTC), disponível às 20h47min (UTC).  
+Fonte: Rede de Meteorologia do Comando da Aeronáutica (REDEMET). 
+ 
+Figura 10 - Imagem das 20h50min (UTC), disponível às 20h57min (UTC).  
+Fonte: REDEMET.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+16 de 41 
+ 
+Figura 11 - Imagem das 21h00min (UTC), disponível às 21h10min (UTC).  
+Fonte: REDEMET. 
+ 
+Figura 12 - Imagem das 21h10min (UTC), disponível às 21h17min (UTC).  
+Fonte: REDEMET. 
+ 
+Figura 13 - A Legenda de Refletividade mostra a relação de cores com a intensidade de 
+precipitação.  
+Fonte: REDEMET. 
+A mensagem Terminal Aerodrome Forecast (TAF - previsão meteorológica de 
+aeródromo) é uma previsão meteorológica de aeródromo, incluindo a previsão de 
+temperaturas para o período de sua validade. Uma emenda à previsão é publicada sempre 
+que ocorrerem mudanças significativas em algum dos dados relevantes. 
+TAF SBBP 051400Z 0518/0606 28008KT 9999 SCT030 TX28/0518Z TN15/0606Z 
+BECMG 0519/0521 15010KT BECMG 0523/0601 BKN008 RMK PGN 
+TAF SBGR 051400Z 0518/0624 18010KT 9999 SCT025 TX23/0518Z TN13/0609Z 
+PROB30 0519/0522 6000 RA BKN010 BECMG 0522/0524 15008KT 7000 BKN007 
+TEMPO 0603/0606 BKN012 PROB30 0607/0611 4000 BR BKN004 BECMG 
+0612/0614 13008KT 9999 BKN018 BECMG 0615/0617 BKN020 BECMG 
+0620/0622 15010KT 8000 BKN009 RMK PGN
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+17 de 41 
+TAF SBJD 051400Z 0518/0606 28008KT 9999 SCT030 TX28/0518Z TN15/0606Z 
+TEMPO 0518/0522 19010KT 6000 SHRA BKN020 FEW040TCU BECMG 
+0523/0601 15010KT BKN008 RMK PGN 
+TAF SBMT 051400Z 0518/0606 18012KT 9999 SCT025 TX21/0518Z TN14/0606Z 
+PROB30 0519/0522 6000 RA BKN013 BECMG 0522/0524 15010KT 7000 BKN010 
+RMK PGN 
+TAF SBSP 051400Z 0518/0606 18012KT 9999 SCT020 TX20/0518Z TN15/0606Z 
+TEMPO 0519/0522 6000 RA BKN010 BECMG 0522/0524 15010KT 7000 BKN007 
+TEMPO 0603/0606 BKN012 RMK PGN 
+As mensagens de previsão disponíveis para a comunidade aeronáutica informavam 
+que haveria nebulosidade baixa e precipitação para as seguintes localidades: SBGR, SBJD, 
+SBMT e SBSP. Não havia avisos de aeródromo (AD WRNG) ou Windshear Warning (WS 
+WRNG - aviso de cortante de vento) para a região de interesse. 
+No que se refere às mensagens meteorológicas, com exceção de SBBP e SBJD, os 
+demais aeródromos pesquisados tinham restrições de nebulosidade, ou seja, uma 
+porcentagem maior ou igual a 50% de cobertura das nuvens no céu. Essa porcentagem 
+poderia ser capaz de restringir a visibilidade das aeronaves em situação de voo em rota ou 
+em situações de pouso e/ou decolagem. 
+Além disso, próximo ao horário do acidente, havia ocorrência de precipitação de chuva 
+(RA), pancada nas vizinhanças (VCSH) e pancada de chuva (SHRA), tanto informadas em 
+METAR/SPECI quanto previstas em TAF. 
+Para interpretação do uso do período de validade da Significant Weather Chart 
+(SIGWX - carta de tempo significativo), utilizou-se informação do item 5.3.3.4 do DOC 8896 
+da International Civil Aviation Organization (ICAO - organização da aviação civil 
+internacional). Assim, recomendava-se que a comunidade aeronáutica utilizasse uma carta 
+SIGWX, num período que compreendesse de 3 horas antes a 3 horas depois do horário de 
+validade informado. 
+Portanto, na carta SIGWX do dia 06AGO2022 com validade a partir das 00h00min 
+(UTC) e disponível na REDEMET a partir das 09h48min (UTC) do dia 05AGO2022, havia 
+a previsão de névoa úmida (BR), céu nublado (BKN) e presença de nuvens stratus (ST), 
+com altura variando entre 500 ft e 2.000 ft, sobre a Grande São Paulo. Destaca-se que a 
+presença de névoa úmida implicava restrição de visibilidade horizontal entre 1.000 e 5.000 
+metros. 
+ 
+Figura 14 - A imagem da carta SIGWX mostrava que havia previsão de névoa úmida e 
+nebulosidade baixa, sobre a área de interesse, circulada em vermelho.  
+Fonte: editado da Redemet.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+18 de 41 
+Ainda quanto às condições meteorológicas em SIBH, além dos produtos 
+meteorológicos do sistema AISWEB, mais algumas informações factuais foram coletadas. 
+Por meio das gravações de áudios do Controle Helicóptero (118,350 MHz), no mesmo 
+horário da ocorrência, foi verificado que um outro helicóptero que voava próximo do 
+Heliponto Helicidade solicitou voar numa Rota Especial de Helicópteros (REH) específica 
+em função de limitações de teto no setor. 
+Além disso, próximo ao horário em que o PP-JMA decolou de SIBH, um segundo 
+helicóptero que aguardava autorização para decolagem do Aeródromo Torre Jequitibá 
+(SD2H), São Paulo, SP, distante 5 NM de SIBH, reportou “teto baixo no setor” para o 
+Controle Helicóptero. 
+Para uma terceira aeronave, nos instantes da decolagem do PP-JMA, o Controle 
+Helicóptero reportou que Congonhas estava com teto de 300 ft e vento de 180º de direção 
+com 11 kt de intensidade. 
+Logo após a ocorrência, um helicóptero do Comando de Aviação da Polícia Militar do 
+Estado de São Paulo (CAvPM) tentou alcançar o local do acidente, no entanto as condições 
+meteorológicas desfavoráveis impediram o sobrevoo do local, devido à restrição de teto e 
+à densa camada de nuvens que envolvia o local. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Para a decolagem, o PP-JMA realizou contato com a Estação Prestadora de Serviços 
+de Telecomunicações e Tráfego Aéreo (EPTA) de SIBH, na frequência 130,37 MHz. 
+A tripulação realizou o acionamento dos motores às 20h56min (UTC) e decolou às 
+20h58min (UTC). O ajuste de altímetro informado pela EPTA foi de 1.018 hectopascal (hPa) 
+e o vento de 180º de direção com 8 kt de intensidade. 
+Logo após a decolagem, o equipamento transponder do PP-JMA passou a transmitir 
+o código 0100 com o modo “C” ativado e suas emissões foram recebidas pelo Controle 
+Radar de São Paulo até o momento em que se deu o impacto da aeronave contra o terreno. 
+Durante o voo em rota, que durou apenas 5 minutos, o órgão de Air Traffic Service 
+(ATS - serviço de tráfego aéreo) não recebeu quaisquer comunicações bilaterais do PP-
+JMA. Não foi possível determinar se a aeronave realizou coordenações na frequência de 
+Coordenação de Helicóptero (127,350 MHz) ou na Frequência de Coordenação entre 
+Aeronaves (FCA) Norte (135,675 MHz), ou ainda nas frequências de alguma das Rotas 
+Especiais de Aeronaves (REA). 
+No voo da ocorrência também não foram recebidas comunicações da aeronave na 
+frequência do Controle Helicóptero (118,350 MHz). 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços foram localizados a 15 km de SIBH, com distribuição do tipo 
+concentrada.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+19 de 41 
+De acordo com as evidências físicas do local do impacto e do controle radar de São 
+Paulo, a aeronave voava no rumo 057° quando colidiu contra o morro localizado no conjunto 
+de montanhas da Serra da Cantareira, no município de Caieiras, SP (Figura 15). 
+ 
+Figura 15 - Local do impacto do PP-JMA destacado pelo círculo vermelho. 
+O morro em questão possuía altitude de 3.977 ft (1.214 metros) e o impacto da 
+aeronave se deu a cerca de 3.885 ft (1.185 metros). 
+O primeiro impacto se deu contra a copa das árvores. A clareira aberta tinha, 
+aproximadamente, 25 x 60 metros. O relevo do local era predominantemente irregular, com 
+slope negativo no sentido do deslocamento da aeronave. 
+O grau de destruição e de carbonização da aeronave impediu a verificação de 
+equipamentos e instrumentos. 
+O fogo deflagrado após o impacto do helicóptero evidenciou que havia combustível 
+no interior dos tanques da aeronave (Figura 16).
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+20 de 41 
+ 
+Figura 16 - Destroços da aeronave no local do acidente. 
+Durante o procedimento de Ação Inicial, foi constatado que a aeronave colidiu contra 
+o morro com elevada energia, condição evidenciada pelas marcas deixadas nas árvores, 
+na vegetação, no solo e nos destroços da aeronave. O grau de destruição das árvores 
+sugere que a aeronave estava com elevada velocidade horizontal no momento do impacto 
+(Figura 17). 
+ 
+Figura 17 - Vista dos danos causados à vegetação, a partir do sentido oposto ao 
+deslocamento da aeronave. 
+A aeronave foi quase completamente consumida pelo fogo, exceto por algumas partes 
+fabricadas com materiais mais resistentes ao calor. Esses componentes incluíram os 
+motores, a Main Gear Box (MGB - caixa de transmissão principal), o mastro e a cabeça do 
+rotor principal, a caixa de transmissão traseira do rotor de cauda e algumas partes do trem 
+de pouso. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Foi realizado exame pericial necroscópico e exame toxicológico no corpo dos dois 
+tripulantes.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+21 de 41 
+O exame toxicológico do SIC resultou negativo para drogas de abuso rotineiramente 
+pesquisadas, negativo para a presença de fármacos e para substâncias voláteis. 
+O exame toxicológico do PIC para pesquisa de drogas de abuso detectou no material 
+recebido (sangue) a presença de benzoilecgonina, ecgonina e éster metil ecgonina 
+(produtos de biotransformação da cocaína). A análise realizada detectou a presença de 
+cocaína na concentração de 62 ng/ml (sessenta e dois nanogramas por mililitro). A Portaria 
+SVS/MS Nº 344, de 12MAIO1998, do Ministério da Saúde, classificava essa substância na 
+Lista F1 – Substâncias Entorpecentes. 
+Já a pesquisa de fármacos do PIC detectou na amostra (sangue) a presença de 7-
+aminoclonazepam e zolpidem (produto de biotransformação do clonazepam - Portaria 
+SVS/MS Nº 344, de 12MAIO1998, do Ministério da Saúde – Lista B1 – Substâncias 
+Psicotrópicas) e venlafaxina (Lista C1 – Substâncias Sujeitas à Controle Especial). A 
+pesquisa de substâncias voláteis não detectou no material recebido a presença de agentes 
+voláteis rotineiramente pesquisados. 
+Das substâncias encontradas no PIC, a cocaína é um alcaloide, estimulante, com 
+efeitos anestésicos, utilizada fundamentalmente como uma droga recreativa com alto 
+potencial de abuso e dependência que produz efeitos psíquicos como euforia, sensação de 
+poder, ausência de medo, ansiedade, agressividade, excitação física, mental e sexual, 
+anorexia, insônias e delírios. 
+O 
+clonazepam 
+pertence 
+a 
+uma 
+classe 
+farmacológica 
+conhecida 
+como 
+benzodiazepinas, que possuem como principais propriedades inibição leve das funções do 
+sistema nervoso central, permitindo assim uma ação anticonvulsivante, alguma sedação, 
+relaxamento muscular e efeito tranquilizante, sendo utilizado normalmente como ansiolítico 
+e sedativo. 
+Quanto à venlafaxina, também detectada no PIC, trata-se de um fármaco 
+antidepressivo pertencente a um grupo de medicamentos chamados inibidores seletivos da 
+recaptação de serotonina e noradrenalina. Essa classe de antidepressivos é amplamente 
+prescrita para o tratamento da depressão e outras síndromes depressivas. 
+O zolpidem é um fármaco hipnótico (indutor do sono), do grupo das imidazopiridinas, 
+não benzodiazepínico, de rápida ação e de curta meia-vida. Possui eficácia semelhante aos 
+benzodiazepínicos no tratamento dos distúrbios do sono, com rápido início de atividade 
+associada a uma modesta depressão psicomotora no dia seguinte ao seu uso, com poucos 
+efeitos amnésicos. 
+Com relação ao uso de substâncias psicoativas, o RBAC 91 - Requisitos Gerais de 
+Operação para Aeronaves Civis trazia, na sua seção 91.17, o seguinte: 
+91.17 Uso de substâncias psicoativas 
+(a) É vedado a qualquer pessoa atuar ou tentar atuar em atividades reguladas pela 
+ANAC enquanto: 
+(1) [reservado]; 
+(2) sob efeito de álcool ou fazendo uso de bebida alcoólica; 
+(3) sob efeito ou fazendo uso de substância psicoativa (conforme definido no RBAC 
+nº 120) que afete, de qualquer maneira contrária à segurança operacional, as 
+faculdades desta pessoa; ou 
+(4) possuir qualquer concentração de álcool no organismo. A tolerância estará 
+condicionada à margem de erro nominal do aparelho utilizado para medir a 
+concentração, observada a legislação metrológica. 
+Conforme citado no RBAC 91, o RBAC 120, EMD Nº 03, seção 120.7 - Definições, 
+definia substância psicoativa da seguinte maneira:
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+22 de 41 
+120.7 Definições 
+(...) 
+(t) Substância psicoativa significa álcool ou qualquer substância no escopo da 
+Portaria SVS/MS Nº 344, de 12 de maio de 1998, do Ministério da Saúde, 
+excetuando as substâncias pertencentes às classes C2, C3, C4, C5 e F3 da referida 
+Portaria. 
+(...) 
+Segundo a IS Nº 67-004, relacionada ao RBAC 67 - Requisitos para Concessão de 
+Certificados Médicos Aeronáuticos, o candidato com transtornos mentais e de 
+comportamento devidos ao álcool ou ao uso de substâncias psicoativas, com ou sem 
+dependência, deveriam ser julgados não aptos para a obtenção de um CMA. 
+A ICA 100-12 definia o uso problemático de substâncias psicoativas como o uso de 
+uma ou mais substâncias psicoativas pelo pessoal da aviação de modo que: 
+a) constitua um perigo direto ao usuário ou que ponha em risco a vida, a saúde ou 
+o bem-estar de outros; e/ou 
+b) cause ou agrave um problema ou desordem profissional, social, mental ou física. 
+ 
+DESORIENTAÇÃO ESPACIAL 
+A desorientação espacial ocorre quando um piloto perde a percepção correta da 
+posição, atitude ou movimento da aeronave em relação ao ambiente. Tal condição pode 
+ser classificada como desorientação do tipo geográfica ou espacial, propriamente dita. Essa 
+circunstância pode ser causada por más condições meteorológicas, falta de referências 
+visuais, manobras bruscas ou condições físicas ou mentais do piloto. 
+Em uma desorientação espacial, o piloto pode não perceber a direção do voo, levando 
+a decisões errôneas, especialmente em visibilidade reduzida como em nuvens densas, 
+neblina ou escuridão. 
+O significado do termo Controlled Flight Into Terrain (CFIT - voo controlado contra o 
+terreno) compreende a situação onde uma aeronave colide com o terreno estando sob 
+controle e com equipamentos funcionais, podendo tal circunstância ser o resultado de uma 
+desorientação espacial. 
+Os fatores fisiológicos que afetam a percepção do piloto incluem: o sistema vestibular, 
+que detecta mudanças de movimento e posição da cabeça e pode levar à desorientação 
+durante movimentos incomuns da aeronave; o sistema visual, que é fundamental para a 
+orientação espacial e pode falhar em condições de baixa visibilidade; e o sistema 
+proprioceptivo, que informa sobre a posição do corpo e pode ser distorcido durante 
+manobras intensas. 
+Além disso, fatores cognitivos e emocionais, como estresse, fadiga e ansiedade, 
+podem prejudicar o processamento de informações e a tomada de decisões do piloto. 
+Condições médicas como labirintite, enxaqueca ou problemas de equilíbrio também 
+aumentam a susceptibilidade à desorientação espacial. 
+Para Vieira (2009)2, na desorientação espacial geográfica, o piloto perde a 
+compreensão precisa da posição da aeronave quanto à sua trajetória planejada, tanto 
+lateralmente em termos de sua posição no mapa, quanto verticalmente em relação a sua 
+altura referente ao terreno. Sob o controle do piloto, a aeronave colide contra o terreno 
+devido à sua presença em uma localização e/ou altitude inadequadas. 
+                                                          
+2 VIEIRA, Felipe Koeller Rodrigues. Recuperação de Atitudes Anormais em Helicópteros: como interromper um acidente 
+em andamento. Revista Dédalo, São Paulo, v 1, nº 12, 2009, p. 28- 30.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+23 de 41 
+Nesse sentido, a desorientação espacial geográfica afeta a capacidade do piloto de 
+navegar com precisão, especialmente durante procedimentos de navegação visual ou em 
+condições de visibilidade reduzida. 
+Essa condição pode ser desencadeada por diversos fatores, incluindo falta de 
+familiaridade com a área sobrevoada, mudanças repentinas nas condições meteorológicas 
+que dificultam a visualização de pontos de referência, ou até mesmo falhas em 
+equipamentos de navegação, como receptores de GPS. 
+A confiança excessiva na tecnologia de navegação também pode contribuir para a 
+desorientação geográfica, especialmente se o piloto não estiver familiarizado com as 
+características do terreno ou pontos de referência na área. 
+A prevenção de acidentes envolvendo CFIT está diretamente ligada à implementação 
+de medidas para evitar a desorientação espacial do tipo geográfica. Essas medidas 
+envolvem o acompanhamento cuidadoso da navegação da aeronave, a correção e 
+atualização dos sistemas de auxílio disponíveis, bem como a cautela em relação à total 
+dependência dos sistemas automatizados de navegação, como é o caso do Flight 
+Management System (FMS), do GPS e do piloto automático. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Segundo relatos, os dois pilotos já haviam realizado voos juntos anteriormente e 
+gozavam de vínculos de amizade fora do ambiente de trabalho. 
+Durante a investigação, constatou-se que o PIC era formalmente contratado pelo 
+operador, enquanto o SIC não possuía vínculo contratual com a empresa operadora da 
+aeronave acidentada, a qual contava ainda com um segundo piloto regularmente 
+contratado, que, juntamente com o PIC, havia tripulado o voo anterior até SIBH. 
+Para o voo da ocorrência, o SIC ingressou na tripulação ao lado do PIC, substituindo 
+o piloto que havia participado do voo anterior. A solicitação para que o SIC assumisse essa 
+função foi feita poucas horas antes da decolagem. 
+De acordo com as entrevistas realizadas, apesar do PIC estar familiarizado com a 
+operação em SIBH, o trajeto que seria realizado no dia do acidente até a Fazenda ACF não 
+lhe era familiar. Esse teria sido o motivo do SIC ter ingressado na tripulação da ocorrência, 
+uma vez que este detinha conhecimento prévio da rota a ser voada, assim como da 
+localidade do pouso na Fazenda ACF. 
+Segundo informações, existiam combinações informais entre os operadores, que 
+permitiam o intercâmbio entre seus pilotos, sendo estes responsáveis por organizar as 
+escalas de voo. 
+O PIC atuava na empresa operadora da aeronave PP-JMA há 12 anos, tendo sido 
+contratado um ano após a aquisição da aeronave. Além disso, a equipe de pilotos 
+contratada pelo operador manteve-se em atividade junto ao helicóptero acidentado ao longo 
+dos anos. O piloto que desembarcou em SIBH, não envolvido na ocorrência, por sua vez, 
+foi indicado para contratação pelo próprio PIC. 
+O mecânico da aeronave era o mesmo em todos os anos de atividade do helicóptero 
+com o operador, completando assim a tripulação costumeira dos voos da aeronave. 
+Segundo informações coletadas, o PIC era um piloto experiente e aplicado aos 
+procedimentos de segurança. Os colegas também relataram que ele era uma pessoa de 
+agradável convívio e amigável.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+24 de 41 
+Durante a investigação, apurou-se que o PIC havia confessado estar passando por 
+um momento difícil em sua vida pessoal, em razão de um caso de doença na família e 
+dificuldades com a ex-esposa. Conforme registrado, ele chegou a fazer tratamento 
+psiquiátrico e ficar afastado das funções de voo, mas o tempo de licença já havia se 
+encerrado e ele relatava estar apto a voar, além de não demonstrar aos colegas e 
+empregadores sinais que colocassem seu desempenho em dúvida. 
+O SIC trabalhava em outra empresa há cerca de três anos. Segundo informações de 
+familiares, seu interesse pela aviação começou cedo. Os familiares descreveram o SIC 
+como uma pessoa afetuosa, dedicada, estudiosa e que mantinha um relacionamento 
+próximo com seus entes queridos. 
+O SIC expressava admiração pelos seus contratantes. No entanto, de acordo com 
+seus familiares, manifestava o desejo de deixar essa empresa devido ao cansaço e à 
+sobrecarga, além das dificuldades em equilibrar seus compromissos pessoais. 
+No ambiente de trabalho, o SIC foi descrito pelos colegas como estudioso, atento, 
+conservador nos voos e comprometido com as normas de segurança. 
+1.14. Informações acerca de fogo. 
+O fogo iniciou-se imediatamente após o impacto. O material de combustão foi o 
+combustível da aeronave e a fonte de ignição possivelmente originou-se em decorrência da 
+colisão da aeronave contra o solo. 
+A aeronave foi consumida pelo fogo, restando poucas partes para análise, incluindo 
+os motores, que suportaram o calor do fogo devido à resistência dos materiais utilizados 
+em sua construção. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+A elevada energia do impacto, bem como o fogo deflagrado, não permitiu que 
+houvesse sobreviventes, tampouco possibilidade de abandono da aeronave pelos 
+tripulantes. 
+1.16. Exames, testes e pesquisas. 
+Durante o procedimento de Ação Inicial, foi constatado que a fuselagem, os rotores 
+principal e de cauda, a cabine, os sistemas elétrico, hidráulico e comandos de voo da 
+aeronave foram destruídos pelo impacto contra o terreno e pela ação do fogo que irrompeu 
+posteriormente. 
+Restaram em condições de serem analisados os dois grupos motopropulsores, 
+modelo PW206C, assim como o remanescente de suas instalações e acessórios. Também 
+não foi possível coletar amostras de óleos lubrificantes e de combustível da aeronave, 
+devido ao alto grau de destruição. 
+No entanto, foi possível coletar amostras de combustível tipo Querosene de Aviação 
+junto ao Caminhão Tanque Abastecedor (CTA) que realizou o abastecimento do PP-JMA. 
+Os resultados das amostras obtidas nos ensaios estavam de acordo com suas respectivas 
+especificações e não apresentaram indícios de contaminação. 
+A análise dos grupos motopropulsores, SN BC0832 (esquerdo) e BC0807 (direito), 
+não evidenciou mau funcionamento ou falha prévia ao impacto que pudesse ter contribuído 
+para a ocorrência. Nesse sentido, o resultado da análise identificou que ambos os motores 
+apresentavam características internas compatíveis com um motor que estava em 
+funcionamento e que desenvolvia potência no momento do impacto. 
+1.17. Informações organizacionais e de gerenciamento. 
+A aeronave operava segundo os requisitos estabelecidos no RBAC 91.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+25 de 41 
+Foi observado que o operador do PP-JMA mantinha dois pilotos em seu quadro de 
+funcionários, mesmo a aeronave sendo certificada para operação com apenas um piloto 
+(single pilot). 
+Os pilotos da ocorrência estavam alocados em empresas distintas. Enquanto o PIC 
+estava vinculado ao operador envolvido no acidente, o SIC fazia parte da equipe de outro 
+operador e atuava na aeronave como piloto freelancer. 
+De acordo com as informações, existiam arranjos informais entre os dois operadores, 
+que facilitavam o intercâmbio entre os pilotos, que por sua vez ficavam incumbidos da tarefa 
+de organizar e elaborar as escalas de voo. 
+Conforme relatado, o proprietário do PP-JMA colocava a segurança de voo à frente 
+dos custos necessários para manter sua aeronave, pois além de utilizar o helicóptero para 
+seu transporte pessoal, também costumava transportar sua própria família. 
+1.18. Informações operacionais. 
+Tratava-se de um voo de traslado da aeronave entre SIBH e SDE9, distantes 51,4 NM 
+que, adicionalmente, realizaria o transporte de um passageiro na etapa subsequente. A 
+operação contava com dois pilotos a bordo e previa o embarque desse passageiro em 
+SDE9. 
+Não foi possível identificar quem estava atuando como Pilot Flying (PF - piloto que 
+opera) no momento do acidente. 
+O perfil do voo seria uma navegação visual noturna em que ocorreria o cruzamento 
+do conjunto de montanhas da Serra da Cantareira, sendo que a aeronave seguiria uma rota 
+próxima à Serra da Mantiqueira. Para o voo da ocorrência, não era requerido e não foi 
+apresentado o Plano de Voo ou Notificação ao órgão ATS. 
+ 
+Figura 18 - Projeção da origem e destino do PP-JMA sobre o mapa da REA-SP. Obs: a 
+linha verde destaca a trajetória retilínea entre origem e destino, não se tratando da rota 
+realizada pelo PP-JMA.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+26 de 41 
+O heliponto da Fazenda ACF (SDE9) era privado e homologado para operação VFR, 
+diurno e noturno. Sua altitude era de 970 metros (3.182 ft) e seu eixo de aproximação e 
+decolagem eram o mesmo, da ordem de 130º. Suas dimensões eram 19,50 x 19,50 metros. 
+Seu piso era de grama com resistência de até 3 toneladas. A infraestrutura contava com 
+indicador de direção de vento iluminado (L26), luzes de limite de área de pouso de 
+helipontos (L30) e luzes indicadoras de área de toque quadradas de heliponto (L34). 
+ 
+Figura 19 - Heliponto Fazenda ACF (SDE9), Extrema, MG. 
+Fonte: Google Earth. 
+Antes do voo de que trata a ocorrência, o PP-JMA havia realizado um voo de SBSP 
+com destino a São Francisco Xavier, SP, coordenadas 22º54’S 045º59’W, com Estimated 
+Elapsed Time (EET - tempo estimado decorrido) de 30 minutos. 
+De acordo com os registros do Plano de Voo, a operação estava planejada para 
+decolar às 17h30min (UTC), no entanto foi transmitida uma mensagem de Delay (DLA) para 
+às 18h15min (UTC). Conforme registros da torre de controle de Congonhas, a aeronave 
+efetivamente decolou às 18h44min (UTC). 
+Segundo informações apuradas, no retorno de São Francisco Xavier a aeronave 
+pousou em SIBH. Por meio das câmeras de vigilância do heliponto, foi possível constatar 
+que o PP-JMA pousou às 19h52min (UTC) e estacionou no spot de número 9. 
+No heliponto, um dos pilotos do operador desembarcou da aeronave, encerrando a 
+sua jornada de trabalho. Para o voo da ocorrência, um outro piloto foi acionado e assumiu 
+a posição de SIC, no entanto esse tripulante não pertencia ao corpo de funcionários do 
+operador. 
+Por meio das câmeras de vigilância do Helicidade e da cópia do recibo de 
+abastecimento foi possível verificar que o PP-JMA foi abastecido pelo caminhão 
+reabastecedor no período de 20h17min (UTC) às 20h21min (UTC), momento no qual a 
+aeronave recebeu 290 litros de combustível do tipo querosene de aviação. Após o 
+abastecimento, o helicóptero foi movimentado pela equipe de apoio em solo, para a posição 
+do spot de número 6. 
+Às 20h53min (UTC), o PIC e o SIC ingressaram na aeronave portando um tablet na 
+mão. Com a finalidade de decolar, houve contato na frequência de coordenação do 
+Helicidade EPTA (130,37 Mhz), ocorrendo o acionamento às 20h56min (UTC), seguindo da 
+decolagem de SIBH às 20h58min (UTC). O ajuste de altímetro informado pela EPTA foi de 
+1.018 hectopascal (hPa) e o vento de 180º de direção com 8 kt de intensidade.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+27 de 41 
+O peso máximo de decolagem do PP-JMA era de 3.000 kg. Considerando-se apenas 
+os dois tripulantes a bordo e cerca de 400 kg de combustível, estima-se que o helicóptero 
+tenha decolado de SIBH com aproximadamente 2.692 kg. 
+Não foi possível calcular o Centro de Gravidade (CG) da aeronave no momento de 
+sua decolagem, no entanto, pelas informações coletadas na investigação, estima-se que a 
+aeronave estivesse dentro dos limites previstos pelo fabricante. 
+No dia do acidente, o horário do pôr do sol ocorreu às 20h46min (UTC). O PP-JMA 
+decolou de SIBH às 20h58min (UTC), ou seja, decolagem noturna a despeito de ainda 
+existir um pouco de luz natural. 
+Às 20h59min (UTC), houve contato radar com a aeronave, e a perda desse contato 
+ocorreu às 21h03min (UTC), exatamente no local de impacto da aeronave contra o morro. 
+Nesse momento, o radar apresentava a aeronave com uma velocidade de 165 kt, direção 
+057º e 3.700 ft de altitude. 
+Embora não tenha sido transmitido o Plano de Voo do PP-JMA para o voo da 
+ocorrência, logo após a decolagem, o equipamento transponder da aeronave foi acionado 
+com um código 0100 e suas emissões foram recebidas pelo Controle Radar de São Paulo 
+até o momento do seu impacto com o terreno (Figura 20). 
+ 
+Figura 20 - Última visualização radar do PP-JMA antes da colisão. Tráfego do PP-JMA 
+realçado na cor verde. 
+A Circular de Informação Aeronáutica (AIC) N 20/21, determinava que os helicópteros 
+operando em espaços aéreos classe "G" deveriam manter acionado o código transponder 
+0100 durante todo o voo. 
+Por meio da revisualização radar, foi possível verificar a trajetória espacial realizada 
+pela aeronave, ou seja, seus perfis de navegação horizontal e vertical. Assim, pôde-se 
+verificar dados de altura, velocidade e direção percorridos pela aeronave.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+28 de 41 
+ 
+Figura 21 - Projeção da navegação horizontal do PP-JMA sobre a REA destacada na cor 
+vermelha. 
+A partir do contato radar, o perfil de navegação vertical evidenciou a ascensão da 
+aeronave de 2.900 ft até o seu impacto com o morro a 3.700 ft de altitude. O perfil de voo 
+horizontal (Figura 21) mostrou que, logo após a decolagem, a aeronave estabilizou na proa 
+025º. Entre os fixos TRAVÉS ECHO JARAGUÁ e PERUS, a aeronave iniciou curva à direita 
+e estabilizou na proa 057º, voando a partir daí em trajetória direta até a colisão com o morro. 
+Com relação à velocidade, logo após a decolagem, a aeronave acelerou para cerca 
+de 140 kt, mantendo essa velocidade até um pouco após o fim da curva à direita entre os 
+fixos TRAVÉS ECHO JARAGUÁ e PERUS. 
+A partir desse ponto, foi observado um incremento na sua velocidade para cerca de 
+165 kt até a colisão. Essa aceleração ocorreu no intervalo de 21h03min00s (UTC) até 
+21h03min12s (UTC) e o impacto da aeronave ocorreu às 21h03min16s (UTC), ou seja, 
+apenas poucos segundos após sua última aceleração. 
+Por meio da trajetória descrita pelo helicóptero, foi possível verificar que a aeronave 
+se desviou das REH e/ou REA para efetuar o seu deslocamento (Figura 22).
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+29 de 41 
+ 
+Figura 22 - Projeção horizontal (seta vermelha) da trajetória realizada pelo PP-JMA sobre 
+o mapa de REH. 
+Verificou-se que o afastamento lateral entre o local do acidente e a REH 
+ANHANGUERA SUL era inferior a 5 NM. A redação da AIC N 20/21, válida à época do 
+acidente, não estabelecia obrigação do uso das REH em espaço aéreo classe “G”.  
+De acordo com as informações coletadas, a trajetória do PP-JMA revelou que, ao 
+seguir na proa 025º, a aeronave iniciou a curva à direita antes do ponto usual. A curva foi 
+iniciada entre os fixos TRAVÉS ECHO JARAGUÁ e PERUS, resultando na estabilização 
+da aeronave na proa 057º, o que a levou diretamente em direção ao morro em que houve 
+a colisão (Figura 23). 
+ 
+Figura 23 - Em destaque a trajetória da aeronave sobre a imagem satélite.  
+Fonte: adaptado Google Earth.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+30 de 41 
+Não foi possível verificar se o radar altímetro com alerta de altitude chegou a ser 
+utilizado pelos tripulantes, como forma de elevar a consciência situacional da navegação. 
+Durante a investigação, constatou-se que diversas aeronaves, especialmente 
+helicópteros operando entre locais situados em espaço aéreo classe “G” na região de São 
+Paulo, decolam e pousam diariamente sem a obrigatoriedade de apresentação de Plano ou 
+Notificação de Voo ao órgão ATS. Nesses casos, embora o uso do transponder com o 
+código 0100 seja obrigatório, o órgão ATS não dispunha de meios para identificar a 
+matrícula das aeronaves cujos dados de voo não foram previamente informados. 
+1.19. Informações adicionais. 
+VOO “VISUMENTO” 
+Na aviação, o termo "visumento" - fusão dos termos “visual” e “instrumento” - trata-se 
+de uma expressão coloquial utilizada pelos pilotos para descrever uma prática, 
+potencialmente perigosa e inadequada, em que um piloto voa sob Instrument 
+Meteorological Conditions (IMC - condições de voo por instrumentos) enquanto opera sob 
+VFR. 
+Nessa situação, o piloto, intencionalmente, entra em áreas de visibilidade limitada ou 
+nula, confiando nos instrumentos de navegação e nos sistemas de automação da aeronave, 
+mas sem seguir as regras e procedimentos adequados para o voo IFR. Essa pratica está 
+em desacordo com as regras de tráfego aéreo e os requisitos estabelecidos pela ANAC. 
+Normalmente, os pilotos que decidem arriscar em voo "visumento" fazem isso porque, 
+em seu julgamento, percebem algumas vantagens, entre as quais: 
+ economia de tempo: os procedimentos de autorização de tráfego, táxi, padrão 
+de saída, ascensão ao nível de cruzeiro e descida por instrumentos demandam 
+maior tempo de voo. Além disso, o voo sob IFR pode demandar desvios mais 
+longos, enquanto manter VMC pode economizar tempo de voo, permitindo uma 
+rota mais direta e rápida até o destino; 
+ cumprimento de cronograma: manter o horário planejado pode ser crucial nas 
+operações, onde atrasos podem resultar em custos financeiros e insatisfação 
+dos passageiros e/ou empregadores; 
+ redução de custos: voar em uma rota mais direta, evitando-se desvios laterais 
+ou verticais pode reduzir o consumo de combustível, resultando em economia 
+financeira. Além disso, existe a incidência de tarifas pelo uso do sistema de 
+tráfego aéreo e diminuição das horas utilizadas pelos componentes da 
+aeronave; e 
+ percepção de competência: alguns pilotos podem equivocadamente acreditar 
+que demonstrar habilidade em voar em condições adversas aumentará sua 
+reputação profissional ou demonstrará sua competência técnica. 
+A confiança excessiva na tecnologia, através dos sistemas de automação e 
+navegação da aeronave, pode levar os pilotos a subestimar os riscos associados ao voo 
+“visumento”. 
+A complacência tecnológica refere-se a essa confiança exagerada, muitas vezes 
+injustificada, em que os pilotos ou operadores desenvolvem nos sistemas automatizados e 
+nas tecnologias de bordo. Essa dependência pode resultar na negligência das práticas de 
+monitoramento e controle, aumentando significativamente os riscos potenciais. 
+LEGISLAÇÕES 
+- Código Brasileiro de Aeronáutica (CBA)
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+31 de 41 
+A Lei nº 7.565, de 19DEZ1986, Código Brasileiro de Aeronáutica (CBA), em seu art. 
+166 afirmava que o Comandante era o responsável pela operação e segurança da 
+aeronave. O art. 170 estabelecia, ainda, que o comandante poderia delegar a outro membro 
+da tripulação as atribuições que lhe competem, exceto aquelas relacionadas com a 
+segurança do voo. 
+- Circular de Informação Aeronáutica (AIC) N 20/21 
+De acordo com a circular AIC N 20/21, Anexo A, item 3, as altitudes mínimas descritas 
+nas REA correspondiam às altitudes livres de obstáculos de cada segmento, que proviam 
+separação com obstáculos naturais e artificiais em solo, bem como de algumas REH 
+existentes abaixo, e não desobrigava o piloto a manter referência visual com o solo. Voos 
+abaixo da altitude indicada em cada trecho de rota eram de responsabilidade do piloto em 
+comando, quanto ao cumprimento das Regras do Ar. 
+- ICA 100-4 - Regras e Procedimentos Especiais de Tráfego Aéreo para Helicópteros 
+O item 3.1.3 da ICA 100-4 dizia que: 
+3 REGRAS DE VOO VISUAL 
+3.1 CRITÉRIOS GERAIS 
+3.1.3 Fora do espaço aéreo controlado, abaixo de 3000 pés de altitude ou 1000 pés 
+de altura sobre o terreno, o que resultar maior, o voo VFR de helicóptero realizar-
+se-á somente quando, simultânea e continuamente, puderem ser cumpridas as 
+seguintes condições: 
+a) manter-se em condições de visibilidade de voo iguais ou superiores a 1000 
+m, desde que a velocidade de voo seja suficiente para ser visto e evitado o 
+tráfego ou qualquer obstáculo com tempo suficiente para se prevenir uma 
+colisão; e 
+b) permanecer afastado de nuvens e manter referência com solo ou água. 
+O item 3.3 definia os mínimos meteorológicos da seguinte maneira: 
+3.3 MÍNIMOS METEOROLÓGICOS 
+3.3.1 Os mínimos meteorológicos predominantes nos aeródromos ou helipontos 
+envolvidos deverão ser iguais ou superiores a: 
+a) TETO: 600 pés; e 
+b) VISIBILIDADE: 1500 m. 
+Com relação às condições para a realização de voo VFR, o item 3.4 trazia o seguinte 
+texto: 
+3.4 CONDIÇÕES PARA REALIZAÇÃO DE VOO VFR 
+3.4.2 PERÍODO DIURNO 
+3.4.2.2 As condições meteorológicas predominantes nos aeródromos ou helipontos 
+de partida, destino e alternativa deverão ser iguais ou superiores aos mínimos 
+estabelecidos para operações VFR de helicópteros. 
+3.4.3 PERÍODO NOTURNO 
+3.4.3.1 Com exceção dos casos previstos em 2.4.5 e 2.4.6, em virtude das 
+operações em local não homologado ou registrado e em áreas de pouso eventual 
+não serem permitidas pelo regramento da ANAC em período noturno, além das 
+condições prescritas em 3.4.2, se aplicará o seguinte: 
+a) o piloto deverá possuir habilitação para voo IFR; 
+b) o helicóptero deverá estar homologado para voo IFR; e 
+c) o helicóptero deverá dispor de transceptor VHF em funcionamento para 
+estabelecer comunicações bilaterais com os órgãos ATS apropriados.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+32 de 41 
+3.4.3.2 Não se aplicarão ao voo VFR noturno as exigências contidas nas alíneas “a” 
+e “b” do item 3.4.3.1, quando realizado inteiramente em ATZ, CTR ou TMA, incluindo 
+as projeções dos seus limites laterais, ou ainda, na inexistência desses espaços 
+aéreos, quando realizado dentro de um raio de 50 Km (27 NM) do aeródromo ou 
+heliponto de partida. 
+Por fim, o item 5.4.2 informava que: 
+5.4 ROTA ESPECIAL DE HELICÓPTERO (REH) 
+5.4.2 Quando houver REH implantada na CTR/TMA, os voos de helicópteros, em 
+princípio, deverão ser realizados dentro dessas rotas, utilizando os níveis de voo ou 
+altitudes estabelecidas de acordo com o sentido do voo. 
+- ICA 100-11 - Plano de Voo 
+O item 2.3.1 da ICA 100-11/2017 estabelecia que era compulsória a apresentação 
+prévia do Plano de Voo quando o voo ou parte dele fosse planejado para operar: 
+a) segundo as Regras de Voo por Instrumentos; 
+b) segundo as Regras de Voo Visual, caso esteja sujeito ao Serviço de Controle de 
+Tráfego Aéreo; 
+c) em aeródromo provido de órgão ATS; 
+d) em determinado espaço aéreo ou aeródromo, onde for requerida essa 
+apresentação de acordo com as publicações aeronáuticas; ou 
+e) em Zona de Identificação de Defesa Aérea (ZIDA). 
+- ICA 100-12 - Regras do Ar 
+O item 5.1.9 da ICA 100-12/2016 dizia que: 
+5 REGRAS DE VOO VISUAL 
+5.1 CRITÉRIOS GERAIS 
+5.1.9 Quando voando nos espaços aéreos ATS classes E, F e G, os voos VFR não 
+estão sujeitos à autorização de controle de tráfego aéreo, recebendo dos órgãos 
+ATS tão somente os serviços de informação de voo e de alerta. 
+E o item 5.2 tratava da responsabilidade do piloto: 
+5.2 RESPONSABILIDADE DO PILOTO 
+Caberá ao piloto em comando de uma aeronave em voo VFR providenciar sua 
+própria separação em relação a obstáculos e demais aeronaves por meio do uso da 
+visão, exceto no espaço aéreo Classe B, em que a separação entre as aeronaves 
+é de responsabilidade do ATC, devendo, no entanto, ser observado o disposto em 
+4.2.1. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+O voo da ocorrência visava o traslado do helicóptero de SIBH para SDE9, com dois 
+pilotos a bordo, a fim de embarcar um passageiro que aguardava na fazenda. 
+No dia do acidente, o PP-JMA decolou no período noturno de SIBH, às 20h58min 
+(UTC). Às 21h03min (UTC), houve a perda do contato radar, exatamente no local onde 
+ocorreu o impacto com o morro. Nesse momento, o radar apresentava a aeronave com uma 
+velocidade de 165 kt, proa 057º e 3.700 ft de altitude. 
+Não foram verificadas variações significativas de altura, proa ou velocidade nos 
+instantes que antecederam ao impacto, características que estariam presentes caso
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+33 de 41 
+houvesse ocorrido um evento de entrada inadvertida em condições IMC e uma consequente 
+desorientação espacial do piloto. 
+A aeronave manteve contato radar com o órgão ATS desde a decolagem até o impacto 
+com o morro, estando assim em conformidade com a AIC N 20/21, que determinava que 
+os helicópteros operando em espaços aéreos classe "G" deveriam manter acionado o 
+código transponder 0100 durante todo o voo. 
+Essa condição foi crucial para fornecer informações importantes sobre o voo da 
+aeronave, como dados de velocidade, aceleração, altura, posição geográfica, assim como 
+as trajetórias de navegação vertical e horizontal. 
+O impacto da aeronave contra o terreno ocorreu próximo ao cume de um morro 
+localizado a, aproximadamente, 15 km de SIBH, a uma altitude de cerca de 3.885 ft 
+enquanto o morro possuía a altitude de 3.977 ft. 
+Durante o procedimento de Ação Inicial, constatou-se que a aeronave colidiu contra o 
+morro com velocidade compatível com os dados obtidos pelo controle radar. Além disso, 
+as evidências coletadas no local do acidente, como ângulo da trajetória de voo horizontal 
+em direção ao morro e as marcas deixadas na vegetação cortada, evidenciaram que o 
+helicóptero colidiu com elevada energia, indicando que os motores estavam desenvolvendo 
+potência no momento do impacto. 
+Ademais, essas evidências foram confirmadas pela análise técnica realizada nos 
+grupos motopropulsores, que não revelou qualquer mau funcionamento ou falha prévia ao 
+impacto que pudesse ter contribuído para a ocorrência. 
+Por meio do comprovante de abastecimento da aeronave, foi verificado que o 
+helicóptero foi abastecido antes da decolagem de SIBH com um volume compatível para o 
+voo proposto. O fogo, que acabou por consumir a aeronave, corrobora a análise de que 
+havia combustível no interior de seus tanques no momento do impacto. 
+Embora a destruição da aeronave não tenha permitido o cálculo do seu peso e 
+balanceamento, por meio das evidências levantadas durante a investigação, estima-se que 
+o helicóptero tenha decolado de SIBH dentro dos limites previstos pelo fabricante. 
+As informações coletadas na investigação indicaram que a aeronave estava em 
+conformidade com os requisitos de aeronavegabilidade continuada. Além disso, os serviços 
+de manutenção regulares e o registro atualizado nas cadernetas de célula e motores foram 
+capazes de evidenciar rastreabilidade e conformidade com os padrões regulamentares. 
+De acordo com relatos obtidos, o proprietário do PP-JMA colocava a segurança de 
+voo à frente dos custos necessários para manter sua aeronave, pois além de utilizar o 
+helicóptero para seu transporte pessoal, também costumava transportar sua própria família. 
+Um exemplo desse compromisso com a segurança a despeito dos custos foi o fato de 
+o operador manter dois pilotos em seu quadro de funcionários enquanto a aeronave era 
+certificada para operação com apenas um piloto (single pilot). 
+Na análise da validade das habilitações e qualificação dos tripulantes, foi identificado 
+que o PIC estava qualificado para operar a aeronave PP-JMA na data da ocorrência. 
+A Comissão de Investigação considerou que o PIC atendia aos critérios estabelecidos 
+na seção 61.21, Emenda nº 13, Subparte A, do RBAC 61, referente à experiência recente, 
+em razão dos voos efetivamente realizados nos últimos noventa dias anteriores ao 
+acidente, mas não registrados na CIV Digital. 
+Segundo as informações levantadas durante a investigação, a substituição do SIC por 
+outro piloto ocorreu em razão deste último possuir familiaridade prévia com a rota a ser
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+34 de 41 
+percorrida, bem como com o local de pouso na Fazenda ACF, o que teria motivado sua 
+designação para compor a tripulação do voo em questão. 
+Essa baixa familiaridade do PIC com o percurso pretendido do voo pode ter 
+contribuído para a ocorrência, destacando com isso a relevância do bom planejamento de 
+voo, especialmente nos casos em que não há o prévio conhecimento da rota. 
+No dia do acidente, as imagens de satélite disponíveis para a comunidade aeronáutica 
+mostravam uma extensa cobertura de nuvens sobre o estado de São Paulo, incluindo a 
+área do acidente. A nebulosidade, predominantemente baixa, foi uma das primeiras 
+evidências das condições adversas que prevaleciam. Esse tipo de nebulosidade, associada 
+a baixas altitudes, geralmente indica uma redução da visibilidade, o que pode comprometer 
+as operações de voo, especialmente voos conduzidos sob VFR. 
+Os informes METAR/SPECI dos aeródromos próximos corroboraram essas 
+observações, confirmando a presença de formações na altitude em que a aeronave voava, 
+além de precipitação variando de fraca a moderada. 
+Durante o horário da decolagem do PP-JMA, o radar meteorológico da estação de 
+solo detectou precipitação, o que, junto com a baixa luminosidade, devido ao horário após 
+o pôr do sol, reduziu a visibilidade horizontal. A análise da carta SIGWX revelou que, sobre 
+a capital de São Paulo e áreas adjacentes, estava prevista restrição de visibilidade por 
+condições de névoa úmida e nebulosidade baixa, do tipo estratiforme. 
+No momento da decolagem de SIBH, havia evidências de condições meteorológicas 
+desfavoráveis ao voo sob VFR. Gravações de áudio do Controle Helicóptero revelaram que 
+helicópteros voando próximo ao Helicidade relataram teto baixo e visibilidade insuficiente 
+para manter o voo em algumas REH. 
+Segundo a ICA 100-4, Regras e Procedimentos Especiais de Tráfego Aéreo para 
+Helicópteros, os mínimos meteorológicos predominantes nos aeródromos ou helipontos 
+envolvidos na operação deveriam ser iguais ou superiores ao teto de 600 pés e visibilidade 
+de 1.500 metros. 
+Ademais, as comunicações do órgão ATS confirmaram que SBSP, distante 6 NM do 
+Helicidade, estava operando com um teto de 300 ft no mesmo momento em que ocorreu a 
+decolagem do PP-JMA, ou seja, abaixo dos mínimos meteorológicos para a decolagem de 
+uma aeronave de asas rotativas operando sob VFR. 
+Portanto, é possível que o PIC não tenha levado em consideração a informação de 
+que o teto estava abaixo dos mínimos para operação sob VFR em SBSP, sugerindo um 
+julgamento equivocado em seu processo decisório. 
+Além disso, é relevante mencionar que a decolagem do PP-JMA de SIBH se deu às 
+20h58min (UTC), ou seja, apenas poucos minutos antes da atualização das mensagens 
+meteorológicas, sendo possível que os tripulantes não tenham visualizado essa 
+atualização. 
+Como SIBH não se tratava de heliponto controlado, não cabia a sua EPTA impedir a 
+decolagem do PP-JMA, sendo essa uma decisão do PIC. A Lei nº 7.565, de 19DEZ1986, 
+Código Brasileiro de Aeronáutica (CBA), afirmava que o comandante, que atuava como 
+PIC, era o responsável pela operação e segurança da aeronave, independentemente de 
+quem estivesse na condição de PF. 
+Assim, cabia ao PIC a decisão de adiar ou suspender a partida da aeronave tendo em 
+vista as condições meteorológicas. O CBA ainda estabelecia que o comandante poderia 
+delegar a outro membro da tripulação as atribuições que lhe competem, exceto aquelas 
+relacionadas com a segurança do voo.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+35 de 41 
+Não foi possível identificar quem realmente estava nos comandos da aeronave no 
+momento do acidente, porém as circunstâncias levam a acreditar que o PIC estivesse 
+atuando como PF. 
+Outrossim, as condições meteorológicas nos principais aeródromos da região também 
+apresentavam restrições. Em SBGR, foram observadas pancadas de chuva nas 
+vizinhanças, com visibilidade variando entre 5.000 e 9.000 metros e uma nebulosidade 
+baixa entre 800 ft e 1.100 ft, o que resultou em operação sob IFR. 
+Similarmente, SBMT apresentava visibilidade de 2.000 metros, com condição nublada 
+e base das nuvens a 1.100 pés (teto). Além disso, havia nuvens cumulonimbus, trovoadas 
+e precipitação moderada. Essas condições confirmavam um cenário limítrofe para a 
+operação de helicópteros sob VFR, naquela região. 
+Ademais, a rota planejada não se restringiria apenas ao sobrevoo vertical da capital 
+paulista. Seria necessário cruzar o conjunto de montanhas da Serra da Cantareira e realizar 
+navegação em rota contínua paralela à encosta da formação montanhosa da Serra da 
+Mantiqueira. 
+A análise meteorológica evidenciou que não havia condições adequadas para o PP-
+JMA realizar o voo proposto naquele momento. Segundo a ICA 100-4, as condições 
+meteorológicas predominantes nos aeródromos ou helipontos de partida, destino e 
+alternativa deveriam ser iguais ou superiores aos mínimos estabelecidos para operações 
+VFR (diurno e noturno) de helicópteros. 
+A restrição de teto e visibilidade não só afetava as operações de decolagem e pouso, 
+mas também a navegação em rota. Durante o voo, especialmente em áreas próximas a 
+formações montanhosas, como seria o caso das Serras da Cantareira e Mantiqueira, a 
+visibilidade reduzida poderia aumentar o risco de colisão com obstáculos. 
+Em contraste aos aeródromos da capital paulista, os do interior do estado, como SBJD 
+e SBBP, comumente apresentavam melhores condições, com menor nebulosidade e 
+ausência de precipitação. Essa condição sugere que o PIC pode ter presumido que, após 
+superar o conjunto de montanhas da Serra da Cantareira, encontraria melhores condições 
+ao longo da rota. 
+As restrições de teto e visibilidade no local do acidente também foram confirmadas 
+por um helicóptero do CAvPM. Logo após o acidente, uma aeronave do Comando de 
+Aviação tentou alcançar o local da ocorrência, no entanto, as condições meteorológicas 
+desfavoráveis impediram o sobrevoo em função da camada de nuvens que envolvia o local 
+do acidente. 
+A análise das condições meteorológicas revelou que a combinação de nebulosidade 
+baixa, precipitação e baixa luminosidade foram elementos que contribuíram para o 
+acidente. 
+Para o voo da ocorrência de que trata este relatório, não foi transmitido um Plano ou 
+Notificação de Voo ao órgão ATS. De acordo com as regras do DECEA, tal requisito não 
+era obrigatório, considerando-se que a decolagem e o pouso se dariam a partir de 
+aeródromos não controlados pelo órgão ATS e, adicionalmente, a rota do voo se encontrava 
+dentro da TMA. 
+A ICA 100-11 determinava que era compulsória a apresentação prévia do Plano de 
+Voo, quando o voo ou parte dele fosse planejado para operar segundo IFR. Portanto, como 
+o Plano de Voo não foi transmitido para o voo em questão, a tripulação estava sujeita às 
+regras de voo visual, o que sugere que a intenção era realizar o voo sob essas condições.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+36 de 41 
+Além disso, para a realização de voo sob IFR, os aeródromos ou helipontos de partida, 
+destino e alternativa deveriam estar homologados ou registrados para operação IFR, o que 
+não era o caso do Helicidade (SIBH) e da Fazenda ACF (SDE9). 
+É possível inferir também que a tripulação não possuía a intenção de utilizar as REA, 
+pois assim sendo, a transmissão do plano de voo também seria compulsória. Segundo as 
+regras de voo VFR, caso o voo estivesse sujeito ao Serviço de Controle de Tráfego Aéreo, 
+o plano de voo seria obrigatório. 
+Em conformidade com a circular AIC N 20/21, o voo do PP-JMA se deu em espaço 
+aéreo classe “G”. Assim, de acordo com a ICA 100-12, voando nos espaços aéreos ATS 
+classes “E, F e G”, os voos VFR não estavam sujeitos à autorização de controle de tráfego 
+aéreo, recebendo dos órgãos ATS apenas os serviços de informação de voo e de alerta. 
+A ICA 100-4 afirmava que fora do espaço aéreo controlado, abaixo de 3.000 pés de 
+altitude ou 1.000 pés de altura sobre o terreno, o que resultasse maior, o voo VFR de 
+helicóptero realizar-se-ia somente quando fosse capaz de manter-se em condições de 
+visibilidade de voo iguais ou superiores a 1.000 metros, desde que a velocidade de voo 
+fosse suficiente para ser visto e evitado o tráfego ou qualquer obstáculo com tempo 
+suficiente para prevenir uma colisão e, adicionalmente, permanecer afastado de nuvens e 
+manter referência com solo ou água. 
+Assim, cabia ao piloto manter a separação da aeronave em relação à camada de 
+nuvens, preservando suas referências visuais com o solo. Além disso, a ICA 100-12 
+estabelecia que o PIC de uma aeronave em voo sob VFR devia garantir sua própria 
+separação em relação a obstáculos e outras aeronaves, utilizando-se da sua visão. 
+A ICA 100-4 definia que quando houvesse REH implantada na TMA, os voos de 
+helicópteros, em princípio, deveriam ser realizados dentro dessas rotas, utilizando os níveis 
+de voo ou altitudes estabelecidas de acordo com o sentido do voo. Apesar disso, a 
+tripulação do PP-JMA optou por não utilizar os corredores REH ou REA no voo da 
+ocorrência. O afastamento lateral entre o local do acidente e a REH ANHANGUERA SUL 
+era inferior a 5 NM. 
+De acordo com a AIC N 20/21, as altitudes mínimas descritas nas REA correspondiam 
+às altitudes livres de obstáculos de cada segmento, que provia separação com obstáculos 
+naturais e artificiais em solo, bem como de algumas REH existentes abaixo, e não 
+desobrigava o piloto a manter referência visual com o solo. Voos abaixo da altitude indicada 
+em cada trecho de rota eram de responsabilidade do PIC, quanto ao cumprimento das 
+Regras do Ar. 
+Dessa forma, verificou-se que a atuação do órgão ATS não contribuiu para a 
+ocorrência, tendo em vista que a responsabilidade pela separação em relação aos 
+obstáculos era do PIC. 
+Não foi possível verificar se o radar altímetro com alerta de altitude chegou a ser 
+utilizado pelos tripulantes, como forma de elevar a consciência situacional da navegação. 
+O perfil e os parâmetros de voo mantidos pela aeronave durante a trajetória, obtidos 
+por meio da revisualização radar, demonstraram que não houve a ocorrência de 
+emergências. 
+O perfil de voo retilíneo e a colisão direta contra a elevação descritos na navegação 
+do PP-JMA não indicaram uma entrada inadvertida em IMC. Nesse caso, a aeronave 
+normalmente apresentaria uma trajetória em curva ascendente e/ou descendente, 
+resultante da desorientação espacial, antes de colidir com o terreno. 
+Por outro lado, ao analisar a trajetória espacial descrita pelo PP-JMA, com base em 
+seus parâmetros de voo (altitude, velocidade e aceleração), as características da colisão
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+37 de 41 
+direta com o morro, as evidências coletadas no local do acidente e as condições 
+meteorológicas inferiores às mínimas exigidas, inferiu-se que a aeronave estava voando 
+em condições IMC. No entanto, como seguia as regras de voo visual, o cenário resultou em 
+um voo controlado contra o terreno. 
+Tal prática, conhecida coloquialmente entre os pilotos como voo “visumento”, tratava-
+se de uma fusão dos termos “visual” e “instrumento”, que contrariava a legislação 
+aeronáutica em vigor. 
+A análise das evidências levou a investigação a inferir que a aeronave ingressou em 
+condições meteorológicas de voo por instrumentos. É possível que o piloto tenha sofrido 
+uma desorientação geográfica devido à perda de referências visuais, agravada por uma 
+possível falha na programação dos sistemas de navegação da aeronave. 
+A decisão do PIC em manter o voo mesmo ciente da possibilidade de encontrar 
+trechos da rota com condições meteorológicas inferiores aos mínimos previstos, 
+provavelmente esteve influenciada por sua elevada experiência operacional, muito embora 
+não possuía familiaridade com o local de pouso na fazenda ACF. 
+Além disso, o emprego dos recursos de automação disponíveis na aeronave, como o 
+sistema GPS e o piloto automático, pode ter contribuído para o desenvolvimento de um 
+estado de complacência com a automação, condição caracterizada pela confiança 
+excessiva nos sistemas embarcados, em detrimento da vigilância ativa e do adequado 
+gerenciamento dos riscos presentes na operação. 
+As regras para os voos sob VFR foram projetadas para que os pilotos operassem a 
+aeronave com base na visibilidade externa, o que não é possível em IMC, em que a 
+visibilidade está comprometida. 
+Em um planejamento conservador, é importante considerar a possibilidade de uma 
+falha repentina nos sistemas de automação, seja por problemas técnicos, interferência 
+externa ou erros de programação. Em uma emergência, o piloto pode não estar preparado 
+para retomar o controle manual da aeronave e realizar a gestão da emergência de maneira 
+adequada. 
+Pilotos que optam por voar "visumento" podem acreditar que estão obtendo certas 
+vantagens, embora essas percepções sejam equivocadas. As possíveis vantagens 
+percebidas por esses pilotos incluem economia de tempo, cumprimento de cronograma, 
+redução de custos e a sua própria percepção de competência e prestígio. 
+Todavia, a confiança nos sistemas de automação e navegação da aeronave pode 
+levar os pilotos a subestimar os riscos associados ao voo “visumento”. 
+A complacência e o excesso de confiança dos pilotos nos sistemas de automação são 
+fatores conhecidos, já identificados em investigações de acidentes aeronáuticos, 
+particularmente em operações realizadas sob condições adversas ou com degradação da 
+consciência situacional. 
+Durante a investigação, constatou-se que o PIC enfrentava desafios pessoais, 
+incluindo problemas familiares e transtornos depressivos, o que o levou a se afastar 
+temporariamente das funções de voo. Passado o tempo de afastamento, embora ele tenha 
+afirmado estar em condições de voar, os exames toxicológicos após o acidente revelaram 
+a presença de substâncias psicoativas em seu organismo. 
+Dessa forma, foi verificado, por meio de exames toxicológicos, que o PIC fez uso de 
+medicamentos restritos para tripulantes, além do consumo de drogas ilícitas, substâncias 
+essas incompatíveis com a atividade aérea. Os exames do SIC não apontaram qualquer 
+irregularidade.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+38 de 41 
+Os exames detectaram, no sangue do PIC, a presença de cocaína e de subprodutos 
+da sua biotransformação, de clonazepam, venlafaxina e zolpidem - substâncias 
+classificadas como proibitivas ao exercício das atividades aéreas, nos termos da seção 
+91.17 do RBAC 91. 
+Considerando os efeitos farmacológicos dessas substâncias, é plausível que o uso 
+concomitante desses agentes tenha comprometido as capacidades cognitivas e 
+psicomotoras do piloto, afetando o julgamento, a concentração, o tempo de reação e a 
+habilidade de tomada de decisão. No contexto desta ocorrência, tais efeitos podem ter 
+contribuído para a redução da consciência situacional do PIC, favorecendo a adoção de 
+conduta operacional inadequada diante das condições meteorológicas adversas 
+encontradas na rota. 
+A presença dessas substâncias no sangue do piloto evidenciou a não observância de 
+requisitos regulamentares da ANAC, tendo potencial para gerar ocorrências aeronáuticas. 
+Embora tenham sido encontradas evidências de problemas emocionais, médicos e 
+psicológicos no PIC, as características do acidente não sugerem que ele tivesse intenções 
+deliberadas de causar o acidente. Assim, a Comissão de Investigação descartou a hipótese 
+de ideação suicida. 
+Ademais, foi observado que a falta de aderência aos regulamentos aplicáveis, 
+especialmente no que se refere à condução de voo visual em condições meteorológicas 
+adversas, associada à prática informal do voo “visumento”, foram elementos identificados 
+nesta ocorrência que contribuíram para o acidente. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) os pilotos estavam com os CMA em vigor; 
+b) o PIC estava com as habilitações HMLT, HMNC, HMNT e IFRH em vigor; 
+c) o SIC estava com as habilitações HMLT e IFRH em vigor; 
+d) O PIC estava qualificado e possuía experiência para o voo sob VFR; 
+e) a aeronave estava com o CVA válido; 
+f) as escriturações das cadernetas de célula e dos motores estavam atualizadas; 
+g) as condições meteorológicas estavam abaixo das mínimas para a realização do voo; 
+h) não foi transmitida uma Notificação ou um Plano de Voo para o voo da ocorrência; 
+i) a aeronave foi abastecida antes da decolagem com um volume compatível para o 
+voo pretendido; 
+j) o PP-JMA estava submetido ao voo sob VFR; 
+k) o transponder da aeronave transmitiu o código 0100 com modo “C” e suas emissões 
+foram recebidas pelo Controle Radar de São Paulo até o momento da colisão com o 
+relevo; 
+l) o órgão ATS não recebeu quaisquer comunicações bilaterais da aeronave; 
+m) durante o voo em rota, a aeronave desviou-se dos corredores de REH e/ou REA; 
+n) cinco minutos antes da colisão da aeronave, o teto em SBSP, distante 13 NM do 
+local do acidente, era de 300 ft; 
+o) o helicóptero colidiu em voo controlado contra o terreno próximo ao cume de um 
+morro localizado no conjunto de montanhas da Serra da Cantareira;
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+39 de 41 
+p) a aeronave colidiu no morro quando estava com velocidade aproximada de 165 kt; 
+q) um helicóptero do CAvPM tentou sobrevoar o local do acidente logo após a colisão, 
+no entanto a camada de nuvens que envolvia o local do acidente não permitiu o 
+sobrevoo; 
+r) não foi possível realizar análise da amostra de combustível da aeronave; 
+s) a análise da amostra de combustível do caminhão de abastecimento não evidenciou 
+anormalidades; 
+t) ambos os motores apresentaram assinaturas de contato em seus componentes 
+internos, caracterizando o funcionamento no momento da colisão; 
+u) o exame toxicológico do PIC apontou resultado positivo para a presença de 
+substâncias psicoativas em seu organismo, sendo elas metabólitos de cocaína e 
+fármacos clonazepam, venlafaxina e zolpidem; 
+v) os fármacos clonazepam, venlafaxina e zolpidem constam da lista proibida pela 
+Portaria SVS/MS Nº 344, de 12MAIO1998, do Ministério da Saúde e referenciadas 
+na IS Nº 67-004 que versava sobre requisitos para concessão de CMA; 
+w) o SIC não era funcionário formal do operador e pertencia ao quadro de funcionários 
+de um outro contratante; 
+x) a aeronave ficou destruída; e 
+y) os pilotos sofreram lesões fatais. 
+3.2. Fatores contribuintes. 
+- Atenção - indeterminado. 
+No contexto da aviação, o uso de substâncias psicoativas por um piloto pode reduzir 
+sua capacidade de resposta rápida e precisa aos estímulos, afetando negativamente a 
+concentração e o desempenho durante o voo. Isso pode ter comprometido as funções 
+cognitivas do PIC, dificultando a identificação e a resposta às ameaças vivenciadas nesta 
+ocorrência. 
+- Atitude - contribuiu. 
+A prática do voo “visumento”, por parte dos pilotos, refletiu dificuldades na sua forma 
+de pensar, sentir e reagir em seu meio, indicando posturas inadequadas como a 
+complacência, o excesso de confiança na automação, a impulsividade e a inobservância 
+de regulamentos e procedimentos de segurança. 
+Ademais, a utilização de substâncias psicoativas pelo PIC, classificadas como 
+proibitivas ao exercício da atividade aérea, demonstrou a não observância de requisitos 
+regulamentares da ANAC. 
+- Condições meteorológicas adversas - contribuiu. 
+A nebulosidade na Grande São Paulo e regiões adjacentes resultou em teto baixo e 
+visibilidade reduzida, criando condições meteorológicas desfavoráveis para o voo sob VFR. 
+Esse cenário foi agravado pela baixa luminosidade do voo noturno, comprometendo a 
+operação do voo visual. 
+- Cultura do grupo de trabalho - indeterminado. 
+Os pilotos podem ter sido influenciados por uma crença equivocada, compartilhada 
+entre muitos, de que é possível voar "visumento" nas REA/REH e em deslocamentos fora 
+dessas rotas. Essa crença pode fomentar regras informais entre esse grupo de 
+profissionais, levando a ações incompatíveis com a segurança de voo.
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+40 de 41 
+- Estado emocional - indeterminado. 
+Os desafios pessoais enfrentados pelo PIC, bem como o uso de substâncias 
+psicoativas, podem ter impactado a sua capacidade cognitiva, bem como o humor e a 
+consciência. Dessa forma, é possível que tais alterações tenham influenciado no 
+desempenho e no processo decisório do PIC durante o voo. 
+- Influências externas - indeterminado. 
+O PIC enfrentava desafios pessoais, incluindo problemas familiares e estado 
+depressivo, que o levaram a se afastar temporariamente das funções de voo. Esses 
+desafios pessoais e o consequente uso de substâncias psicoativas são exemplos de 
+influências externas que podem ter afetado negativamente a sua performance no trabalho. 
+- Julgamento de pilotagem - contribuiu. 
+A operação em condições meteorológicas adversas em período noturno contribuiu 
+para o CFIT. Embora qualificados para operar a aeronave, os pilotos não avaliaram 
+corretamente os parâmetros de navegação, resultando em uma trajetória de voo que 
+culminou em uma colisão em voo controlado contra o terreno. 
+- Percepção - indeterminado. 
+As condições adversas do voo, como a restrição de referências visuais e o ambiente 
+operacional degradado, podem ter prejudicado a capacidade dos pilotos de perceber 
+informações essenciais do ambiente, comprometendo a consciência situacional e 
+dificultando a identificação da elevação do terreno a tempo de evitar a colisão. 
+Outrossim, o uso de substâncias psicoativas pelo PIC pode ter comprometido a sua 
+capacidade de reconhecer, organizar e entender as sensações provenientes dos estímulos 
+ambientais, distorcendo a sua percepção e impactando em sua consciência situacional. 
+- Planejamento de voo - contribuiu. 
+A decolagem de SIBH sob condições meteorológicas adversas em voo noturno e o 
+planejamento da rota e da altitude a ser voada revelou uma preparação inadequada, que 
+elevou o risco da operação, culminando no acidente.  
+- Processo decisório - contribuiu. 
+As dificuldades em perceber, analisar e escolher alternativas adequadas diante das 
+condições meteorológicas desfavoráveis para uma navegação VFR noturna evidenciaram 
+um processo decisório falho e julgamentos inadequados, que levaram o helicóptero a entrar 
+em IMC e colidir contra o relevo. 
+- Uso de medicamento - indeterminado. 
+O exame toxicológico do PIC identificou em seu organismo a presença de fármacos 
+classificados como substâncias psicoativas, incluindo clonazepam, venlafaxina e zolpidem. 
+Essas substâncias podem ter comprometido a capacidade cognitiva, o tempo de reação, a 
+concentração e a tomada de decisão, dentre outros aspectos, do PIC. 
+- Uso ilícito de drogas - indeterminado. 
+É possível que o uso de cocaína tenha degradado a capacidade do PIC operar a 
+aeronave de maneira adequada, contribuindo para a ocorrência.  
+- Outro: Falta de Aderência às Normas - contribuiu. 
+A falta de aderência às normas operacionais, regulamentos e regras de tráfego aéreo 
+contribuiu para o acidente. O comportamento de prosseguir o voo visual em condições 
+meteorológicas adversas, aliado ao uso de substâncias proibidas para a atividade aérea
+
+A-087/CENIPA/2022 
+ 
+PP-JMA 
+05AGO2022 
+ 
+41 de 41 
+evidenciou uma conduta contrária aos preceitos de segurança e aos regulamentos 
+estabelecidos pela autoridade aeronáutica. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-087/CENIPA/2022 - 01                                            Emitida em: 02/09/2025 
+Divulgar os ensinamentos colhidos nesta investigação durante os eventos de promoção da 
+segurança operacional, objetivando difundir os riscos associados aos voos VFR em 
+condições restritas de visibilidade assim como a necessidade do cumprimento dos 
+requisitos estabelecidos nas normas em vigor. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 2 de setembro de 2025.

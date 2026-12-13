@@ -1,0 +1,674 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-060/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-COT 
+MODELO: 
+172P 
+DATA: 
+04ABR2023
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+2 de 18 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+3 de 18 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-COT, modelo 
+172P, ocorrido em 04ABR2023, tipificado como “[SCF-PP] Falha ou mau funcionamento do 
+motor”. 
+Durante a subida para o nível de voo em rota, a aeronave teve perda de potência do 
+motor, vindo a realizar pouso forçado em campo não preparado. 
+A aeronave teve danos substanciais. 
+O piloto teve lesões leves e o passageiro saiu ileso. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação da aeronave e do motor.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+4 de 18 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 8 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 8 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................. 10 
+1.9. Comunicações. ............................................................................................................ 10 
+1.10. Informações acerca do aeródromo. ........................................................................... 10 
+1.11. Gravadores de voo. ................................................................................................... 10 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 10 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 11 
+1.13.1. Aspectos médicos. ................................................................................................ 11 
+1.13.2. Informações ergonômicas..................................................................................... 11 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 11 
+1.14. Informações acerca de fogo. ..................................................................................... 11 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 11 
+1.16. Exames, testes e pesquisas. ..................................................................................... 11 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 14 
+1.18. Informações operacionais. ........................................................................................ 14 
+1.19. Informações adicionais. ............................................................................................. 14 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 15 
+3.1. Fatos. .......................................................................................................................... 17 
+3.2. Fatores contribuintes. .................................................................................................. 17
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+5 de 18 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    172P 
+Operador: 
+Matrícula: PR-COT 
+Particular 
+Fabricante:  Cessna Aircraft 
+Ocorrência 
+Data/hora: 04ABR2023 – 21:36 (UTC) 
+Tipo(s):  
+Local:  Área rural do município de 
+Chapecó 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 27°07’33”S 
+Long. 052°41’57”W 
+Município – UF: Chapecó – SC 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Serafin Enoss Bertaso (SBCH), Chapecó, SC, com 
+destino ao Aeródromo Hélio Wasum (SSOE), São Miguel do Oeste, SC, por volta das 
+21h35min Universal Time Coordinated (UTC – horário universal coordenado), a fim de 
+realizar voo privado com um piloto e um passageiro a bordo. 
+Com cerca de um minuto de voo, durante a subida, a aeronave teve perda de potência 
+do motor. O piloto realizou um pouso forçado em campo não preparado. Na sequência, a 
+aeronave capotou. 
+ 
+Figura 1 – Situação da aeronave após a parada total. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+- 
+- 
+Ilesos 
+- 
+1 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. Devido ao impacto, o trem de pouso auxiliar e a 
+parte inferior da carenagem do motor tiveram danos substanciais (Figura 2).
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+6 de 18 
+ 
+Figura 2 – Trem de pouso auxiliar e parte inferior da carenagem do motor com danos. 
+O trem de pouso principal direito teve danos substanciais, e o esquerdo não teve 
+danos (Figura 3). 
+ 
+Figura 3 – Situação dos trens de pouso principais. 
+A asa esquerda teve danos leves em toda a sua estrutura e o bordo de ataque da 
+ponta da asa teve danos significativos (Figura 4).
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+7 de 18 
+ 
+Figura 4 – Asa direita danificada. 
+Devido ao impacto contra o solo, o motor da aeronave teve danos substanciais, e uma 
+das pás da hélice ficou empenada (Figura 5). 
+ 
+Figura 5 – Pá da hélice empenada. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+77:57 
+Totais, nos últimos 30 dias 
+06:20 
+Totais, nas últimas 24 horas 
+03:20 
+Neste modelo de aeronave 
+33:01 
+Neste modelo, nos últimos 30 dias 
+06:20 
+Neste modelo, nas últimas 24 horas 
+03:20 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+8 de 18 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube Biruta Escola de Aviação Civil, RS, em 2021. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PPR e estava com a habilitação de Avião Monomotor 
+Terrestre (MNTE) vigente. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Para operar a aeronave envolvida neste acidente, era requerida uma habilitação de 
+MNTE vigente. 
+De acordo com as informações contidas na CIV digital e no diário de bordo da 
+aeronave, constatou-se que o piloto atendia aos critérios estabelecidos na Seção 61.21, 
+Emenda nº 13, Subparte A, do Regulamento Brasileiro da Aviação Civil (RBAC) nº 61 – 
+Licenças, Habilitações e Certificados para Pilotos, referente à experiência recente, em 
+razão dos voos realizados nos últimos noventa dias anteriores. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 17276303, foi fabricada pela 
+Cessna Aircraft, em 1984, e estava inscrita na Categoria de Registro de Aeronave Privada 
+Serviços Aéreos Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 14OUT2022 pela 
+Organização de Manutenção (OM) Ícaro de Aviação Ltda., sediada no município de 
+Mirassol, SP, estando com cerca de 27 horas voadas após a inspeção. 
+A última inspeção mais abrangente da aeronave, do tipo “200 horas”, foi realizada em 
+18FEV2022 pela OM Fênix Aviação Ltda., estando com cerca de 71 horas voadas após a 
+inspeção. 
+Os procedimentos necessários para a emissão do CVA foram realizados em 
+05MAIO2022 pela OM Fênix Aviação Ltda., estando com cerca de 58 horas voadas após a 
+verificação. 
+O PR-COT era equipado com um motor Lycoming, modelo O-320-D2J, SN RL-18534-
+39E, de quatro cilindros, que funcionava com Aviation Gasoline (AvGas – gasolina de 
+aviação). O motor havia voado cerca de 575 horas desde a última revisão geral e não 
+possuía um controle de horas de voo total. 
+O motor era equipado com dois magnetos simples do tipo slick, os quais eram 
+responsáveis por alimentar as oito velas de ignição, sendo duas em cada cilindro. 
+Cada magneto alimentava uma vela por cilindro, ou seja, um magneto alimentava a 
+centelha das velas superiores e o outro a das velas inferiores. 
+Os magnetos eram geradores de corrente alternada que produziam a centelha 
+necessária na câmara de combustão, iniciando assim o processo de combustão no ciclo do 
+motor. Atrelado ao seu funcionamento, o sincronismo preciso dos magnetos
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+9 de 18 
+desempenhava um papel crucial no funcionamento eficiente e seguro de motores a 
+combustão. 
+Esse sincronismo dos magnetos era ajustado em relação ao ciclo de operação do 
+motor (admissão, compressão, combustão/expansão e exaustão) para garantir que a 
+centelha ocorresse no momento ideal, durante a fase de compressão. 
+Dessa forma, o “avanço da centelha” referia-se ao ajuste preciso do momento em que 
+a centelha era gerada nos cilindros do motor, em relação à posição do pistão, durante o 
+ciclo de compressão. Esse ajuste também era nomeado como calagem dos magnetos. Por 
+isso, era importante a calagem e o sincronismo dos magnetos, para que ambas as velas, 
+por cilindro, produzissem as centelhas de cada magneto ao mesmo tempo, gerando uma 
+queima mais eficiente. 
+Os motores a combustão operavam dentro de uma faixa específica de avanço de 
+centelha que era determinada por fatores como a taxa de compressão, o tipo de 
+combustível utilizado e as características específicas do projeto do motor, sendo, no caso 
+do PR-COT, definido pelo fabricante do motor, como 25° Before Top Dead Center (BTC – 
+antes do ponto morto superior). 
+A importância do sincronismo adequado dos magnetos residia na otimização do 
+momento 
+de 
+ignição, 
+garantindo 
+uma 
+queima 
+eficiente 
+do 
+combustível 
+e, 
+consequentemente, maximizando a potência do motor. 
+1.7. Informações meteorológicas. 
+A imagem do espectro infravermelho para o dia 04ABR2023 às 18h40min (UTC) 
+evidenciou a ausência de formações meteorológicas no horário e local da ocorrência 
+(Figura 6). 
+ 
+Figura 6 – Imagem do espectro infravermelho para o dia 04ABR2023 às 18h40min 
+(UTC). Fonte: Rede de Meteorologia do Comando da Aeronáutica. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+de SBCH, distante 2 NM do local do acidente, trazia as seguintes informações: 
+METAR SBCH 041800Z 27008KT 9999 FEW020 30/13 Q1014 
+De acordo com a mensagem, a visibilidade no horário da ocorrência era acima de 10 
+km e com poucas nuvens a 2.000 ft. O vento não apresentava grandes variações de 
+direção, com intensidade de até 8 kt e não havia a presença de chuva. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+10 de 18 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+De acordo com as evidências físicas do local dos destroços, a aeronave voava no 
+rumo 290°, quando efetuou pouso forçado em uma fazenda localizada no município de 
+Chapecó, SC, a cerca de 2 NM a noroeste de SBCH (Figura 7). 
+ 
+Figura 7- Trajetória da aeronave de SBCH até o momento do pouso de emergência. 
+O local compreendia um barranco de terra, com aclive no sentido do deslocamento da 
+aeronave e o relevo era predominantemente irregular. 
+O padrão dos destroços sugere que a aeronave estava com baixa velocidade 
+horizontal no momento do pouso. O impacto ocorreu em atitude cabrada e com inclinação 
+para a direita.  
+O trem de pouso principal direito tocou o solo primeiro, provocando danos 
+substanciais. Em seguida, o impacto do trem auxiliar fez com que parte dele penetrasse na 
+carenagem inferior do motor. 
+O padrão de deformação de uma das pás da hélice sugere que, no momento do 
+pouso, o motor da aeronave desenvolvia baixa potência. 
+Após o toque contra o solo, a aeronave percorreu cerca de 7 m, quando veio a capotar 
+e parar totalmente.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+11 de 18 
+ 
+Figura 8 – Local de parada total da aeronave. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho do tripulante. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Não houve evidência de que questões de ordem psicológica tenham afetado o 
+desempenho do tripulante. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+No dia 03MAIO2023, a Comissão de Investigação SIPAER realizou a análise do motor 
+da aeronave, onde foram observadas as seguintes discrepâncias. 
+Nos testes do sistema de ignição, o primeiro trabalho realizado foi a verificação da 
+calibração do ponto de ignição ideal. De acordo com a Service Instruction (SI – instrução 
+de serviço) n° 1443, Revisão S, emitida em 08DEZ2022 pela empresa Lycoming (Figura 9), 
+e a plaqueta de identificação do motor (Figura 10), o avanço da centelha para a calagem 
+dos magnetos era de 25° BTC.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+12 de 18 
+ 
+Figura 9 – IS n° 1443, Revisão S, de 08DEZ2022, com o valor do avanço da centelha 
+para a calagem dos magnetos. 
+ 
+Figura 10 – Em destaque, o valor do avanço da centelha para a calagem dos magnetos 
+na plaqueta do motor. 
+Para a verificação da calagem e do sincronismo dos magnetos, inicialmente foram 
+alinhadas a marca de referência da cremalheira do motor (25° BTC) e o furo de referência 
+do motor (Figura 11). Nessa posição, verificou-se que não houve o acendimento das luzes 
+“timing light”. 
+ 
+Figura 11 – Vista do alinhamento entre a marca de 25º na cremalheira e o furo de 
+referência do motor. 
+Entretanto, constatou-se que as luzes “timing light” acenderam, simultaneamente, 
+quando o avanço da centelha dos magnetos atingiu o valor de 32,5° BTC (Figura 12).
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+13 de 18 
+ 
+Figura 12 – Vista das luzes “timing light” acesas. 
+Após, foram inspecionadas as velas de ignição do motor. Conforme Figura 13, notou-
+se que as velas do cilindro número 1 apresentavam fuligem espessa na região de contato 
+com a câmara de combustão. As demais velas de ignição também apresentavam fuligem, 
+porém em camada menos espessa. 
+ 
+Figura 13 – Fuligem nas velas de ignição do motor. 
+Constatou-se também a presença de fuligem negra no interior da câmara de 
+combustão dos cilindros números 2, 3 e 4. No cilindro número 1, a presença de óleo 
+lubrificante na câmara de combustão impossibilitou a verificação da existência de fuligem. 
+Na sequência, foram realizados testes de centelhamento em ambos os magnetos. 
+Primeiro foi testado o magneto direito, no qual se constatou que ele apresentava 
+centelhamento de forma intermitente e que, quando produzia a centelha, ela era 
+insuficiente. 
+Constatou-se também que o magneto esquerdo estava inoperante, de forma que, em 
+todas as condições de ensaio as quais foi submetido, não foi observada a produção de 
+centelha. 
+A aeronave foi abastecida com AvGas e utilizava como óleo lubrificante do motor o 
+AeroShell Oil W100 Plus. Após o acidente, foram coletadas amostras do combustível e de 
+óleo do motor utilizados pela aeronave e foram encaminhadas para a realização de 
+análises.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+14 de 18 
+Os ensaios físico-químicos realizados nessas amostras constataram que o 
+combustível e o óleo do motor utilizados estavam de acordo com as suas especificações, 
+e não apresentaram indícios de contaminação. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+O voo em questão era operado segundo os requisitos do RBAC 91, EMD 03 – 
+Requisitos gerais de operação para aeronaves civis. 
+A rota pretendida, conforme plano de voo sob Visual Flight Rules (VFR – regras de 
+voo visual), previa a decolagem de SBCH às 20h30min (UTC), ascensão para o FL045 e, 
+após, proa de SSOE. 
+A decolagem ocorreu às 21h35min (UTC). O PIC reportou que, após a decolagem, 
+com cerca de um minuto de voo, a aeronave teve perda de potência no motor, o que obrigou 
+o piloto a realizar um pouso forçado em uma área de terra na região. O impacto ocorreu a 
+2 NM a noroeste de SBCH. 
+A aeronave estava dentro dos limites de peso e balanceamento. 
+1.19. Informações adicionais. 
+A seção 2 do Model 172 Series 1977 Thru 1986 Service Manual (SM – manual de 
+serviço), revisão 9, de 01AGO2020, que tratava sobre os limites de inspeções periódicas 
+das aeronaves modelo 172, estabelecia o seguinte: 
+ 
+Figura 14 – Tabela com a tarefa de check dos magnetos.  
+Fonte: Model 172 Series 1977 Thru 1986 Service Manual, Revisão 9, de 01AGO2020. 
+A Figura 14, em tradução livre, trazia as seguintes informações: 
+Motores: 
+A cada 100 horas: 
+Magnetos – Verifique as condições externas, a segurança, e os fios elétricos. Verifique 
+o avanço de centelha e a sincronização interna se a sincronização do motor necessitar de 
+ajustes. 
+Além disso, na categoria de inspeções especiais, havia a Inspeção Especial “I” no 
+SM citado, o qual também trazia as seguintes considerações: 
+Special Inspections Legends 
+[...] 
+I. 
+If timing to engine is within tolerance – plus zero degrees, minus two degrees, 
+internal timing will not require checking. [...] Model 172 with 0-320-D2J engine (1981
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+15 de 18 
+and ON), [...]: Check magnetos at first 100 hours, and every 100 hours thereafter or 
+each one year, whichever occurs first. 
+Tradução livre adaptada: 
+Legendas das Inspeções Especiais 
+[...] 
+I. 
+Se o avanço da centelha do motor estiver dentro da tolerância – mais zero graus, 
+menos dois graus, a sincronização interna não exigirá verificação. [...] Modelo 172 
+com motor 0-320-D2J (1981 em diante) [...]: Verifique os magnetos nas primeiras 
+100 horas e a cada 100 horas a partir de então ou a cada um ano, o que ocorrer 
+primeiro. 
+Não foi encontrado o cumprimento da Inspeção Especial “I”, como determinava o SM 
+da aeronave, dentro dos serviços realizados pela empresa, por ocasião da inspeção de 
+“200 horas”.  
+O RBAC 91, EMD 03, de 01JUL2021, fazia as seguintes considerações sobre os 
+serviços de manutenção em aeronaves: 
+SUBPARTE E 
+MANUTENÇÃO, MANUTENÇÃO PREVENTIVA E ALTERAÇÕES 
+91.403 Disposições gerais 
+(a) O operador ou, na falta deste, o proprietário de uma aeronave é o responsável 
+pela conservação dessa aeronave em condições aeronavegáveis, incluindo o 
+cumprimento do RBAC nº 39. 
+[...] 
+91.405 Manutenção requerida 
+Cada proprietário ou operador de uma aeronave: 
+(a) deve ter essa aeronave inspecionada segundo esta Subparte e deve, entre 
+inspeções obrigatórias, reparar discrepâncias que eventualmente apareçam, 
+conforme previsto no RBAC nº 43, exceto como previsto no parágrafo (c) desta 
+seção; 
+[...] 
+(c) deve tomar providências para que qualquer instrumento ou item de equipamento 
+inoperante, e que o parágrafo 91.213(d)(2) permita estar inoperante, seja reparado, 
+substituído, removido ou inspecionado na próxima inspeção requerida; e 
+[...]. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo privado sob VFR de SBCH para SSOE. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+Após a decolagem de SBCH, a aeronave manteve ascensão para o FL045, enquanto 
+curvava para a proa de SSOE. Com cerca de 1 minuto de voo, houve a perda de potência 
+do motor. 
+Depois de perceber a pane, o PIC efetuou pouso forçado em campo não preparado. 
+Durante o pouso, a aeronave capotou.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+16 de 18 
+O padrão dos destroços sugeriu que o impacto da aeronave contra o solo ocorreu em 
+uma atitude cabrada, com inclinação para a direita. No momento do toque, a aeronave 
+estava com baixa velocidade horizontal. 
+Os danos encontrados em uma das pás da hélice sugeriram que, no momento do 
+impacto, o motor estava desenvolvendo baixa potência. 
+Diante da análise dos destroços da aeronave e do relato do PIC, foram observados 
+indícios de mau funcionamento do grupo motopropulsor durante o voo. 
+Dessa forma, no dia 03MAIO2023, a Comissão de Investigação SIPAER realizou a 
+análise do motor da aeronave, na qual verificou que os magnetos estavam sincronizados, 
+porém com o avanço da centelha em 32,5° BTC, diferente do previsto em manual. 
+A operação do motor em questão, fora dos parâmetros previstos do avanço da 
+centelha, levou a uma pré-ignição da mistura ar/combustível dentro do cilindro, resultando 
+em uma combustão ineficiente e desequilibrada ao longo do ciclo. Dessa forma, essa 
+desregulagem contribuiu para uma perda geral de eficiência do motor, reduzindo seu 
+desempenho. 
+Além da calagem dos magnetos estar em desacordo com as especificações do 
+fabricante, foi constatado que o magneto direito estava centelhando de forma intermitente 
+e produzia centelha insuficiente. Constatou-se também que o magneto esquerdo estava 
+inoperante. 
+Outra evidência que corroborou o mau funcionamento dos magnetos era a presença 
+de fuligem negra nas velas de ignição e no interior da câmara de combustão dos cilindros 
+de número 2, 3 e 4. Esse foi um indicativo de que a queima da mistura ar/combustível não 
+estava acontecendo de modo correto. 
+A soma dessas discrepâncias resultou em uma perda de potência do motor em voo. 
+Da análise dos serviços de manutenção realizados, o SM do PR-COT estipulava que, 
+a cada 100 horas voadas pelo motor, deveria ser realizado, entre outros serviços, a 
+verificação do valor do avanço da centelha para a calagem dos magnetos (inspeção 
+especial “I”). Nessa mesma inspeção, seriam verificadas as condições de produção de 
+centelha por parte de ambos os magnetos. 
+A última atividade de manutenção da aeronave, na qual deveria ter sido conferido o 
+adequado cumprimento da Inspeção Especial “I”, foi a inspeção da aeronave do tipo “200 
+horas”, realizada pela OM Fênix Aviação Ltda., em 19FEV2022. 
+Desde a atividade de manutenção citada até a data do acidente, a aeronave havia 
+voado cerca de 73 horas. Entretanto, não foi encontrado, dentro dos serviços realizados 
+pela empresa, por ocasião da inspeção de “200 horas”, o cumprimento da Inspeção 
+Especial “I”, como determinava o SM da aeronave. Dessa forma, não foi possível confirmar 
+se o serviço foi realmente realizado. 
+Além disso, por ocasião do cumprimento dos procedimentos para a revalidação do 
+CVA, que foram realizados em 05MAIO2022 também pela OM Fênix Aviação Ltda., deveria 
+ter sido verificado o cumprimento, por parte da OM, da Inspeção Especial “I”. Porém, não 
+foram encontrados, dentro das cadernetas de manutenção da aeronave, quaisquer 
+registros que comprovassem a realização de tal inspeção por parte da empresa. 
+A ausência de registro de execução da Inspeção Especial “I”, por ocasião da 
+realização da inspeção de “200 horas”, bem como a aprovação do CVA da aeronave sem 
+o cumprimento da Inspeção Especial “I”, evidenciaram não conformidades nos serviços de 
+manutenção prestados pela OM Fênix Aviação Ltda.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+17 de 18 
+Tais fatos demostraram também não conformidades de supervisão, por parte da OM 
+citada, em assegurar a realização dos serviços de manutenção da aeronave comentados 
+anteriormente. 
+Verificou-se, ainda, não conformidades por parte do operador da aeronave, em 
+assegurar o cumprimento total das atividades de manutenção previstas no calendário de 
+manutenção da empresa fabricante da aeronave. 
+Por fim, constatou-se que, o mau funcionamento dos magnetos, bem como a sua 
+operação com o valor do avanço da centelha em desacordo com o manual do fabricante da 
+aeronave, contribuiu para a perda de potência do motor durante o voo em questão. 
+As discrepâncias encontradas se deram devido às não conformidades das atividades 
+de manutenção mencionadas, bem como às falhas, por parte do operador, em operar a 
+aeronave sem assegurar o correto cumprimento do seu calendário de manutenção, 
+conforme estipulava o RBAC 91, EMD 03, de 01JUL2021. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação de MNTE vigente; 
+a) o PIC estava qualificado para a realização do voo; 
+b) a aeronave estava com o CVA válido; 
+c) a aeronave estava dentro dos limites de peso e balanceamento; 
+d) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+e) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+f) após a decolagem de SBCH, com cerca de um minuto de voo, houve a perda de 
+potência do motor; 
+g) o PIC realizou pouso forçado em campo não preparado; 
+h) na análise do motor, foi identificado que o valor do avanço da centelha estava fora 
+dos limites previstos no manual do fabricante da aeronave, que havia inoperância do 
+magneto esquerdo e um mau funcionamento do magneto direito; 
+i) não foram observados nos registros das cadernetas de manutenção, o cumprimento 
+da Inspeção Especial “I” do SM da aeronave, por ocasião da realização da inspeção 
+de 200 horas; 
+j) não foram observados nos registros das cadernetas de manutenção o cumprimento 
+da Inspeção Especial “I” do SM da aeronave, durante os procedimentos para a 
+revalidação do CVA; 
+k) a aeronave teve danos substanciais; e 
+l) o PIC saiu ileso e o passageiro sofreu lesões leves. 
+3.2. Fatores contribuintes. 
+- Manutenção da aeronave – contribuiu. 
+O não cumprimento da Inspeção Especial “I”, por ocasião da inspeção de 200 horas, 
+e a aprovação do último CVA da aeronave sem a confirmação de sua realização, 
+evidenciaram não conformidades nos serviços de manutenção por parte da OM.
+
+A-060/CENIPA/2023 
+ 
+PR-COT 
+04ABR2023 
+ 
+18 de 18 
+Além disso, verificou-se, ainda, falhas, por parte do operador da aeronave, em 
+assegurar o cumprimento total das atividades de manutenção previstas no calendário de 
+manutenção da empresa fabricante. 
+- Supervisão gerencial – contribuiu. 
+Foram identificadas não conformidades de supervisão nos serviços realizados pela 
+OM Fênix Aviação Ltda., em razão da inspeção de 200 horas sem o cumprimento da 
+Inspeção Especial “I” e a aprovação do último CVA da aeronave sem a confirmação de sua 
+realização. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-060/CENIPA/2023 – 01                                            Emitida em: 14/10/2026 
+Atuar junto à Fênix Aviação Ltda., visando assegurar que seja adotado um mecanismo 
+efetivo do controle das atividades de manutenção executadas pela empresa, notadamente 
+no que se refere ao cumprimento integral dos requisitos para revalidação de CVA. 
+A-060/CENIPA/2023 – 02                                            Emitida em: 14/10/2026 
+Divulgar os ensinamentos obtidos na presente investigação às Organizações de 
+Manutenção certificadas no modelo Cessna 172, a fim de que seja reforçada a aderência 
+às práticas de manutenção previstas pelo fabricante. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 14 de outubro de 2026.

@@ -1,0 +1,509 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+26JAN2023 
+- 
+11:38 (UTC) 
+ 
+SERIPA IV 
+ 
+A-014/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[ARC] CONTATO ANORMAL COM A PISTA 
+[F-POST] FOGO/FUMAÇA (PÓS-IMPACTO) 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO DE AMERICANA 
+(SDAI) 
+ 
+AMERICANA 
+ 
+SP 
+ 
+22°45’19”S 
+047°16’05”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PU-ATZ 
+ 
+TRIKE ÍCAROS 
+ 
+ADVENTURE 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+LOOPING ESCOLA DE AVIACAO LEVE LTDA. – ME 
+ 
+PRI 
+ 
+INSTRUÇÃO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+2 
+- 
+2 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+2 
+- 
+2 
+- 
+- 
+- 
+  
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+X 
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+2 de 11 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Fazenda Vale Eldorado – Dr. José de Aguiar Leme 
+(SDVH), Bragança Paulista, SP, por volta das 10h35min (UTC), com destino ao Aeródromo 
+de Americana (SDAI), Americana, SP, a fim de realizar voo de instrução, com um piloto em 
+instrução e um Instrutor (IN) a bordo. 
+Durante o arredondamento para Touch-and-Go-Landing (TGL – toque e arremetida), 
+ocorreu a abrupta colisão contra a pista, que levou ao capotamento e, posterior, incêndio 
+da aeronave. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro dos destroços durante a ação inicial de investigação. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando), que era o instrutor do voo, possuía o 
+Certificado de Piloto Aerodesportivo (CPA) e estava com as habilitações de Aeronave 
+Aerodesportiva Pendular Terrestre (AAPT) e de Instrutor de Voo de Aeronave Leve 
+Esportiva (ICPA) vigentes. 
+Ele realizou o curso de Aeronave Pendular na Escola de Aviação Desportiva Ícaros 
+(EADI) Ltda., Mairiporã, SP, em 1988. A sua Caderneta Individual de Voo (CIV) digital 
+registrava um total de 1.708 horas e 45 minutos. O piloto informou, ainda, que possuía cerca 
+de 12.800 horas totais de voo, sendo 1.803 delas no modelo de aeronave de que trata este 
+relatório. 
+O Regulamento Brasileiro da Aviação Civil nº 61, Emenda nº 13, vigente à época da 
+ocorrência, em sua seção 61.31, determinava que: 
+Todo titular de uma licença de piloto ou Certificado de Piloto Aerodesportivo (CPA) 
+deve registrar na sua CIV suas atividades de voo realizadas em aeronaves e em 
+Flight Simulation Training Device (FSTD) qualificados e aprovados pela ANAC; 
+Cada piloto deverá registrar as seguintes informações referentes ao voo e/ou 
+sessão de instrução de voo realizada: 
+[...] 
+(d) É da responsabilidade de cada piloto manter atualizados seus registros de voo, 
+bem como a veracidade de seu conteúdo.
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+3 de 11 
+A aeronave era operada pelo PIC desde 2019 e, com base nos registros de sua CIV 
+digital, constatou-se que ele estava qualificado e possuía experiência no tipo de voo. 
+O piloto em instrução possuía a licença de Piloto Privado – Avião (PPR), obtida em 
+1976. Ele estava realizando a sua adaptação em AAPT para aquisição do CPA, sendo o 
+voo da ocorrência o seu sexto voo de instrução nesse modelo de aeronave, tendo realizado 
+7 horas e 45 minutos de voo, com 20 pousos no modelo que trata este relatório. 
+Ambos os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes. 
+Após a checagem das evidências, foi verificado que os pilotos atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. 
+1.3. Informações acerca da aeronave 
+Tratava-se de uma Aeronave Leve Esportiva (ALE) Especial, um modelo Adventure, 
+de Serial Number (SN – número de série) ALE-45022, fabricada pela Trike Ícaros Indústria 
+Aeronáutica Ltda., em 2018. Era do tipo pendular e estava inscrita na categoria de Aeronave 
+Privada Instrução (PRI). 
+A aeronave estava com o Certificado de Aeronavegabilidade Especial para Aeronave 
+Leve Esportiva (CEALE) válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+O PU-ATZ possuía um Electronic Flight Instrument System (EFIS – sistema eletrônico 
+de instrumentos de voo) que possibilitava a extração dos dados e a identificação do perfil 
+de voo. Contudo, devido ao incêndio pós-impacto contra o solo, todos os dados foram 
+perdidos. 
+Conforme Manual de Operação da Aeronave, os trikes são ultraleves pendulares, 
+divididos basicamente em três células: célula asa, célula triciclo e célula motopropulsora 
+(Figura 2). 
+ 
+Figura 2 – Partes de uma aeronave trike.  
+Fonte: Manual de Operação Trike Ícaros. 
+Conforme o manual, as asas de um ultraleve pendular dividem-se em duas partes: 
+estrutura e velame. As partes estruturais são, essencialmente, a leading edge (bordos de 
+ataque), a cross bar (barra transversal), a quilha central e o trapézio/barra de comando 
+(Figura 3).
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+4 de 11 
+ 
+Figura 3 – Partes estruturais da asa de uma aeronave pendular. 
+Fonte: Manual de Operação Trike Ícaros. 
+Em termos de controles de voo, o manual citava que o aerofólio de um trike tem um 
+Centro de Pressão (CP) mais à frente se comparado ao do avião, uma característica das 
+asas que minimizam momentos negativos e quedas de nariz. No trike, o Centro de 
+Gravidade (CG) fica atrás do CP, enquanto nas aeronaves de asa fixa convencionais 
+geralmente ocorre o contrário, ou seja, o CP fica atrás do CG. 
+Para controlar a arfagem de uma aeronave tradicional, normalmente se utiliza 
+comandos de profundor. Para o trike, os movimentos em torno do eixo lateral são 
+controlados através do deslocamento do CG, que ocorre por meio da atuação na barra de 
+comando. Quanto à relação de tais comandos com a velocidade, o manual citava: 
+Para aumentarmos a velocidade puxamos a barra para trás fazendo com que o nariz 
+da asa abaixe; isto diminuirá o ângulo de ataque e o CG irá se mover para frente 
+permitindo que a asa acelere. 
+Para diminuirmos a velocidade faremos o procedimento contrário, dosando também 
+a rotação do motor nos dois casos. 
+Destaca-se que a aeronave possuía a capacidade de ser controlada a partir de ambos 
+os postos de pilotagem, o que se fazia por meio de um extensor conectado ao trapézio. 
+O manual citava que havia um sistema de amortecimento no trem principal e que havia 
+um trem dianteiro, por meio do qual a aeronave era direcionada no solo, durante as fases 
+de solo. Também nesse trem dianteiro situavam-se os pedais de acelerador, do lado direito, 
+e de freio, do lado esquerdo (Figura 4). 
+ 
+Figura 4 – Vista frontal do trem de pouso, destacando-se o trem dianteiro e os comandos 
+nele acoplados. 
+Fonte: adaptado do Manual de Operação da Aeronave.
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+5 de 11 
+Ao ingressar no tráfego para pouso, o manual previa que o piloto se certificasse de 
+que os comandos do trem dianteiro estivessem livres e alinhados. 
+1.4. Exames, testes e pesquisas 
+Tendo em vista o estado final dos destroços, não foi possível realizar exames, testes 
+ou pesquisas nos componentes da aeronave. 
+1.5. Informações meteorológicas 
+Não havia Meteorological Aerodrome Report (METAR – reporte meteorológico de 
+aeródromo) disponível no aeródromo em que se deu a ocorrência. 
+Por meio dos relatos do IN, de observadores e dos registros gravados por câmera de 
+monitoramento de SDAI, constatou-se que as condições meteorológicas estavam acima 
+das mínimas para a realização do voo (Figura 5). 
+ 
+Figura 5 – Câmera de monitoramento de SDAI no momento do pouso do PU-ATZ. 
+1.6. Informações operacionais 
+Tratava-se de um voo de instrução conduzido conforme o Regulamento Brasileiro da 
+Aviação Civil (RBAC) nº 141, Emenda nº 03, que estabelecia os Requisitos Operacionais 
+para os Centros de Instrução de Aviação Civil (CIAC).  
+Os pilotos planejaram realizar um TGL e, após isso, novo tráfego para pouso final. Ao 
+realizar a aproximação sobre a pista para o TGL, o piloto em instrução estava nos 
+comandos de voo, sendo monitorado e orientado pelo IN. 
+Ao iniciar o arredondamento para se colocar em trajetória paralela com o solo e, assim, 
+diminuir a razão de afundamento, o instruendo deveria contrariar a tendência de queda da 
+aeronave (ocasionada pela diminuição da velocidade aerodinâmica) com a aplicação dos 
+comandos no sentido a cabrar da aeronave (aumentar o ângulo de ataque), ocasionando a 
+dissipação gradativa de energia até o toque no solo. 
+As fichas de avaliação dos voos realizados pelo piloto em instrução foram assinadas 
+em data posterior ao acidente. Em que pese os comentários sobre os treinamentos de 
+pousos realizados nas instruções pregressas, não foram registradas quaisquer tendências 
+ou dificuldades específicas. No voo anterior ao acidente, ele obteve grau “4”, em uma escala 
+de 1 a 5, o que correspondia a um voo considerado “bom”. 
+Por meio da ficha relativa ao voo do acidente, contudo, registrou-se que houve uma 
+atuação de comandos contrária ao preconizado no manual de operação da aeronave 
+(Figura 6).
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+6 de 11 
+ 
+Figura 6 – Ficha de avaliação do voo do acidente. 
+Imagens registradas pela câmera de monitoramento de SDAI tornaram possível a 
+visualização dos fatos narrados pelo IN na ficha de voo (Figura 7).  
+ 
+Figura 7 – Frames obtidos com a filmagem da câmera de monitoramento do aeródromo. 
+De acordo com a Figura 7, nos momentos 1 e 2, a aeronave seguia trajetória de voo 
+compatível com uma aproximação para o pouso. Do momento 3 para o 4, deveria ocorrer 
+a degradação de energia cinética e a constante aproximação com o solo, aumentando-se 
+a atitude da asa e empurrando-se a barra de comando. No entanto, o que houve foi uma 
+queda abrupta da atitude da asa, que colidiu contra o solo (momento 5). Em seguida, a 
+aeronave capotou (momento 6) e, instantaneamente, incendiou-se (momentos 7 e 8). 
+Cabe destacar que, conforme relato do IN, o capotamento deveu-se também ao 
+inadequado posicionamento do trem dianteiro, que havia sido deixado “para a direita” após 
+uma correção de vento. 
+Nesse tipo de aeronave, os comandos de atitude de voo eram invertidos quando 
+comparados com os usuais da maioria dos aviões. Normalmente, em uma aeronave 
+tradicional, quando se deseja cabrar, puxa-se o manche para trás. De forma análoga, para 
+picar, a atitude da aeronave é reduzida, devendo-se empurrar o manche para a frente. 
+Sendo assim, de forma usual, o pouso é executado trazendo o manche para trás, ou seja, 
+puxando-se os comandos. 
+O Manual de Operação do Trike, edição 7.3, página 17-12, abordava os pormenores 
+da execução de um pouso (Figura 8).
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+7 de 11 
+ 
+Figura 8 – Extrato do Manual de Operação da aeronave, edição 7.3, pág. 17-12. 
+Dessa forma, para um pouso bem-sucedido, o piloto em comando deveria “empurrar” 
+a barra de comando (Figura 9), procedimento inverso ao que se praticava em aeronaves 
+de asa fixa tradicionais. 
+ 
+Figura 9 – Comandos de voo do trike. 
+Fonte: Manual de Operação Trike Ícaros. 
+A Looping Escola de Aviação Leve Ltda., operadora da aeronave, estava em processo 
+de certificação junto à Agência Nacional de Aviação Civil (ANAC) para atuar como CIAC, 
+com sede em Atibaia, SP. 
+O escopo da Escola era instrução de voo de aerodesporto, categoria Light Sport 
+Aircraft (LSA – aeronave leve esportiva). O instruendo, ao terminar o curso, recebia o 
+Certificado de Piloto Aerodesportivo (CPA). 
+Em seu Regimento Interno, na seção “Programa de Instrução para Aerodesportivos”, 
+estava previsto o programa de instrução prática. Ao se analisar a Missão – 06 Duplo 
+Comando (DC), constatou-se que estava previsto que o instrutor realizasse o pouso, 
+conforme Figura 10.
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+8 de 11 
+ 
+Figura 10 – Missão 06 DC. 
+Fonte: Regimento Interno da Escola. 
+Contudo, no momento do acidente, quem estava nos comandos de voo para a 
+realização do pouso era o piloto em instrução, indo de encontro ao previsto nos 
+regulamentos da organização. 
+Ainda, sobre o Curso de Formação, era o terceiro dia consecutivo que o piloto em 
+instrução estava sendo instruído. Todos os voos anteriores ocorreram com o mesmo IN e 
+todos na localidade de SDVH. 
+1.7. Informações adicionais 
+O Aeródromo SDAI era público, operava sob Visual Flight Rules (VFR – regras de voo 
+visual) em período diurno e não possuía Serviço de Informação de Voo ou Controle de 
+Tráfego Aéreo. A pista era de asfalto, com cabeceiras 12/30, dimensões 1.100 m x 18 m e 
+elevação de 2.005 pés. 
+Após o acidente, diversas pessoas que se encontravam nos hangares do aeródromo 
+deslocaram-se até o local para auxiliar na remoção dos pilotos e tentar conter o fogo. 
+Enquanto a retirada dos pilotos ocorreu de maneira exitosa, os extintores portáteis não 
+foram suficientes para conter o incêndio, que consumiu toda a aeronave antes que o 
+Serviço de Combate a Incêndio chegasse ao local. 
+2. ANÁLISE 
+Os pilotos atendiam aos requisitos regulamentares, estando, portanto, qualificados 
+para a realização do voo. 
+No entanto, o piloto em instrução encontrava-se em sua sexta missão de adaptação 
+para a habilitação AAPT, acumulando pouco mais de 7 horas de voo no modelo Adventure. 
+Essa transição entre categorias de aeronaves exigia a superação de reflexos motores 
+previamente estabelecidos, visto que a lógica de atuação dos comandos de voo em 
+aeronaves pendulares era inversa àquela observada em aviões tradicionais. 
+Enquanto em aviões o arredondamento para o pouso era executado trazendo-se o 
+manche para trás, no trike, o procedimento requeria que o piloto empurrasse a barra de 
+comando progressivamente à frente para aumentar o ângulo de ataque e reduzir a razão 
+de afundamento. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo.
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+9 de 11 
+No momento da aproximação para o TGL, o piloto em instrução estava nos comandos 
+de voo sob o monitoramento do IN. Durante a fase de arredondamento, constatou-se que 
+ele agiu de forma contrária ao preconizado pelo Manual de Operação da Aeronave. 
+Ao invés de aplicar o comando de empurrar a barra para iniciar o planeio paralelo ao 
+solo, ele manteve a barra puxada, o que resultou em uma atitude picada. Essa falha na 
+aplicação de comandos foi determinante para o desfecho, pois a manutenção de uma 
+atitude descendente a baixa altura impediu a dissipação adequada da energia cinética e 
+levou à colisão abrupta contra a pista. 
+Somou-se a isso um julgamento de pilotagem inadequado por parte do instruendo 
+que, diante da instabilidade e numa tentativa de corrigir uma rajada lateral, aplicou potência 
+e cruzou o trem dianteiro para a direita, na tentativa de corrigir uma rajada lateral de vento, 
+agravando a perda de controle e resultando no capotamento seguido de incêndio. 
+O cruzamento do trem dianteiro, por sua vez, deveu-se à própria aplicação de 
+potência, uma vez que o comando correspondente se encontrava acoplado à pedaleira da 
+direita. 
+A condução da instrução apresentou discrepâncias em relação aos padrões 
+estabelecidos pela Escola. O Regimento Interno da instituição, especificamente na Missão 
+-06 DC, previa que o pouso fosse executado integralmente pelo IN. 
+Ao permitir que o piloto em instrução com experiência limitada realizasse o 
+arredondamento e o toque em um aeródromo diferente do habitual, constatou-se uma falha 
+no planejamento do voo e na própria instrução, pois os objetivos e as limitações da missão 
+não foram observados.  
+O IN, dotado de considerável experiência em voos desse tipo, não interveio 
+oportunamente nos comandos para corrigir a trajetória ou assumir o controle da aeronave 
+antes do impacto. 
+A decisão de delegar o pouso ao piloto em instrução em uma missão que não previa 
+essa prática apontou para a possibilidade de que a Escola não estivesse mantendo 
+adequada supervisão e controle sobre o cumprimento dos perfis de treinamento 
+estabelecidos em seu próprio manual. 
+Essa quebra da doutrina de cabine fragilizou as barreiras de defesa pré-estabelecidas 
+para aquela missão, uma vez que o instruendo ainda não possuía a consolidação dos 
+reflexos motores necessários para gerenciar as particularidades aerodinâmicas da 
+aeronave pendular em uma fase de voo com reduzida margem de erro, como o 
+arredondamento para o pouso. 
+Além disso, a coordenação de cabine apresentou-se ineficiente, visto que não houve 
+uma atuação proativa do IN para antecipar ou mitigar o erro de aplicação de comandos 
+cometido pelo piloto em instrução. 
+A ausência de uma supervisão mais estreita e a inexistência de uma transferência de 
+comando em tempo oportuno permitiram que a atitude picada e a aplicação inadvertida de 
+potência se mantivessem até o contato abrupto com a pista. 
+Assim, a inobservância dos protocolos de treinamento vigentes somou-se à falha no 
+monitoramento do voo e na não intervenção nos controles, que consolidaram o cenário de 
+capotamento no solo da aeronave, sendo esta consumida pelo incêndio pós-impacto. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) os pilotos estavam com os CMA vigentes;
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+10 de 11 
+b) o IN estava com as habilitações AAPT e ICPA vigentes; 
+c) o IN estava qualificado e possuía experiência no tipo de voo; 
+d) o piloto em instrução estava realizando sua adaptação em AAPT para aquisição do 
+CPA; 
+e) a aeronave estava com o CEALE válido; 
+f) a aeronave estava dentro dos limites de peso e balanceamento; 
+g) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+h) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+i) a aeronave decolou de SDVH com destino a SDAI para realizar um voo de instrução; 
+j) o voo não foi realizado conforme previsto no Regimento Interno da Escola; 
+k) o piloto em instrução era quem atuava nos comandos de voo no momento do pouso 
+para o TGL; 
+l) durante o arredondamento para TGL, ocorreu a abrupta colisão contra a pista 
+seguida de incêndio da aeronave; 
+m) a aeronave ficou destruída; e 
+n) os pilotos sofreram lesões leves. 
+3.2 Fatores Contribuintes 
+- Aplicação de comandos – contribuiu; 
+- Coordenação de cabine – contribuiu; 
+- Instrução – contribuiu; 
+- Julgamento de pilotagem – contribuiu; 
+- Planejamento de voo – contribuiu; e 
+- Supervisão gerencial – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-014/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 17/09/2026 
+Divulgar os ensinamentos obtidos nesta investigação à Looping Escola de Aviação Ltda, 
+com vistas ao aprimoramento dos voos de instrução e ao adequado gerenciamento de 
+riscos.
+
+A-014/CENIPA/2023 
+ 
+PU-ATZ 
+26JAN2023 
+ 
+11 de 11 
+A-014/CENIPA/2023 – 02  
+ 
+ 
+ 
+                    Emitida em: 17/09/2026 
+Divulgar os ensinamentos obtidos nesta investigação aos Centros de Instrução de Aviação 
+Civil (CIAC) que ministram curso para obtenção do Certificado de Piloto Desportivo (CPA) 
+para operar Aeronaves Leves Esportivas pendulares, buscando alertar os instrutores de 
+voo quanto aos riscos específicos inerentes à operação, notadamente nas fases de 
+adaptação de pilotos oriundos de aeronaves de asa fixa. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 17 de setembro de 2026.

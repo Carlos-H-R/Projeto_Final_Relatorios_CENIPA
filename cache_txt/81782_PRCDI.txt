@@ -1,0 +1,674 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-111/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-CDI 
+MODELO: 
+152 
+DATA: 
+14JUL2023
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+2 de 18 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+3 de 18 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-CDI, modelo 
+152, ocorrido em 14JUL2023, tipificado como “[FUEL] Combustível”. 
+Durante o voo, já tendo iniciado a descida, houve uma falha do motor e a aeronave 
+realizou pouso forçado em campo não preparado. 
+A aeronave teve danos substanciais. 
+O Instrutor (IN) sofreu lesões leves e o piloto em instrução saiu ileso.  
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação da aeronave e do motor.
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+4 de 18 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 8 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 8 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ...................................................................................... 10 
+1.8. Auxílios à navegação. ................................................................................................. 11 
+1.9. Comunicações. ............................................................................................................ 11 
+1.10. Informações acerca do aeródromo. ........................................................................... 11 
+1.11. Gravadores de voo. ................................................................................................... 11 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 11 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 13 
+1.13.1. Aspectos médicos. ................................................................................................ 13 
+1.13.2. Informações ergonômicas..................................................................................... 13 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 13 
+1.14. Informações acerca de fogo. ..................................................................................... 13 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 13 
+1.16. Exames, testes e pesquisas. ..................................................................................... 13 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 14 
+1.18. Informações operacionais. ........................................................................................ 14 
+1.19. Informações adicionais. ............................................................................................. 15 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 16 
+3.1. Fatos. .......................................................................................................................... 17 
+3.2. Fatores contribuintes. .................................................................................................. 17
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+5 de 18 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    152 
+Operador: 
+Matrícula: PR-CDI 
+EVALE – Escola de Aviação Civil 
+Fabricante:  Cessna Aircraft 
+Ocorrência 
+Data/hora: 14JUL2023 – 18:30 (UTC) 
+Tipo(s):  
+Local:  União da Vitória 
+[FUEL] Combustível   
+Lat. 26°13’47”S 
+Long. 051°04’18”W 
+Município – UF: União da Vitória – PR 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Asas de Balsa Nova (SJPR), Balsa Nova, PR, com 
+destino ao Aeródromo José Cleto (SSUV), União da Vitória, PR, por volta das 15h30min 
+(UTC), a fim de realizar voo de instrução para a obtenção da habilitação de Instrutor de Voo 
+– Avião (INVA), com um Instrutor (IN) e um piloto em instrução a bordo. 
+Com cerca de três horas de voo, durante o início da descida para pouso, houve uma 
+falha do motor e, em seguida, a aeronave realizou um pouso forçado. 
+ 
+Figura 1 – Vista da aeronave após a parada total. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+- 
+- 
+Ilesos 
+1 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. Parte da asa direita rompeu-se do restante da 
+estrutura (Figuras 2 e 3).
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+6 de 18 
+ 
+Figura 2 – Parte da asa direita da aeronave. 
+ 
+Figura 3 – Parte da asa direita que se desprendeu da sua estrutura. 
+O trem de pouso auxiliar flexionou-se para trás, no eixo longitudinal da aeronave 
+(Figura 4). 
+ 
+Figura 4 – Trem de pouso auxiliar da aeronave. 
+As pás da hélice e o motor tiveram danos leves. Porém, a carenagem do motor teve 
+danos substanciais (Figura 5).
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+7 de 18 
+ 
+Figura 5 – Nariz da aeronave. 
+1.4. Outros danos. 
+Um cabo de transmissão de energia elétrica, instalado em um poste que ficava 
+localizado na lateral da rua onde houve o pouso forçado, rompeu após o contato com a asa 
+esquerda da aeronave (Figura 6). 
+ 
+Figura 6 – Cabo de transmissão de energia elétrica rompido. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+IN 
+Piloto em 
+instrução 
+Totais 
+836:46 
+165:20 
+Totais, nos últimos 30 dias 
+18:16 
+04:00 
+Totais, nas últimas 24 horas 
+00:00 
+00:00 
+Neste modelo de aeronave 
+662:40 
+165:20 
+Neste modelo, nos últimos 30 dias 
+11:10 
+04:00 
+Neste modelo, nas últimas 24 horas 
+00:00 
+00:00 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital dos pilotos. 
+1.5.2. Formação. 
+O IN realizou o curso de Piloto Privado – Avião (PPR) no Aeroclube de Pará de Minas, 
+MG, em 2012, e obteve a licença de Piloto Comercial – Avião (PCM) na Escola de Aviação 
+Civil (EAC) Aerocon, PR, em 2013.
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+8 de 18 
+O piloto em instrução realizou o curso de PPR na EVALE – Escola de Aviação Civil, 
+localizada no município de Balsa Nova, PR, em 2021, e obteve a licença de PCM em 2022. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O IN possuía a licença de PCM e estava com as habilitações de Avião Monomotor 
+Terrestre (MNTE), Avião Multimotor Terrestre (MLTE) e INVA vigentes. 
+O piloto em instrução possuía a licença de PCM e estava com as habilitações de 
+MNTE e Voo por Instrumentos – Avião (IFRA) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Em abril de 2022, o piloto em instrução iniciou a fase prática do curso para obter a 
+habilitação de INVA na EVALE e estava cumprindo o 23º voo de instrução do curso, de um 
+total de 24 previstos. 
+Os registros da CIV eletrônica indicaram que o IN e o piloto em instrução atendiam 
+aos critérios estabelecidos na seção 61.21, Emenda nº 14, Subparte A, do Regulamento 
+Brasileiro da Aviação Civil (RBAC) nº 61, referente à experiência recente, em razão dos 
+voos realizados nos últimos noventa dias anteriores ao acidente. 
+Os pilotos estavam qualificados e possuíam experiência no tipo de voo. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 15285774, foi fabricada pela 
+Cessna Aircraft, em 1983, e estava inscrita na Categoria de Registro de Aeronave Privada-
+Instrução (PRI). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “200 horas”, foi realizada em 03JUN2023 pela 
+Organização de Manutenção (OM) EVALE Service Center, localizada no município de 
+Palmeira, PR, estando com 32 horas e 55 minutos voados após a inspeção. 
+O PR-CDI era equipado com um motor Lycoming, modelo O-235-L2C, SN L-14866-
+15, de quatro cilindros, que funcionava com Aviation Gasoline (AvGas – gasolina de 
+aviação) e possuía um total de 7.632 horas de operação. 
+A última inspeção no motor, do tipo “100 horas”, foi realizada em 03JUL2023 por 
+mecânico de manutenção aeronáutica devidamente habilitado pela Agência Nacional de 
+Aviação Civil (ANAC), no município de Balsa Nova, PR, estando com 10 horas e 51 minutos 
+voados após a inspeção. 
+A última revisão geral no motor foi realizada em 19AGO2022 pela OM LOG Motores 
+Aeronáuticos, sediada no município de Ponta Grossa, PR, estando com 827 horas e 9 
+minutos voados após a inspeção. 
+O motor era carburado, refrigerado a ar e com sistema de lubrificação por cárter 
+úmido. Na sua parte frontal, eram instalados um motor de arranque, um alternador e um 
+radiador de óleo. Na parte traseira do motor, eram montados dois magnetos e um filtro de 
+óleo de fluxo total. 
+O controle de potência do motor era feito por um manete, localizado na parte central 
+inferior do painel de instrumentos da aeronave. O manete operava de maneira 
+convencional: quando estivesse totalmente à frente, a potência seria máxima e, quando 
+estivesse totalmente atrás, a potência seria mínima. Uma trava de fricção, que era um disco
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+9 de 18 
+serrilhado redondo, ficava localizada na base do manete. Para operá-lo era preciso girar a 
+trava no sentido horário para aumentar a fricção ou no sentido anti-horário para reduzir a 
+fricção. 
+O controle de mistura era feito por meio de um manete, localizado à direita do manete 
+de potência. Era um botão vermelho, com pontas elevadas ao redor da circunferência. A 
+posição rica era totalmente à frente e a posição de corte totalmente para trás. Para 
+pequenos ajustes, o manete podia ser movido para frente, girando-o no sentido horário ou 
+para trás, girando-o no sentido anti-horário. Para ajustes rápidos ou grandes, podia ser 
+movido para frente ou para trás, pressionando o botão de trava na sua extremidade e, em 
+seguida, posicionando-o na posição desejada (Figura 7). 
+ 
+Figura 7 – Manetes de potência e de combustível localizados no painel de instrumentos. 
+A aeronave era equipada com um sistema de combustível com capacidade para 98 
+litros totais, sendo 92 litros utilizáveis, composto por dois tanques de combustível ventilados 
+(um em cada asa), uma válvula de corte de combustível, um filtro de combustível, um primer 
+manual e um carburador (Figura 8).
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+10 de 18 
+ 
+Figura 8 – Esquema do sistema de combustível da aeronave. 
+Os tanques de combustível eram interligados e supriam o motor da aeronave por 
+gravidade. 
+Saindo dos tanques, o combustível seguia para uma válvula seletora, localizada no 
+assoalho da cabine de comando, entre os bancos dos pilotos. Se a válvula fosse 
+posicionada na posição ON, o combustível passaria por um filtro antes de chegar ao 
+carburador. Com a válvula em OFF, o fluxo de combustível seria interrompido.  
+Fazia parte do sistema de ventilação uma linha que conectava os tanques. O tanque 
+esquerdo era ventilado por um respiro, que ficava abaixo do bordo de ataque da asa 
+esquerda. O tanque direito era ventilado por uma tampa localizada na sua parte superior. 
+O sistema de combustível era equipado com válvulas de dreno. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo Aeroporto Regional de Guarapuava – Tancredo Thomás de 
+Faria (SSGG), Guarapuava, PR, distante, aproximadamente, 50 NM do local do acidente, 
+traziam as seguintes informações: 
+METAR SSGG 141800Z 06010KT 030V090 CAVOK 13/04 Q1020 
+METAR COR SSGG 141900Z 06006KT 350V100 CAVOK 13/05 Q1020 
+Verificou-se que às 18h00min (UTC), em SSGG, a visibilidade estava acima de 10 km 
+e sem nuvens, com vento de 10 kt de intensidade, temperatura de 13°C e ponto de orvalho
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+11 de 18 
+de 4°C. Às 19h00min (UTC), em SSGG, as condições de temperatura mantiveram-se 
+praticamente as mesmas. 
+A imagem do espectro infravermelho para o dia 14JUL2023, às 18h20min (UTC), 
+evidenciou a ausência de formações meteorológicas no horário e local da ocorrência 
+(Figura 9). 
+ 
+Figura 9 – Imagem do espectro infravermelho para o dia 14JUL2023 às 18h20min (UTC).  
+Fonte: Rede de Meteorologia do Comando da Aeronáutica. 
+De acordo com relatos, no dia do acidente não havia a presença de nuvens ou de 
+qualquer tipo de restrição à visibilidade no local da ocorrência. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+De acordo com as evidências físicas do local dos destroços, a aeronave voava no 
+rumo 170°, quando efetuou pouso forçado em área urbana do município de União da Vitória, 
+PR, aproximadamente, a 250 metros a noroeste da cabeceira da pista 17 de SSUV (Figura 
+10).
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+12 de 18 
+ 
+Figura 10 – Trajetória da aeronave desde o momento de percepção de perda de 
+potência do motor até o pouso forçado. 
+O pouso foi realizado em uma rua, que apresentava aclive na direção do 
+deslocamento da aeronave, em uma área de relevo predominantemente regular. 
+O padrão dos destroços sugere que a aeronave estava com baixa velocidade 
+horizontal no momento do pouso. O impacto ocorreu em atitude cabrada e sem inclinação 
+lateral.  
+Após o toque, a aeronave percorreu cerca de 100 metros quando sua asa direita 
+colidiu contra um poste localizado no lado direito, no sentido de deslocamento da aeronave 
+(Figura 11). 
+ 
+Figura 11 – Trajetória da aeronave desde o momento do toque no solo até a colisão 
+contra o poste. 
+Depois da colisão contra o poste, a aeronave girou, em torno do seu eixo vertical, no 
+sentido horário, vindo a parar cerca de 10 metros à frente, na proa oposta à que vinha 
+mantendo durante o início do pouso forçado (Figura 12).
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+13 de 18 
+ 
+Figura 12 – Aeronave parada na proa oposta à que mantinha no início do pouso forçado. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Os elementos de investigação relacionados aos aspectos psicológicos estão 
+consolidados nos dados factuais do item 1.18 (Informações Operacionais). Essa 
+abordagem foi adotada porque nessa ocorrência os fatores humanos e operacionais 
+estiveram intrinsecamente relacionados, sendo que as evidências psicológicas emergiram 
+organicamente do contexto operacional documentado. Dessa forma, mantê-las vinculadas 
+aos demais fatos contribuirá para a compreensão integral do acidente. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+- Análise do motor 
+No dia 12SET2023, a Comissão de Investigação SIPAER realizou um teste funcional 
+no motor da aeronave. Na ocasião, ele apresentou funcionamento normal, não tendo sido 
+percebida discrepância ou anormalidade em qualquer de seus parâmetros ou em seus 
+componentes que pudesse ter comprometido o seu desempenho em voo. 
+- Análise de combustível 
+Devido ao desprendimento de parte da asa direita da aeronave do restante da sua 
+estrutura, não foi possível verificar se havia algum tipo de vazamento nos tanques de 
+combustível. 
+Além disso, não foi possível confirmar se havia combustível nos tanques da aeronave 
+no momento do pouso forçado. 
+- Comandos de voo 
+Durante a realização de verificações nos comandos de voo da aeronave, constatou-
+se que não havia qualquer tipo de obstrução à sua atuação.
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+14 de 18 
+- Manetes de potência e de mistura 
+Foram realizadas verificações nos manetes de potência e de mistura, os quais 
+estavam funcionando normalmente. 
+1.17. Informações organizacionais e de gerenciamento. 
+O Centro de Instrução de Aviação Civil (CIAC) era certificado para ministrar instrução 
+teórica e prática para Instrutor de Voo – Avião (fase prática) e dispunha de manuais que 
+formalizavam os procedimentos a serem empregados pelos tripulantes nas operações 
+aéreas executadas. 
+Na época da ocorrência, o operador utilizava um Plano de Instrução do curso 
+devidamente aprovado pela ANAC, cuja parte prática era composta por 24 missões. 
+1.18. Informações operacionais. 
+A rota pretendida, conforme plano de voo sob Visual Flight Rules (VFR – regras de 
+voo visual), previa a decolagem de SJPR às 15h30min (UTC), proa inicial do Aeródromo de 
+Telêmaco Borba (SSVL), PR, onde seria realizado treinamento de toque e arremetida e, 
+após, proa de SSUV para pouso final. O tempo previsto para o voo era de 3 horas e 10 
+minutos. 
+Após o treinamento em SSVL, a aeronave prosseguiu para SSUV. A cerca de 2 NM 
+de SSUV, estando no FL055 e mantendo a proa magnética 170°, a aeronave iniciou o 
+procedimento de descida.  
+De acordo com a tripulação, no momento da redução do manete de potência para 
+iniciar a descida, o motor teria apresentado uma redução acentuada de RPM e começou a 
+emitir sons que se assemelhavam aos de uma falha mecânica. 
+Ao se depararem com tal situação, os pilotos tentaram atuar nos manetes de potência 
+e de mistura, de modo a obter alguma resposta do motor. Sem sucesso, perceberam que 
+o motor havia apagado. Com o motor totalmente parado, tentaram efetuar o procedimento 
+de partida do motor em voo, o que também não funcionou.  
+O pouso forçado ocorreu a 250 metros da cabeceira 17 de SSUV. 
+Segundo relatos, a aeronave decolou com aproximadamente 98 litros de AvGas para 
+o voo que culminou no acidente. Estima-se que tenha sido consumido cerca de 66 litros até 
+o pouso forçado, o que indicaria uma quantidade remanescente de aproximadamente 32 
+litros. No entanto, essa estimativa não pôde ser confirmada, pois não havia combustível na 
+aeronave após o pouso forçado. 
+Não foi possível confirmar se havia combustível nos tanques da aeronave no momento 
+do pouso forçado ou se ele vazou após o choque. 
+O Peso Máximo de Decolagem (PMD) da aeronave era de 757 kg e, segundo os 
+cálculos informados pela tripulação, a aeronave teria decolado com o peso aproximado de 
+765 kg, encontrando-se, no momento do acidente, com 715 kg, conforme demonstrado na 
+tabela da Figura 13. 
+ 
+Figura 13 – Peso total que a aeronave teria após cumprir a rota do voo. 
+A descida teve início no FL055, a cerca de 2 NM de SSUV.
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+15 de 18 
+Os pilotos relataram terem realizado o cheque de descida, confirmando que o manete 
+mistura estaria na posição rica e o aquecimento do carburador na posição aberto, o que 
+significava que estaria ligado, e o manete de potência ajustado para 2.100 RPM. 
+O Pilot´s Operating Handbook, Section 4, Normal Procedures, Checklist Procedures, 
+trazia os seguintes procedimentos para a descida: 
+Descent 
+1. Carburetor Heat – FULL HEAT AS REQUIRED. 
+2. Power – AS DESIRED. 
+3. MIXTURE – ADJUST for smooth operation (full rich for idle power). 
+1.19. Informações adicionais. 
+- Condições para formação de gelo no carburador 
+Sobre esse fenômeno, o Manual do Comando da Aeronáutica (MCA) 3-6, Manual de 
+Investigação do SIPAER, de 2017, estabelecia: 
+Este fenômeno ocorre com mais frequência em motores convencionais de pequeno 
+porte em relação a motores convencionais de maior porte os quais, geralmente, 
+possuem um sistema injetor que diminui a probabilidade de formação da crosta de 
+gelo no sistema de admissão. O congelamento do carburador (Carburettor Icing) é 
+geralmente caracterizado por uma diminuição gradual de potência, variação de 
+RPM, funcionamento áspero e intermitente do motor, fumaça preta no escapamento 
+(com mistura rica). Em alguns motores, o congelamento do carburador irá ocorrer 
+quando a umidade relativa do ar for bastante elevada (acima de 60%) com tempo 
+bom, ensolarado e, muitas vezes, quente (15/20°C – 60/70°F) [...] 
+Sobre o assunto, levantou-se que muitos voos eram realizados na chamada “zona de 
+perigo”, na qual, regularmente, o gelo no carburador poderia se formar em uma ampla gama 
+de temperaturas do ar externo e umidades relativas. 
+Sendo assim, gelo no carburador pode se formar com tempo bom, ensolarado e, 
+muitas vezes, quando as temperaturas externas estão elevadas, como 70°F (21°C), com 
+60% de umidade relativa. 
+Com o foco nesse cenário, buscou-se levantar os parâmetros meteorológicos que, no 
+momento do acidente, poderiam influenciar no funcionamento do motor. 
+À vista disso, tomando-se os parâmetros da estação meteorológica mais próxima do 
+acidente, identificou-se que, no solo, a temperatura em SSGG, que estava a, 
+aproximadamente, 50 NM de SSUV, era de 13°C (55°F) e o ponto de orvalho, de 5°C (41°F). 
+Com base no gráfico que dispunha sobre a probabilidade de ocorrência do fenômeno 
+de congelamento do carburador, em diferentes regimes de potência, presente no MCA 3-6, 
+observou-se que a aeronave operava na zona de perigo, precisamente, na chamada 
+Serious Icing at Cruise Power (Figura 14).
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+16 de 18 
+ 
+Figura 14 – Probabilidade de ocorrência do fenômeno gelo no carburador, tendo como 
+referência a temperatura e o ponto de orvalho em SSGG. 
+- Acidentes aeronáuticos x formação de gelo em carburador 
+Acidentes 
+envolvendo 
+aeronaves 
+equipadas 
+com 
+motores 
+convencionais, 
+relacionados com formação de gelo em carburador, têm sido recorrentes, como pode ser 
+observado por meio dos relatórios finais emitidos pelo CENIPA, envolvendo as aeronaves 
+de 
+marcas 
+PT-IBL 
+e 
+PT-DYG, 
+ambas 
+do 
+modelo 
+Cessna 
+182 
+(fonte: 
+https://painelsipaer.cenipa.fab.mil.br). 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo de instrução em rota, com um IN e um piloto em instrução a 
+bordo, cuja finalidade era realizar uma navegação, inicialmente decolando de SJPR. 
+Após a decolagem, a aeronave prosseguiu para SSVL, onde realizou treinamento de 
+toque e arremetida e, na sequência, seguiu para SSUV. O procedimento de descida foi 
+iniciado a cerca de 2 NM de SSUV. De acordo com a tripulação, ao reduzir o manete de 
+potência para 2.100 RPM, a fim de iniciar a descida, o motor teria apresentado uma redução 
+acentuada de RPM e começado a emitir sons que se assemelhavam ao de uma falha de 
+motor. 
+Ao se depararem com tal situação, os pilotos atuaram nos manetes de potência e de 
+mistura de modo a tentar obter alguma resposta do motor. Sem sucesso, perceberam que 
+o motor havia apagado completamente. Na sequência, efetuaram os procedimentos de 
+falha do motor e partida do motor em voo, o que também não funcionou. 
+A tripulação então preparou-se para realizar pouso forçado em uma área urbana, 
+aproximadamente, a 250 metros a noroeste da cabeceira da pista 17 de SSUV. 
+No momento do pouso forçado, a aeronave estava com baixa velocidade horizontal. 
+O impacto ocorreu em atitude cabrada e sem inclinação lateral.  
+As análises realizadas após o acidente não identificaram anormalidades mecânicas 
+no motor, em seus acessórios, nos manetes de potência e de mistura, nem nos comandos 
+de voo. Dessa forma, a falha do motor foi associada a causas externas ao seu 
+funcionamento, sendo levantadas três hipóteses. 
+A primeira hipótese foi a de vazamento de combustível pela asa direita. A constatação 
+de ausência de combustível no tanque esquerdo era compatível com essa possibilidade.
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+17 de 18 
+No entanto, os danos estruturais na asa direita impediram a confirmação de vazamento 
+durante o voo. 
+A segunda hipótese foi o término do combustível nos tanques durante o voo. De 
+acordo com o relato da tripulação, a quantidade abastecida seria suficiente para a operação 
+prevista. No entanto, a possibilidade de erro no abastecimento não pôde ser descartada, o 
+que teria causado a falta de combustível para alimentar o motor. Caso confirmada, essa 
+hipótese evidenciaria uma inadequação nos trabalhos de preparação realizados pela 
+tripulação antes do voo, no que tange ao cálculo e verificação da quantidade de combustível 
+necessária para a consecução do voo, refletindo uma preparação inapropriada para o voo. 
+A terceira hipótese foi a formação de gelo no carburador. Com base nos parâmetros 
+da estação meteorológica mais próxima, verificou-se que a aeronave operava na zona de 
+perigo denominada Serious Icing at Cruise Power, na qual há grande probabilidade de 
+formação de gelo no carburador. Embora a tripulação tenha relatado o cumprimento do 
+checklist na descida, não foi possível confirmar se o aquecimento do carburador foi 
+acionado estritamente de acordo com o estabelecido no Pilot's Operating Handbook, 
+Section 4, Normal Procedures, Checklist Procedures, da aeronave Cessna 152. Caso o 
+procedimento não tenha sido cumprido conforme previsto, tal conduta refletiria uma postura 
+de inobservância de operações e procedimentos estabelecidos. 
+Por fim, diante da ausência de discrepâncias mecânicas no motor e em seus 
+acessórios, e considerando que todas as hipóteses levantadas convergem para a 
+interrupção na alimentação de combustível para o motor, seja por vazamento, por erro no 
+abastecimento ou por formação de gelo no carburador, a Comissão de Investigação 
+SIPAER concluiu que a falha do motor estava relacionada a essa causa, sem que uma 
+hipótese específica pudesse ser confirmada com base nas evidências disponíveis. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) os pilotos estavam com os CMA vigentes; 
+b) o IN estava com as habilitações de MNTE, MLTE e INVA vigentes; 
+c) o piloto em instrução estava com as habilitações de MNTE e IFRA vigentes; 
+d) os pilotos estavam qualificados e possuíam experiência no tipo de voo; 
+e) a aeronave estava com o CVA válido; 
+f) no momento do acidente, a aeronave estava dentro dos limites de peso e 
+balanceamento; 
+g) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+h) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+i) durante o início da descida para o pouso, houve a falha do motor e a aeronave 
+realizou pouso forçado; 
+j) a aeronave teve danos substanciais; e 
+k) o IN sofreu lesões leves e o piloto em instrução saiu ileso. 
+3.2. Fatores contribuintes. 
+- Atitude – indeterminado. 
+Embora a tripulação tenha relatado o cumprimento do checklist na descida, não foi 
+possível confirmar se o aquecimento do carburador foi acionado estritamente de acordo 
+com o estabelecido no Pilot's Operating Handbook, Section 4, Normal Procedures,
+
+A-111/CENIPA/2023 
+ 
+PR-CDI 
+14JUL2023 
+ 
+18 de 18 
+Checklist Procedures, da aeronave Cessna 152. Caso o procedimento não tenha sido 
+cumprido conforme previsto, tal conduta refletiria uma postura de inobservância de 
+operações e procedimentos estabelecidos. 
+- Planejamento de voo – indeterminado. 
+De acordo com o relato da tripulação, a quantidade abastecida seria suficiente para a 
+operação prevista. No entanto, a possibilidade de erro no abastecimento não pôde ser 
+descartada, o que teria causado a falta de combustível para alimentar o motor. Caso 
+confirmada, essa hipótese evidenciaria uma inadequação nos trabalhos de preparação 
+realizados pela tripulação antes do voo, no que tange ao cálculo e verificação da quantidade 
+de combustível necessária para a consecução do voo, refletindo uma preparação 
+inapropriada para o voo. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-111/CENIPA/2023 – 01                                            Emitida em: 15/10/2026 
+Divulgar os ensinamentos obtidos nesta investigação ao CIAC EVALE – Escola de Aviação 
+Civil, a fim de que sejam utilizados nos seus eventos internos de promoção da segurança 
+operacional, visando orientar os pilotos em formação e os instrutores sobre a importância 
+dos procedimentos operacionais estabelecidos nos documentos técnicos das aeronaves, 
+em especial aqueles relacionados à prevenção de gelo no carburador e ao planejamento 
+do combustível necessário para a consecução dos voos. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 15 de outubro de 2026.

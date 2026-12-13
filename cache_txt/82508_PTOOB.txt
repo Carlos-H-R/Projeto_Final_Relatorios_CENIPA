@@ -1,0 +1,603 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-152/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-OOB 
+MODELO: 
+172N 
+DATA: 
+26NOV2023
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+2 de 15 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+3 de 15 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-OOB, modelo 
+172N, ocorrido em 26NOV2023, tipificado como “[SCF-PP] Falha ou mau funcionamento 
+do motor”. 
+Durante a realização de um voo para lançamento de paraquedistas, a aeronave 
+apresentou perda de potência do motor, levando o piloto a realizar um pouso forçado em 
+uma área de mata fechada. 
+Identificou-se que o control cable (cabo do manete de aceleração) se encontrava 
+fraturado na extremidade do terminal rosqueado, que o fixava à alavanca de acionamento 
+da borboleta do carburador, o que provocou a desaceleração repentina do motor. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões leves e os três passageiros saíram ilesos. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação da aeronave e do motor.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+4 de 15 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 5 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................... 9 
+1.9. Comunicações. .............................................................................................................. 9 
+1.10. Informações acerca do aeródromo. ............................................................................. 9 
+1.11. Gravadores de voo. ..................................................................................................... 9 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 9 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 10 
+1.13.1. Aspectos médicos. ................................................................................................ 10 
+1.13.2. Informações ergonômicas..................................................................................... 10 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 10 
+1.14. Informações acerca de fogo. ..................................................................................... 10 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 10 
+1.16. Exames, testes e pesquisas. ..................................................................................... 10 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 11 
+1.18. Informações operacionais. ........................................................................................ 11 
+1.19. Informações adicionais. ............................................................................................. 13 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 13 
+3.1. Fatos. .......................................................................................................................... 14 
+3.2. Fatores contribuintes. .................................................................................................. 14
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+5 de 15 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    172N 
+Operador: 
+Matrícula: PT-OOB 
+Skydive Itap. Island Tur. e Eventos 
+Ltda. 
+Fabricante:  Cessna 
+Ocorrência 
+Data/hora: 26NOV2023 – 15:05 (UTC) 
+Tipo(s):  
+Local:  Loteamento Praia do Sol 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 13°01’17”S 
+Long. 038°41’19”W 
+Município – UF: Vera Cruz – BA 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Aeroclube da Bahia (SNVR), Vera Cruz, BA, por 
+volta das 15h00min (UTC), a fim de realizar um voo local de lançamento de paraquedistas, 
+com um piloto e três passageiros a bordo.  
+Ao iniciar a subida, a aeronave apresentou uma desaceleração do motor, levando o 
+piloto a realizar um pouso forçado em uma área de mata fechada. 
+ 
+Figura 1 – Aeronave no local do acidente. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+- 
+- 
+Ilesos 
+- 
+3 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. Houve a quebra do trem de pouso de nariz, da 
+asa direita próximo à raiz, enrugamentos na cambra superior da asa esquerda, no cone de 
+cauda, nos estabilizadores horizontais e no painel do flape da asa esquerda. 
+A seção dianteira da fuselagem apresentava enrugamentos nas laterais e 
+amassamentos na carenagem do motor, além de danos em uma das pás do conjunto de 
+hélice. 
+1.4. Outros danos. 
+Não houve.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+6 de 15 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+113:00 
+Totais, nos últimos 30 dias 
+09:00 
+Totais, nas últimas 24 horas 
+01:30 
+Neste tipo de aeronave 
+100:00 
+Neste tipo, nos últimos 30 dias 
+09:00 
+Neste tipo, nas últimas 24 horas 
+01:30 
+Obs.: os dados relativos às horas voadas foram obtidos por meio do diário de bordo 
+da aeronave e dos registros da Caderneta Individual de Voo (CIV) do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube de Barreiras, BA, em 2022. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PPR e estava com a habilitação de Avião Monomotor 
+Terrestre (MNTE) vigente. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o piloto operava a aeronave Cessna 172, de 
+matrícula PT-OOB, desde maio de 2022 e que tinha o Aeródromo de SNVR como base de 
+suas operações. Nos trinta dias anteriores ao acidente, realizou dezoito voos, totalizando 9 
+horas de voo. 
+Além do modelo da aeronave envolvida no acidente, o PIC contava com a experiência 
+de voo em aeronaves modelos C-150, P34 e PA34. 
+Quanto à experiência recente do PIC, a seção 61.21, Emenda nº 13, Subparte A do 
+Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, que tratava das Licenças, 
+Habilitações e Certificados para Pilotos, estabelecia o seguinte:  
+61.21 Experiência recente 
+(a) Ressalvados os prazos estabelecidos na seção 61.19 deste Regulamento, um 
+piloto somente pode atuar como piloto em comando de uma aeronave se dentro dos 
+90 (noventa) dias precedentes ele tiver realizado: 
+(1) para operações em voo diurno: 
+[...] 
+(ii) no caso das demais aeronaves, no mínimo 3 (três) decolagens e 3 (três) 
+aterrissagens no período diurno ou noturno, durante as quais tenha efetivamente 
+operado os comandos da aeronave da mesma categoria e classe/tipo; 
+[...] 
+Apesar de o registro do último voo constante na CIV digital estar datado de 
+12MAR2023, com base nos apontamentos constantes no diário de bordo da aeronave, a 
+Comissão de Investigação SIPAER considerou que o PIC atendia aos critérios 
+estabelecidos na seção 61.21, do RBAC 61, referente à experiência recente, em razão dos 
+voos realizados nos últimos noventa dias. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+7 de 15 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 17273741, foi fabricada pela 
+Cessna, em 1980, e estava inscrita na Categoria de Registro de Serviços Aéreos Privados 
+(TPP). Na data do acidente, contava com um total de 14.042 horas de voo. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+As últimas inspeções da aeronave, dos tipos “50 horas”, “100 horas” e verificação para 
+revalidação do CVA foram realizadas em 07NOV2023, por mecânico habilitado pela ANAC, 
+em Vera Cruz, BA, estando com 6 horas voadas após a inspeção.  
+O avião era equipado com um motor modelo O-320-H2AD, SN L-4093-76, fabricado 
+pela Lycoming Engine, movido a gasolina de aviação. Na data do acidente, se encontrava 
+com um total de 9.051 horas de voo. 
+O motor da aeronave era alimentado por um carburador de corpo simples Marvel 
+Schebler Aircraft, Part Number (PN – número de peça) 10-5135, SN CK-8-17463, que, por 
+sua vez, era acionado por um cabo flexível do tipo teleflex de corpo duplo (control cable – 
+cabo do manete de aceleração), com terminais rosqueados, cuja finalidade era o 
+acionamento da borboleta do carburador. Na constituição do referido item, eram utilizados 
+materiais metálicos variados e plásticos (Figura 2). 
+ 
+Figura 2 – Control Cable – cabo do manete de aceleração.  
+Fonte: adaptado do Service Manual Model 172, Figure 11-4, page 11-33. 
+A parte externa do cabo tinha suas duas extremidades fixadas, sendo uma no painel 
+de instrumentos e a outra na estrutura de suporte do motor.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+8 de 15 
+A parte interna tinha curso livre, para a frente e para trás, transferindo o movimento 
+do manete de aceleração até a alavanca da borboleta do carburador. 
+Por ocasião da análise dos destroços, observou-se que, no carburador, havia livre 
+curso da borboleta de aceleração, bem como da alavanca de controle da mistura. Não havia 
+empeno aparente na alavanca de acionamento da borboleta, ou qualquer outro que 
+implicasse o mau funcionamento dos comandos do motor. 
+Observou-se que o control cable encontrava-se rompido na extremidade do terminal 
+rosqueado, que o fixava à alavanca de acionamento da borboleta do carburador (Figura 3). 
+ 
+Figura 3 – Control cable, com destaque para o terminal rosqueado rompido. 
+Referente aos comandos do motor, o Service Manual Model 172 Airplanes, na seção 
+Inspection Time Limits, estabelecia os seguintes procedimentos para efeito das inspeções 
+múltiplas de 50 horas:  
+Engine Controls and Linkage – Check general condition freedom of movement 
+through full range. Check for proper travel, security of attachment, and evidence for 
+wear. Check friccion locks for proper operation.  
+O referido Service Manual também estabelecia, para o item Engine Controls and 
+Linkage (Table 1, item J3), a seguinte Special Inspection (E): 
+Lubricate each 50 hours (except in extreme dusty conditions). These controls are 
+not repairable and should be replaced every 1500 hours or whenever maximum 
+linear movement exceeds .050 inch. 
+Na 
+documentação 
+da 
+aeronave 
+apresentada, 
+não 
+havia 
+registros 
+de 
+substituição/regulagem (rigging) dos comandos do motor (aceleração/mistura). 
+Com base no Mapa de Componentes da aeronave, foi possível identificar que foram 
+realizadas intervenções de manutenção nos comandos do motor durante os serviços de 
+instalação do motor, no dia 21JUN1995, e de instalação do carburador, em 01MAR2011
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+9 de 15 
+1.7. Informações meteorológicas. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+do Aeródromo Deputado Luís Eduardo Magalhães (SBSV), Salvador, BA, distante 21 NM 
+do local do acidente, trazia as seguintes informações: 
+METAR SBSV 261200Z 08010KT 9999 SCT020 29/23 Q1016 
+De acordo com os dados coletados, verificou-se que as condições estavam acima das 
+mínimas para a realização do voo. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Ao constatar a perda de potência do motor, o PIC transmitiu às cegas, na frequência 
+123,45 MHz, que o PT-OOB se encontrava em emergência, indicando sua localização e 
+que iria realizar um pouso forçado. 
+Após ouvir a mensagem de emergência, um piloto de aeronave da aviação geral que 
+sobrevoava Itaparica informou o fato ao Controle de Aproximação de Salvador (APP-SV), 
+o que permitiu o desencadeamento das ações correlatas no âmbito do Air Traffic Control 
+(ATC – controle de tráfego aéreo). 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+O pouso forçado ocorreu a cerca de 2.500 metros a noroeste de SNVR. 
+De acordo com as evidências físicas do local do impacto, a aeronave voava no rumo 
+315°, quando colidiu contra mata nativa, com altura média de 20 metros, na área rural do 
+município de Vera Cruz, BA, em uma região de difícil acesso (Figura 4). 
+ 
+Figura 4 – Croqui do acidente com a aeronave PT-OOB. 
+Fonte: adaptado do Google Earth. 
+Não houve desprendimento de partes da aeronave.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+10 de 15 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+A aeronave acidentada foi localizada por meio aéreo. Seus ocupantes foram 
+contatados por telefone e orientados a saírem da mata com utilização do GPS. 
+1.16. Exames, testes e pesquisas. 
+Com a finalidade de identificar a causa da ruptura do control cable e sua possível 
+contribuição para o acidente, o referido componente foi encaminhado para pesquisa 
+laboratorial. 
+As análises, visual e por estereoscopia, realizadas nos danos identificados no control 
+cable indicaram a presença de características de fratura causada por sobrecarga em flexão. 
+A análise visual do componente indicou a presença de regiões onde a cobertura do 
+cabo apresentou deformações do tipo esmagamentos e vincos (setas pretas na Figura 5). 
+ 
+Figura 5 – Vista geral do control cable. 
+A manipulação do cabo não apresentou travamento. Um possível aumento na 
+resistência ao avanço do cabo não pareceu suficiente para causar uma fratura por 
+sobrecarga. Não foram observados indícios de fadiga na região da fratura (Figuras 6 e 7).
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+11 de 15 
+ 
+Figura 6 – Aspecto geral do terminal do control cable fraturado. 
+ 
+Figura 7 – Deformação plástica da rosca do terminal. 
+1.17. Informações organizacionais e de gerenciamento. 
+O operador da aeronave era uma sociedade empresarial limitada e sua principal 
+atividade econômica era produção e promoção de eventos esportivos. A sede operacional 
+da empresa localizava-se na cidade de Vera Cruz, BA. 
+A empresa operava segundo os requisitos estabelecidos no RBAC 91 – “Requisitos 
+Gerais de Operação para Aeronaves Civis” e no RBAC 105 – “Saltos de paraquedas”. Na 
+data do acidente, a empresa possuía uma aeronave. 
+1.18. Informações operacionais. 
+Segundo os cálculos realizados, o peso da aeronave no momento da ocorrência 
+excedia em, aproximadamente, 10 kg o Peso Máximo de Decolagem (PMD) previsto pelo 
+fabricante. 
+Para a realização do voo, o PIC estabeleceu as devidas coordenações com os órgãos 
+ATC. 
+A aeronave decolou do SNVR e curvou à direita em ascensão para a altitude de 
+lançamento de paraquedistas na vertical do aeródromo. Ao cruzar, aproximadamente, 500 
+ft de altura, houve a desaceleração do motor, que passou a operar em marcha lenta, 
+indiferente aos acionamentos do manete de aceleração pelo PIC. 
+O PIC informou aos demais ocupantes sobre a pane observada e declarou 
+emergência na frequência livre (123,45 MHz), acrescentando que realizaria pouso forçado 
+em seguida. 
+Após definir a configuração de flapes, o PIC estabeleceu uma razão de planeio até a 
+copa das árvores, induzindo o estol da aeronave.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+12 de 15 
+No momento do acidente, a aeronave encontrava-se com 52 litros de Aviation 
+Gasoline (AvGas – gasolina de aviação).  
+Sobre as condições funcionais do control cable, o PIC relatou que, durante a operação 
+da aeronave, não percebeu qualquer sensação de amortecimento (efeito mola) no final do 
+curso do manete de potência, o que indicava que o cabo não se encontrava 
+adequadamente regulado, conforme previsto no manual da aeronave. 
+Para efeito da regulagem do control cable, o Service Manual da aeronave Cessna 
+172, páginas 11- 30, item 11-61, com destaque para as letras “c” e “o”, estabelecia (grifo 
+nosso):  
+11-61. THROTTLE CONTROL. (See figure 11-4.)  
+NOTE 
+Before rigging throttle control, check that clamping sleeve (13) is secure. If any 
+indication of looeness (total linear movement exceeds .050 in.) or breakage is 
+apparent, replace throttle control. 
+a. Screw friction lock nut (2) into threads of barrel (7).  
+b. Ensure washer (5) is installed, and nut (6) on forward side of panel is secured 
+against washer.  
+c. Push knob assembly (1) full in against friction lock nut (2), then pull knob 
+assembly out approximately 1/8-inch to obtain "cushion". 
+d. Tighten friction lock nut (2) against barrel (7).  
+e. At the carburetor, position throttle lever to the full forward power stop position 
+against throttle stop screw.  
+NOTE 
+Ensure palnut (17) is on threads of plunger (18) before installing rod end (16). 
+f. See figure 11-3. Place larger washer (2) on bolt (1).  
+g. Insert bolt (1) through hole in throttle lever from the INBOARD SIDE of throttle 
+lever.  
+h. Screw rod end (16) on threads of plunger (18). until hole in rod end bearing is 
+aligned with end of bolt (1).  
+NOTE 
+Ensure that rod end (16) is threaded on to plunger (18) so that .020-inch safety wire 
+cannot be installed through drilled hole in rod end.  
+i. Connect rod end to bolt (1) in throttle lever. 
+j. Place washer (5) on bolt and secure with castellated nut (7) and cotter pin (6).  
+k. Check clamping sleeve (13) in bracket (12) and clamp (15).  
+l. Loosen friction lock nut (2).  
+m. Pull knob assembly full out and check that idle stop on carburetor is contacted.  
+n. Push knob assembly full in and check that full power stop on carburetor is 
+contacted.  
+o. Check that throttle has maintained the approximate 1/8-inch "cushion" set 
+in step "c".  
+p. Work throttle control in and out several times to check for binding. 
+O PIC relatou que a aeronave não apresentava qualquer anormalidade em sua 
+operação até o momento da desaceleração do motor.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+13 de 15 
+1.19. Informações adicionais. 
+Sobre o tipo de manutenção de aeronave on codition, o Model 172 Series Service 
+Manual, no item “D”. Inspection Guidelines page 2-37, definia o seguinte:  
+[...] 
+(2) For the purpose of this inspection, the term on condition is defined as follows: 
+The necessary inspections and/or checks to determine that a malfunction or failure 
+will not occur prior to the next scheduled inspection. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+A aeronave decolou de SNVR para o lançamento de três paraquedistas. Ao cruzar, 
+aproximadamente, 500 ft de altura, houve a desaceleração do motor, que passou a operar 
+em marcha lenta. 
+Apesar de estar cerca de 10 kg acima do PMD, não houve contribuição desse aspecto 
+para o acidente. 
+Após definir a configuração de flapes, o PIC estabeleceu as devidas coordenações 
+com os órgãos ATC e preparou a aeronave para a realização de um pouso forçado. Em 
+seguida, o PIC estabeleceu uma razão de planeio até a copa das árvores, induzindo o estol 
+da aeronave, que colidiu com a copa das árvores e impactou contra o solo. 
+O PIC informou que a aeronave não apresentava qualquer anormalidade antes da 
+desaceleração do motor. 
+Durante a investigação, o carburador não apresentou danos que implicassem mau 
+funcionamento nos comandos do motor (aceleração e mistura). Contudo, foi possível 
+identificar que o control cable (cabo do manete de aceleração) se encontrava fraturado na 
+extremidade do terminal rosqueado, que o fixava à alavanca de acionamento da borboleta 
+do carburador, o que provocou a desaceleração repentina do motor e, por consequência, o 
+acidente. 
+As análises laboratoriais indicaram que a fratura do terminal rosqueado do control 
+cable ocorreu por sobrecarga em flexão. 
+A ausência do efeito mola (cushion) no final do curso do manete de aceleração, tal 
+como reportado pelo PIC após o acidente, era um indicativo de que a regulagem do control 
+cable não estava adequada. A oportuna identificação da ausência do efeito mola (cushion), 
+no final do curso do manete, pelo pessoal da manutenção, teria permitido a realização da 
+correspondente ação corretiva. 
+Sobre as condições que levaram à falha do control cable, a partir da constatação 
+obtida em pesquisa laboratorial, pôde-se estabelecer sua relação com o aumento da força 
+utilizada pelo PIC para atuar no manete de aceleração, submetendo o componente a 
+esforços cíclicos no decorrer da rotina operacional da aeronave pelo fato de haver uma 
+resistência maior do que era esperado no avanço do cabo. 
+Assim, a força exercida sobre o control cable durante as sucessivas operações da 
+aeronave, associada a uma regulagem (rigging) inadequada, concorreu para o empeno do 
+terminal rosqueado, que veio a romper-se por sobrecarga em flexão. 
+Não foi possível determinar quais foram as circunstâncias que teriam causado as 
+deformações (esmagamentos e vincos) no control cable, sendo a hipótese mais provável, 
+que tenham sido originadas em alguma intervenção de manutenção anterior.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+14 de 15 
+A condição do control cable e sua resistência ao avanço em seu curso podem ter 
+contribuído para que se executassem regulagens (rigging) fora dos critérios definidos no 
+Service Manual da aeronave Cessna 172, páginas 11- 30, item 11-61. 
+As oportunidades nas quais o control cable poderia sofrer intervenção de manutenção 
+teriam sido a instalação do motor (21JUN1995), a instalação do carburador (01MAR2011) 
+e/ou a substituição/regulagem do control cable.  
+Nessas circunstâncias, seria necessária a fiel observância dos procedimentos 
+estabelecidos no Service Manual da aeronave Cessna 172, páginas 11- 30, item 11-61, 
+para a realização do rigging. 
+Ademais, o control cable foi inspecionado por ocasião das inspeções dos tipos “50 e 
+100 horas” realizadas no dia 07NOV2023, sendo a última oportunidade para se identificar 
+as condições deterioradas do referido componente, o que implicaria adequadas ações 
+corretivas, com base nos procedimentos previstos no Service Manual Model 172 – 
+Airplanes, na seção Inspection Time Limits. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o PIC estava com a habilitação MNTE vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) segundo os cálculos realizados, o peso da aeronave no momento da ocorrência 
+excedia em, aproximadamente, 10 kg o PMD; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) ao iniciar a subida, a aeronave apresentou desaceleração do motor, levando o piloto 
+a realizar um pouso forçado em uma área de mata fechada; 
+i) o PIC informou que a aeronave não apresentava qualquer anormalidade antes da 
+desaceleração do motor; 
+j) a análise do carburador não identificou danos que implicassem mau funcionamento 
+nos comandos do motor (aceleração e mistura); 
+k) o control cable (cabo do manete de aceleração) se encontrava fraturado na 
+extremidade do terminal rosqueado, que o fixava à alavanca de acionamento da 
+borboleta do carburador; 
+l) as análises laboratoriais indicaram que a fratura do terminal rosqueado do control 
+cable ocorreu por sobrecarga em flexão; 
+m) a aeronave teve danos substanciais; e 
+n) o piloto teve lesões leves e os passageiros saíram ilesos. 
+3.2. Fatores contribuintes. 
+- Manutenção da aeronave – indeterminado. 
+A deterioração das condições do control cable decorreu, provavelmente, da 
+inadequação dos serviços de manutenção realizados na aeronave, sejam tarefas 
+preventivas ou corretivas.
+
+A-152/CENIPA/2023 
+ 
+PT-OOB 
+26NOV2023 
+ 
+15 de 15 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-152/CENIPA/2023 – 01                                             Emitida em: 4/12/2023 
+Divulgar os ensinamentos colhidos na presente investigação às Organizações de 
+Manutenção que possuam aeronaves modelo Cessna 172 nas suas Especificações 
+Operativas, a fim de que seja observada a necessidade do monitoramento das condições 
+gerais do control cable, buscando, ainda, observar a presença do efeito mola (cushion) no 
+final do curso do manete, visando à fiel observância do Service Manual da aeronave Cessna 
+172, por ocasião da regulagem daquele item. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+O operador da aeronave foi orientado a monitorar as condições gerais do control cable 
+que equipa as aeronaves modelo Cessna 172, buscando atentar para a presença do efeito 
+mola (cushion) no final do curso do manete de aceleração, devendo-se observar fielmente 
+o estabelecido no Service Manual da aeronave Cessna 172, páginas 11-30, item 11-61, 
+para efeito de regulagem do control cable. 
+Em 4 de dezembro de 2026.

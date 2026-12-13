@@ -1,0 +1,983 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-054/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-WHJ 
+MODELO: 
+EMB-810C 
+DATA: 
+24MAR2023
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+2 de 25 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+3 de 25 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-WHJ, modelo 
+EMB-810C, ocorrido em 24MAR2023, tipificado como “[SCF-PP] Falha ou mau 
+funcionamento do motor”. 
+Após a decolagem, ao cruzar 1.000 ft Above Ground Level (AGL – acima do nível do 
+solo), a aeronave apresentou falha do motor esquerdo, perdeu altura e colidiu contra o solo. 
+O avião teve danos substanciais. 
+O piloto e três passageiros tiveram lesões leves. 
+Um passageiro faleceu no dia seguinte ao acidente. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação dos motores.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+4 de 25 
+ÍNDICE 
+1. INFORMAÇÕES FACTUAIS. ......................................................................................... 5 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 6 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ...................................................................................... 10 
+1.8. Auxílios à navegação. ................................................................................................. 10 
+1.9. Comunicações. ............................................................................................................ 10 
+1.10. Informações acerca do aeródromo. ........................................................................... 10 
+1.11. Gravadores de voo. ................................................................................................... 10 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 10 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 12 
+1.13.1. Aspectos médicos. ................................................................................................ 12 
+1.13.2. Informações ergonômicas..................................................................................... 12 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 12 
+1.14. Informações acerca de fogo. ..................................................................................... 13 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 13 
+1.16. Exames, testes e pesquisas. ..................................................................................... 13 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 17 
+1.18. Informações operacionais. ........................................................................................ 17 
+1.19. Informações adicionais. ............................................................................................. 19 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 22 
+2. ANÁLISE. ..................................................................................................................... 22 
+3. CONCLUSÕES. ............................................................................................................ 23 
+3.1. Fatos. .......................................................................................................................... 23 
+3.2. Fatores contribuintes. .................................................................................................. 24 
+4. RECOMENDAÇÕES DE SEGURANÇA ...................................................................... 24 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. .......................................... 25
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+5 de 25 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    EMB-810C 
+Operador: 
+Matrícula: PT-WHJ 
+Particular 
+Fabricante:  Embraer 
+Ocorrência 
+Data/hora: 24MAR2023 – 19:35 (UTC) 
+Tipo(s):  
+Local:  Conceição do Araguaia 
+[SCF-PP] Falha ou mau 
+funcionamento do motor  
+Lat. 08°20’31”S 
+Long. 049°18’06”W 
+Município – UF: Conceição do Araguaia 
+– PA 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo de Conceição do Araguaia (SBAA), PA, com 
+destino ao Aeródromo do Clube Voart (SDVO), Araguaína, TO, às 19h28min (UTC), a fim 
+de realizar um voo de transporte de enfermo, com um piloto e quatro passageiros a bordo. 
+Após a decolagem, ao cruzar 1.000 ft AGL, a aeronave apresentou falha do motor 
+esquerdo, perdeu altura e colidiu contra o solo. 
+  
+Figura 1 – Registro da aeronave no local da ocorrência. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+1 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+3 
+- 
+Ilesos 
+- 
+- 
+-
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+6 de 25 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais na sua estrutura. O cone de cauda foi seccionado 
+próximo à porta de passageiros e carga. 
+A asa direita foi arrancada na altura da fixação com a fuselagem principal e a asa 
+esquerda teve danos significativos na extremidade e no intradorso. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+1.060:52 
+Totais, nos últimos 30 dias 
+29:35 
+Totais, nas últimas 24 horas 
+01:20 
+Neste modelo de aeronave 
+108:23 
+Neste modelo, nos últimos 30 dias 
+14:20 
+Neste modelo, nas últimas 24 horas 
+00:20 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube de Votuporanga, SP, em 2010. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial – Avião (PCM). 
+No Sistema Integrado de Informações da Aviação Civil (SACI), a Habilitação de Avião 
+Multimotor Terrestre (MLTE) do PIC estava fora do período de vigência desde fevereiro de 
+2023. A ocorrência se deu menos de 30 dias após a data da sua vigência. 
+O Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, Emenda nº 14, que tratava 
+das Licenças, habilitações e certificados para pilotos, estabelecia, em sua seção 61.33, um 
+prazo de tolerância para a manutenção da vigência da habilitação conforme as letras (a) e 
+(b) a seguir transcritas: 
+61.33 Prazo e tolerância para a manutenção da vigência da habilitação 
+(a) Desde que cumpridos os demais requisitos aplicáveis, o exame de proficiência 
+pertinente à manutenção da vigência de uma habilitação pode ser realizado no 
+período que compreende 30 (trinta) dias antes do início do mês de vencimento da 
+vigência até 30 (trinta) dias após o fim do mês de vencimento da vigência, 
+mantendo-se o mês base de vigência da habilitação. 
+(b) É permitida a operação normal relativa a uma habilitação cuja vigência se findou 
+há menos de 30 (trinta) dias. 
+[...] 
+Vale ressaltar que o PIC havia realizado o voo de exame de proficiência no dia 
+23MAR2023 para revalidar sua habilitação MLTE, tendo sido considerado aprovado. 
+Portanto, de acordo com a legislação vigente à época da ocorrência, a habilitação 
+MLTE do piloto estava dentro do prazo estabelecido pelo RBAC 61 para a realização de 
+uma operação normal.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+7 de 25 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o PIC voou os seguintes modelos de 
+aeronaves: Piper PA-34-200T Seneca II, Embraer EMB-711ST Corisco Turbo, Piper PA-
+46R-350T Malibu Matrix, EMB-810C e EMB-810D (ambos da família Seneca), Beechcraft 
+F90 King Air, Cessna 210N Centurion, Beechcraft B58 Baron, Cessna T206 Turbo 
+Stationair, Cessna 182N Skylane, EMB-710D Carioca, Beechcraft A36 Bonanza e Aero 
+Boero AB-115. 
+Os registros da CIV digital indicaram, ainda, que o PIC operava a aeronave EMB-
+810C, de matrícula PT-WHJ, desde o ano de 2021 e que havia cumprido os requisitos de 
+experiência recente previstos da seção 61.21 do RBAC 61, Emenda 14. 
+Após a checagem das evidências, foi verificado que o PIC atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para realizar voo privado de transporte de 
+passageiros. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, Serial Number (SN – número de série) 810154, foi fabricada pela 
+Embraer, em 1977, e estava inscrita na Categoria de Registro Privada Serviços Aéreos 
+Privados (TPP). O seu Peso Máximo de Decolagem (PMD) era de 2.073 kg. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+A aeronave era equipada com dois motores Teledyne Continental Motors (TCM), 
+modelo TSIO-360-EB, SN 307870 (esquerdo), e modelo LTSIO-360-EB, SN 306855 
+(direito), turbocomprimidos com potência de 200 HP (horsepower) a 2.575 RPM. 
+As cadernetas de célula, motores e hélices estavam com os registros mensais de 
+utilização (Parte I) desatualizados. Os últimos registros das cadernetas de célula e de 
+motores datavam de novembro de 2006. Já a caderneta de hélice, aberta em maio de 2021, 
+não possuía registros na Parte I. 
+A Instrução Suplementar (IS) da ANAC nº 43.9-003, Revisão B, em seu item 5.6.2, 
+previa que a atualização da Parte I das cadernetas deveria ser realizada até o quinto dia do 
+mês subsequente, de forma obrigatória, conforme transcrição abaixo: 
+A atualização da Parte I das cadernetas de célula, de motor e de hélice, 
+obrigatoriamente, deverá ser feita até o quinto dia do mês subsequente, sempre que 
+houver alteração dos tempos de funcionamento citados nos parágrafos 4.4 e 4.5 
+desta IS. Desta forma, caso uma aeronave, motor ou hélice opere, após um período 
+inativo maior que um mês, deverá ser citada essa inatividade numa única linha no 
+campo Controle Mensal das Partes I das respectivas cadernetas. Ex: Não 
+totalizadas horas de 30/04/02 a 30/09/02 – motivo IAM. 
+A última inspeção registrada da aeronave foi do tipo “100 horas ou 12 meses” em 
+conjunto com os procedimentos para a revalidação do CVA, realizada em 01DEZ2022, em 
+Organização de Manutenção (OM) em Goiânia, GO, quando ela totalizava 6.636 horas e 
+50 minutos. 
+As últimas revisões gerais (Overhaul) dos motores Teledyne Continental Motors, 
+modelo TSIO-360-EB, SN 307870, e modelo LTSIO-360-EB, SN 306855, ocorreram em 
+15FEV2005, sendo realizadas em OM em São Paulo, SP, quando os referidos propulsores 
+contavam com 3.304 horas e 40 minutos de funcionamento. 
+Dessa forma, verificou-se que os motores da aeronave permaneceram em operação 
+por aproximadamente 18 anos desde a sua última revisão geral.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+8 de 25 
+No controle de horas desses propulsores, foram identificadas inconsistências nos 
+registros das escriturações das cadernetas em relação ao Time Since New (TSN – tempo 
+desde novo). Até 17DEZ2022, data da penúltima revalidação do CVA da aeronave, ambos 
+os motores apresentavam o mesmo TSN (3.578 horas e 55 minutos).  
+Contudo, em 01DEZ2023, após a última revalidação do CVA, verificou-se que o motor 
+esquerdo registrava 3.680 horas e 18 minutos, enquanto o direito apresentava 4.042 horas 
+e 40 minutos. Portanto, identificou-se uma diferença de aproximadamente 362 horas na 
+escrituração das horas totais dos motores, no intervalo de um ano, conforme apresentado 
+na Figura 2. 
+ 
+Figura 2 – Registro das escriturações do CVA na Parte II da caderneta dos motores, com 
+destaque para a discrepância de horas do motor 2 em relação ao motor 1. 
+Tais discrepâncias também se apresentavam no Mapa Informativo de Controle de 
+Componentes e Serviços. No documento emitido em 17DEZ2022, constava que o motor 
+esquerdo totalizava 3.578 horas e 55 minutos e o direito 3.941 horas e 20 minutos. Já no 
+Mapa Informativo de Controle de Diretrizes de Aeronavegabilidade de 27MAR2023, ambos 
+apresentavam o mesmo TSN de 3.578 horas e 55 minutos, evidenciando uma redução e 
+equalização não justificadas. 
+O operador relatou que desde a aquisição da aeronave, em 08ABR2021, os motores 
+sempre foram operados de forma simultânea e com carga semelhante, indicando que houve 
+falha na escrituração na totalização das horas de funcionamento do motor 2. 
+Dessa forma, não foi possível mensurar com precisão as horas de voo efetivas dos 
+motores da aeronave, desde a data do último overhaul até o dia do acidente. 
+O RBAC 91 – Requisitos gerais de operação para aeronaves civis previa em sua 
+seção 91.405 – Manutenção Requerida, letra (b), o seguinte: 
+91.405 – MANUTENÇÃO REQUERIDA 
+Cada proprietário ou operador de uma aeronave: 
+[...] 
+(b) deve assegurar-se de que o pessoal de manutenção tenha feito as anotações 
+apropriadas nos registros de manutenção de aeronave, indicando que esta tenha 
+sido aprovada para retorno ao serviço;  
+[...]
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+9 de 25 
+A Service Information Letter (SIL – carta de instrução de serviço) 98-9E da TCM, 
+revisada em 20AGO2015, item II, Engine Model Time Between Overhaul, Table 1. Engine 
+Time Between Overhaul (TBO), recomendava para os motores em questão revisão geral a 
+cada 1.800 horas ou 12 anos, o que ocorresse primeiro. 
+ 
+Figura 3 – Trecho da Tabela 1 da SIL 98-9E. 
+Por sua vez, a IS nº 91.409-001, Revisão B, de 14SET2020, em seu item 5.2.2, 
+estabelecia que: 
+[...] 
+O proprietário/operador de aeronave que opera segundo as regras do RBAC 91 
+pode ter um motor vencendo, por exemplo, o prazo calendárico de 12 (doze) anos 
+– referente ao prazo calendárico em alguns motores convencionais – e não possuir 
+ainda acumuladas horas totais de operação recomendadas para remoção para 
+revisão geral. Nesse caso, pode-se optar por cumprir com a recomendação do 
+fabricante de revisão geral no prazo calendárico ou executar a revisão geral apenas 
+quando necessário, considerando uma avaliação operacional realizada de acordo 
+com instruções do fabricante dessa forma podendo ultrapassar o tempo calendário 
+de 12 (doze) anos e mesmo o período acumulado de horas de operação citados 
+acima. Assim, vencidos quaisquer dos limites recomendados, se a aeronave ainda 
+se mostra segura e com bom desempenho, (constatado a partir de avaliação da 
+condição geral conforme instruções do fabricante) é possível a continuidade 
+operacional. 
+[...] 
+Além disso, no seu Apêndice C – Perguntas mais frequentes sobre TBO, essa IS 
+propunha a seguinte questão:  
+[...] 
+C.5 Como é possível saber se as condições do motor estão deterioradas?  
+Quando o motor estiver fora dos parâmetros normais de operação previstos pelo 
+fabricante ou quando for identificado através de monitoramento. O monitoramento 
+pode ser feito através de métodos recomendados pelo fabricante. As AC 20-105 e 
+120-113 da FAA também poderão ser usadas.  
+[...] 
+Entretanto, não havia critérios objetivos estabelecidos pelo fabricante do motor e da 
+aeronave que servissem como referência para essa avaliação, tampouco foram 
+identificadas evidências de que o operador tivesse realizado qualquer dos procedimentos 
+recomendados nas Advisory Circulars (AC – circular informativa) 20-105c (Reciprocating 
+Engine Power-Loss Accident Prevention and Trend Monitoring) e 120-113 (Best Practices 
+for Engine Time In Service Interval Extensions – Change 1)1 da Federal Aviation 
+Administration (FAA), ou qualquer outra avaliação para prorrogação da revisão geral. 
+                                                          
+1 Disponíveis em 
+https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1042
+347 e 
+https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1028
+753, respectivamente. Acesso em 30JUL2026.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+10 de 25 
+A publicação M-0 de 15ABR2016 – MAINTENANCE MANUAL STANDARD 
+PRACTICE FOR SPARK IGNITED ENGINES da Continental Motors estabelecia que 
+deteriorações como corrosão ambiental ocorriam interna e externamente em um motor, 
+podendo afetar a aeronavegabilidade continuada. Esse documento ratificava a 
+recomendação da substituição ou revisão do motor após acumular as horas de operação 
+especificadas ou doze anos após a entrada em serviço. 
+ 
+Figura 4 – Trecho do manual M-0, Seção 6-3, Página 6-2. 
+1.7. Informações meteorológicas. 
+Não havia informações meteorológicas disponíveis no Aeródromo SBAA, tampouco 
+nas proximidades. 
+De acordo com o relato do PIC, no momento do acidente, o vento era calmo e as 
+condições se encontravam favoráveis ao voo visual. Não havia nebulosidade ou qualquer 
+tipo de restrição à visibilidade nas proximidades do aeródromo. 
+Portanto, as condições meteorológicas estavam acima das mínimas para a realização 
+da operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+O Aeródromo SBAA era público, administrado pela INFRAERO e operava sob Visual 
+Flight Rules (VFR – regras de voo visual) e por Instrument Flight Rules (IFR – regras de 
+voo por instrumentos), em período diurno. 
+A pista era de asfalto, com cabeceiras 08/26, dimensões 1.800 x 30 m, com elevação 
+de 653 ft. 
+Tais características eram compatíveis com a operação da aeronave.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+A aeronave foi localizada a cerca de 600 m ao Norte da pista de SBAA. 
+De acordo com o relato do PIC e as evidências físicas observadas no local do impacto, 
+a aeronave se encontrava na proa magnética 170° quando colidiu contra a vegetação 
+próxima à lateral esquerda da pista de decolagem (Figura 5).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+11 de 25 
+ 
+Figura 5 – Croqui da ocorrência. 
+O primeiro impacto se deu contra um obstáculo a 11,5 m de altura em relação ao solo. 
+A aeronave parou na proa magnética 128°, em um terreno arborizado e de relevo 
+irregular. 
+Os destroços ficaram concentrados. A asa direita desprendeu-se da fuselagem na 
+altura de sua raiz e o cone de cauda foi seccionado após a porta de carga. 
+O conjunto leme, profundores e compensadores estava íntegro. A asa esquerda 
+estava presa na fuselagem, porém com danos substanciais no bordo de ataque. 
+Os motores se encontravam fixados nas asas. Os conjuntos de hélices não 
+apresentavam características que indicassem potência ou embandeiramento no momento 
+da queda (Figura 6). 
+ 
+Figura 6 – Condição dos conjuntos de hélices. 
+A perna do trem de pouso principal esquerdo estava na posição destravada a meio 
+curso. Essa condição, provavelmente, foi causada pela dinâmica do impacto, visto que a 
+alavanca de comando do trem de pouso se encontrava na posição em cima. 
+Observou-se que as superfícies dos flapes estavam em posição correspondente à do 
+comando de acionamento e do indicador, ambos na posição em cima. 
+A superfície do compensador do leme de direção estava levemente defletida à direita, 
+porém seu indicador estava na posição neutro. A superfície do compensador do profundor 
+correspondia à posição do seu indicador (para baixo).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+12 de 25 
+Os manetes de potência, hélice e combustível do motor esquerdo estavam na posição 
+a meio curso. No motor direito, o manete de potência encontrava-se na posição para trás, 
+o da hélice todo à frente e o do combustível a meio curso. 
+ 
+Figura 7 – Foto dos manetes. 
+Verificou-se que o painel de instrumentos não apresentava danos de grande extensão 
+e que não havia marcas ou indícios no velocímetro e no Vertical Speed Indicator (VSI – 
+indicador de velocidade vertical) que indicassem a velocidade e a razão de descida no 
+momento do impacto. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Um dos passageiros veio a falecer no dia seguinte ao acidente. 
+A Declaração de Óbito indicou como causa mortis principal pneumonia decorrente de 
+quadro gripal (influenza), além de outros traumatismos toráxicos não especificados. 
+Constava, ainda, como outra condição que contribuiu para o óbito o “acidente de aeronave 
+a motor causando traumatismo a ocupante”. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O PIC informou que descansou adequadamente no dia anterior ao voo do acidente. 
+Na data da ocorrência, deslocou-se a bordo de outra aeronave, como passageiro, até a 
+cidade de Redenção, local de sua residência e onde se encontrava o seu avião (PT-WHJ), 
+porém relatou que não tinha a intenção prévia de realizar voos e sim de permanecer 
+naquela localidade junto com a sua filha. 
+No período da tarde, ele recebeu uma ligação de um amigo médico solicitando que 
+realizasse o transporte de um paciente que necessitava ser transferido com urgência para 
+uma unidade hospitalar com maior capacidade. 
+O PIC declarou que aceitou prontamente realizar o voo como um favor pessoal e que 
+procedeu com a preparação da aeronave para atender tal solicitação. 
+Ele afirmou não haver qualquer intenção de obter benefício financeiro com o voo, 
+caracterizando o ato como um gesto solidário comum em sua localidade. O PIC declarou 
+ainda que, em cidades do interior, esse tipo de ajuda era frequentemente prestado entre 
+conhecidos, inclusive por outros pilotos da região.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+13 de 25 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após o impacto. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+O PIC relatou que, após a parada total da aeronave, a porta lateral direita estava 
+aberta e que, em seguida, verificou que todos os passageiros se encontravam 
+aparentemente bem e conscientes. 
+Ele acrescentou que o abandono da aeronave pelos seus ocupantes foi realizado pela 
+referida porta, com o auxílio da equipe de uma ambulância que passava nas proximidades. 
+No local do acidente, observou-se que os cintos e suspensórios do PIC e dos demais 
+ocupantes permaneceram íntegros após o impacto, tendo sido relatado que todas as 
+pessoas a bordo estavam com os cintos de segurança afivelados no momento do acidente. 
+1.16. Exames, testes e pesquisas. 
+Durante a investigação do acidente, os motores que equipavam o PT-WHJ foram 
+submetidos a uma revisão geral em OM certificada pela ANAC. Em aproveitamento dos 
+trabalhos, a Comissão de Investigação SIPAER examinou os propulsores. Essa análise 
+ocorreu aproximadamente 2 meses após o acidente. 
+Por meio de inspeção visual, verificação da rotação do eixo de manivelas, análise de 
+sistemas de combustível, ignição, indução e desmontagem parcial de componentes 
+internos, foi observado o seguinte: 
+Aspectos Gerais: 
+A verificação preliminar indicou que ambos os motores não apresentavam danos 
+externos, estavam completos, com todos os seus acessórios, e não havia evidências de 
+vazamentos de fluidos. 
+Foi encontrado combustível residual no sistema de alimentação da aeronave. 
+Ao realizar o giro dos eixos de manivelas, verificou-se que não havia travamento nos 
+componentes internos de ambos os motores. 
+Após a retirada dos bujões de drenagem, foi constatado que o óleo lubrificante já havia 
+sido drenado pelo operador da aeronave antes do envio dos propulsores para a OM em 
+que seria realizada a revisão geral, sem o conhecimento da Comissão de Investigação 
+SIPAER.  
+Vale destacar que ambos os motores ficaram estocados sem óleo lubrificante por um 
+período de 65 dias. 
+Essa ação antecipada de drenagem impediu que se procedesse uma inspeção do 
+óleo, a fim de identificar a possibilidade da ocorrência de limalha ou contaminante do 
+lubrificante. 
+Em virtude de não haver óleo nos motores, optou-se por não verificar a compressão 
+dos cilindros, a fim de não causar danos aos componentes internos por falta de lubrificante. 
+Os turbocompressores de ambos os motores foram inspecionados visualmente 
+quanto à integridade e não apresentavam anormalidades. Tais componentes não foram 
+testados operacionalmente. 
+Ambos os motores apresentavam características de superaquecimento nos pistões, 
+com presença de carbonização nas faces superiores. Em todos os cilindros foram 
+encontradas marcas características do fenômeno de detonação (Figuras 8 e 9).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+14 de 25 
+ 
+Figura 8 – Pistões do motor esquerdo com características de superaquecimento e 
+presença de carbonização nas faces superiores. 
+ 
+Figura 9 – Pistões do motor direito com características de superaquecimento e presença 
+de carbonização nas faces superiores. 
+O fenômeno de detonação ocorre em motores convencionais quando a queima da 
+mistura ar-combustível se dá de forma descontrolada, resultando em explosões rápidas e 
+irregulares dentro dos cilindros. 
+Esse processo eleva abruptamente a pressão e a temperatura do motor, podendo 
+causar danos significativos aos pistões, cilindros e demais componentes, além de contribuir 
+para a degradação do rendimento. A detonação é compatível com cenários de uso de 
+combustível inadequado, excesso de calor ou ajustes incorretos no motor (Figuras 10 e 11).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+15 de 25 
+ 
+Figura 10 – Cilindros do motor esquerdo com marcas características de detonação. 
+ 
+Figura 11 – Cilindros com marcas características de detonação do motor direito. 
+Sobre o sistema de combustível dos motores, verificou-se a integridade de todas as 
+suas tubulações e mangueiras, não havendo evidências de rompimento, bem como o 
+funcionamento normal da maioria de seus componentes. 
+Entretanto, todos os injetores de ambos os motores apresentaram fluxo abaixo do 
+esperado quando comparado aos parâmetros previstos pela TCM X30593A – Overhaul and 
+Parts Catalog for Fuel Injection Systems, May, 1987, page 73-70-30, Nozzle Calibration 
+Chart (Tabelas 1 e 2).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+16 de 25 
+ 
+Tabela 1 – Medições de Fluxo em PPH (Pound per Hour), motor esquerdo. 
+ 
+Tabela 2 – Medições de Fluxo em PPH (Pound per Hour), motor direito. 
+Motor 1 – TSIO-360-EB, SN 307870 (esquerdo): 
+Durante a análise dos motores, foram identificadas degradações significativas no 
+motor esquerdo como corrosão nos cilindros n° 05 e 06, estando o cilindro n° 06 bastante 
+deteriorado. Além disso, o pino do pistão n° 03 apresentava desgaste e corrosão. 
+Os raspadores de óleo dos pistões n° 01, 03 e 05 do lado direito estavam parcialmente 
+travados. Também foram observados sinais de corrosão em todos os pistões. 
+No sistema de ignição, os componentes foram analisados e apresentavam 
+funcionamento normal. 
+Motor 2 – LTSIO-360-EB, SN 306855 (direito): 
+No motor direito, foram encontradas corrosões nas bielas, conjunto de varetas, tuchos, 
+pontas dos ressaltos do eixo de comando de válvulas e nos dentes das engrenagens da 
+bomba de óleo. Na inspeção dos componentes internos do bloco, foi constatada oxidação 
+generalizada em alguns componentes. 
+Em relação ao sistema de ignição, durante os testes de avaliação, observou-se que o 
+magneto esquerdo, da marca Bendix, modelo S6RN-25, PN 10-79020-19, SN A136286, 
+não produzia a tensão necessária ao centelhamento dos ignitores, em quaisquer das 
+rotações previstas, e o platinado estava travado. 
+Após a desmontagem desse platinado, verificou-se que o item estava isolado por 
+umidade e depósito de sujeira, permanecendo aberto continuamente. Entretanto, tal fato 
+pode ter ocorrido devido ao estado de corrosão interna do motor em decorrência da falta 
+de lubrificação durante o processo de estocagem.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+17 de 25 
+ 
+Figura 12 – Magneto esquerdo do motor direito com o platinado travado. 
+Resultados da análise dos motores: 
+Foram identificados os seguintes aspectos durante a inspeção dos motores:  
+- sinais de superaquecimento e detonação em ambos os motores; 
+- injetores de ambos os motores com fluxo abaixo do especificado; 
+- presença de corrosão severa nos componentes internos de ambos os motores; e  
+- o platinado do magneto esquerdo do motor direito se encontrava isolado por 
+umidade e aberto continuamente, com depósito de sujeira. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+Tratava-se de um voo privado entre SBAA e SDVO conduzido conforme o RBAC 91, 
+no qual havia um piloto e quatro passageiros a bordo. De acordo com o relato do PIC, o 
+voo tinha o intuito de transportar um passageiro enfermo. 
+Para a realização desse tipo de transporte, considerado uma operação aeromédica, a 
+IS nº 135-005A apresentava instruções e procedimentos para um operador aéreo 
+certificado conforme o RBAC 119, Emenda nº 08, que tratava da Certificação: operadores 
+de transporte aéreo público, operando segundo os requisitos estabelecidos no RBAC 135, 
+Emenda nº 12, que estabelecia os requisitos para Operações de transporte aéreo público 
+com aviões com configuração máxima certificada de assentos passageiros de até 19 
+assentos e capacidade máxima de carga paga de até 3.400 kg (7.500 lb), ou helicópteros. 
+A IS mencionada instruía sobre os equipamentos médicos específicos e certificados, 
+a necessidade de treinamento especializado em transporte aeromédico para a tripulação,
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+18 de 25 
+os procedimentos operacionais específicos para emergências médicas e a manutenção 
+especializada dos equipamentos médicos embarcados. 
+A aeronave PT-WHJ e o PIC não atendiam às instruções e procedimentos previstos 
+na IS 135-005A. 
+De acordo com o PIC, após receber a ligação de solicitação de transporte do enfermo, 
+ele prosseguiu para o Aeródromo de Redenção (SNDC), PA. No local, ele abasteceu a 
+aeronave com 300 litros de Aviation Gasoline (AvGas – gasolina de aviação), fez a 
+conferência de óleo e realizou os procedimentos de pré-voo. Em seguida, embarcou dois 
+passageiros e decolou às 17h37min (UTC) para SBAA, efetuando o pouso naquela 
+localidade às 18h00min (UTC). 
+Também segundo esse relato, em SBAA, além do passageiro que necessitava de 
+transporte e da pessoa já considerada no planejamento inicial, havia mais outra pessoa a 
+embarcar, totalizando então 5 pessoas a bordo na decolagem de Conceição do Araguaia. 
+Conforme o PIC, além das bagagens, o passageiro enfermo levava consigo uma 
+pequena garrafa de oxigênio para auxílio respiratório. 
+Também de acordo com os dados fornecidos pelo PIC, calculou-se que o peso de 
+decolagem era de 2.015 Kg. Portanto, a aeronave operava dentro dos limites de peso e 
+balanceamento. 
+A rota pretendida, de acordo com o relato do PIC, previa a decolagem de SBAA por 
+volta das 19h30min (UTC), ascensão para o FL055 no rumo do aeródromo de destino 
+(SDVO), uma etapa de 94 NM, com um tempo de voo previsto de 40 minutos. 
+Segundo o PIC, durante as fases de partida, táxi e decolagem, não foi observada 
+qualquer anormalidade na operação dos motores. 
+Após a decolagem, o PIC curvou à esquerda, rumo à rota pretendida. Quando a 
+aeronave cruzava aproximadamente 1.000 ft de altura, ele notou perda de potência no 
+motor esquerdo, acompanhada de guinada à esquerda e redução dos parâmetros de 
+pressão de admissão e de RPM daquele motor.  
+Segundo seu relato, ele realizou uma tentativa de recuperação da potência, conforme 
+procedimentos do manual da aeronave, sem obter sucesso. 
+De acordo com o Pilot's Operating Handbook (POH – manual de operação do piloto) 
+da aeronave Seneca II (Seção 3, p. 3-10, Rev. 10ABR1978), em uma situação de falha de 
+motor durante a subida, após atingir a velocidade de 66 KIAS, o procedimento correto era 
+ajustar a velocidade para a de melhor razão de subida monomotor (89 KIAS) e, em seguida, 
+embandeirar a hélice do motor inoperante (Figura 13). 
+ 
+Figura 13 – Falha de motor durante a subida. 
+Fonte: POH Seneca II, Section 3, Pag. 3-10, Rev. 10ABR1978. 
+O PIC não relatou ter executado o procedimento de embandeiramento da hélice antes 
+de proceder à tentativa de reacendimento do motor.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+19 de 25 
+Dessa forma, foi realizada uma tentativa de regresso para a pista de decolagem. No 
+entanto, segundo o julgamento do piloto, não seria possível alcançar o aeródromo e efetuar 
+o pouso em segurança e, por essa razão, ele decidiu então pelo pouso em uma vegetação 
+localizada próximo à lateral da pista em uso no momento, em sentido contrário ao de 
+decolagem. 
+1.19. Informações adicionais. 
+Sobre a importância do embandeiramento da hélice de um motor que tenha sua 
+potência degradada em voo, o compêndio Airplane Flying Handbook (FAA-H-8083-3C) da 
+FAA, Página 13-32, trazia a seguinte orientação: 
+[...] 
+Feathering Propellers Although the propellers of a multiengine airplane may appear 
+identical to a constant-speed propeller used in many single-engine airplanes, this is 
+usually not the case. The pilot of a typical multiengine airplane can feather the 
+propeller of an inoperative engine. Since it stops engine rotation with the propeller 
+blade streamlined with the airplane’s relative wind, feathering the propeller of an 
+inoperative engine minimizes propeller drag. 
+[...] 
+At the smaller blade angles near the flat pitch position, the drag added by the 
+propeller is large. At these small blade angles, the propeller windmilling at high 
+revolutions per minute (rpm) can create enough drag to make the airplane difficult or 
+impossible to control. A propeller windmilling at high speed in the low range of 
+blade angles can produce parasite drag as great as the parasite drag of the 
+entire airframe (grifo nosso). 
+[...] 
+Em tradução livre, o FAA-H-8083-3C esclarecia que, embora as hélices de uma 
+aeronave multimotor possam parecer idênticas às de velocidade constante utilizadas em 
+muitas aeronaves monomotoras, geralmente esse não é o caso. O piloto de um avião 
+multimotor típico pode embandeirar a hélice de um motor inoperante. Como esse 
+procedimento interrompe a rotação do motor ao alinhar as pás da hélice com o vento relativo 
+da aeronave, o embandeiramento minimiza o arrasto da hélice. 
+Em ângulos de pá reduzidos, próximos à posição de passo mínimo (flat pitch), o 
+arrasto adicional gerado pela hélice é elevado. Nessas condições, uma hélice girando 
+livremente pelo fluxo de ar (windmilling) a altas Rotações Por Minuto (RPM) pode gerar 
+arrasto suficiente para tornar o controle da aeronave difícil ou impossível. Uma hélice em 
+rotação livre a alta velocidade, operando na faixa de baixos ângulos de pá, pode 
+produzir um arrasto parasita de magnitude equivalente ao arrasto parasita de toda a 
+célula da aeronave (grifo nosso). 
+Nesse sentido, o POH Seneca II, Section 3, Pag. 3-9, Rev. 10ABR1978, reforçava que 
+a hélice não embandeirada de um motor inoperante poderia reduzir a performance da 
+aeronave (Figura 14). 
+                                                          
+ 2Disponível em: 
+https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_af
+h_full.pdf. Acesso em 01DEZ2025).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+20 de 25 
+ 
+Figura 14 – Procedimentos para embandeiramento de motor em voo. 
+Fonte: POH Seneca II, Section 3, Pag. 3-9, Rev. 10ABR1978. 
+Desempenho de multimotores leves 
+De acordo com estudos realizados por Branco e Koch3 (2013) sobre o desempenho 
+de multimotores leves com um motor inoperante, os requisitos de homologação 
+estabelecidos pelo RBAC 23, que tratava dos Requisitos de Aeronavegabilidade: Aviões 
+Categoria Normal, para aeronaves com PMD inferior a 2.727 kg, caso do PT-WHJ, não 
+incluíam a obrigatoriedade de demonstrar gradiente de subida positivo na decolagem com 
+trem de pouso estendido ou em trânsito, flapes baixados e hélice em “moinho de vento” 
+(windmilling). 
+Nesse cenário, a certificação para tal categoria de aeronave exigia apenas um 
+gradiente positivo de 1,5% a uma altitude de 5.000 ft, em configuração limpa e com a hélice 
+do motor inoperante embandeirada. Consequentemente, em condições reais de operação, 
+especialmente sob altas temperaturas, altitudes elevadas ou aeronaves próximas ao PMD, 
+a perda de um dos motores resultava em uma degradação drástica de performance. 
+Embora a perda de um motor represente uma redução de 50% na tração disponível, 
+o impacto no excesso de tração (potência necessária para a subida) é significativamente 
+maior (Figura 15).  
+ 
+Figura 15 – Tração necessária e disponível x velocidade em voo nivelado. 
+Fonte: Branco e Koch (2013) 
+Além disso, manuais de operação de aeronaves típicas dessa classe (como o 
+Embraer EMB-810 Seneca) advertem que, em condições de voo monomotor, certas 
+combinações de peso, configuração e condições atmosféricas podem resultar em perda de 
+                                                          
+3 Disponível em: https://sites.google.com/site/invacivil/temas-ja-discutidos/monomotor-em-bimotor-leve. Acesso em 
+23DEZ2025).
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+21 de 25 
+desempenho na subida, com redução de 80 a 90% em relação à razão de subida original, 
+com os dois motores (Figura 16). 
+ 
+Figura 16 – Perda de desempenho na subida motor a pistão. 
+Fonte: Branco e Koch (2013).  
+Monitoramento para as condições do motor 
+A AC 20-105B, emitida pela FAA, de 15JUN1998, item 5, estabelecia que um 
+programa de monitoramento de tendências servia como um sistema preditivo para 
+identificar falhas potenciais do motor antes que ocorressem. Isso era alcançado registrando 
+e analisando sistematicamente os principais parâmetros do motor e o desempenho dos 
+acessórios. 
+O documento enfatizava que a eficácia de tal programa dependia da comparação 
+precisa dos dados coletados com as especificações do fabricante e da precisão da 
+instrumentação da aeronave. 
+Além disso, na sua Área #3, essa AC estabelecia que os acessórios do motor, como 
+magnetos, velas de ignição, correias de acionamento, gerador/alternador, unidade de 
+carburador/injeção de combustível e bombas de vácuo ou pressão, eram facilmente 
+removíveis para inspeção e testes e geralmente forneciam ao piloto indicações de seu 
+estado operacional através dos instrumentos e medidores da cabine (Figura 17). 
+ 
+Figura 17 – Área #3 do item 5 da AC 20-105B emitida pela FAA, de 15JUN1998.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+22 de 25 
+Essas análises proativas permitiam que o pessoal de manutenção investigasse 
+desvios e resolvesse problemas subjacentes, aumentando assim a segurança e prevenindo 
+acidentes relacionados à perda de potência do motor. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo privado entre SBAA e SDVO conduzido conforme o RBAC 91, 
+no qual havia um piloto e quatro passageiros a bordo. De acordo com o relato do PIC, o 
+voo tinha o intuito de transportar um passageiro enfermo. 
+No momento do acidente, as condições meteorológicas se encontravam acima das 
+mínimas para a realização da operação sob as regras do tipo de voo proposto. Dessa forma, 
+considerou-se que esse aspecto não teve participação na ocorrência em análise. 
+Segundo o PIC, durante as fases de partida, táxi e decolagem, não foi observada 
+qualquer anormalidade na operação dos motores. 
+De acordo com o PIC, após a decolagem, a aeronave curvou à esquerda, rumo à rota 
+pretendida. Quando o avião cruzava aproximadamente 1.000 ft de altura, ele notou perda 
+de potência no motor esquerdo, acompanhada de guinada à esquerda e redução dos 
+parâmetros de pressão de admissão e de RPM daquele propulsor. 
+Segundo seu relato, o PIC realizou os procedimentos do manual da aeronave em uma 
+tentativa de recuperação da potência, não obtendo sucesso. 
+O piloto não relatou ter executado o procedimento de embandeiramento da hélice 
+antes de proceder à tentativa de reacendimento do motor e, durante a análise dos destroços 
+no local do acidente, verificou-se que as hélices, em especial a do propulsor esquerdo, não 
+estava embandeirada no momento da queda. 
+Dessa forma, foi realizada uma tentativa de regresso para o aeródromo de decolagem. 
+No entanto, segundo o julgamento do piloto, não seria possível alcançar a pista e efetuar o 
+pouso em segurança, razão pela qual ele decidiu realizar um pouso forçado em uma 
+vegetação localizada na lateral da pista em uso no momento, em sentido contrário ao de 
+decolagem. 
+À luz dos conhecimentos trazidos pelos estudos de Branco e Koch (2013), das 
+informações constantes no FAA-H-8083-3C e do aviso sobre a perda de performance da 
+aeronave causada por uma hélice não embandeirada de um motor inoperante, é possível 
+concluir que a não execução do embandeiramento da hélice do propulsor esquerdo 
+inviabilizou a manutenção do voo em condição monomotora, especialmente se for 
+considerado que a aeronave estava com peso próximo ao máximo certificado. 
+Nesse contexto, a inobservância de procedimentos resultou na perda de performance 
+que levou à necessidade da realização de um pouso forçado em terreno não preparado. 
+Embora não tenha sido possível realizar a coleta de combustível para análise, pois os 
+danos da aeronave culminaram no esvaziamento dos seus reservatórios, foi encontrado 
+resíduo de combustível no sistema de alimentação da aeronave, o que eliminou a 
+possibilidade de uma pane seca. 
+O exame dos motores mostrou que, de uma forma geral, eles apresentavam mau 
+estado de conservação. O fluxo dos injetores de combustível, em ambos os propulsores, 
+apresentava valores inferiores aos especificados pela TCM. Além disso, foram identificados 
+indícios de carbonização nos pistões, assim como sinais de detonação e superaquecimento 
+nos conjuntos de cilindros e pistões.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+23 de 25 
+A carbonização dos pistões e os indícios de detonação e de superaquecimento 
+observados eram consistentes com um cenário de combustão irregular em ambos os 
+motores, com baixo fluxo dos injetores e operação com mistura pobre. 
+Em particular no motor esquerdo, identificou-se corrosão nos cilindros n° 05 e 06, 
+estando o cilindro n° 06 bastante deteriorado. Além disso, o pino do pistão n° 03 
+apresentava desgaste e corrosão, os raspadores de óleo dos pistões n° 01, 03 e 05 do lado 
+direito estavam parcialmente travados e também foram observados sinais de corrosão em 
+todos os pistões. 
+Parte da corrosão severa em componentes pode ter se originado durante o tempo 
+decorrido entre a data do acidente e a da abertura dos motores para a pesquisa (que 
+ocorreu depois de aproximadamente 2 meses), tendo em vista que o óleo lubrificante havia 
+sido drenado pelo operador da aeronave antes do envio dos propulsores para a oficina de 
+manutenção. 
+Não obstante, essas não conformidades associadas, em especial o baixo fluxo dos 
+injetores e a operação com mistura pobre, poderiam levar à perda de potência relatada pelo 
+PIC. 
+No curso da investigação, identificou-se que os motores da aeronave permaneceram 
+em operação por aproximadamente 18 anos sem que fosse realizada uma revisão geral ou 
+qualquer procedimento de avaliação operacional ou o emprego de métodos de 
+monitoramento de tendência (trend monitoring) que mostrassem que esses propulsores 
+tinham condições de operar com bom desempenho. 
+Nesse cenário, a não realização do overhaul dos motores dentro do prazo 
+recomendado sem a implementação de avaliações operacionais ou o emprego de métodos 
+de monitoramento de tendências inviabilizou a identificação de aspectos que levaram à 
+perda de desempenho do motor esquerdo, o que caracterizou a manutenção da aeronave 
+como um fator contribuinte para este acidente. 
+Diante dos aspectos levantados, foi possível considerar que o fiel cumprimento de um 
+programa de monitoramento de tendências poderia identificar circunstâncias que levassem 
+à perda de desempenho do motor decorrente das condições observadas durante a 
+investigação deste acidente antes que ele ocorresse. 
+Nesse sentido, as OM devem se constituir na última barreira para que a extensão de 
+TBO esteja associada à adoção de um programa de monitoramento de tendência dos 
+motores e de seus respectivos acessórios, devendo orientar os operadores das aeronaves, 
+que operam sob os requisitos do RBAC 91, quanto à adequada condução do assunto. 
+Por fim, embora essa condição não tenha contribuído para este acidente, os 
+elementos de investigação colhidos indicaram que houve uma improvisação para o 
+transporte de uma pessoa enferma, uma vez que tanto a aeronave quanto o piloto não 
+atendiam aos requisitos estabelecidos na regulamentação da ANAC para efeito da 
+realização de operação aeromédica. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com a habilitação MLTE fora do prazo de vigência, porém dentro do 
+prazo estabelecido pelo RBAC 61 para a realização de uma operação normal;  
+c) o PIC estava qualificado para realizar voo privado de transporte de passageiros; 
+d) a aeronave estava com o CVA válido;
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+24 de 25 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motores e hélices não estavam 
+atualizadas; 
+g) foi relatado que as condições meteorológicas estavam acima das mínimas para a 
+realização do voo; 
+h) o PIC relatou que, após a decolagem, ao cruzar 1.000 ft AGL, a aeronave apresentou 
+falha do motor esquerdo com diminuição da pressão de admissão e queda de RPM; 
+i) o piloto decidiu realizar um pouso em terreno arborizado, localizado próximo à lateral 
+da pista em uso, em sentido contrário ao de decolagem; 
+j) a hélice do motor esquerdo não se encontrava embandeirada; 
+k) foram identificadas inconsistências nos registros de horas dos motores; 
+l) o fabricante recomendava que fosse realizada revisão geral dos motores a cada 
+1.800 horas ou 12 anos, o que ocorresse primeiro; 
+m) a última revisão geral de ambos os motores havia sido realizada há mais de 18 anos; 
+n) não havia evidência de avaliação operacional para prorrogação da revisão geral dos 
+motores conforme recomendado pela IS 91.409-001;  
+o) os motores apresentavam mau estado de conservação, caracterizado por fluxo dos 
+injetores de combustível inferior aos valores especificados, indícios de carbonização 
+nos pistões e sinais de detonação e superaquecimento nos conjuntos de cilindros e 
+pistões; 
+p) a aeronave teve danos substanciais; 
+q) o piloto e três passageiros sofreram lesões leves; e 
+r) um passageiro faleceu no dia seguinte ao acidente. 
+3.2. Fatores contribuintes. 
+- Atitude – contribuiu. 
+A inobservância de procedimentos, particularmente no que concerne ao 
+embandeiramento da hélice do motor inoperante, resultou na perda de performance que 
+levou à necessidade da realização de um pouso forçado em terreno não preparado. 
+- Manutenção da aeronave – contribuiu. 
+A não realização do overhaul dos motores dentro do prazo recomendado sem a 
+implementação de avaliações operacionais ou o emprego de métodos de monitoramento 
+de tendências inviabilizou a identificação de aspectos que levaram à perda de desempenho 
+do motor esquerdo, o que caracterizou a manutenção da aeronave como um fator 
+contribuinte para este acidente. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”.
+
+A-054/CENIPA/2023 
+ 
+PT-WHJ 
+24MAR2023 
+ 
+25 de 25 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-054/CENIPA/2023 – 01                                            Emitida em: 15/10/2026 
+Divulgar os ensinamentos colhidos na presente investigação durante os eventos e ações 
+de promoção da segurança operacional, com o propósito de alertar os operadores, pilotos 
+e mantenedores das aeronaves que operam sob as regras do RBAC 91, sobre a 
+necessidade da fiel observância das IS 91.409-001 e 91.409-002, em suas últimas revisões, 
+com foco na adoção de um programa de monitoramento de tendências que promova a 
+adequada avaliação das condições gerais dos motores convencionais e de seus 
+acessórios, para efeito da extensão dos respectivos TBO. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+A ANAC publicou, em 11AGO2025, com vigência a partir de 10SET2025, a IS 91.409-002, 
+Revisão A, em complemento à IS 91.409-001, que trazia, entre outros assuntos, 
+orientações para o estabelecimento de procedimentos para a implementação de um 
+programa de monitoramento de tendências de motores convencionais, com a finalidade de 
+ampliar a confiabilidade e vida útil desses propulsores. 
+Em 15 de outubro de 2026.

@@ -1,0 +1,402 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+08FEV2023 
+- 
+21:40 (UTC) 
+ 
+SERIPA V 
+ 
+A-023/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+BAIRRO FRINAPE 
+ 
+ERECHIM 
+ 
+RS 
+ 
+27°39’48”S 
+052°17’15”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PR-FKJ 
+ 
+PIPER AIRCRAFT 
+ 
+PA-32-301XTC 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+PARTICULAR 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+3 
+3 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+4 
+4 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-023/CENIPA/2023 
+ 
+PR-FKJ 
+08FEV2023 
+ 
+2 de 7 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Associação Aerodesportiva de Getúlio Vargas 
+(SWGL), RS, com destino ao Aeródromo Erechim (SSER), RS, por volta das 21h00min 
+(UTC), a fim de realizar um voo privado, com um piloto e três passageiros a bordo. 
+Após realização de pouso e arremetida em SSER, ocorreu a perda de potência do 
+motor. A aeronave perdeu altura, colidiu contra um poste de média tensão e, 
+posteriormente, contra o solo. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PR-FKJ. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Privado – 
+Avião (PPR). Ele estava com a habilitação de Avião Monomotor Terrestre (MNTE) e o 
+Certificado Médico Aeronáutico (CMA) vigentes. 
+Não foi possível acessar a Caderneta Individual de Voo (CIV) física do piloto. A sua 
+CIV digital registrava um total de 83 horas e 47 minutos, sendo 30 horas e 15 minutos delas 
+no modelo de aeronave desta ocorrência. Os últimos voos lançados na CIV digital 
+ocorreram em 02FEV2023 e 06FEV2023.  
+A Instrução Suplementar (IS) Nº 61-001, Rev. D, vigente desde 01JUL2020, trazia o 
+seguinte texto em relação aos lançamentos das horas de voo na CIV digital: 
+5.1 Disposições Gerais 
+[...] 
+5.1.5 É da responsabilidade de cada piloto manter atualizadas sua CIV e sua CIV 
+Digital, bem como a veracidade de seu conteúdo.  
+A aeronave era operada pelo PIC desde 07JAN2023 e apurou-se que ele havia 
+realizado 13 voos com a aeronave entre essa data e o acidente, contando com 8 operações 
+em SSER.  
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo.
+
+A-023/CENIPA/2023 
+ 
+PR-FKJ 
+08FEV2023 
+ 
+3 de 7 
+1.3. Informações acerca da aeronave 
+A aeronave PR-FKJ, modelo PA-32-301XTC “Saratoga”, de Serial Number (SN – 
+número de série) 3255001, foi fabricada pela Piper Aircraft, em 2003, e estava inscrita na 
+Categoria de Registro de Serviços Aéreos Privados (TPP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava fora dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+O motor que equipava a aeronave era um Lycoming TIO-540-AH1A de SN L-11382-
+61A, com 300 HP de potência, rotação máxima de 2.500 RPM e Time Since New (TSN – 
+tempo desde novo) de 2.469 horas. 
+O motor da aeronave era equipado com um sistema turbocompressor. Esse sistema 
+tinha em sua composição um controlador e uma válvula de desvio (wastegate) que tinham 
+a função de administrar os gases vindos dos escapamentos do motor, no intuito de 
+direcioná-los, de forma proporcional, para a própria operação do turbocompressor. 
+A última inspeção da aeronave, do tipo “100H com a emissão do CVA”, foi realizada 
+em 04JAN2023 por Organização de Manutenção (OM) certificada, em Cornélio Procópio, 
+PR. 
+A aeronave voou 33 horas e 55 minutos após a intervenção de manutenção. 
+O Airplane Maintenance Manual (AMM), aprovado em 19FEV2004, estabelecia em 
+sua seção “TROUBLESHOOTING TURBOCHARGER”, que a alteração “Engine will not 
+deliver rated power” poderia ser atrelada a vazamentos na admissão ou escape dos 
+cilindros. 
+A Service Instruction, nº 1009BE, emitida em 24ABR2020 pelo fabricante do motor, 
+estabelecia o Time Between Overhaul (TBO – tempo entre revisões gerais) de 2.000 horas 
+de uso. Ao verificar as cadernetas de manutenção do PR-FKJ, ficou constatado que tal 
+revisão foi realizada em 01AGO2017, após 1.998 horas de operação. O documento, aqui 
+apresentado em tradução livre, mencionava que o motor do tipo que equipava o PR-FKJ 
+deveria ter o seguinte cuidado: 
+Notas 
+[…] 
+3. Turbocompressores podem precisar ser removidos, antes da revisão do motor, 
+para remoção de carbono e reparos. 
+[…] 
+Foi verificado que o turbocompressor do motor da aeronave teria passado por revisão 
+geral em 19MAR2020, estando com cerca de 225 horas de operação no momento do 
+acidente. 
+1.4. Exames, testes e pesquisas 
+Foram conduzidos exames no conjunto motopropulsor com o intuito de determinar 
+condições que pudessem ter contribuído para a perda de potência. 
+Verificou-se que oito das doze velas de ignição apresentavam fuligem negra. Os 
+magnetos estavam sincronizados e apresentaram funcionamento normal durante o teste. 
+Os bicos injetores e a distribuidora de combustível estavam desobstruídos. 
+Não foi detectado limalha nos filtros de óleo ou na bomba de óleo do motor. O eixo de 
+comando de válvulas estava íntegro e sem desgaste anormal.
+
+A-023/CENIPA/2023 
+ 
+PR-FKJ 
+08FEV2023 
+ 
+4 de 7 
+Em relação aos cilindros, observou-se que os de número um e cinco apresentaram 
+taxa de compressão inferior aos demais. Tal condição foi atrelada a vazamentos 
+encontrados nas válvulas de admissão e escape dos dois cilindros, além de vazamento 
+devido ao acúmulo de fuligem nas sedes e depósitos nas cabeças das válvulas. 
+As molas, que atuavam durante o funcionamento das válvulas, estavam contaminadas 
+com fuligem negra. Também foi encontrada fuligem negra nas válvulas do cilindro três, 
+apesar desse cilindro não apresentar vazamento. As paredes dos cilindros um e três 
+também apresentavam fuligem. Essa fuligem foi associada a um excesso de combustível 
+no interior da câmara de combustão, ou seja, operação com mistura ar/combustível 
+excessivamente rica. 
+A ocorrência de fuligem negra acontece devido à combustão parcial de compostos 
+orgânicos e pode ser justificada também por um ajuste do fluxo de combustível fora dos 
+limites definidos pelo fabricante. 
+Quanto ao turbocompressor que equipava a aeronave, ao verificar que sua montagem 
+estava adequada, optou-se por direcionar o componente para oficina especializada para 
+realização de teste funcional. Entretanto, o proprietário da aeronave informou 
+posteriormente que o componente foi extraviado durante o transporte, não sendo possível 
+a realização dos exames. 
+Logo, os exames conduzidos não puderam concluir se o turbocompressor 
+apresentava falhas que comprometessem seu funcionamento e, por consequência, 
+afetassem o desempenho do motor em voo. 
+A análise da hélice forneceu indícios de que o motor não estava parado no instante 
+do acidente, estando com marcas de impacto no bordo de ataque e dobramento de uma 
+das pás voltado para a frente. 
+Não foi possível determinar se o grupo motopropulsor era capaz de entregar toda a 
+potência prevista devido aos vazamentos verificados. 
+1.5. Informações adicionais 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis. A intenção era realizar 
+um sobrevoo na região, com toque e arremetida em SSER e, posteriormente, retorno para 
+SWGL. 
+As condições meteorológicas eram propícias à realização do voo. 
+Em seu relato sobre a arremetida em SSER, o PIC afirmou que a aeronave não atingiu 
+o desempenho habitual, apresentando aceleração abaixo do esperado. Isso o obrigou a 
+iniciar a decolagem próximo ao final da pista com, aproximadamente, 75 kt. O piloto 
+declarou não recordar os parâmetros do motor durante a manobra. 
+Conforme o Pilot Operating Handbook (POH – manual de operação do piloto) 
+aprovado em 26AGO2003, a velocidade estabelecida para a arremetida era de 83 kt. 
+Registros de câmeras do aeródromo corroboraram que a saída da aeronave do solo, 
+ocorreu ao final da pista, sem ganho de altura e com curva leve à esquerda. Após o desvio, 
+a aeronave perdeu sustentação e seguiu em direção ao terreno. 
+Antes do impacto contra o solo, o PR-FKJ colidiu contra um transformador da rede 
+elétrica, que estava instalado em um poste de média tensão. A colisão causou a ruptura da 
+asa esquerda, ocasionando vazamento do combustível contido nela. A soma dos fluídos de 
+combustível e óleo do transformador incendiaram-se, porém a aeronave não foi atingida.
+
+A-023/CENIPA/2023 
+ 
+PR-FKJ 
+08FEV2023 
+ 
+5 de 7 
+A aeronave se encontrava abastecida com 194,7 litros de gasolina de aviação e com 
+quatro pessoas a bordo. Seu peso no momento do acidente era de 3.667,1 libras. O limite 
+estabelecido no POH para pousos e decolagens era de 3.600 libras. 
+2. ANÁLISE 
+O piloto possuía a licença de PPR e estava com a habilitação de MNTE bem como 
+seu CMA vigentes. O PIC atendia aos requisitos regulamentares, estando, portanto, 
+qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+No momento da perda de potência, o PIC estava realizando a arremetida no solo em 
+SSER. 
+De acordo com as informações coletadas, no momento do acidente, o peso estimado 
+da aeronave era de 3.667,1 libras, valor superior ao limite máximo de 3.600 libras 
+estabelecido no POH para pousos e decolagens. A operação da aeronave com peso acima 
+do limite evidenciou uma inadequação no planejamento do voo, expressa nos trabalhos de 
+preparação para a decolagem, a qual contribuiu para a ocorrência, uma vez que excedia 
+um limite operacional diretamente relacionado às fases críticas de pouso e decolagem. 
+Durante a arremetida, o PIC constatou que a aeronave não atingiu o desempenho 
+usual, apresentando aceleração insuficiente. Essa condição forçou a decolagem próxima 
+ao final da pista a aproximadamente 75 kt, valor inferior aos 83 kt estabelecidos no POH 
+para essa manobra. 
+De acordo com o relato do PIC e os registros das câmeras do aeródromo, ficou 
+evidenciado que o PR-FKJ saiu do solo ao final da pista, sem ganho de altura e com leve 
+curva à esquerda. 
+Após a curva, a aeronave perdeu altura e seguiu em direção ao terreno, colidindo 
+contra um transformador da rede elétrica e, posteriormente, contra o solo. 
+A partir do relato do PIC de uma performance abaixo do esperado, foram realizados 
+exames no conjunto motopropulsor da aeronave. Esses exames concluíram que havia a 
+presença de fuligem negra em oito velas de ignição e no alojamento e cabeças das válvulas 
+de admissão e exaustão de três cilindros. Tais características poderiam ser resultado de 
+uma operação com uma mistura muito rica, que acarretaria também um excesso de calor 
+durante a operação. 
+Essa condição de mistura muito rica, associada ao vazamento de compressão pelas 
+válvulas de exaustão, poderia levar o excesso de calor para a operação do 
+turbocompressor, que, por sua vez, assim como os demais componentes, trabalharia em 
+temperatura acima da projetada, o que causaria desgastes prematuros e até uma possível 
+perda de eficiência. 
+As ações de manutenção realizadas não foram eficazes a ponto de identificar e corrigir 
+as discrepâncias encontradas durante os exames no conjunto motopropulsor da aeronave, 
+em que pese os registros de manutenção terem apontado para a execução de todas as 
+tarefas previstas. 
+Não foi possível a realização de testes no turbocompressor, devido ao seu extravio 
+durante o transporte pelo proprietário, não sendo possível determinar a potência disponível 
+durante a operação. Um mau funcionamento desse componente poderia acarretar a 
+condição mencionada pelo piloto durante a arremetida, conforme descrito no AMM da 
+aeronave.
+
+A-023/CENIPA/2023 
+ 
+PR-FKJ 
+08FEV2023 
+ 
+6 de 7 
+Caso o turbocompressor, sua controladora e válvula de desvio apresentassem algum 
+defeito ou operação inadequada, o fluxo de ar não seria direcionado corretamente ao 
+compressor do turbo, diminuindo a eficiência do componente e, por consequência, a 
+potência disponível para a operação. 
+A análise da hélice forneceu indícios de que o motor não estava parado no momento 
+do acidente em função de marcas de impacto no bordo de ataque e dobramento voltado 
+para a frente em uma das pás. Portanto, não restaram dúvidas quanto ao funcionamento 
+do motor no momento do acidente, sendo possível afirmar que ele estava operante. 
+Contudo, em função da impossibilidade de examinar o turbocompressor, não foi 
+possível concluir que o grupo motopropulsor era capaz de desenvolver toda a potência para 
+o qual foi projetado. 
+Nesse sentido, o desenvolvimento da arremetida e o ganho de velocidade para uma 
+nova decolagem podem ter sido comprometidos, sobretudo, diante de uma possível 
+operação com baixo rendimento do conjunto motopropulsor associada ao peso que excedia 
+os limites definidos pelo fabricante. 
+Ao optar por prosseguir na decolagem após perceber que a aeronave não 
+apresentava a performance com a qual estava acostumado, e que a velocidade de 83 kt 
+não foi atingida, o PIC avaliou de forma inadequada os parâmetros relacionados à operação 
+da aeronave, mesmo estando qualificado para operá-la.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação MNTE vigente; 
+c) o PIC estava qualificado para o tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava acima do limite de peso estabelecido pelo fabricante; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) o PIC relatou que a aeronave teve perda de desempenho no motor durante a 
+arremetida de SSER; 
+i) após a rotação, que foi realizada com velocidade inferior à prevista no POH, a 
+aeronave perdeu altura impactando contra um poste e, posteriormente, contra o solo; 
+j) os exames realizados constataram presença de fuligem negra em componentes que 
+integravam o motor e perda nas taxas de compressão dos cilindros um e cinco; 
+k) o turbocompressor foi extraviado inviabilizando testes complementares no 
+componente;  
+l) o motor da aeronave estava operante no momento da ocorrência; 
+m) não foi possível determinar se o grupo motopropulsor era capaz de entregar toda a 
+potência prevista; 
+n) o PIC relatou que comandou a decolagem com 75 kt, velocidade inferior à 
+estabelecida pelo fabricante; 
+o) a aeronave teve danos substanciais; e 
+p) o PIC e os passageiros saíram ilesos.
+
+A-023/CENIPA/2023 
+ 
+PR-FKJ 
+08FEV2023 
+ 
+7 de 7 
+3.2 Fatores Contribuintes 
+- Julgamento de pilotagem – contribuiu; 
+- Manutenção da aeronave – contribuiu; e 
+- Planejamento do voo – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 24 de agosto de 2026.

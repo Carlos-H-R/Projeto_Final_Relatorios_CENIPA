@@ -1,0 +1,406 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+11MAI2023 
+- 
+12:45 (UTC) 
+ 
+SERIPA I 
+ 
+A-079/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LOC-I] PERDA DE CONTROLE EM VOO 
+[LALT] OPERAÇÃO A BAIXA ALTITUDE 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA PANELÃO 
+ 
+ALTO ALEGRE DO 
+PINDARÉ 
+ 
+MA 
+ 
+03°51’18”S 
+046°03’48”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-HKM 
+ 
+BELL HELICOPTER 
+ 
+206B 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+AGSAFRA AVIAÇÃO AGRÍCOLA LTDA 
+ 
+SAE-AG 
+ 
+AGRÍCOLA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+- 
+1 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+2 de 8 
+1.1. Histórico do voo 
+A aeronave decolou de uma área de pouso eventual da Fazenda do Panelão, Alto 
+Alegre do Pindaré, MA, a fim de realizar voo aeroagrícola para aplicação de herbicidas, com 
+um piloto a bordo. 
+Durante o sobrevoo, a aeronave colidiu contra um fio de arame e após contra o 
+terreno, em uma área de mata. 
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) – Canadá, Estado de projeto da aeronave. 
+ 
+Figura 1 – Aeronave após o acidente. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Helicóptero (PCH) e estava com as habilitações de Helicóptero Monomotor a Turbina 
+(HMNT) e Piloto Agrícola – Helicóptero (PAGH) vigentes. 
+O seu Certificado Médico Aeronáutico (CMA) estava vigente. 
+A Caderneta Individual de Voo (CIV) digital do piloto registrava um total de 806 horas 
+e 41 minutos, sendo 40 horas e 34 minutos delas no modelo da aeronave. Nos últimos 90 
+dias, acumulou 25 horas e 4 minutos e realizou 19 pousos. 
+Segundo o PIC, e conforme registros na CIV digital, ele já estava realizando o serviço 
+de pulverização na referida fazenda desde o dia 05MAIO2023, voando diariamente. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-HKM era de modelo 206B, de Serial Number (SN – número de série) 
+2877, foi fabricada pela Bell Helicopter Textron, em 1979, e estava inscrita na Dupla 
+Categoria (D05) de Registro de Serviço de Transporte Público Não Regular (TPX) e Serviço 
+Aéreo Especializado Público – Aeroagrícola (SAE-AG). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e as cadernetas de célula e motor estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “1.200 horas” e os procedimentos para 
+revalidação do CVA, foi realizada em 20MAR2023 pela Organização de Manutenção (OM) 
+Heringer Táxi Aéreo Ltda., em Imperatriz, MA, estando com 6.778 horas e 20 minutos.
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+3 de 8 
+No momento do acidente, a aeronave havia voado 24 horas e 30 minutos após a última 
+inspeção, possuindo o total de 6.802 horas e 50 minutos. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações meteorológicas 
+Não havia informações meteorológicas do local da ocorrência. O PIC relatou que as 
+condições eram favoráveis ao voo visual, com vento calmo, visibilidade acima de 10.000 
+metros e sem teto significativo. 
+1.6. Informações operacionais 
+De acordo com os dados fornecidos pelo piloto, a aeronave decolou com 1.334,88 kg, 
+estando dentro dos limites de peso e balanceamento, cujo peso máximo de decolagem 
+(PMD) era de 1.451 kg. 
+Antes do voo da ocorrência, a aeronave foi abastecida com aproximadamente 25 
+galões americanos de Querosene de Aviação (QAV-1), estando com 45 galões americanos 
+durante a decolagem. A capacidade do tanque era de 84,1 galões americanos. 
+O acidente ocorreu no sexto voo do dia. Os voos de pulverização duravam cerca de 
+10 minutos após cada decolagem. 
+O PIC afirmou que antes do impacto, os parâmetros da aeronave estavam normais, 
+não havendo qualquer indício de problema técnico da aeronave até o momento do acidente. 
+Durante o voo do acidente, a aeronave estava a cerca de 15 metros de altura sobre o 
+terreno, com a proa 247°, e a uma velocidade aproximada de 50 kt, quando o piloto afirmou 
+ter avistado o reflexo do arame bem próximo ao para-brisa. Tal arame estava posicionado 
+entre dois morros (Figura 2). 
+ 
+Figura 2 – Representação aproximada da trajetória da aeronave no voo do acidente. 
+Adaptado: Google Earth. 
+A área de pulverização era irregular e composta por várias colinas. No local do 
+impacto, na direção do voo, o terreno era ascendente. O PIC afirmou que o tempo para
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+4 de 8 
+reagir à identificação do fio de arame foi exíguo e, por isso, decidiu passar por baixo do 
+obstáculo. 
+Após o impacto do mastro do rotor principal com o arame (Figura 3), houve uma 
+desaceleração brusca da aeronave. Na tentativa de manter o controle, o piloto procurou 
+amortecer o toque com o terreno, mas as pás do rotor principal colidiram com a colina, 
+levando a aeronave a tombar. 
+ 
+Figura 3 – Marcas de contato do mastro do rotor principal com o arame.
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+5 de 8 
+ 
+Figura 4 – Parte do fio de arame encontrado no local do acidente. 
+1.7. Informações adicionais 
+Tratava-se de um voo de aplicação de defensivos agrícolas, sendo operado segundo 
+os requisitos estabelecidos no Regulamento Brasileiro da Aviação Civil (RBAC) n° 137, 
+Emenda n° 04, que estabelecia a Certificação e Requisitos Operacionais: Operações 
+Aeroagrícolas. 
+Foi apresentado um gerenciamento de risco da operação feito pelo PIC. Ele 
+contemplava o gerenciamento do pouso e decolagens do local, onde se fariam os 
+abastecimentos, mapeando-se obstáculos como árvores e fios elétricos, além de 
+características do terreno, para a área de aplicação. 
+Nesse gerenciamento de risco, não havia um detalhamento específico da área de 
+aplicação em si. No entanto, foi relatado que antes da operação do acidente, havia sido 
+feito um voo de reconhecimento da área. 
+Segundo relatos, o operador da aeronave tinha a ciência sobre a existência de fios de 
+arame instalados no terreno, os quais eram utilizados pelos fazendeiros como tirolesas 
+improvisadas para transportar tocos de madeira. 
+Durante a preparação para a aplicação, os responsáveis pela fazenda fizeram a 
+remoção dessas instalações por terra. No entanto, o arame no qual a aeronave colidiu não 
+tinha sido identificado no decorrer da preparação terrestre, tampouco tinha sido avistada 
+durante os voos de reconhecimento. 
+Estudos mostram que a colisão com fios é um risco significativo em operações de 
+helicópteros a baixa altura. Dados compilados do National Transportation Safety Board 
+(NTSB) indicam que, entre 1994 e 2018, wire strikes (colisão com fios) foram responsáveis 
+por 214 acidentes e 124 fatalidades. 
+Um estudo da Federal Aviation Administration (FAA) de 2018, analisando 227 
+acidentes de colisão com fios, revelou que 62% resultaram em dano substancial e 37% em 
+destruição total da aeronave. A maioria dos acidentes fatais ocorreu em condições de 
+tempo claro e boa visibilidade, ressaltando a dificuldade intrínseca de avistar tais 
+obstáculos. A dificuldade de detecção visual de fios decorria de múltiplos fatores, incluindo
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+6 de 8 
+o tamanho reduzido dos cabos, condições de iluminação, ângulo de visualização, 
+camuflagem pela vegetação e limitações da acuidade visual humana. 
+Ainda, segundo a FAA, uma das formas de prevenir as consequências de acidentes 
+com colisão com fios é a instalação de sistemas de wire cutters (corta-fios), sendo o Wire 
+Strike Protection System (WSPS – sistema de proteção de colisão com fios) o mais comum 
+(Figura 5). 
+A aeronave PT-HKM não estava equipada com este sistema de proteção. Embora não 
+seja um item mandatório para operações aeroagrícolas, o WSPS é reconhecido pela FAA 
+como dispositivo de segurança eficaz para operações de helicópteros a baixa altura em 
+áreas com risco de colisão com obstáculos. 
+ 
+Figura 5 – Ilustração de Sistema de Proteção contra Colisão com Fios (WSPS) para 
+helicópteros.  
+Fonte: Adaptado do Manual Técnico de fabricante de sistemas de segurança 
+aeronáutica. 
+2. ANÁLISE 
+O piloto possuía as licenças de PCH e estava com as habilitações de HMNT e PAGH, 
+bem como seu CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, 
+portanto, qualificado para a realização do voo. 
+Inferiu-se que as condições meteorológicas de visibilidade e teto estavam acima das 
+mínimas para a realização do voo. 
+O último abastecimento da aeronave ocorreu no dia 11MAIO2025, com 20 galões de 
+combustível, estimando-se que o helicóptero se encontrava com um total de 45 galões 
+americanos de QAV-1 e estava operando dentro dos limites de peso e balanceamento. 
+Foi relatado que a aeronave realizava a pulverização da área na proa 247° quando o 
+piloto avistou o reflexo do fio de arame próximo ao para-brisa. O arame estava instalado 
+entre dois morros em uma área de terreno irregular composta por várias colinas, com 
+terreno ascendente na direção do voo. Tendo a percepção de que o obstáculo foi percebido 
+de forma tardia e com tempo exíguo para reagir adequadamente, o piloto optou por desviar-
+se por baixo, vindo a colidir com o arame e, posteriormente, com o solo. 
+Estudos da FAA demonstram que a detecção visual de fios é intrinsecamente difícil 
+devido a fatores como o tamanho reduzido dos cabos, condições de iluminação, ângulo de
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+7 de 8 
+visualização, camuflagem pela vegetação e limitações da acuidade visual humana em 
+ambientes dinâmicos. 
+As características do terreno irregular com colinas e a natureza da operação 
+aeroagrícola a baixa altura corroboraram as dificuldades de detecção do obstáculo 
+descritas pela literatura técnica. 
+Considerando o tempo exíguo de reação relatado e o fato de que o obstáculo não 
+havia sido previamente identificado durante o planejamento, descartou-se a hipótese de 
+que o julgamento do piloto tenha contribuído para a ocorrência, uma vez que a situação 
+extrapolou sua capacidade de gerir um estímulo crítico não antecipado. 
+O PIC havia confeccionado um gerenciamento de risco para o pouso e decolagem na 
+fazenda de aplicação, mas sem considerar os cuidados durante a pulverização e o 
+mapeamento dos obstáculos do terreno a ser coberto. 
+Houve o relato do operador de possuírem conhecimento sobre a presença de 
+instalações de arames no terreno como tirolesas improvisadas, havendo a necessidade de, 
+como uma das etapas de preparação para a operação, remover essas instalações por terra 
+pelos responsáveis da fazenda. 
+No entanto, não havia sido localizada a instalação do obstáculo envolvido neste 
+acidente durante a preparação, tampouco foi avistado no decorrer do voo de 
+reconhecimento da área antes da pulverização. Tal fato, representou uma inadequação nos 
+trabalhos de preparação realizados pelo piloto para o voo ou parte dele, quando não obteve 
+a identificação total das condições operacionais e das características físicas da área do 
+acidente. 
+Diante desses fatos, infere-se que o planejamento não foi eficaz, afetando a 
+segurança da operação. A dificuldade intrínseca de avistar fios, mesmo em boas condições 
+de visibilidade, conforme documentado em estudos de segurança de voo, reforça a 
+necessidade de um planejamento e reconhecimento de campo exaustivos, que não foram 
+plenamente executados, propiciando uma condição de risco que levou ao acidente durante 
+a operação. 
+Adicionalmente, a aeronave não estava equipada com um sistema de proteção contra 
+colisão com fios, reconhecido por autoridade aeronáutica internacional como dispositivos 
+de segurança eficazes para operações de helicópteros a baixa altura, o qual, embora não 
+fosse mandatório para a operação, diminuiria a probabilidade de acidente por colisão com 
+fios. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações PCH, HMNT e PAGH vigentes; 
+c) o PIC estava qualificado para a realização do voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) a aeronave realizava um voo de aplicação de defensivos agrícolas a baixa altura; 
+i) houve a colisão do helicóptero com um fio de arame não sinalizado e mapeado;
+
+A-079/CENIPA/2023 
+ 
+PT-HKM 
+11MAI2023 
+ 
+8 de 8 
+j) foi apresentado um gerenciamento de risco para a operação somente quanto aos 
+riscos de pouso e decolagem da área da fazenda; 
+k) foi relatado que o operador estava ciente das instalações de fios de arame pela 
+fazenda; 
+l) foi realizada uma preparação terrestre antes da operação, com o objetivo de remover 
+essas instalações, mas o fio de arame do acidente não tinha sido localizado; 
+m) foi feito um voo de reconhecimento da área antes de realizar a pulverização da área 
+do acidente, mas o fio de arame não tinha sido avistado; 
+n) a aeronave não possuía sistema de proteção contra colisão com fios (WSPS); 
+o) a aeronave teve danos substanciais; e 
+p) o PIC sofreu lesões leves. 
+3.2 Fatores Contribuintes 
+- Percepção – contribuiu; e 
+- Planejamento de voo – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-079/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 01/12/2026 
+Divulgar os ensinamentos obtidos nesta investigação às empresas aeroagrícolas que 
+operam helicópteros segundo os requisitos estabelecidos no RBAC 137, a fim de contribuir 
+para o aprimoramento dos procedimentos de gerenciamento de risco, garantindo que o 
+reconhecimento da área de aplicação seja mais efetivo e inclua um mapeamento detalhado 
+e a verificação de todos os potenciais obstáculos. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 1 de dezembro de 2026.

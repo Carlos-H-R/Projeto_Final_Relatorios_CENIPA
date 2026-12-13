@@ -1,0 +1,754 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-134/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-UMB 
+MODELO: 
+EMB-202 
+DATA: 
+24OUT2023
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+2 de 18 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+3 de 18 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-UMB, modelo 
+EMB-202, ocorrido em 24OUT2023, tipificado como “[CTOL] Colisão com obstáculo durante 
+a decolagem e pouso”. 
+Após a decolagem, a aeronave perdeu altura e colidiu com área de cultivo de arroz no 
+prolongamento da pista. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões fatais.  
+Não houve a designação de Representante Acreditado.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+4 de 18 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 6 
+1.6. Informações acerca da aeronave. ................................................................................. 6 
+1.7. Informações meteorológicas. ........................................................................................ 7 
+1.8. Auxílios à navegação. ................................................................................................... 8 
+1.9. Comunicações. .............................................................................................................. 8 
+1.10. Informações acerca do aeródromo. ............................................................................. 8 
+1.11. Gravadores de voo. ..................................................................................................... 8 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 8 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 10 
+1.13.1. Aspectos médicos. ................................................................................................ 10 
+1.13.2. Informações ergonômicas..................................................................................... 10 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 10 
+1.14. Informações acerca de fogo. ..................................................................................... 10 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 10 
+1.16. Exames, testes e pesquisas. ..................................................................................... 10 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 10 
+1.18. Informações operacionais. ........................................................................................ 12 
+1.19. Informações adicionais. ............................................................................................. 14 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 14 
+3.1. Fatos. .......................................................................................................................... 16 
+3.2. Fatores contribuintes. .................................................................................................. 17
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+5 de 18 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    EMB-202 
+Operador: 
+Matrícula: PT-UMB 
+UNIAGRO Aviação Agrícola Ltda. 
+Fabricante:  Indústria Aeronáutica 
+Neiva 
+Ocorrência 
+Data/hora: 24OUT2023 – 09:40 (UTC) 
+Tipo(s):  
+Local:  Fazenda Independência 
+[CTOL] Colisão com obstáculo durante 
+a decolagem e pouso   
+Lat. 22°15’26”S 
+Long. 055°13’57”W 
+Município – UF: Ponta Porã – MS 
+1.1. Histórico do voo. 
+A aeronave decolou de uma área de pouso para uso aeroagrícola na Fazenda 
+Independência, Ponta Porã, MS, por volta das 09h40min Universal Time Coordinated (UTC 
+– horário universal coordenado), a fim de realizar voo local de aplicação de defensivos 
+agrícolas, com um piloto a bordo. Após a decolagem, a aeronave perdeu altura e colidiu 
+com área de cultivo de arroz no prolongamento da pista. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. 
+Houve a quebra do suporte do motor e sua carenagem. As três pás da hélice tiveram 
+deformações e torções para trás em relação ao sentido de voo. 
+As partes superiores do cockpit e do estabilizador vertical ficaram amassadas, 
+enquanto as pontas de ambas as asas tiveram deformações significativas (Figura 1). 
+ 
+Figura 1 – Aeronave após a ocorrência.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+6 de 18 
+1.4. Outros danos. 
+Não houve.  
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+5.180:57 
+Totais, nos últimos 30 dias 
+05:12 
+Totais, nas últimas 24 horas 
+00:00 
+Neste modelo de aeronave 
+5.110:24 
+Neste modelo, nos últimos 30 dias 
+05:12 
+Neste modelo, nas últimas 24 horas 
+00:00 
+Obs.: os dados referentes às horas de voo foram obtidos por meio de consulta à 
+Caderneta Individual de Voo (CIV) digital do piloto, ao diário de bordo da aeronave e ao 
+registro individual do piloto fornecido pela UNIAGRO. 
+1.5.2. Formação. 
+O PIC realizou o curso de Piloto Privado – Avião (PPR) em 1982. 
+No ano de 1984, obteve a licença de Piloto Comercial – Avião (PCM). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PCM e estava com as habilitações de Avião Monomotor 
+Terrestre (MNTE) e Piloto Agrícola – Avião (PAGA) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Foi observado, no registro individual do piloto fornecido pela UNIAGRO, que ele 
+possuía aproximadamente 5.110 horas e 24 minutos de voo em aeronaves modelo 
+EMBRAER 202 – Ipanema, até setembro de 2023. 
+A Caderneta Individual de Voo (CIV) digital do piloto no Sistema Integrado de 
+Informações da Aviação Civil (SACI) da Agência Nacional de Aviação Civil (ANAC) estava 
+desatualizada. A CIV física do Pilot in Command (PIC – piloto em comando) não foi 
+fornecida à Comissão de Investigação SIPAER. 
+Os dados apurados na CIV digital, constantes no sistema SACI da ANAC na data do 
+acidente, registravam que o PIC detinha um total de 70 horas e 33 minutos de voo, sendo 
+o primeiro registro cadastrado em 25AGO2011 e o último voo registrado no sistema datava 
+de 13NOV2021. 
+Com base nos lançamentos no diário de bordo e no registro individual do piloto 
+fornecido pela UNIAGRO, foi possível afirmar que o PIC possuía experiência recente. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave modelo EMB-202, Serial Number (SN – número de série) 200814, foi 
+fabricada pela Indústria Aeronáutica Neiva Ltda., em 2000, e estava inscrita na Categoria 
+de Registro Privada – Serviço Aéreo Especializado Público – Aeroagrícola (S11).
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+7 de 18 
+O PT-UMB era monomotor, asa baixa, empenagem convencional construída em 
+estrutura tubular metálica coberta por chapas de alumínio, trem de pouso fixo e 
+convencional e estava equipada com um motor modelo Lycoming IO-540-K1J5 de 320 HP, 
+SN L-34450-48E. 
+A 
+aeronave 
+operava 
+com 
+Autorização 
+Especial 
+de 
+Voo 
+(AEV) 
+n° 
+47/2019/DF/GTAR/GAEM/GGAC/SAR, certificada na categoria restrita, equipada com 
+motor convencional utilizando Álcool Etílico Hidratado Combustível seguindo os preceitos 
+da IS 137.201-001. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As escriturações das cadernetas de célula, motor e hélice estavam atualizadas. 
+As últimas inspeções, para emissão do CVA e de “100 horas”, foram concluídas em 
+26SET2023, pela Organização de Manutenção (OM) Ipanema Serviços Ltda. (COM N° 
+197705/02 ANAC), estando a aeronave com 6 horas e 12 minutos voados após a inspeção 
+e 4.088 horas e 18 minutos totais.  
+A última inspeção mais abrangente da aeronave, do tipo “Revisão Geral de Motor”, foi 
+realizada em 05AGO2022, no motor Lycoming IO-540-k1-J5, SN L-34450-48E, pela OM 
+Stocco Aviação Eireli (COM N° 8409-01/ANAC), em Goiânia, GO, estando esse 
+componente com 816 horas e 50 minutos totais. Após essa revisão, a aeronave voou 6 
+horas e 12 minutos, totalizando 4.088 horas e 18 minutos. 
+1.7. Informações meteorológicas. 
+O Aeródromo de Ponta-Porã (SBPP), MS, distante 36 NM do local do acidente, não 
+emitiu Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+nos horários anteriores ao acidente. 
+A Estação Meteorológica automática do Instituto Nacional de Meteorologia (INMET) 
+A721, localizada no Município de Dourados, MS, e a cerca de 25 NM do local do acidente, 
+indicava uma temperatura de 27,5° e vento com intensidade de 2 kt, com direção de 206° 
+e rajadas de até 3,3 kt. 
+A Significant Weather Chart (SIGWX – carta meteorológica significativa) gerada às 
+09h18min (UTC), com validade até as 00h00min (UTC), ilustrava céu nublado (BKN) com 
+a presença de nuvens Altocumulus e Altostratus (ACAS) com base a 8.000 ft e topo no 
+FL120 (Figura 2). 
+ 
+Figura 2 – SIGWX das 09h18min (UTC) com validade até as 00h00min (UTC).
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+8 de 18 
+Observou-se que os relatos coletados, com relação ao local de decolagem, apontaram 
+o céu com a condição de nublado, porém não havia precipitação ou nuvens significativas. 
+Dessa forma, observou-se que os relatos existentes corroboraram as condições 
+meteorológicas encontradas na SIGWX do momento da ocorrência. 
+Além disso, foi relatado que na manhã do acidente não havia vento significativo no 
+local. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob Visual Flight Rules (VFR – regras de voo visual). 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+A área de pouso para uso aeroagrícola, situada na Fazenda Independência, Ponta 
+Porã, MS, era de terra, com sentidos de decolagem/pouso de 360° (Norte) e 180° (Sul), 
+dimensões de 758 x 18 m, com elevação de 1.217 ft (Figura 3).  
+A referida área era informalmente chamada de “Pista NECO”. Foi reportado que a 
+área de pouso estava seca no momento da decolagem. 
+ 
+Figura 3 – Vista da área de pouso aeroagrícola da Fazenda Independência. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Após a decolagem, ocorrida com a proa norte (360°), a aeronave colidiu contra o solo 
+e teve sua parada final 187 metros após o limite da área, no sentido de decolagem (Figura 
+4).
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+9 de 18 
+ 
+Figura 4 – Croqui do acidente e posição da aeronave após a parada final. 
+O impacto ocorreu com baixo ângulo e rápida desaceleração devido ao terreno 
+alagadiço, característico de área de cultivo de arroz, ocasionando uma concentração dos 
+destroços. 
+O primeiro contato dos pneus com a plantação ocorreu 90 metros após o final da pista, 
+deixando um rastro, o qual foi aumentando progressivamente sua profundidade, conforme 
+a aeronave se aproximava do solo. 
+Antes do ponto de parada final dos destroços, o trem de pouso principal afundou na 
+plantação, tocando no terreno alagadiço, fazendo com que a aeronave pilonasse e 
+terminasse na posição de dorso. 
+As três pás da hélice tiveram deformações para trás, conforme Figura 5. 
+ 
+Figura 5 – Deformações encontradas nas pás da hélice do PT-UMB. 
+Foi observado, no sítio de destroços, que a escotilha de alijamento da carga do tanque 
+de produtos (hopper) encontrava-se fechada. 
+Foi observado, durante a ação inicial e remoção da aeronave, vazamento de 
+combustível pela asa direita.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+10 de 18 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+Foram realizadas análises técnico-especializadas para verificar as conformidades das 
+amostras de óleo lubrificante do motor e do combustível presente na aeronave com as 
+especificações e/ou a presença de agentes contaminantes que pudessem ter contribuído 
+para a ocorrência. 
+Os resultados obtidos das amostras do óleo do motor estavam de acordo com suas 
+respectivas especificações e não apresentaram indícios de contaminação. 
+Com relação à análise de combustível, o laudo apontou que a densidade do álcool 
+estava acima da especificação prevista na Resolução ANP n°. 907, de 18NOV2022. 
+Essa Resolução dispunha sobre as especificações do etanol combustível e suas 
+regras de comercialização em todo o território nacional, estabelecendo um conjunto de 
+parâmetros que o etanol deveria atender para ser utilizado com esse fim. 
+Um desses parâmetros era a massa específica, que representava a relação entre a 
+massa e o volume de uma substância, em outras palavras, a densidade do líquido. 
+Quando a massa específica do etanol estava acima do valor previsto significava que 
+o líquido era mais denso do que o especificado, havendo mais massa de etanol em um 
+determinado volume, em comparação com o que a norma estabelecia como padrão. 
+Uma massa específica maior poderia indicar a presença de impurezas ou aditivos não 
+permitidos pela norma, o que poderia prejudicar a compatibilidade do combustível com 
+outros componentes do sistema de combustível da aeronave. 
+A maior densidade poderia também dificultar a atomização do combustível, que era o 
+processo de quebra do líquido em pequenas gotículas para facilitar a combustão. Uma 
+atomização inadequada poderia levar a problemas de desempenho do motor. 
+Nesse sentido, a densidade do combustível influenciava a formação da mistura ar-
+combustível, que era essencial para a combustão eficiente. 
+1.17. Informações organizacionais e de gerenciamento. 
+A empresa UNIAGRO Aviação Agrícola Ltda. estava autorizada a realizar operações 
+de serviço aéreo especializado público (SAE), de fomento ou proteção da agricultura em 
+geral, segundo o Regulamento Brasileiro da Aviação Civil (RBAC) nº 137, de acordo com o 
+definido em suas Especificações Operativas (EO) e no seu Certificado de Operador Aéreo 
+(COA).
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+11 de 18 
+A empresa estava autorizada a utilizar a aeronave em questão para a aplicação de 
+líquidos e sólidos em todo o território nacional. 
+Ela possuía um Manual de Gerenciamento da Segurança Operacional (MGSO) 
+aprovado e de validade indeterminada. A última revisão aprovada pela ANAC datava de 
+14AGO2023, motivada pela empresa, no intuito de incluir a aeronave de modelo AIR 
+TRACTOR AT-502B nesse manual. 
+O Manual descrevia que a empresa era responsável por analisar a viabilidade 
+operacional das pistas de pouso e decolagem antes do início das operações. 
+Mencionava que essa análise deveria ser realizada antes da operação de cada área. 
+De acordo com o MGSO, a avaliação deveria ser realizada “in loco” pelo Gestor de 
+Segurança Operacional (GSO) ou através da coleta de informações obtidas “in loco” pelos 
+pilotos, que seriam repassadas e analisadas pelo GSO. 
+O MGSO ainda previa que ao realizar a análise, o GSO deveria emitir o documento 
+denominado Gerenciamento dos Riscos da Segurança Operacional (GRSO), divulgando-o 
+a todos os colaboradores da empresa e mantendo o arquivo desses documentos. 
+A área na qual a ocorrência se deu apresentava o GRSO com o nome da área 
+determinado como “NECO” e cujo registro de data de elaboração/aprovação era de 
+15MAIO2023. 
+Esse documento retratava os riscos relativos à operação naquela área, descrevendo-
+os da seguinte maneira: “Estrada nas proximidades das cabeceiras 00 e 18. Construções 
+aos arredores da pista. Lavoura aos arredores da pista”. 
+Assim, observou-se que a consequência considerada no GRSO era a possibilidade 
+de colisão com veículos, fauna, flora ou construções, citando que poderiam acontecer no 
+pouso ou decolagem. 
+Além desses dados, havia as coordenadas da pista, as denominações de cabeceiras, 
+as dimensões da pista e o tipo de terreno. Também constavam no documento a análise de 
+risco e as mitigações sugeridas. 
+No documento em questão, constavam ainda algumas imagens satélite das 
+cabeceiras da pista e observações gerais com determinações para os operadores, 
+conforme a seguir: 
+Teto Mínimo: 500 pés. 
+Visibilidade Mínima: 2.500 metros. 
+Proibido Operação Noturna em áreas de Pouso para Uso Aeroagrícola. 
+A operação pode ser realizada mediante a verificação próximo e na pista se tem 
+animais, informar as pessoas da sede ou qualquer pessoa que esteja no local sobre 
+a operação. 
+A pessoa que não faz parte da operação, fica proibido de estar ao local. 
+Quaisquer alterações nas condições citadas neste gerenciamento ficam proibido 
+qualquer colaborador desta empresa a realizar a operação sem novas avaliações 
+das condições. 
+O comprimento da área de pouso declarado no GRSO da empresa era de 800 metros, 
+porém, constatou-se que ela possuía 758 metros. 
+Salienta-se, ainda, que o referido documento não avaliava como um risco questões 
+relacionadas às características de performance e peso/balanceamento das aeronaves 
+operando na “Pista NECO”.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+12 de 18 
+1.18. Informações operacionais. 
+Tratava-se de um voo para aplicação de defensivos agrícolas conduzido conforme 
+RBAC 137, Emenda nº 05, que estabelecia o cadastro e requisitos operacionais para as 
+operações aeroagrícolas. 
+Segundo relatos, na semana anterior ao acidente, o piloto fez aplicação de defensivo 
+sólido em Rio Brilhante, MS. De acordo com informações coletadas, no dia em que a 
+aeronave chegou à localidade do acidente, em 21OUT2023, não foi abastecida, no intuito 
+de realizar um voo de reconhecimento da área no período vespertino do dia seguinte.  
+No dia 22OUT2023, a aeronave realizou o referido voo com duração aproximada de 
+25 minutos. 
+Nesse voo de reconhecimento, a aeronave decolou com um peso inferior ao do voo 
+em que ocorreu o acidente, uma vez que o PT-UMB consumiu combustível no trajeto da 
+cidade de Rio Brilhante, MS, até a “Pista NECO”. Além disso, para o referido voo de 
+reconhecimento, o avião ainda não havia sido abastecido com o defensivo agrícola. 
+Após o voo supracitado, a aeronave foi abastecida até o limite máximo da asa 
+esquerda e com uma quantidade que não pôde ser confirmada na asa direita, a fim de 
+deixá-la preparada para o próximo voo (voo do acidente). 
+A aeronave estava equipada com Differential Global Positioning System (DGPS – 
+sistema de posicionamento global diferencial), tendo ocorrido a troca desse equipamento 
+no dia 23OUT2023, visto que o DGPS anterior estava tendo problemas de conexão, não 
+sendo realizado voo nesse dia. 
+Embora o DGPS tenha sido trocado, não foi possível coletar as informações do 
+equipamento após o acidente, uma vez que ele não gravou os dados do voo. 
+Segundo relatos, no dia do acidente, o piloto saiu de sua casa aproximadamente às 
+08h55min (UTC), chegou à pista e realizou todos os procedimentos normais de partida, táxi 
+e abastecimento de defensivo agrícola, tendo abastecido o hopper da aeronave com 600 
+litros de defensivo.  
+O posicionamento da aeronave para a decolagem da pista, distava aproximadamente 
+7 metros do início da cabeceira, uma vez que havia na localidade uma caminhonete, bem 
+como todo o equipamento de apoio de solo posicionados entre a cerca de delimitação da 
+pista e a aeronave. 
+O peso básico operacional da aeronave era de 1.031,92 kg, sendo que ela foi 
+encontrada com 206 litros de etanol (146 litros na asa esquerda e 60 litros na asa direita), 
+equivalente a 166 kg de combustível. 
+Assim, acrescidos o peso do piloto (150 kg) e do defensivo agrícola no hopper (600 L 
+ou +/- 600kg), obteve-se um peso de decolagem estimado de, no mínimo, 1.947,92 kg.  
+O Peso Máximo de Decolagem (PMD) da aeronave estipulado pelo seu fabricante era 
+de 1.800 kg. 
+Com relação ao manual da aeronave, para o cálculo de corrida no solo na decolagem 
+em pista não pavimentada, o fabricante disponibilizava uma tabela, conforme Figura 6.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+13 de 18 
+ 
+Figura 6 – Tabela de cálculo de corrida no solo na decolagem em pista não 
+pavimentada. 
+Tendo em vista que o peso da aeronave para a decolagem estava acima do PMD 
+estipulado pela fabricante, os dados para se realizar o cálculo do comprimento de pista 
+necessário não estavam disponíveis na tabela “corrida no solo na decolagem [M] – pista 
+não pavimentada” do manual de operações do EMB-202. 
+Cabe ressaltar que os valores aplicados da tabela se referiam às condições de pista 
+seca, inclinação zero e vento nulo, bem como desconsiderado o arrasto induzido pelos 
+equipamentos de pulverização utilizados no momento. 
+Nesse sentido, o fabricante foi consultado e, juntamente com a Comissão de 
+Investigação SIPAER, foi calculado que seriam necessários teoricamente 831,2 metros de 
+pista para a decolagem com o peso estimado. 
+O cálculo em questão tratou-se apenas de uma representação matemática para obter 
+um dado aproximado de distância requerida na corrida no solo durante a decolagem, 
+porém, na prática, não existia qualquer previsibilidade para exceder o PMD, podendo a 
+aeronave apresentar características aerodinâmicas imprevisíveis, quando operada fora do 
+envelope de voo estipulado pelo fabricante.  
+Ainda, apesar da área total utilizada para a operação aeroagrícola ser de 758 metros, 
+o comprimento da pista disponível para o piloto era, no dia da ocorrência, aproximadamente 
+7 metros menor, uma vez que a “cabeceira” estava ocupada pelos equipamentos de apoio 
+ao solo e caminhonete presentes no local. 
+Sobre o voo da ocorrência, a aeronave realizaria um voo local de aplicação de 
+defensivos agrícolas, tendo perdido altura após a decolagem e colidido com área de cultivo 
+no prolongamento da pista. 
+A área de pouso aeroagrícola estava seca no dia do acidente e, conforme relatos 
+coletados, isso fez com que se levantasse poeira durante a decolagem. 
+Ainda, segundo relatos de observador no solo, durante a decolagem da aeronave, não 
+houve alteração do som característico do motor. 
+Sobre o procedimento para aterragem forçada com motor, segundo o manual do 
+fabricante, era previsto a execução da seguinte sequência, conforme Figura 7.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+14 de 18 
+ 
+Figura 7 – Procedimento de emergência para aterragem forçada com motor da aeronave 
+EMB-202. 
+Com relação ao posicionamento dos flapes da aeronave, foi possível verificar, no 
+crash site, que eles se encontravam na posição de 30°, sendo tal ajuste utilizado para as 
+operações de pouso do EMB-202. 
+Após o acidente, houve chuva na localidade. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo para aplicação de defensivos agrícolas, conduzido conforme 
+RBAC 137, em uma área de cultivo de arroz, na qual houve a colisão da aeronave contra o 
+solo na sequência de sua decolagem. 
+De acordo com os dados colhidos, o piloto estava qualificado e possuía experiência 
+para a realização do voo. 
+As condições meteorológicas eram propícias à realização do voo, não contribuindo 
+para o ocorrido. 
+A aeronave operava fora do limite de PMD estabelecido pela fabricante, que era de 
+1.800 kg. O peso de decolagem do PT-UMB, para o voo da ocorrência, foi estimado em, no 
+mínimo, 1.947,92 kg.  
+É possível que a aeronave tenha decolado com peso ainda maior que 1.947,92 kg, 
+tendo em vista que foi observado, durante a ação inicial, vazamento de combustível pela 
+asa direita, não sendo possível estimar a quantidade de combustível nesse tanque. Além 
+disso, não foi possível obter a informação do quantitativo de litros que foi abastecido na asa 
+direita antes do voo da ocorrência. 
+No dia 21OUT2023, foi realizado um translado para a área de pouso, “Pista NECO”, 
+e a aeronave não foi reabastecida para poder realizar um voo de reconhecimento no 
+período vespertino do dia seguinte. 
+No voo de reconhecimento, o avião decolou com um peso inferior em relação ao voo 
+do acidente, uma vez que houve consumo de combustível durante o voo de traslado, bem 
+como a aeronave encontrava-se com o hopper vazio.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+15 de 18 
+Existe a possibilidade de que, ao ter efetuado esse voo em questão, operando a partir 
+da “Pista NECO”, o piloto pudesse ter julgado que a aeronave teria condições de realizar 
+as próximas decolagens, o que pode ter influenciado sua decisão de não realizar o correto 
+cálculo de peso e balanceamento antes do voo do acidente. 
+Assim, é provável que o piloto tenha sido influenciado a não levar em consideração 
+dados relativos ao peso de operação, pela experiência anterior de decolagem bem-
+sucedida na mesma localidade, porém com outros parâmetros. 
+Essa experiência prévia pode tê-lo levado a subestimar os riscos associados à 
+operação da aeronave naquela pista, com o abastecimento do hopper com o defensivo 
+agrícola, dispensando a realização do cálculo preciso de peso e balanceamento antes do 
+voo. 
+Na manhã do acidente, todos os procedimentos normais de partida e táxi da aeronave 
+foram realizados sem problemas. 
+O comprimento da pista declarado no GRSO da empresa era de 800 metros, porém, 
+foi possível constatar que a pista possuía 758 metros de comprimento. Dessa maneira, a 
+informação repassada aos pilotos por meio desse documento estava incorreta. 
+Além disso, a extensão da pista poderia ser limítrofe para garantir margens de 
+segurança adequadas em decolagens com peso máximo e altas temperaturas, o que não 
+foi avaliado no GRSO da pista como um risco da operação naquela localidade. 
+Essa falha no gerenciamento de risco foi evidenciada pela análise das condições de 
+decolagem daquela pista com PMD, vento nulo e 26°C de temperatura, onde seriam 
+necessários 673 m de pista para corrida no solo na decolagem, apenas 85 metros a menos 
+do que a distância total disponível. 
+A situação foi ainda agravada pela presença de equipamentos e pessoal de apoio no 
+início da pista, que reduziam a distância disponível para aproximadamente 751 metros, o 
+que também não foi considerado no GRSO. 
+Considerando os dados de peso e balanceamento coletados, foi estimado que seriam 
+necessários 831,2 metros de pista para que a decolagem da aeronave fosse possível, ou 
+seja, aproximadamente 80 metros de pista a mais do que o piloto dispunha. 
+Cabe ressaltar que nesses cálculos foram consideradas as condições de pista seca, 
+a inclinação zero e o vento nulo, bem como desconsiderado o arrasto induzido pelos 
+equipamentos de pulverização utilizados no momento. 
+É importante salientar que o cálculo em questão trata-se apenas de uma 
+representação matemática para obter um dado aproximado de distância requerida na 
+corrida no solo durante a decolagem, não existindo qualquer previsibilidade para exceder o 
+PMD. 
+Ao exceder o PMD, é possível que a aeronave apresente características 
+aerodinâmicas imprevisíveis, impedindo o piloto de reconhecer as tendências 
+aerodinâmicas de forma adequada, impossibilitando correções. 
+Com relação ao cálculo de distância necessária para a decolagem, foi possível 
+constatar que o manual do fabricante trazia uma tabela para ser realizada interpolação de 
+dados, conforme a necessidade da operação. 
+Essa tabela trazia variações de “altitude pressão”, de 1.000 em 1.000 ft, bem como 
+apenas duas opções de peso para o “carregamento” total da aeronave (1.550 e 1.800 kg). 
+Nesse sentido, é possível que tal tabela ocasionasse dificuldades para a realização 
+de cálculos rápidos durante as operações da aviação agrícola, uma vez que para se fazer
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+16 de 18 
+interpolações seria necessário realizar cálculos adicionais, o que dificultaria a dinâmica 
+dessas operações. 
+Dessa forma, existe a possibilidade de a dificuldade em se obter de forma rápida os 
+parâmetros de operação tenha levado o piloto a não consultar a tabela do manual da 
+aeronave, correspondente ao cálculo de distância de pista necessária para realização de 
+decolagens, consistindo em uma inobservância com operações e procedimentos previstos. 
+Com relação ao posicionamento dos flapes da aeronave, foi verificado no crash site, 
+que eles se encontravam na posição de 30°, sendo esse parâmetro relativo às operações 
+de pouso do EMB-202. 
+Na realização de uma aterragem forçada com motor, a primeira ação a ser tomada 
+deveria ser alijar a carga de defensivo agrícola, o que não foi feito, tendo em vista que a 
+escotilha de alijamento da carga do tanque de produtos (hopper) foi encontrada fechada no 
+crash site. 
+Desse modo, é possível que o piloto tenha se preparado para o pouso de emergência, 
+porém não realizou todos os procedimentos estabelecidos pelo manual de operações do 
+fabricante. 
+Também é possível que o piloto tenha comandando o baixamento dos flapes ao 
+perceber que a aeronave não estava atingindo a sustentação necessária para decolar, 
+contudo essa situação ocasionaria aumento de arrasto, redução da aceleração e 
+degradação da razão de subida após a decolagem, o que poderia ocasionar o voo próximo 
+à velocidade de estol e o retorno da aeronave ao solo.  
+Uma vez que a análise do combustível identificou que a densidade do álcool estava 
+acima da especificação prevista na Resolução ANP n°. 907, de 18NOV2022, é possível que 
+a performance do motor tenha sido degradada, tendo em vista que a densidade do 
+combustível influenciava a formação da mistura ar-combustível, que por sua vez impactava 
+na potência disponível, pois interferia na eficiência da combustão. 
+Dessa forma, existe a hipótese de que o motor estivesse operando com uma potência 
+degradada, podendo também essa condição ter aumentado ainda mais a distância 
+necessária para a decolagem.  
+Assim, a decolagem acima do PMD associada à possível degradação de potência da 
+aeronave, devido à utilização de combustível fora da especificação, podem ter impedido a 
+aeronave de gerar a sustentação necessária para ganhar altura, culminando na colisão 
+contra o solo. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações MNTE e PAGA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava fora dos limites de peso, decolando acima do PMD estabelecido 
+pela fabricante; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) após a decolagem, a aeronave perdeu altura e colidiu com área de cultivo de arroz 
+no prolongamento da pista;
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+17 de 18 
+i) o comprimento total da pista era de 758 metros; 
+j) o comprimento da pista era diferente do disponibilizado no GRSO; 
+k) o GRSO da pista não abordava riscos relacionados ao comprimento de pista 
+necessário para decolagem com a aeronave operando no PMD; 
+l) estimou-se que eram necessários 831 metros de pista para realizar a decolagem; 
+m) a densidade do álcool abastecido na aeronave estava acima da especificação 
+prevista na Resolução ANP n°. 907, de 18NOV2022; 
+n) a escotilha de alijamento da carga do tanque de produtos (hopper) encontrava-se 
+fechada; 
+o) os flapes da aeronave encontravam-se na posição de 30°; 
+p) a aeronave teve danos substanciais; e 
+q) o PIC sofreu lesões fatais. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – indeterminado. 
+É possível que o piloto tenha comandado o baixamento do flapes ao perceber que a 
+aeronave não estava atingindo a sustentação necessária para decolar, porém essa situação 
+ocasionaria aumento de arrasto, redução da aceleração e degradação da razão de subida 
+após a decolagem, o que poderia ocasionar o voo próximo à velocidade de estol e o retorno 
+da aeronave ao solo. 
+- Atitude – indeterminado. 
+Existe a possibilidade de que as dificuldades para obter de forma rápida os parâmetros 
+de operação possam ter levado o piloto a não consultar a tabela do manual da aeronave, 
+correspondente ao cálculo de distância de pista necessária para a realização de 
+decolagens, consistindo em uma inobservância com operações e procedimentos previstos. 
+- Julgamento de pilotagem – contribuiu. 
+Houve inadequada avaliação dos parâmetros relacionados à operação da aeronave, 
+com relação ao peso de decolagem, sendo realizada com, no mínimo, 197 kg acima do 
+PMD estabelecido pelo fabricante. 
+- Planejamento de voo – contribuiu. 
+Houve uma inadequada avaliação da dimensão da pista, não sendo realizado o 
+cálculo da distância necessária para a realização da decolagem, considerando os dados de 
+peso e balanceamento coletados. Seriam necessários 831,2 metros de pista para que a 
+decolagem da aeronave fosse possível, ou seja, aproximadamente 80 metros de pista a 
+mais do que o piloto dispunha. 
+- Supervisão gerencial – indeterminado. 
+É possível que a realização das atividades de planejamento e confecção do GRSO de 
+forma inadequada, tenha permitido que tal documento fosse disponibilizado aos pilotos com 
+erro na distância disponível para pouso/decolagem da “Pista NECO”, bem como sem 
+considerar os riscos associados à operação na localidade com o PMD. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade.
+
+A-134/CENIPA/2023 
+ 
+PT-UMB 
+24OUT2023 
+ 
+18 de 18 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-134/CENIPA/2023 – 01                                            Emitida em: 17/09/2026 
+Divulgar os ensinamentos obtidos nesta investigação à UNIAGRO Aviação Agrícola Ltda., 
+a fim de alertar aquele operador sobre a importância da confecção criteriosa das avaliações 
+de riscos do GRSO, sobretudo no que diz respeito à identificação e mitigação dos riscos 
+envolvidos nas operações em áreas de pouso para uso aeroagrícola, assim como 
+conscientizar aquele operador sobre a importância de alertar seus pilotos sobre a correta 
+realização dos cálculos de peso e balanceamento, levando em consideração o PMD das 
+aeronaves.  
+A-134/CENIPA/2023 – 02                                           Emitida em: 17/09/2026 
+Atuar junto à Empresa Brasileira de Aeronáutica S.A. (EMBRAER), a fim de que sejam 
+realizados estudos com o objetivo de analisar a viabilidade de melhorar a disponibilização 
+das informações de cálculo da distância necessária para decolagem das aeronaves da 
+família Ipanema, de forma que a apresentação das informações seja disposta em gráficos, 
+cartão de desempenho simplificado ou outro dispositivo julgado adequado, visando facilitar 
+a leitura dos dados pelos pilotos durante as operações aeroagrícolas. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 17 de setembro de 2026.

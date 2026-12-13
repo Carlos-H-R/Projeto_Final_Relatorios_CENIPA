@@ -1,0 +1,386 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+21NOV2023 
+- 
+12:40 (UTC) 
+ 
+SERIPA V 
+ 
+A-148/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[CFIT] VOO CONTROLADO CONTRA O TERRENO  
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA PARCIANELLO 
+ 
+ALEGRETE 
+ 
+RS 
+ 
+29°41’16”S 
+055°45’31”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-VYO 
+ 
+EMBRAER 
+ 
+EMB-202 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+ITAPORORÓ AVIAÇÃO AGRÍCOLA LTDA 
+ 
+SAE-XX 
+ 
+AGRÍCOLA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+- 
+1 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+- 
+- 
+1 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-148/CENIPA/2023 
+ 
+PT-VYO 
+21NOV2023 
+ 
+2 de 7 
+1.1. Histórico do voo 
+A aeronave decolou da área de pouso para uso aeroagrícola da fazenda Parcianello, 
+Alegrete, RS, por volta das 12h30min (UTC), a fim de realizar um voo local de aplicação de 
+fertilizante, com um tripulante a bordo. 
+Com cerca de dez minutos de voo, durante o retorno, a aeronave colidiu contra o topo 
+de uma árvore, impactou contra o solo e, na sequência, incendiou-se. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PT-VYO. 
+ 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Ele estava com as habilitações de Avião Monomotor Terrestre (MNTE) e 
+Piloto Agrícola (PAGA) vigentes. O seu Certificado Médico Aeronáutico (CMA) estava 
+vigente. 
+A sua Caderneta Individual de Voo (CIV) digital registrava um total de 5.889 horas e 
+15 minutos, sendo 2.938 horas e 42 minutos no modelo de aeronave desta ocorrência. O 
+último voo lançado na CIV digital ocorreu em 16JUN2023, tendo sido registrados cinco 
+pousos nesse dia. 
+O diário de bordo da aeronave de matrícula PT-VYO registrava que os dois últimos 
+voos realizados pelo piloto teriam sido nos dias 29OUT2023 e 06NOV2023, tendo realizado 
+um total de seis pousos no período. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-VYO era um EMB-202 “Ipanema”, de Serial Number (SN – número de 
+série) 20001259, fabricada pela Embraer, em 2013, e estava inscrita na Categoria de 
+Registro de Serviço Aéreo Especializado Público – Aeroagrícola (operando com etanol) 
+(SAE-XX). 
+A aeronave operava com uma Autorização Especial de Voo (AEV) em virtude da 
+conversão para a utilização de álcool etílico hidratado em conformidade com a Instrução 
+Suplementar (IS) nº 137.201-001. 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento.
+
+A-148/CENIPA/2023 
+ 
+PT-VYO 
+21NOV2023 
+ 
+3 de 7 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “100 horas”, foi realizada em 11OUT2023 por 
+Organização de Manutenção (OM) certificada, estando com 37 horas e 30 minutos voados 
+após a inspeção. 
+O motor que equipava a aeronave era um Lycoming IO-540-K1J5 de SN L33010-48E. 
+O peso básico da aeronave era de 1.111,03 kg. No momento do acidente, a aeronave 
+estava abastecida com 63,12 kg de etanol e sem carga no hopper, totalizando 1.254,15 kg. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações meteorológicas 
+De acordo com relato do PIC, as condições meteorológicas estavam acima das 
+mínimas para a realização do voo. A visibilidade era de cerca de 5 km, não havia 
+nebulosidade, a temperatura era de 27° C e o vento era calmo, com direção de 090°. Não 
+havia instrumentos de medição disponíveis no local. 
+1.6. Informações operacionais 
+Tratava-se de um voo aeroagrícola conduzido conforme Regulamento Brasileiro de 
+Aviação Civil (RBAC) nº 137, Emenda nº 05, vigente à época da ocorrência, que versava 
+sobre cadastro e requisitos operacionais: operações aeroagrícolas. 
+Segundo relato do piloto, aquele voo representava sua primeira decolagem do dia. A 
+aeronave apresentava funcionamento normal, sem quaisquer sinais de falha ou mau 
+funcionamento. 
+Com cerca de dez minutos de voo, durante o retorno, a aeronave colidiu contra os 
+galhos situados no topo de uma árvore, aproximadamente 10 m de altura. Na sequência, 
+perdeu o controle e impactou contra o solo, vindo a incendiar-se (Figura 2). 
+ 
+Figura 2 – Vista aérea da trajetória da aeronave em voo, desde o regresso para pouso, 
+até a sua colisão contra uma árvore e parada total.
+
+A-148/CENIPA/2023 
+ 
+PT-VYO 
+21NOV2023 
+ 
+4 de 7 
+A aeronave teve danos substanciais ao longo de toda a sua estrutura. O grupo 
+motopropulsor e a asa esquerda desprenderam-se do restante da estrutura. O incêndio que 
+se seguiu ao impacto consumiu a fuselagem do avião. Restaram, razoavelmente 
+preservadas, as asas e a empenagem (Figura 3). 
+ 
+Figura 3 – Aeronave após a parada total. 
+O PIC não conseguiu se recordar exatamente de sua rotina no dia do acidente, mas 
+afirmou que, conforme seu hábito, iniciou os preparativos para o voo cerca de 30 minutos 
+antes do nascer do sol. 
+Além disso, relatou que no dia anterior teve uma rotina considerada normal. 
+Acrescentou que o período de safra era estressante, com sobrecarga de trabalho, embora 
+estivesse acostumado a esse ritmo ao longo da carreira. 
+De acordo com as entrevistas realizadas, o PIC já havia voado diversas vezes na 
+região e estava habituado a voos em baixa altura, em função de sua experiência anterior 
+na atividade agrícola. 
+Segundo o próprio PIC, no dia do acidente tratava-se da primeira decolagem do dia, 
+com a primeira carga transportada. Acrescentou que no retorno, momentos antes da 
+colisão, havia manuseado o telefone celular para verificar mensagens e, momentos 
+seguintes durante o voo, a asa direita da aeronave colidiu com galhos que, segundo ele, 
+eram de difícil visualização por se confundirem com o ambiente. 
+O RBAC 137, Emenda nº 05, trazia as seguintes considerações acerca de regras para 
+as operações aeroagrícolas: 
+137.207 Requisitos para pilotos 
+[...] 
+(b) Um piloto somente pode ser designado para uma operação aeroagrícola depois 
+de ter sido submetido a treinamento(s) adequado(s) para a atividade. O(s) 
+treinamento(s) deve(m) garantir que o piloto se mantenha adequadamente 
+qualificado para a operação e familiarizado com as peculiaridades do local da 
+operação, da aeronave e do operador. Além disso, devem incluir aspectos de 
+prevenção à distração do piloto devido a fatores físicos, auditivos, visuais e 
+cognitivos, aspectos de gerenciamento de recursos de cabine com tripulação 
+simples, os perigos já conhecidos pelo operador e as lições aprendidas ao longo do 
+tempo com o gerenciamento de risco previsto na seção 137.215 deste 
+Regulamento. 
+[...] 
+Além disso, segundo relatos, dias antes do voo em questão a empresa operadora da 
+aeronave havia emitido comunicados internos orientando os pilotos quanto à necessidade 
+de atenção em relação ao uso de telefone celular durante o voo.
+
+A-148/CENIPA/2023 
+ 
+PT-VYO 
+21NOV2023 
+ 
+5 de 7 
+Porém, a Comissão de Investigação SIPAER não teve acesso a nenhum tipo de 
+registro acerca desses comunicados, bem como de qualquer tipo de treinamento 
+relacionado ao assunto em questão. 
+1.7. Informações adicionais 
+Nada a relatar. 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e PAGA, 
+bem como seu CMA, vigente. O PIC atendia aos requisitos regulamentares, estando, 
+portanto, qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo, 
+não contribuindo para o ocorrido. 
+A aeronave estava com o CVA válido e operava dentro dos limites de peso e 
+balanceamento. 
+Segundo relato do piloto, a aeronave apresentava funcionamento normal, sem 
+quaisquer sinais de falha ou mau funcionamento, não tendo contribuído para o ocorrido. 
+Conforme relatos do PIC, durante o retorno para a área de pouso, o telefone celular 
+foi acessado para verificar as mensagens recebidas. Neste momento, houve a colisão da 
+asa direita da aeronave contra os galhos situados no topo de uma árvore e a consequente 
+perda de controle e impacto contra o solo, vindo a incendiar-se. 
+A situação descrita acima foi o fato gerador da redução da possibilidade de uma 
+resposta 
+rápida 
+e 
+precisa 
+aos 
+estímulos 
+disponíveis, 
+resultado 
+de 
+uma 
+desatenção/distração, e prejuízo na capacidade de gerenciar múltiplas tarefas 
+simultaneamente. Esse cenário levou o PIC a não perceber a presença de obstáculos 
+próximos à aeronave. Ainda de acordo com o PIC, havia uma dificuldade em visualizar o 
+topo das árvores, por se confundirem com o ambiente. 
+Tal cenário evidenciou prejuízos na capacidade de reconhecer sensações 
+provenientes de estímulos externos ao ambiente de operação, condição que levou à 
+redução da consciência situacional com relação à presença de obstáculos nas 
+proximidades da aeronave. 
+O RBAC 137, Emenda nº 05, trazia considerações acerca de regras para as 
+operações aeroagrícolas com relação à distração do piloto devido a fatores físicos, 
+auditivos, visuais e cognitivos, aspectos de gerenciamento de recursos de cabine com 
+tripulação simples, bem como treinamentos relacionado ao assunto em questão. 
+Segundo relatos, dias antes do voo do acidente, a empresa operadora da aeronave 
+havia emitido comunicados internos orientando os pilotos quanto à necessidade de atenção 
+em relação ao uso de telefone celular durante o voo. Todavia, a Comissão de Investigação 
+SIPAER não teve acesso a nenhum tipo de registro acerca desses comunicados, bem como 
+de qualquer tipo de treinamento relacionado ao assunto em questão.  
+Considerando o contexto do evento, é possível concluir que a inobservância de 
+operações e procedimentos, ao manusear o celular na fase do voo, dificultaram a 
+identificação dos galhos situados no topo da árvore. 
+Portanto, pode-se concluir que havia falhas de supervisão, por parte da empresa 
+operadora da aeronave, no que tange ao treinamento relacionados à prevenção de 
+distração em voo, acarretando desempenho inadequado e rendimento insuficiente no 
+contexto da operação.
+
+A-148/CENIPA/2023 
+ 
+PT-VYO 
+21NOV2023 
+ 
+6 de 7 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações de aeronave MNTE e PAGA vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) com cerca de dez minutos de voo, durante o retorno, a aeronave colidiu contra 
+galhos situados no topo de uma árvore, impactou contra o solo e, na sequência, 
+incendiou-se; 
+i) a aeronave teve danos substanciais; e 
+j) o PIC sofreu lesões graves; 
+3.2 Fatores Contribuintes 
+- Atenção – contribuiu; 
+- Atitude – contribuiu; 
+- Percepção – contribuiu; e 
+- Supervisão Gerencial – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+Recomendações emitidas no ato da publicação deste relatório. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-148/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 17/09/2026 
+Divulgar os ensinamentos obtidos nesta investigação à empresa Itapororó Aviação Agrícola 
+Ltda., a fim de que o treinamento ministrado sobre distrações em voo devido a fatores 
+físicos, auditivos, visuais e cognitivos seja reavaliado, garantindo que o piloto se mantenha 
+adequadamente qualificado para a operação e familiarizado com as peculiaridades do local 
+da operação, da aeronave e do operador, conforme estabelece o RBAC 137. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar.
+
+A-148/CENIPA/2023
+PT-VYO
+21NOV2023
+Em 17 de setembro de 2026.
+SIPaer
+0)
+0
+7 de 7
+KoMEM
+9
+8

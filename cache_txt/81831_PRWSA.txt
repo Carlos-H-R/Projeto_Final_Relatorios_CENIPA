@@ -1,0 +1,418 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+27JUL2023 
+- 
+14:30 (UTC) 
+ 
+SERIPA I 
+ 
+A-115/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[FUEL] COMBUSTÍVEL 
+[RE] EXCURSÃO DE PISTA 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO CAVU – CLUBE 
+DE AVIAÇÃO DESPORTIVA 
+(SIPB) 
+ 
+RAPOSA 
+ 
+MA 
+ 
+02°26’53”S 
+044°07’11”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PR-WSA 
+ 
+CESSNA AIRCRAFT 
+ 
+172P 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+PARTICULAR 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+- 
+1 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+1 
+- 
+- 
+1 
+- 
+- 
+  
+Leve 
+Total 
+2 
+- 
+- 
+2 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+2 de 8 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo CAVU – Clube de Aviação Desportiva (SIPB), 
+Raposa, MA, por volta das 14h15min (UTC), a fim de realizar um voo local para cheque 
+funcional de equipamentos, com um piloto e um passageiro a bordo. 
+Durante o pouso, a aeronave excedeu os limites da pista e colidiu contra um muro 
+patrimonial e uma árvore. 
+Não houve designação de representante acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PR-WSA. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com as habilitações de Avião Monomotor Terrestre (MNTE) e Avião 
+Multimotor Terrestre (MLTE) vigentes. O seu Certificado Médico Aeronáutico (CMA) estava 
+vigente. 
+O PIC obteve a licença de Piloto Privado – Avião (PPR) em outubro de 2019 e a de 
+PCM em julho de 2022. Não foi possível acessar a Caderneta Individual de Voo (CIV) física 
+do piloto. Sua CIV digital registrava um total de 341 horas e 27 minutos, das quais 178 
+horas e 39 minutos foram realizadas em aeronave de mesmo modelo da ocorrência. 
+Os últimos voos registrados em sua CIV digital ocorreram em 26JUL2023, dia anterior 
+à ocorrência. Na ocasião foram realizados seis pousos e decolagens no Aeródromo 
+Barreirinhas (SSRS), MA, totalizando três horas de voo em uma aeronave de mesmo 
+modelo deste acidente. Os registros nessa caderneta indicaram, ainda, a realização de um 
+único pouso em SIPB, datado de 21JUL2023, e operando aeronave do mesmo modelo 
+daquela envolvida na ocorrência. 
+O último exame de proficiência para revalidação da habilitação de classe MNTE do 
+PIC foi realizado em 28JUN2022, utilizando uma aeronave modelo PA30. A Ficha de 
+Avaliação de Piloto (FAP) correspondente não apontou quaisquer deficiências nesse voo. 
+O PIC atendia aos critérios de experiência recente para o voo sob Visual Flight Rules 
+(VFR – regra de voo visual), estabelecidos na seção 61.21 do Regulamento Brasileiro da 
+Aviação Civil (RBAC) n° 61, Emenda n° 14, de 09FEV2023 e em vigor na ocasião da 
+ocorrência.
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+3 de 8 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+Segundo seu relato, havia sido contratado pelo proprietário da aeronave para a 
+realização de um voo de verificação após algumas ações de manutenção no PR-WSA. 
+Relatou, ainda, que o passageiro envolvido na ocorrência era um mecânico que participava 
+das ações de manutenção na aeronave e havia embarcado pouco antes da decolagem para 
+verificação de possíveis discrepâncias em voo. 
+Embora esse passageiro possuísse código ANAC, não constavam registros no 
+Sistema Integrado de Informações da Aviação Civil (SACI) relativos a credenciamento para 
+a realização de ações de manutenção em aeronaves. 
+1.3. Informações acerca da aeronave 
+A aeronave PR-WSA, modelo 172P, de Serial Number (SN – número de série) 
+17274982, foi fabricada pela Cessna Aircraft, em 1981, e estava inscrita na Categoria de 
+Registro de Serviços Aéreos Privados (TPP). 
+De acordo com as informações levantadas, estimou-se que a aeronave operava 
+dentro dos limites estabelecidos de peso e balanceamento no momento da ocorrência. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava vencido desde maio 
+de 2017, bem como as escriturações da aeronave apresentadas à Comissão de 
+Investigação SIPAER estavam desatualizadas. O Diário de Bordo N° 02/PRWSA/2023, 
+apresentado à Comissão de Investigação SIPAER, foi aberto em 27JUL2023 e não 
+constavam lançamentos de atividades de voo nem de manutenção. 
+Foi apresentada à Comissão de Investigação SIPAER, a Caderneta de Célula N° 
+05/PRWSA/12, com a abertura datada em 24AGO2012. Essa caderneta indicava 6.849 
+horas Time Since New (TSN – tempo desde novo) no mês anterior ao acidente, não sendo 
+possível inferir as horas totais no momento da ocorrência em virtude da ausência de 
+lançamentos em diário de bordo.  
+A última inspeção mais abrangente da aeronave, do tipo “200 horas”, datada em 
+28ABR2015, contabilizava o PR-WSA com 6.779 horas e 30 minutos TSN. A última 
+inspeção lançada nesta escrituração foi do tipo “50 horas” em 26MAIO2016, estando esse 
+componente com 6.829 horas e 30 minutos TSN. 
+Ademais, não havia quaisquer registros das ações de manutenção executadas para o 
+voo de inspeção no qual se deu o acidente. Sobre isso, a seção 91.407 do RBAC 91, vigente 
+à época, versava que: 
+(a) Somente é permitido operar uma aeronave que tenha sofrido manutenção, 
+manutenção preventiva, reconstrução ou alterações se: 
+(1) ela tiver sido aprovada para retorno ao serviço por uma pessoa autorizada 
+conforme a seção 43.7 do RBAC nº 43; e  
+(2) as anotações nos registros de manutenção requeridas pelas seções 43.9 ou 
+43.11 do RBAC nº 43, como aplicável, tiverem sido feitas. 
+O motor da aeronave na ocasião era um Lycoming, modelo O-320-D2J, com SN L-
+11258-39A. Segundo a caderneta de motor nº 03/ O-320-D2J/12, a última inspeção 
+registrada tratava-se de uma revisão geral executada em junho de 2018, estando esse 
+componente com 10.745 horas e 20 minutos TSN. Não foi possível precisar as horas TSN 
+do motor no momento do acidente em virtude da ausência de lançamentos no diário de 
+bordo apresentado à Comissão de Investigação SIPAER.
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+4 de 8 
+1.4. Exames, testes e pesquisas 
+A coleta das evidências para se identificar os possíveis fatores contribuintes do 
+acidente foi realizada por meio de uma inspeção visual dos componentes externos e 
+internos da aeronave. 
+Inicialmente, constatou-se a integridade estrutural da aeronave após o impacto. 
+Apesar dos danos substanciais, os principais componentes permaneceram fixados à 
+estrutura. A hélice apresentou torção em apenas uma das pás e a outra permaneceu 
+intacta. Os flaps estavam recolhidos (Figura 2). 
+ 
+Figura 2 – Registros dos danos encontrados na hélice. 
+Não foi constatado combustível remanescente nos tanques, tampouco havia indícios 
+de vazamento na aeronave ou no solo. Adicionalmente, as linhas do sistema de 
+alimentação encontravam-se secas e sem indícios de fluido (Figura 3). 
+ 
+Figura 3 – Foto do bocal da mangueira de alimentação de combustível sem indícios da 
+presença de combustível no sistema. 
+Quanto à configuração dos comandos no interior da aeronave, a Fuel Selector Valve 
+Handle (seletora de combustível) estava na posição BOTH (ambos), o Mixture Control
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+5 de 8 
+(manete de mistura) estava em FULL FORWARD (totalmente à frente – rica) e o Throttle 
+(manete de potência) estava a meio curso.  
+O Wing Flap Switch (interruptor dos flaps de asa) estava na posição 0º (posição 
+recolhida), conforme Figura 4. 
+ 
+Figura 4 – Imagem 1 – registro da seletora de combustível; Imagem 2 – registro da 
+posição dos manetes de potência e de mistura de combustível; Imagem 3 – registro da 
+posição da alavanca de comandamento dos flaps. 
+1.5. Informações meteorológicas 
+As informações meteorológicas mais próximas ao local da ocorrência eram 
+provenientes do Aeródromo de São Luís (SBSL), situado a cerca de 23,5 NM do evento. O 
+Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) trazia 
+as seguintes informações: 
+METAR SBSL 271300Z 07010KT 9999 SCT30 30/24 Q1015 
+Segundo informações coletadas durante a ação inicial de investigação, o aeródromo 
+operava em condições visuais no momento da ocorrência. 
+1.6. Informações operacionais 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, com a 
+finalidade de verificação em voo da aeronave após ações de manutenção. 
+Durante o processo investigativo, não foi apresentado comprovante de abastecimento 
+à Comissão de Investigação SIPAER. Contudo, o PIC relatou que não abasteceu antes da 
+decolagem e a verificação visual nos tanques, antes do voo, indicava cerca de 11 US 
+gallons de combustível (41,6 litros). 
+Considerando o consumo típico da aeronave, da ordem de 30 a 35 litros por hora, 
+conforme dados do Pilot’s Operating Handbook (POH – manual de operação do piloto) do 
+modelo Cessna 172P, essa quantidade de combustível corresponderia a uma autonomia 
+aproximada de 1 hora de voo. 
+Durante a corrida de decolagem, o velocímetro travou na indicação de 40 kt e o PIC 
+decidiu prosseguir na decolagem em virtude do tamanho disponível da pista. O piloto 
+informou que, após a decolagem, manteve o voo de verificação, realizando um total de 
+cerca de 20 minutos de voo. Na aproximação para a cabeceira 09, o PIC relatou que a 
+aeronave ficou desestabilizada em virtude de rajadas de vento, o que motivou uma 
+arremetida para realizar uma nova aproximação. 
+Segundo observadores, a aeronave apresentou um barulho anormal durante o voo, 
+semelhante a um funcionamento intermitente do motor. Em seguida, realizou uma 
+aproximação direta para a pista no sentido da cabeceira 27.
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+6 de 8 
+Para uma condição de pouso de emergência, a Seção 3, Procedimentos de 
+Emergências, do POH da aeronave previa os seguintes procedimentos: 
+FORCED LANDINGS 
+EMERGENCY LANDING WITHOUT ENGINE POWER 
+Airspeed -- 65 KIAS (flaps UP). 60 KIAS (flaps DOWN). 
+Mixture -- IDLE CUT-OFF. 
+Fuel Selector Valve -- OFF. 
+Ignition Switch -- OFF. 
+Wing Flaps – AS REQUIRED (30° recommended). 
+Master Switch – OFF. 
+Doors – UNLATCH PRIOR TO TOUCHDOWN. 
+Touchdown – SLIGHTLY TAIL LOW. 
+Brakes – APPLY HEAVILY. 
+O Aeródromo SIPB era privado, com pista asfaltada de 400 m de comprimento e 18 
+metros de largura. Possuía cabeceiras 09 e 27 e a pista de táxi era situada em seu 
+prolongamento através da cabeceira 09. Esse prolongamento também era de asfalto e 
+possuía um comprimento de cerca de 200 m. 
+1.7. Informações adicionais 
+Para a realização do voo da ocorrência havia uma Autorização Especial de Voo (AEV) 
+emitida pela ANAC com a finalidade de realização de um voo de experiência após 
+manutenção ou teste para o cumprimento de requisito de Vistoria Técnica Inicial (VTI) ou 
+Especial (VTE). A AEV era necessária para realização do voo, tendo em vista que a 
+aeronave estava com o CVA vencido. 
+Essa autorização restringia a operação para voo sem passageiro ou carga, tripulação 
+mínima e nas condições de VFR diurno. 
+ 
+Figura 5 – Extrato da Autorização Especial de Voo (AEV). 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e MLTE 
+vigentes, bem como o seu CMA. Dessa forma, o PIC atendia aos requisitos regulamentares, 
+estando, portanto, qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+Embora a aeronave estivesse com CVA vencido, a AEV emitida pela ANAC permitia 
+o voo da ocorrência. Contudo, a ausência de lançamento das ações de manutenção nas 
+cadernetas da aeronave e a presença do segundo ocupante a bordo estavam em 
+desacordo com a regulamentação vigente e a AEV emitida. 
+A aeronave estava com dois ocupantes e, segundo o relato do piloto, não houve 
+abastecimento antes da decolagem. Dessa forma, estimou-se que o avião decolou dentro 
+dos limites de peso e balanceamento.
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+7 de 8 
+Embora o PIC atendesse aos critérios de qualificação e experiência recente para a 
+realização do voo, a realização de apenas um pouso em SIPB, conforme sua CIV digital, 
+indicou uma possível falta de familiaridade com a pista, podendo ter prejudicado seu 
+julgamento em realizar a tentativa de pouso. 
+O PIC continuou o voo sem o velocímetro em funcionamento, contrariando a 
+regulamentação em vigor, o que indicou uma atitude inadequada. Uma aproximação para 
+pouso sem indicação de velocidade pode ter ocasionado uma percepção errônea da 
+distância de pista necessária para se efetuar uma parada total da aeronave. A falta de uso 
+de flaps indicou uma depreciação do processo decisório e do julgamento de pilotagem do 
+piloto. 
+Quanto às evidências observadas no local da ocorrência, os danos observados na 
+hélice, a ausência de combustível nos tanques, nas linhas de alimentação e no local do 
+acidente indicaram que a aeronave não desenvolvia potência no momento do impacto. 
+Adicionalmente, os relatos de observadores acerca do ruído intermitente do motor em voo 
+corroboraram a hipótese de uma falha do motor por ausência de combustível. 
+A configuração da aeronave encontrada no sítio de destroços indicou que os 
+procedimentos para pouso em uma situação de emergência, previstos em manual, não 
+foram executados na íntegra, também apontando para a falha no julgamento de pilotagem. 
+A operação em desacordo com as regulamentações aeronáuticas em vigor demonstra 
+uma atitude de flexibilização prática de procedimento formalmente estabelecido e pode 
+implicar níveis de segurança abaixo dos mínimos aceitáveis estabelecidos pelo Estado 
+Brasileiro. 
+Ao se deixar de observar os níveis mínimos de segurança definidos pelo Estado 
+Brasileiro, garantidos por meio do cumprimento dos Regulamentos Brasileiros da Aviação 
+Civil (RBAC), pode-se criar condições inseguras latentes, as quais deverão ser eliminadas 
+ou mitigadas por meio do cumprimento da própria regulamentação.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente;  
+b) o piloto estava com as habilitações de MNTE e MLTE vigentes; 
+c) o PIC estava qualificado para o tipo de voo; 
+d) a aeronave estava com o CVA vencido desde maio de 2017; 
+e) havia uma AEV para o voo da ocorrência; 
+f) a presença do passageiro a bordo estava em desacordo com a AEV; 
+g) estimou-se que a aeronave estava dentro dos limites de peso e balanceamento; 
+h) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+i) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+j) o voo foi continuado sem o velocímetro em funcionamento; 
+k) a aeronave estava sem combustível na hora do impacto;  
+l) a aeronave realizou a aproximação para pouso sem flaps e sem indicação de 
+velocidade; 
+m) a aeronave ultrapassou os limites da pista; 
+n) a aeronave teve danos substanciais; e
+
+A-115/CENIPA/2023 
+ 
+PR-WSA 
+27JUL2023 
+ 
+8 de 8 
+o) o PIC e o passageiro sofreram lesões graves. 
+3.2 Fatores Contribuintes 
+- Atitude – contribuiu; 
+- Julgamento de pilotagem – contribuiu; 
+- Percepção – indeterminado; e 
+- Processo decisório – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 14 de outubro de 2026.

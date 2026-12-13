@@ -1,0 +1,470 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+14DEZ2023 
+- 
+12:45 (UTC) 
+ 
+SERIPA VI 
+ 
+A-158/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LALT] OPERAÇÃO A BAIXA ALTITUDE 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA CALIFORNIA 
+ 
+SALTO DO CÉU 
+ 
+MT 
+ 
+15°23’31”S 
+058°02’18”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-UBM 
+ 
+NEIVA 
+ 
+EMB-201A 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+AERO AGRÍCOLA CÉU AZUL LTDA. 
+ 
+SAE-AG 
+ 
+AGRÍCOLA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+- 
+- 
+1 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+- 
+- 
+- 
+1 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+2 de 9 
+1.1. Histórico do voo 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Califórnia, 
+no município de Salto do Céu, MT, por volta das 12h45min (UTC), a fim de realizar voo 
+aeroagrícola, com um piloto a bordo. 
+Durante a realização de uma passagem, houve a colisão com um obstáculo e em 
+seguida contra vegetação densa e contra o solo. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro da situação final dos destroços do PT-UBM. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Ele estava com as habilitações de Avião Monomotor Terrestre (MNTE) e 
+Piloto Agrícola – Avião (PAGA) vigentes, assim como seu Certificado Médico Aeronáutico 
+(CMA). 
+A Caderneta Individual de Voo (CIV) digital do piloto registrava um total de 543 horas 
+e 21 minutos. A maior parte do seu histórico operacional se desenvolveu em voos de outros 
+modelos da mesma classe, tendo voado, aproximadamente, 20 horas no EMB-201A, 
+modelo de aeronave desta ocorrência. 
+Os últimos voos lançados na CIV digital corresponderam ao curso de formação para 
+o recebimento da habilitação PAGA. Os voos ocorreram entre 07AGO2023 e 27AGO2023, 
+tendo sido registrado ainda seu voo de recheque para revalidação da habilitação MNTE no 
+dia 25OUT2023, tendo voado uma hora e realizado três pousos. 
+Não foi disponibilizado o Diário de Bordo da aeronave, porém havia relatos de que o 
+piloto havia voado na aeronave apenas no dia anterior, por cerca de 2 horas, e que o 
+acidente ocorreu na nona saída do dia da ocorrência. 
+O PIC era recém-habilitado para realizar operação aeroagrícola, estava em sua 
+primeira safra e não tinha familiaridade com a localidade em que se deu a ocorrência. 
+O Regulamento Brasileiro da Aviação Civil (RBAC) nº 137 estabelecia os seguintes 
+requisitos para pilotos:
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+3 de 9 
+137.207 Requisitos para pilotos 
+(a) Somente podem ser designados para realizar operações aeroagrícolas em 
+aeronaves tripuladas pilotos agrícolas habilitados conforme o RBAC nº 61 e com 
+Certificado Médico Aeronáutico (CMA), emitido segundo o RBAC nº 67, válido. 
+(b) Um piloto somente pode ser designado para uma operação aeroagrícola depois 
+de ter sido submetido a treinamento(s) adequado(s) para a atividade. O(s) 
+treinamento(s) deve(m) garantir que o piloto se mantenha adequadamente 
+qualificado para a operação e familiarizado com as peculiaridades do local da 
+operação, da aeronave e do operador. Além disso, devem incluir aspectos de 
+prevenção à distração do piloto devido a fatores físicos, auditivos, visuais e 
+cognitivos, aspectos de gerenciamento de recursos de cabine com tripulação 
+simples, os perigos já conhecidos pelo operador e as lições aprendidas ao longo do 
+tempo com o gerenciamento de risco previsto na seção 137.215 deste 
+Regulamento. 
+A Instrução Suplementar (IS) nº 137.215-001, revisão A, que estabelecia orientações 
+para o gerenciamento do risco das operações aeroagrícolas sob o RBAC 137, detalhava 
+sobre os treinamentos para pilotos mencionados anteriormente: 
+5.5 Treinamento inicial e periódico 
+5.5.1 O parágrafo 137.207(b) requer que um piloto somente seja designado para 
+uma operação aeroagrícola depois de ter sido submetido a treinamento(s) 
+adequado(s) para a atividade, e tal(is) treinamento(s) deve(m) garantir que o piloto 
+se mantenha adequadamente qualificado para a operação e familiarizado com as 
+peculiaridades do local da operação, da aeronave e do operador. 
+5.5.2 Desse modo, para que se mantenha qualificado, é necessário que o piloto 
+receba, minimamente, um treinamento inicial e, depois, treinamentos periódicos 
+subsequentes para a reciclagem do conhecimento. A ANAC não estabeleceu 
+obrigatoriedade de envio de um programa de treinamento para aprovação ou 
+aceitação, nem estabeleceu um prazo para os treinamentos periódicos, e estes 
+ficam a critério do operador, mas recomenda-se que eles sejam realizados 
+anualmente ou no início de cada safra. 
+5.5.3 É importante observar que os treinamentos visam abordar principalmente 
+situações anormais que normalmente não ocorrem no dia a dia operacional do 
+piloto, a fim de garantir que o piloto realmente conhece as reações adequadas para 
+cada situação abordada. 
+5.5.4 O parágrafo 137.207(b) do RBAC nº 137 também requer que faça parte, 
+obrigatoriamente, do treinamento do piloto, os aspectos de prevenção à distração 
+do piloto devido a fatores físicos, auditivos, visuais e cognitivos, aspectos de 
+gerenciamento de recursos de cabine com tripulação simples, os perigos já 
+conhecidos pelo operador e as lições aprendidas ao longo do tempo com o 
+gerenciamento de risco. 
+5.5.5 Neste sentido, o gerenciamento de risco previsto nesta IS deve se reflitir 
+também nos currículos de treinamento. As diversas situações de perigo 
+identificadas e suas mitigações devem ser apresentadas aos pilotos e debatidas em 
+aula. Também é esperado que, para cada treinamento, os perigos a serem 
+debatidos sejam atualizados, incorporando os novos que tiverem sido descobertos 
+e retirando do escopo aqueles perigos que já tiverem sido eliminados. 
+Após a checagem das evidências, foi verificado que o piloto não atendia aos requisitos 
+regulamentares, não estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-UBM era um EMB-201A “Ipanema”, de Serial Number (SN – número 
+de série) 200539 e foi fabricada pela Indústria Aeronáutica Neiva, em 1986. Estava inscrita 
+na Categoria de Registro de Serviço Aéreo Especializado Público – Aeroagrícola (SAE-AG) 
+e operava com etanol, sendo detentora de uma Autorização Especial de Voo (AEV) válida.
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+4 de 9 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+A última inspeção mais abrangente, do tipo “100 horas” e revalidação do CVA, foram 
+realizadas em 06MAR2023, pela Prime Manutenção de Aeronaves, em Tangará da Serra, 
+MT. 
+Não foi disponibilizado o Diário de Bordo, o que impossibilitou identificar quantas horas 
+foram voadas após a inspeção. 
+As cadernetas de célula, motor e hélice foram verificadas e estavam com as 
+escriturações atualizadas até a data de conclusão do CVA. 
+1.4. Exames, testes e pesquisas 
+Os dados coletados durante a investigação, tais como exames dos destroços da 
+aeronave, de seus sistemas e componentes, das superfícies de comando e dos flapes, não 
+identificaram evidências de defeitos ou de mau funcionamento. Verificou-se também que 
+havia desenvolvimento de potência no momento da colisão contra o solo. 
+O exame dos destroços, realizado durante a ação inicial pela Comissão de 
+Investigação SIPAER, também permitiu verificar a continuidade dos cabos de comando, os 
+quais não apresentavam indícios de desconexão ou ruptura. 
+O Differential Global Positioning System (DGPS – sistema de posicionamento global) 
+da aeronave, modelo AGNAV Guia, foi recolhido para análise dos dados de voo no 
+Laboratório de Análise de Dados de Gravadores de Voo (LABDATA) do CENIPA. 
+A memória não volátil do DGPS permitiu verificar a operação na Fazenda Califórnia e 
+identificar as trajetórias realizadas pelo PT-UBM. 
+Foram selecionadas as últimas saídas do dia do ocorrido. Na Figura 2, é possível 
+identificar em vermelho o voo da ocorrência; em azul, o segmento imediatamente anterior; 
+e, em amarelo, o segmento correspondente à distância entre os pontos de término da 
+gravação não volátil e o posicionamento final da aeronave (497 m). 
+ 
+Figura 2 – Trajetórias do voo e o segmento anterior disponibilizadas pela gravação. 
+Fonte: DGPS do PT-UBM e adaptado do Google Earth. 
+Os registros do DGPS indicaram que, no último voo, a aeronave realizou decolagem 
+sentido norte e regressou sentido sul, cumprindo a trajetória de aplicação 005°-185°, assim 
+como nos voos anteriores. Ao regressar, logo após a decolagem, sobrevoou uma área mais 
+alta da vegetação, a mesma contida entre o ponto de término da gravação não volátil e o
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+5 de 9 
+posicionamento final da aeronave, iniciando a subida cerca de 400 m antes do ponto mais 
+alto, atingindo 35 m (115 ft) de altura (Figura 3). 
+  
+Figura 3 – Trajetórias do voo da ocorrência, com destaque para a variação vertical da 
+passagem anterior. 
+Fonte: DGPS do PT-UBM e adaptado do Google Earth. 
+Nos últimos instantes da gravação, identificou-se que a aeronave mantinha altura em 
+relação ao terreno e velocidade constantes (cerca de 100 Mph). O rumo seguido, destacado 
+em amarelo na Figura 3, representa o segmento de 497 m entre o término dos dados da 
+memória não volátil e o local do impacto final. 
+Foi identificado, ainda, que a distância entre o término da gravação e o início da 
+vegetação era de 227 m. 
+1.5. Informações meteorológicas 
+Não havia estação meteorológica no local do acidente. 
+Com base nos dados obtidos na estação meteorológica do Instituto Nacional de 
+Meteorologia (INMET) mais próxima ao local da ocorrência, cerca de 16 NM (A936 – Salto 
+do Céu, MT), ficou registrado que a temperatura mais próxima ao momento do acidente 
+estava em 32°C, a umidade era de 64% e o vento com direção 342° e 1 kt de intensidade. 
+Conforme reportado pelo auxiliar de pista, o dia estava claro, com poucas nuvens e o 
+vento era calmo. 
+1.6. Informações operacionais 
+Tratava-se de um voo de aplicação de defensivos agrícolas conduzido conforme os 
+requisitos do RBAC 137, Emenda nº 05, Cadastro e requisitos operacionais: operações 
+aeroagrícolas. 
+Segundo informações coletadas, o piloto era recém-chegado à propriedade, não 
+possuía contrato formalizado com o proprietário, mas havia iniciado o voo no PT-UBM no 
+dia anterior à ocorrência. 
+O voo em que se deu o acidente era a nona saída do dia, sendo que a aeronave já 
+havia sido abastecida por duas vezes. Segundo relatos, não foi percebido nada de anormal 
+com a aeronave nem com o piloto. 
+O auxiliar de pista informou que, após a última decolagem, rumo 005º, o piloto cobria 
+a área ao norte e retornava para a área próxima à pista, até que não regressou mais.
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+6 de 9 
+Os destroços estavam concentrados, apresentavam danos significativos na porção 
+dianteira. A aeronave encontrava-se em posição dorsal e não houve deslocamento 
+horizontal no solo. As características do ponto de impacto eram compatíveis com uma 
+colisão em grande ângulo. A mata dificultou a identificação do local da queda. A aeronave 
+ficou desaparecida por dois dias, equipes de busca e resgate foram chamadas e a 
+localização aconteceu por terra. 
+Constatou-se que pelo menos um dos impactos da aeronave contra a vegetação tenha 
+ocorrido em local diferente do posicionamento final e em alta velocidade, uma vez que foi 
+identificado amassamento no bordo de ataque da asa esquerda, produzido por um impacto 
+com grande energia, causado por contato contra caule de árvore de espessura 
+relativamente pequena, diferente dos encontrados próximos aos destroços (Figura 5). 
+ 
+Figura 5 – Detalhe do dano causado ao bordo de ataque da asa esquerda. 
+1.7. Informações adicionais 
+A Figura 6 mostra a vegetação existente em posição imediatamente anterior ao 
+posicionamento final da aeronave, que ficava na trajetória do voo e que era compatível com 
+a espessura do caule contra o qual a aeronave colidiu com o bordo de ataque esquerdo. 
+A vegetação era composta por diversos caules isolados, altos, sem folhas, medindo 
+entre 15 e 25 m de altura. 
+ 
+Figura 6 – Detalhe da vegetação em posição imediatamente anterior à posição final da 
+aeronave. Foto retirada com uso de drone, durante a ação inicial.
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+7 de 9 
+2. ANÁLISE 
+O piloto estava com as habilitações MNTE e PAGA, bem como seu CMA, vigentes. 
+Era recém-habilitado na aviação agrícola, estava em sua primeira safra e não tinha 
+familiaridade com a localidade em que se deu a ocorrência, o que pode indicar a falta de 
+um treinamento adequado. 
+A aeronave era detentora de uma AEV e estava com o CVA válido, bem como as 
+cadernetas de manutenção estavam com as escriturações atualizadas até a data de 
+conclusão do CVA. Como não foi disponibilizado o seu Diário de Bordo, não foi possível 
+identificar quantas horas foram voadas após a última inspeção. 
+A aeronave estava sendo operava dentro dos limites de peso e balanceamento e as 
+condições meteorológicas estavam acima das mínimas para a realização do voo. 
+Os destroços estavam concentrados, sem deslocamento horizontal no solo. As 
+características do ponto de impacto eram condizentes com uma colisão em grande ângulo. 
+Os sistemas e componentes não evidenciaram defeitos ou mau funcionamento e as 
+características dos danos mostraram que havia desenvolvimento de potência no momento 
+da colisão contra o solo. 
+O amassamento no bordo de ataque da asa esquerda, causado pelo contato com um 
+caule de espessura relativamente pequena e com grande energia de impacto, indicou que 
+a aeronave atingiu a vegetação em alta velocidade. A espessura do caule responsável pelo 
+dano era incompatível com a vegetação encontrada no local dos destroços, mas compatível 
+com a vegetação identificada em posição imediatamente anterior ao posicionamento final 
+da aeronave, composta por caules isolados, sem folhas, com altura entre 15 e 25 m e na 
+trajetória de voo. Esses elementos permitiram inferir que pelo menos um dos impactos 
+contra a vegetação ocorreu em ponto anterior ao local onde a aeronave foi encontrada. 
+As características dessa vegetação, com caules isolados, altos e sem folhas, 
+associadas à altitude mantida pela aeronave, à sua velocidade e à pouca experiência do 
+piloto, podem ter dificultado o reconhecimento do obstáculo presente na rota, evidenciando 
+um rebaixamento do nível de consciência situacional que comprometeu a capacidade do 
+PIC de identificar e reagir ao perigo em tempo hábil. 
+Os registros do DGPS indicaram que a distância entre o ponto de término da gravação 
+não volátil e o início da vegetação era de 227 m. Nos momentos finais da gravação, a 
+aeronave mantinha altura e velocidade constantes, o que evidenciou que o PIC ainda não 
+havia iniciado a manobra de desvio vertical da vegetação à frente. Em uma perna anterior, 
+o desvio da mesma vegetação havia demandado cerca de 400 m até o ponto mais alto da 
+manobra. 
+Dessa forma, os 227 m disponíveis eram insuficientes para a execução de um desvio 
+vertical seguro, indicando que qualquer tentativa de desvio nessa condição seria 
+necessariamente abrupta. Essa situação evidenciou uma inadequada avaliação dos 
+parâmetros da operação, bem como prejuízos na capacidade de reconhecer o obstáculo à 
+frente em tempo hábil. 
+O contraste da vegetação do local pode ter afetado a percepção do PIC, que tomou 
+consciência tardiamente da presença dos caules mais altos dentro da vegetação à frente, 
+o que acabou por comprometer seu tempo de reação, ocasionando o contato contra o 
+obstáculo em atitude cabrada (gradiente positivo), culminando no deslocamento em queda 
+até a posição final da aeronave. 
+O desconhecimento das características operacionais da localidade, aliado ao fato de 
+o PIC estar em sua primeira safra como piloto agrícola e sem a realização do treinamento
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+8 de 9 
+requerido, comprometeu sua percepção situacional e contribuiu para a sequência de 
+eventos que culminou no acidente.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações MNTE e PAGA vigentes; 
+c) o PIC era recém-habilitado na aviação agrícola; 
+d) o PIC não estava qualificado para a realização do tipo de voo proposto; 
+e) a aeronave estava com o CVA válido; 
+f) a aeronave estava dentro dos limites de peso e balanceamento; 
+g) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+h) não foi disponibilizado o Diário de Bordo da aeronave; 
+i) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+j) durante a realização de uma passagem, houve a colisão com um obstáculo e em 
+seguida contra vegetação densa e contra o solo; 
+k) havia dano destacado no bordo de ataque da asa esquerda, com espessura diferente 
+dos caules próximos à posição dos destroços da aeronave; 
+l) os destroços estavam concentrados e não houve deslocamento horizontal em solo; 
+m) em uma perna anterior, o PIC havia realizado desvio vertical da mesma vegetação, 
+tendo percorrido cerca de 400 m até o ponto mais alto da manobra (35 m); 
+n) a distância entre o ponto de término da gravação não volátil e o início da vegetação 
+era de 227 m; 
+o) a aeronave mantinha altura e velocidade constantes nos momentos finais da 
+gravação dos dados, assim como o rumo da vegetação; 
+p) a distância entre os pontos de término da gravação e o posicionamento final da 
+aeronave era de 497 m; 
+q) a aeronave teve danos substanciais; e 
+r) o PIC sofreu lesões fatais. 
+3.2 Fatores Contribuintes 
+- Julgamento de pilotagem – contribuiu; 
+- Percepção – contribuiu; e 
+- Pouca experiência do piloto – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13
+
+A-158/CENIPA/2023 
+ 
+PT-UBM 
+14DEZ2023 
+ 
+9 de 9 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-158/CENIPA/2023 – 01     
+ 
+ 
+                               Emitida em: 19/08/2026 
+Atuar junto às empresas aeroagrícolas detentoras de um Cadastro Aeroagrícola (CDAG), 
+a fim de certificar-se que o treinamento inicial e periódico requerido para que o piloto se 
+mantenha adequadamente qualificado para a operação e familiarizado com as 
+peculiaridades do local da operação, da aeronave e do operador esteja sendo realizado 
+conforme previsto na seção 137.207(b) do RBAC 137 e na IS nº 137.215-001. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 19 de agosto de 2026.

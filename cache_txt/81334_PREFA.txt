@@ -1,0 +1,439 @@
+FORM RFS 0224 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+19FEV2023 
+- 
+12:20 (UTC) 
+ 
+SERIPA III 
+ 
+A-032/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LOC-I] PERDA DE CONTROLE EM VOO 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+HELIPONTO EFAI (SNHN) 
+ 
+CONTAGEM 
+ 
+MG 
+ 
+19°53’26”S 
+044°03’24”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PR-EFA 
+ 
+SCHWEIZER 
+ 
+296C-1 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+EFAI – ESCOLA DE PILOTAGEM LTDA. 
+ 
+PRI 
+ 
+INSTRUÇÃO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+2 
+2 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+2 
+2 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR).
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+2 de 10 
+1.1. Histórico do voo 
+A aeronave decolou do Heliponto EFAI (SNHN), Contagem, MG, com destino ao 
+Aeródromo Carlos Prates (SBPR), Belo Horizonte, MG, por volta das 12h20min (UTC), a 
+fim de realizar um voo de instrução, com um Instrutor (IN) e um Aluno (AL) a bordo. 
+Durante a corrida de decolagem, o helicóptero perdeu sustentação e não houve 
+potência disponível para prosseguir na subida. Diante das circunstâncias, a tripulação 
+realizou um pouso de emergência em uma área de vegetação. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Vista da aeronave no local do acidente. 
+2. ANÁLISE 
+Tratava-se de um voo entre o heliponto SNHN e o Aeródromo SBPR, conduzido 
+conforme os requisitos estabelecidos no Regulamento Brasileiro da Aviação Civil (RBAC) 
+nº 141, Emenda nº 01, que tratava da Certificação e requisitos operacionais – Centros de 
+Instrução de Aviação Civil, no qual havia um IN e um AL a bordo. 
+De acordo com dados constantes no Sistema Integrado de Informações da Aviação 
+Civil (SACI) da Agência Nacional de Aviação Civil (ANAC), o IN possuía a Licença de Piloto 
+Comercial – Helicóptero (PCH). Ele estava com as habilitações de Helicóptero Monomotor 
+Convencional (HMNC) e Instrutor de Voo – Helicóptero (INVH) vigentes. O seu Certificado 
+Médico Aeronáutico (CMA) estava em vigente.  
+Segundo informações do Centro de Instrução de Aviação Civil (CIAC), denominado 
+EFAI – Escola de Pilotagem, e do próprio instrutor, ele possuía 244 horas e 40 minutos 
+totais de voo, das quais 166 horas haviam sido realizadas no modelo 296C. 
+Em relação ao treinamento do instrutor, a seção 141.63, Subparte D, do RBAC 141 
+estabelecia os seguintes requisitos: 
+[...] 
+(d) Antes de iniciar quaisquer atividades de instrução no CIAC, o instrutor deve 
+receber um treinamento que aborde, no mínimo: 
+(1) os procedimentos previstos no MIP e no programa de instrução que sejam 
+pertinentes à sua área de atuação no CIAC; 
+(2) desempenho humano, didática e técnicas de ensino;
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+3 de 10 
+(3) atualização quanto a novas tecnologias e regulamentos aplicáveis à sua área de 
+instrução; e 
+(4) para instrutores de voo, conhecimentos técnicos sobre as aeronaves em que 
+ministrará instrução. 
+(e) O instrutor deve receber, adicionalmente, treinamento periódico a cada doze 
+meses de vínculo com o CIAC, com a finalidade de manter atualizados seus 
+conhecimentos sobre os assuntos dispostos no parágrafo (d) desta seção. 
+[...] 
+Segundo informações do CIAC, o treinamento periódico do instrutor era realizado 
+anualmente, durante o processo de revalidação da habilitação de INVH. 
+Após a checagem das evidências, foi verificado que o IN atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+O AL estava com o CMA vigente e, segundo as informações do CIAC e do próprio AL, 
+possuía 28 horas e 35 minutos totais de voo, das quais 10 horas e 5 minutos haviam sido 
+realizadas no modelo 296C. Ele estava em processo de formação prática para obtenção da 
+licença de Piloto Privado Helicóptero (PPH). 
+A aeronave, modelo 296C-1, Serial Number (SN – número de série) 095, foi fabricada 
+pela Schweizer, em 1999, e estava inscrita na Categoria de Registro Privada Instrução 
+(PRI). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido. As cadernetas de célula e motor estavam atualizadas. Conforme os registros de 
+manutenção, diário de bordo e horímetro, o helicóptero possuía 11.008 horas totais de voo. 
+O motor que equipava a aeronave era um Lycoming, modelo HO-360-C1A, SN L-
+41654-36A, que possuía 10.498 horas e 15 minutos totais. 
+As últimas inspeções da aeronave, dos tipos “25 horas, 50 horas e 100 horas”, foram 
+realizadas, em 15FEV2023, pela Organização de Manutenção Aeronáutica (OM) EFAI – 
+Escola de Aviação Civil Ltda., Certificado de Organização de Manutenção (COM nº1212-
+32/ANAC), estando com 13 horas e 15 minutos voados após essas inspeções. 
+A última inspeção mais abrangente da aeronave, do tipo “1.200 horas”, foi realizada, 
+em 20JUL2022, pela OM EFAI – Escola de Aviação Civil Ltda., estando com 509 horas e 5 
+minutos voados após a inspeção. 
+A aeronave tinha o Peso Máximo de Decolagem (PMD) de 794 kg/1.750 lbs. No 
+momento do acidente, ela operava com 2 pilotos e carregava 84 libras de combustível do 
+tipo Gasolina de Aviação (AVGas) no tanque. O peso era de 765 kg/1.686 lbs, portanto 
+dentro dos limites de peso e balanceamento especificados pelo fabricante. 
+O heliponto SNHN era registrado na categoria privado e operava sob Visual Flight 
+Rules (VFR – regras de voo visual). Ele possuía piso em concreto, com dimensões de 21 x 
+21 m na área de pouso, com elevação de 2.913 ft. Além disso, o heliponto contava com 
+uma estação meteorológica Weather Underground1. 
+Além das informações dessa estação, o heliponto dispunha de um indicador de 
+direção de vento (biruta). 
+                                                          
+1 Weather Underground é uma comunidade global que fornece diversos sensores ambientais, possibilitando aos seus 
+integrantes a aquisição de estações meteorológicas adequadas às suas necessidades.  
+Cada estação meteorológica, de fácil instalação, possuía um conjunto de instrumentos de medição do tempo presente 
+como temperatura do ar externo, velocidade e direção do vento, umidade relativa, pressão atmosférica e índice de 
+precipitação. Os dados coletados das estações associadas alimentavam o website da comunidade que podia também 
+ser 
+acessado 
+por 
+meio 
+de 
+aplicativos 
+próprios. 
+Informações 
+compiladas 
+no 
+seguinte 
+endereço: 
+https://www.wunderground.com/pws/overview. Acesso em 03FEV2025.
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+4 de 10 
+Os pilotos relataram que tiveram acesso às informações de direção e intensidade do 
+vento proveniente da mencionada estação meteorológica acessando o respectivo website 
+e que também visualizaram a biruta do heliponto (Figura 2). 
+ 
+Figura 2 – Vista da biruta e estação meteorológica de SNHN. 
+Ainda segundo o relato dos pilotos, as informações disponíveis na Rede de 
+Meteorologia do Comando da Aeronáutica (REDEMET) foram consultadas. O 
+Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) do 
+Aeródromo SBPR, distante 4 NM do heliponto SNHN, trazia as seguintes informações: 
+METAR SBPR 0191200Z 09013KT 9999 SCT020 26/19 Q1020= 
+As condições meteorológicas eram visuais, com visibilidade acima de 10 km, nuvens 
+esparsas a 2.000 ft. O vento tinha direção de 090° e intensidade de 13 kt. 
+Segundo relatos do operador, rajadas de vento eram muito comuns no seu heliponto. 
+Rajadas de vento são variações significativas de intensidade de vento, que representam 
+riscos, especialmente para a aviação de asas rotativas, em momentos críticos como as 
+aproximações para pouso e durante decolagens. 
+Com o intuito de se evitar as mencionadas rajadas de vento e temperaturas elevadas, 
+as decolagens para voos de instrução a partir de SNHN eram realizadas, normalmente, 
+antes das 08h00min (horário local). 
+Ainda de acordo com o operador, as instruções aéreas eram realizadas normalmente 
+nos Aeródromos SBPR e Pará de Minas (SNPA), MG, em função das melhores condições 
+de tráfego e meteorologia para o voo de instrução. 
+Tratava-se de um voo de instrução para formação de PPH, com decolagem pairada 
+sobre o heliponto e deslocamento até o ponto de início da corrida de decolagem, a fim de 
+aproveitar ao máximo o efeito solo. Esse procedimento fazia-se necessário em função da 
+condição peculiar de acentuado declive do terreno, da presença de redes de energia de 
+alta tensão e de diversas construções instaladas ao redor do heliponto (Figura 3).
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+5 de 10 
+ 
+Figura 3 – Vista do Heliponto SNHN no rumo de decolagem da aeronave. 
+As condições presentes e peculiares de terreno e obstáculos nas proximidades do 
+heliponto demandavam dos pilotos uma maior atenção nas operações de decolagem, em 
+função da redução das margens de segurança, em especial nos dias de temperaturas 
+elevadas, ventos fortes e com rajadas. 
+No momento da decolagem, o vento tinha direção aproximada de 090°, com rajadas 
+entre 15 e 23 kt. 
+Sobre a controlabilidade em condições de vento, o fabricante do helicóptero 
+Schweizer, modelo 269C-1, fornecia, no Manual de Voo do Piloto, seção V, revisão de 
+16JAN2019, as seguintes informações (Figura 4).
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+6 de 10 
+ 
+Figura 4 – Dados de performance do Manual de Voo do Piloto. 
+O texto extraído do manual de voo do piloto trazia a seguinte informação: 
+[...] 
+A controlabilidade tem se mostrado adequada com ventos de 17 kt (20 mph) vindos 
+de qualquer direção. (tradução livre e grifo nosso). 
+[...] 
+A rajada de vento de 23 kt de cauda ou com componente de cauda existente no 
+momento da decolagem do helicóptero estava acima do valor demonstrado pela fabricante. 
+O vento de cauda diminui o fluxo de ar sobre o rotor, reduzindo a sustentação gerada. 
+Para compensar, o piloto precisa aumentar o passo coletivo (ângulo das pás do rotor), o 
+que pode levar a um consumo excessivo de potência e aumentar a demanda de trabalho 
+do motor. Tais aspectos podem levar à perda de sustentação e dificuldade no controle da 
+aeronave.
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+7 de 10 
+Embora as condições meteorológicas estivessem acima das mínimas para a 
+realização do voo visual de instrução, os ventos com rajadas e com componente de cauda 
+registrados estavam acima daqueles demonstrados pelo fabricante, o que levou a 
+Comissão de Investigação SIPAER a concluir que elas não eram propícias à realização do 
+voo proposto. 
+Nesse cenário, é possível que uma inadequação nos trabalhos de preparação 
+realizados para o voo, particularmente no que concerne à análise sobre as implicações de 
+realizar a decolagem com vento de cauda e com rajadas acima dos valores demonstrados 
+pelo fabricante. 
+Durante a ação inicial de investigação, foram coletadas 2 amostras de combustível. 
+Uma do tanque da aeronave e outra do tanque de armazenamento que abastecia os 
+helicópteros naquele heliponto. Além disso, foi coletada também uma amostra de óleo 
+lubrificante do motor da aeronave. Todas essas amostras foram encaminhadas para análise 
+físico-química. 
+Os resultados das análises indicaram que elas estavam de acordo com suas 
+respectivas especificações e que não apresentavam indícios de contaminação. 
+Após o acidente, durante a ação inicial de investigação, a Comissão de Investigação 
+SIPAER, encontrou a alavanca de comando de ar quente para o carburador do motor 
+(CarbHeat) na posição ligada “on” (Figura 5), sugerindo que a aeronave poderia ter 
+decolado com essa configuração. 
+ 
+Figura 5 – Alavanca de comando de ar quente na posição “on” no destaque em 
+vermelho. 
+Entretanto, essa constatação no crash site não foi confirmada pelos pilotos, uma vez 
+que eles declararam que a decolagem foi realizada com esse comando na posição 
+desligada “off”.
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+8 de 10 
+De acordo com o checklist de operação da aeronave para a fase de acionamento e 
+decolagem (Figura 6), o CarbHeat deveria estar na posição desligada “off”, a fim de se obter 
+o máximo de potência e desempenho do motor. 
+ 
+Figura 6 – Lista de verificações da aeronave. 
+Dessa forma, caso o procedimento de decolagem fosse realizado com a alavanca de 
+comando de ar quente na posição “on”, a potência gerada pelo motor poderia não ser 
+suficiente para manter a aeronave voando, devido à possibilidade de queda de RPM. 
+Em função da necessidade de se estabelecer as reais condições operacionais do 
+motor no momento da ocorrência, a Comissão de Investigação SIPAER realizou teste de 
+performance e análise de desempenho do grupo motor-propulsor no hangar da EFAI. Foi 
+utilizada a própria estrutura da aeronave, uma vez que o painel de instrumentos, o motor e 
+a sua estrutura de fixação apresentavam condições seguras para a realização do giro do 
+motor. 
+O motor funcionou normalmente, por cerca de 20 minutos, em diversos regimes de 
+potência, sem apresentar falhas. Também foram realizados testes de compressão de 
+cilindros e de magnetos com resultados satisfatórios. 
+Cumpre ressaltar ainda que, durante os testes de desempenho, ao ser acionada a 
+alavanca de comando de ar quente para o carburador (CarbHeat) para posição “on”, 
+ocorreu uma redução de potência de aproximadamente 300 RPM. 
+Tal evidência sinalizou que, possivelmente, no momento da decolagem, a aeronave 
+tenha apresentado uma redução significativa de potência, em virtude de a alavanca de ar
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+9 de 10 
+quente ter sido deixada na posição “on”, embora os pilotos tenham declarado que a 
+decolagem foi realizada com o comando de ar na posição desligada “off”. 
+Assim sendo, não foi descartada a possibilidade de uma distração, lapso ou redução 
+da atenção na operação da aeronave durante a fase de acionamento e decolagem. 
+Nesse contexto, a decisão de prosseguir com a decolagem sob condições 
+meteorológicas que excediam os limites demonstrados pelo fabricante pode apontar para 
+uma excessiva confiança demonstrada pela redução na percepção crítica dos riscos 
+existentes naquele cenário. Embora executada com a intenção de manter a continuidade 
+operacional, essa ação pode ter fragilizado as barreiras de segurança. 
+Dessa forma, diante dos testes realizados e das evidências coletadas, é possível que 
+as rajadas de vento, com componente de cauda acima de valores demonstrados pela 
+fabricante, assim como uma possível redução de RPM do motor devido à posição incorreta 
+da alavanca de ar quente para o carburador, tenham sido fatores que, combinados, 
+comprometeram o desempenho para o prosseguimento da decolagem de SNHN. 
+Tais fatores associados de forma simultânea contribuíram para reduzir a potência 
+disponível, o que culminou na perda de sustentação e do controle em voo da aeronave. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) os pilotos estavam com os seus CMA vigentes; 
+b) o IN estava com as habilitações de HMNC e INVH vigentes; 
+c) o IN estava qualificado e possuía experiência no tipo de voo; 
+d) o AL estava em processo de formação para obtenção da licença PPH; 
+e) a aeronave estava com o CVA válido; 
+f) a aeronave estava dentro dos limites de peso e balanceamento; 
+g) as escriturações das cadernetas de célula e motor estavam atualizadas; 
+h) as condições meteorológicas não eram propícias à realização do voo;  
+i) foram registradas rajadas de vento entre 15 e 23 kt no momento da decolagem; 
+j) no local do acidente, a alavanca de comando de ar quente para o carburador foi 
+encontrada na posição “on”; 
+k) durante teste de performance, após o acidente, o motor funcionou normalmente, por 
+cerca de 20 minutos, em diversos regimes de potência, sem apresentar falhas; 
+l) durante os testes de desempenho, ao ser acionada a alavanca de comando de ar 
+quente para o carburador (CarbHeat) na posição “on”, ocorreu uma redução de 
+potência de aproximadamente 300 RPM; 
+m) a aeronave teve danos substanciais; e 
+n) os pilotos saíram ilesos. 
+3.2 Fatores Contribuintes 
+- Atenção – indeterminado; 
+- Atitude – indeterminado; 
+- Condições meteorológicas adversas – indeterminado; e 
+- Planejamento de voo – indeterminado.
+
+A-032/CENIPA/2023 
+ 
+PR-EFA 
+19FEV2023 
+ 
+10 de 10 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em, 17 de setembro de 2026.

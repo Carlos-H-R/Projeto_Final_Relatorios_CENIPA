@@ -1,0 +1,1144 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-055/CENIPA/2024 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-WLP 
+MODELO: 
+PA-34-220T 
+DATA: 
+28MAR2024
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+2 de 31 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+3 de 31 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-WLP, modelo 
+PA-34-220T, ocorrido em 28MAR2024, tipificado como “[CFIT] Voo controlado contra o 
+terreno”. 
+Durante o voo, a aeronave ingressou em região sob condições de voo abaixo das 
+mínimas necessárias ao voo visual, as quais restringiram a visibilidade do piloto, 
+culminando com a colisão da aeronave contra a Serra do Japi. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões fatais. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação da aeronave.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+4 de 31 
+ÍNDICE 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS .................................................. 5 
+1. INFORMAÇÕES FACTUAIS..................................................................................................... 7 
+1.1. Histórico do voo. ......................................................................................................................... 7 
+1.2. Lesões às pessoas. ................................................................................................................... 7 
+1.3. Danos à aeronave. ..................................................................................................................... 7 
+1.4. Outros danos. ............................................................................................................................. 7 
+1.5. Informações acerca do pessoal envolvido. ............................................................................ 8 
+1.5.1. Experiência de voo dos tripulantes.................................................................................... 8 
+1.5.2. Formação............................................................................................................................... 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................... 8 
+1.5.4. Qualificação e experiência no tipo de voo........................................................................ 8 
+1.5.5. Validade da inspeção de saúde. ........................................................................................ 9 
+1.6. Informações acerca da aeronave. ........................................................................................... 9 
+1.7. Informações meteorológicas. ................................................................................................... 9 
+1.8. Auxílios à navegação. .............................................................................................................13 
+1.9. Comunicações. .........................................................................................................................13 
+1.10. Informações acerca do aeródromo. ....................................................................................15 
+1.11. Gravadores de voo. ...............................................................................................................16 
+1.12. Informações acerca do impacto e dos destroços. ............................................................16 
+1.13. Informações médicas, ergonômicas e psicológicas.........................................................18 
+1.13.1. Aspectos médicos. ...........................................................................................................18 
+1.13.2. Informações ergonômicas...............................................................................................18 
+1.13.3. Aspectos Psicológicos. ....................................................................................................18 
+1.14. Informações acerca de fogo. ...............................................................................................19 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ......................19 
+1.16. Exames, testes e pesquisas. ...............................................................................................19 
+1.17. Informações organizacionais e de gerenciamento...........................................................21 
+1.18. Informações operacionais. ...................................................................................................22 
+1.19. Informações adicionais. ........................................................................................................26 
+1.20. Utilização ou efetivação de outras técnicas de investigação. ........................................27 
+2. ANÁLISE. ...................................................................................................................................27 
+3. CONCLUSÕES. .........................................................................................................................29 
+3.1. Fatos...........................................................................................................................................29 
+3.2. Fatores contribuintes. ..............................................................................................................29 
+4. RECOMENDAÇÕES DE SEGURANÇA ...............................................................................30 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. ...............................................31
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+5 de 31 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+AC 
+Advisory Circular – circular de assessoramento 
+AGL 
+Above Ground Level – acima do nível do solo 
+ANAC 
+Agência Nacional de Aviação Civil 
+APP-SP 
+São Paulo Approach Control – controle de aproximação de São Paulo 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CFIT 
+Controlled Flight Into Terrain – voo controlado contra o terreno 
+CIAC 
+Centros de Instrução de Aviação Civil 
+CIV 
+Caderneta Individual de Voo 
+CLT 
+Consolidação das Leis do Trabalho 
+CMA 
+Certificado Médico Aeronáutico 
+COA 
+Centro de Operações Aeroportuárias 
+CRM 
+Crew Resource Management – gerenciamento de recursos da tripulação 
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+ELT 
+Emergency Locator Transmitter – transmissor localizador de emergência 
+FAA 
+Federal Aviation Administration 
+FIR 
+Flight Information Region – região de informação de voo 
+FSF 
+Flight Safety Foundation 
+GAMET 
+General Aviation Meteorological Information – previsão meteorológica de 
+área (FIR) ou subárea 
+GPWS 
+Ground Proximity Warning System – sistema de alarme de proximidade 
+com o solo 
+GS 
+Ground Speed – velocidade em relação ao solo 
+IFR 
+Instrument Flight Rules – regras de voo por instrumentos 
+IFRA 
+Habilitação de Voo por Instrumentos – Avião 
+IMC 
+Instrument Meteorological Conditions – condições de voo por 
+instrumentos 
+IS 
+Instrução Suplementar 
+MLTE 
+Habilitação de Classe Avião Multimotor Terrestre 
+MNTE 
+Habilitação de Classe Avião Monomotor Terrestre 
+NSCA 
+Norma de Sistema do Comando da Aeronáutica 
+PCM 
+Licença de Piloto Comercial – Avião 
+PIC 
+Pilot in Command – piloto em comando 
+PLA 
+Licença de Piloto de Linha Aérea – Avião 
+POH 
+Pilot´s Operating Handbook 
+PPR 
+Piloto Privado – Avião
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+6 de 31 
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+REDMET 
+Rede de Meteorologia do Comando da Aeronáutica 
+ROTAER 
+Manual Auxiliar de Rotas Aéreas 
+SBJD 
+Designativo de localidade – Aeródromo Estadual Rolim Adolfo Amaro, 
+Jundiaí, SP 
+SBMT 
+Designativo de localidade – Aeródromo Campo de Marte, São Paulo, SP 
+SBNF 
+Designativo de localidade – Aeródromo Ministro Victor Konder, 
+Navegantes, SC 
+SBNV 
+Designativo de localidade – Aeródromo Nacional de Aviação, Goiânia, 
+GO 
+SIC 
+Second in Command – segundo em comando 
+SIGWX 
+Significant Weather Chart – carta meteorológica significativa 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+TAF 
+Terminal Aerodrome Forecast – previsão meteorológica terminal de 
+aeródromo 
+TMA-SP 
+Terminal de Terminal São Paulo 
+TPP 
+Categoria de Registro Serviços Aéreos Privados 
+UTC 
+Universal Time Coordinated – horário universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+7 de 31 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    PA-34-220T 
+Operador: 
+Matrícula: PT-WLP 
+HKTC do Brasil S.A. 
+Fabricante:  Piper Aicraft 
+Ocorrência 
+Data/hora: 28MAR2024 - 23:40 (UTC) 
+Tipo(s):  
+Local:  Serra do Japi 
+[CFIT] Voo controlado contra o terreno  
+Lat. 23°14’59”S 
+Long. 046°55’50”W 
+Município - UF: Jundiaí – SP 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Comandante Rolim Adolfo Amaro (SBJD), Jundiaí, 
+SP, com destino ao Aeródromo Campo de Marte (SBMT), São Paulo, SP, por volta das 
+23h30min (UTC), a fim de realizar voo de translado, com um piloto a bordo. 
+Não sendo possível o pouso no aeródromo de destino, a aeronave retornou para a 
+localidade de origem, vindo a colidir contra a Serra do Japi, distante aproximadamente 4,5 
+NM da pista de SBJD. 
+ 
+Figura 1 – Visão geral de parte dos destroços no local do acidente. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave ficou destruída.  
+1.4. Outros danos. 
+Não houve.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+8 de 31 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+3.487:49 
+Totais, nos últimos 30 dias 
+17:24 
+Totais, nas últimas 24 horas 
+Desconhecido 
+Neste modelo de aeronave 
+156:38 
+Neste modelo, nos últimos 30 dias 
+17:24 
+Neste modelo, nas últimas 24 horas 
+Desconhecido 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto. O último voo foi registrado em 
+25MAR2024, razão pela qual não foi possível identificar operações aéreas realizadas pelo 
+piloto nas últimas 24 horas. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) na EJ Escola de Aviação, Itápolis, SP, em 2010, tendo obtido a referida licença 
+no mesmo ano. 
+No ano de 2011, obteve a licença de Piloto Comercial – Avião (PCM) e, em 2015, a 
+de Piloto de Linha Aérea – Avião (PLA). 
+No ano de 2010, durante a fase de formação, o piloto operava aeronaves modelo 
+Embraer EMB-810. A partir de 2020, passou a operar, em atividade profissional, aeronaves 
+do modelo Piper PA-34-220T Seneca V. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PLA e estava com as habilitações de Avião Monomotor 
+Terrestre (MNTE), Avião Multimotor Terrestre (MLTE) e Voo por Instrumentos – Avião 
+(IFRA) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital do PIC indicavam que ele operava a aeronave PA-34-220T, 
+de matrícula PT-WLP, desde outubro de 2023, e outras matrículas do mesmo modelo, 
+desde janeiro de 2020, e que tinha o Aeródromo SBMT como um destino frequente. 
+Nos trinta dias anteriores ao acidente, realizou cinco voos com destino a SBMT. Além 
+desse destino, a CIV do PIC registrava operações nos Aeródromos Ministro Victor Konder 
+(SBNF), Navegantes, SC, Aeródromo Nacional de Aviação (SBNV), Goiânia, GO e 
+Condomínio Liberty (SNLL), Goianápolis, GO. 
+O PIC também havia operado os seguintes modelos de aeronaves: 95-B55, C90GT, 
+EMB-810, F90 e G58, todas classificadas como MLTE, mesma categoria da aeronave do 
+acidente em tela, totalizando aproximadamente 2.430 horas. 
+Constavam ainda em seus registros que ele havia realizado, nos últimos 90 dias, 40 
+horas e 36 minutos de voo sob Instrument Flight Rules (IFR – regras de voo por 
+instrumentos). 
+Em relação a operações noturnas, verificou-se que o piloto havia registrado 10 horas 
+e 12 minutos nos últimos 90 dias. 
+Também havia registros de operação do PIC em SBJD, inclusive em períodos 
+noturnos.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+9 de 31 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 3448066, foi fabricada pela 
+Piper Aircraft, em 1995, e estava inscrita na Categoria de Registro Serviços Aéreos 
+Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula, motores e hélices estavam todas atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, que aconteceu em conjunto com a 
+verificação para a revalidação do CVA, foi realizada em 15MAR2024 pela Organização de 
+Manutenção (OM) Aristek, em São Paulo, SP. Não foi possível contabilizar as horas voadas 
+após essa intervenção. 
+A última inspeção mais abrangente da aeronave, do tipo “100 horas”, foi realizada em 
+30NOV2023 pela OM Aristek, em São Paulo, SP. O registro de horas da aeronave obtido 
+nessa inspeção permitiu concluir que ela voou 43 horas e 18 minutos entre as inspeções 
+citadas (100 e 50 horas, respectivamente). 
+A aeronave possuía dois motores convencionais Continental, modelos TSIO-360-
+KB28B e LTSIO-360-KB14B, ambos de transmissão direta, com cilindros horizontais e 
+opostos, que poderiam desenvolver uma potência máxima contínua de 220 cavalos de 
+potência (horsepower) e 2.600 RPM. 
+Também equipavam o grupo motopropulsor duas hélices tripás, fabricadas pela 
+empresa McCauley, de velocidade constante, controladas, cada uma, por um governador 
+de hélice instalado no seu respectivo motor. 
+Os motores e as hélices possuíam registros de última inspeção de “50 horas” 
+realizadas na mesma ocasião da inspeção de “50 horas” da aeronave, em 15MAR2024, 
+pela OM Aristek, em São Paulo, SP. 
+A aeronave era certificada para operar em IFR noturno, porém não era equipada com 
+Rádio Altímetro nem Ground Proximity Warning System (GPWS – sistema de alarme de 
+proximidade do solo). 
+O GPWS era um sistema que alertava, de forma sonora e visual na cabine de pilotos, 
+sobre riscos iminentes de colisão contra o terreno e/ou obstáculos, enquanto o Rádio 
+Altímetro funcionava por meio de ondas de rádio, sendo capaz de medir a distância da 
+aeronave em relação ao solo diretamente abaixo dela. 
+1.7. Informações meteorológicas. 
+Foram analisadas as condições meteorológicas prevalecentes no quadrante noroeste 
+da Grande São Paulo, com foco na rota e no local do impacto da aeronave PT-WLP, no 
+período compreendido entre 23h00min (UTC) do dia 28MAR2024 e 00h00min (UTC) do dia 
+29MAR2024. 
+A fim de identificar as condições de tempo presente, foram pesquisados os 
+Meteorological Aerodrome Reports (METAR – reporte meteorológico de aeródromo) do 
+Aeródromo Governador André Franco Montoro (SBGR), Guarulhos, SP, distante 28 NM do 
+local do acidente, assim como de SBMT, distante 22 NM do mesmo local (Figura 2).
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+10 de 31 
+ 
+Figura 2 – Distâncias entre o local do acidente e aeródromos pesquisados. 
+As informações meteorológicas de SBGR e SBMT traziam as seguintes informações: 
+METAR SBGR 282300Z 14002KT 6000 OVC009 20/20 Q1021 
+METAR SBGR 290000Z 13004KT 5000 BR OVC007 19/19 Q1022 
+METAR SBMT 282300Z 13005KT 5000 BR BKN013 20/18 Q1021 
+METAR SBMT 290000Z 11005KT 4000 BR BKN010 19/18 Q1022 
+As mensagens das localidades pesquisadas indicaram uma degradação progressiva 
+das condições de teto e visibilidade. Em SBGR, às 23h00min (UTC), a visibilidade 
+horizontal era de 6.000 metros, com teto encoberto a 900 ft. Às 00h00min (UTC) do dia 29, 
+a visibilidade reduziu para 5.000 metros, em função de névoa úmida (BR), com o teto 
+baixando para 700 ft e saturação total da massa de ar. 
+Em SBMT, às 23h00min (UTC), a visibilidade era de 5.000 metros com névoa úmida 
+e teto a 1.300 ft. Às 00h00min (UTC) do dia 29, observou-se a redução da visibilidade para 
+4.000 metros e do teto para 1.000 ft. 
+Não havia METAR disponível em SBJD nos horários próximos ao acidente. 
+O Terminal Aerodrome Forecast (TAF – previsão meteorológica terminal de 
+aeródromo) para SBJD, emitido às 21h45min (UTC) do dia 28, previa a ocorrência de 
+nuvens esparsas (SCT) a 900 ft e teto encoberto (BKN) a 1.600 ft. Tais condições indicavam 
+a possibilidade de nuvens abaixo da altitude de segurança do relevo da região. 
+TAF SBJD 282145Z 2900/2912 15006KT 7000 SCT009 BKN016 TN17/2907Z 
+TX21/2912Z 
+As mensagens General Aviation Meteorological Information (GAMET – previsão 
+meteorológica de área ou subárea), válidas para as Flight Information Regions (FIR – região 
+de informação de voo) Brasília (SBBS) e Curitiba (SBCW), indicavam a presença de áreas 
+com teto baixo, entre 200 e 1.000 ft Above Ground Level (AGL – acima do nível do solo) e 
+visibilidade reduzida, englobando o local do impacto, representadas na área amarela da 
+Figura 3.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+11 de 31 
+ 
+Figura 3 – Representação pictográfica dos dados de GAMET. 
+Adicionalmente, na linha em cor ciano da Figura 3, havia o alerta de obscurecimento 
+de montanhas entre a Serra do Mar e a Serra da Mantiqueira. 
+A Significant Weather Chart (SIGWX – carta meteorológica significativa) SFC/FL250, 
+das 00h00min (UTC) do dia 29 (Figura 4), reportava a possibilidade de trovoadas embutidas 
+(EMBD TS) e nuvens Cumulonimbus (CB) na mesma região representada no quadrado 
+roxo da Figura 3. 
+ 
+Figura 4 – Carta SIGWX com validade 00h00min (UTC) do dia 29MAR2024. 
+Fonte: adaptado de Rede de Meteorologia do Comando da Aeronáutica - REDEMET. 
+A SIGWX apresentava, ainda, a condição de céu nublado com bases variando entre 
+1.000 e 4.000 ft., nuvens do tipo Towering Cumulus (TCU) com bases a 1.800 ft, nuvens 
+CB isoladas e embutidas com base a 3.000 ft, além da previsão de pancadas de chuva 
+(precipitação rápida e intensa, mas de curta duração), conforme Figura 4.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+12 de 31 
+As imagens de satélite realçadas no canal infravermelho, das 23h40min (UTC), 
+mostravam nebulosidade persistente sobre o interior de São Paulo. Na região de Jundiaí e 
+Itupeva, o padrão era condizente com nuvens de baixo desenvolvimento vertical (estratos), 
+com bases próximas ao solo (Figura 5). 
+ 
+Figura 5 - Imagem de Satélite na frequência do Infravermelho (IR) de 28MAR2024 às 
+23h40min (UTC). 
+Fonte: adaptado de REDEMET. 
+O radar meteorológico da REDEMET, às 23h47min (UTC), detectou ecos de 
+precipitação fraca (chuvisco) na região de Itupeva e Jundiaí. A ocorrência de chuvisco em 
+uma massa de ar saturada favorecia o obscurecimento do relevo acidentado da localidade 
+(Figura 6). 
+ 
+Figura 6 – Imagem de RADAR Meteorológico do dia 28MAR2024 às 23h47min (UTC). 
+Fonte: adaptado de REDEMET. 
+Destarte, observando-se o conjunto das informações apresentadas, inferiu-se que o 
+relevo na região da ocorrência estava encoberto, com indícios de precipitação e visibilidade 
+horizontal reduzida, caracterizando Instrument Meteorological Conditions (IMC - condições 
+meteorológicas de voo por instrumentos).
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+13 de 31 
+Portanto, verificou-se que as condições meteorológicas estavam abaixo das mínimas 
+para a realização da operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Foram analisadas as condições dos auxílios à navegação nas localidades de SBMT e 
+SBJD.  
+Todos os horários citados nesta seção encontram-se em UTC. 
+Os seguintes Notice to Airmen (NOTAM – aviso aos aeronavegantes) estavam em 
+vigor: 
+O NOTAM F1319/24 reportava RWY 12/30 CLSD DEVIDO CONTAMINAÇÃO DE 
+ÓLEO no período de 27MAR2024 19h19min a 28MAR2024 01h30min. 
+O NOTAM F1348/24 reportava RWY 12/30 CLSD DEVIDO CONTAMINAÇÃO DE 
+ÓLEO no período de 28MAR2024 09h10min a 28MAR2024 13h00min. 
+O NOTAM F1356/24 reportava RWY 12/30 CLSD DEVIDO DERRAMAMENTO DE 
+ÓLEO no período de 28MAR2024 10h41min a 28MAR2024 15h00min. 
+O NOTAM F1368/24 reportava RWY 12/30 CLSD DEVIDO DERRAMAMENTO DE 
+ÓLEO no período de 28MAR2024 15h02min a 28MAR2024 21h00min. 
+Foi possível verificar, de acordo com os NOTAM acima, que a pista de pouso em 
+SBMT, com cabeceiras 12 e 30, estava fechada, devido a presença de óleo em sua 
+superfície, das 19h19min até às 01h30min no dia 27MAR2024 e, ainda, das 09h10min até 
+às 21h00min no dia 28MAR2024. 
+Com isso, verificou-se que a pista de pouso estava fechada durante certos períodos 
+anteriores ao voo da ocorrência. 
+Contudo, para o horário previsto para o voo da ocorrência, não havia NOTAM em vigor 
+relativo ao fechamento das pistas 12/30, uma vez que o plano de voo preenchido definia o 
+horário da decolagem para 28MAR2024 às 23h15min (UTC). 
+Além disso, o Manual Auxiliar de Rotas Aéreas (ROTAER) para SBJD trazia a 
+informação de que as comunicações de controle de tráfego local operavam diariamente no 
+período das 10h15min (UTC) às 21h45min (UTC). 
+Adicionalmente, havia a informação de que o balizamento noturno daquele aeródromo 
+permaneceria ligado até às 21h45min (UTC) e que, depois desse horário, deveria ser 
+coordenado o seu funcionamento via telefone. 
+Quanto à operação do balizamento noturno em SBJD, não foi possível verificar se 
+estava ligado ou se foi coordenado o seu funcionamento no dia do acidente, já que a 
+aeronave possuía plano de voo para as 23h15min (UTC). 
+1.9. Comunicações. 
+Com a finalidade de fundamentar as análises acerca da sequência de eventos que 
+antecederam a ocorrência, a Comissão de Investigação SIPAER destacou algumas 
+transmissões que auxiliaram o entendimento da dinâmica do acidente. Desse modo, para 
+o registro dos horários descritos neste campo, utilizou-se, como referência, o UTC. 
+Às 23h33min14s de 28MAR2024, o PIC realizou uma chamada inicial ao São Paulo 
+Approach Control (APP-SP – controle de aproximação São Paulo), que questionou a 
+aeronave sobre a sua posição e código transponder acionado. Com isso, a aeronave 
+informou que havia acionado o código 2020 e que havia decolado de SBJD com destino a 
+SBMT. Após isso, o controle o instruiu a trocar o código transponder para 0102, o que foi 
+cotejado corretamente.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+14 de 31 
+Às 23h33min44s, o APP-SP informou ao PT-WLP que SBMT estava operando 
+somente para tráfego de helicópteros e solicitou que confirmasse suas intenções. O PT-
+WLP informou que retornaria para SBJD e que havia decolado após confirmar com o Centro 
+de Operações Aeroportuárias (COA) de SBMT que o aeródromo havia voltado a operar 
+normalmente. 
+Às 23h34min12s, o APP-SP questionou a Torre de Controle de SBMT (TWR-MT), via 
+contato telefônico, sobre as condições do aeródromo. A TWR-MT informou que o 
+aeródromo estava fechado para aeronaves de asa fixa. 
+Às 23h34min38s, o APP-SP confirmou para o PT-WLP a informação de que SBMT 
+estava operando somente para tráfego de helicópteros. Após estar ciente das condições, o 
+PIC informou que iria retornar à sua origem a partir da posição TREVO. Com isso, o controle 
+informou estar ciente e solicitou à aeronave a troca para a frequência de coordenação 
+118,75 MHz, a partir daquele momento. 
+A posição TREVO era um portão de entrada do corredor visual DELTA da Rota 
+Especial de Aviões (REA) da Terminal São Paulo (TMA-SP), que ligava SBJD e SBMT, 
+além de também servir como um ponto de saída da Visual Approach Chart (VAC – carta de 
+aproximação visual) de SBJD, conforme ilustrado na Figura 7. 
+ 
+Figura 7 – Identificação da posição TREVO nas cartas REA e VAC. 
+Às 23h35min18s, o APP-SP retornou o contato telefônico com a TWR-MT, informando 
+que o PT-WLP retornaria para SBJD, em função de SBMT estar fechado para operação 
+com aeronaves de asa fixa. 
+Às 12h48min24s do dia 29MAR2024, o APP-SP foi questionado pela torre de controle 
+de SBJD (TWR-JD) sobre o PT-WLP que teria voado na noite anterior. O APP-SP 
+respondeu que passaria a informação para o supervisor. 
+Às 13h32min21s do dia 29MAR2024, o APP-SP informou ao Centro de Coordenação 
+de Salvamento Aeronáutico (SALVAERO) que o proprietário da aeronave PT-WLP havia 
+ligado para o APP-SP, questionando sobre a aeronave, já que a aeronave não se 
+encontrava em SBJD. 
+Adicionalmente, o APP-SP informou ao SALVAERO que, como não havia informação 
+do pouso da aeronave, foram verificadas as imagens radar, constatando-se que a aeronave 
+perdeu contato radar próximo ao pico da Serra do Japi. Ademais, o APP-SP informou as
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+15 de 31 
+coordenadas do ponto de perda de contato radar, destacando que a aeronave havia 
+descido para 3.900 ft, sendo que a maior elevação daquela região estava a 4.500 ft. Por 
+fim, informou ao SALVAERO que no horário da ocorrência, a TWR-JD não estava 
+operando. 
+Às 13h44min47s do dia 29MAR2024, o APP-SP questionou o Centro de Informações 
+Aeronáuticas (CAIS) de São Paulo quanto às informações do plano de voo da ocorrência, 
+obtendo a resposta de que o plano do PT-WLP era do CAIS de Aeródromo de Campinas – 
+Viracopos (SBKP). O APP-SP informou, ainda, que havia acionado o SALVAERO, já que a 
+TWR-JD havia ligado questionando sobre o tráfego. 
+1.10. Informações acerca do aeródromo. 
+O Aeródromo SBMT era público e militar, administrado pela Aeroportos S.A. e operava 
+sob Visual Flight Rules (VFR – regras de voo visual), em período diurno e noturno. 
+A pista era de asfalto, com cabeceiras 12/30, com dimensões de 1.600 x 45 m e com 
+elevação de 2.372 ft. 
+Além disso, a VAC de SBMT previa o teto mínimo para a operação VFR especial de 
+1.200 ft e a altitude de tráfego para a aeronave CAT C de 3.700 ft, conforme indicado na 
+Figura 8. 
+ 
+Figura 8 – Recortes da VAC de SBMT, informando a altitude do tráfego e o teto mínimo 
+para operação VFR especial. 
+O Aeródromo SBJD era público, administrado pela VOA São Paulo e operava sob 
+VFR e IFR, em período diurno e noturno. 
+A pista era de asfalto, com cabeceiras 18/36, com dimensões de 1.400 x 30 m e com 
+elevação de 2.470 ft. 
+Além disso, a VAC de SBJD previa a altitude mínima no circuito de tráfego a 4.100 ft, 
+conforme indicado na Figura 9.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+16 de 31 
+ 
+Figura 9 – Recorte da VAC de SBJD, informando a altitude mínima de tráfego. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços foram localizados a 4,5 NM de SBJD com distribuição do tipo linear e 
+elevado grau de dispersão. 
+De acordo com as evidências físicas do local do impacto, a aeronave voava no rumo 
+aproximado de 299° quando colidiu contra a elevação localizada no conjunto de montanhas 
+da Serra do Japi, no município de Jundiaí, SP. 
+Na região específica da colisão, o topo da elevação possuía altitude de 3.959 ft (1.207 
+metros) e o impacto da aeronave se deu a cerca de 3.832 ft (1.168 metros), conforme Figura 
+10.  
+ 
+Figura 10 – Perfil de elevação do terreno em relação a SBJD. 
+Fonte: adaptado de Google Earth.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+17 de 31 
+O primeiro impacto se deu contra a copa das árvores. O relevo do local era 
+predominantemente irregular e apresentava um declive lateral acentuado à direita da proa 
+da aeronave. O terreno também apresentava aclive no sentido do deslocamento da 
+aeronave (Figura 11). 
+ 
+Figura 11 – Sentido do deslocamento até o impacto. 
+Fonte: adaptado de Google Earth. 
+Durante o procedimento de Ação Inicial, foi constatado que a aeronave colidiu contra 
+a elevação com grande energia, condição evidenciada pelas marcas deixadas nas árvores, 
+no solo e nos próprios destroços da aeronave. Tais evidências indicaram a ocorrência de 
+impacto com elevada velocidade horizontal. 
+Não foram encontradas evidências que pudessem comprovar o acionamento do 
+Emergency Locator Transmitter (ELT – transmissor localizador de emergência). 
+Também foi possível verificar que o trem de pouso estava baixado e travado (Figuras 
+12 e 13). 
+ 
+Figura 12 – Registro do trem de pouso direito da aeronave baixado e travado.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+18 de 31 
+ 
+Figura 13 – Registro do trem de pouso esquerdo da aeronave baixado e travado. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O PIC tinha 44 anos e, segundo relatos, desde a infância apresentava interesse pela 
+aviação, atividade na qual demonstrava elevada motivação, tendo como objetivo 
+profissional a atuação como piloto. Era filho de piloto, aspecto que pode ter influenciado 
+sua trajetória. 
+Segundo informações obtidas, o PIC ingressou na empresa por indicação de 
+conhecidos, sendo o piloto que permaneceu por mais tempo vinculado à referida empresa. 
+Inicialmente, atuou como freelancer por, aproximadamente, seis meses, realizando voos 
+antes de sua contratação formal. Posteriormente, foi admitido sob regime da Consolidação 
+das Leis do Trabalho (CLT), com formalização ocorrida cerca de um mês antes do acidente. 
+Ressalta-se que era o único piloto da empresa, sendo também responsável por 
+atividades de abastecimento e acompanhamento de manutenção da aeronave. 
+De acordo com relatos, o PIC era considerado experiente e organizado. 
+No que se refere ao desempenho operacional, realizava voos noturnos de forma 
+esporádica; contudo, segundo relatos coletados, apresentava bom desempenho nesse tipo 
+de operação, sendo descrito como tranquilo e atento. 
+Quanto ao estado emocional, foi relatado que o PIC se encontrava satisfeito com o 
+trabalho. Constava, ainda, que avaliava positivamente as condições da aeronave, 
+classificando-a como em estado “espetacular”.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+19 de 31 
+No período que antecedeu o acidente, registraram-se fatores contextuais relevantes. 
+Conforme relatos, havia previsão de confraternização na empresa na data da ocorrência e 
+o proprietário teria sugerido ao PIC a utilização de transporte por aplicativo para seu 
+deslocamento da cidade de Jundiaí até o local da confraternização, em São Paulo, em 
+função das condições meteorológicas degradadas.  
+Constatou-se, ainda, a ocorrência de data comemorativa em seu contexto pessoal, 
+tendo em vista que o dia seguinte à ocorrência (29MAR2024) correspondia ao aniversário 
+de sua namorada, residente em Goiânia (GO). 
+1.14. Informações acerca de fogo. 
+O fogo deflagrado após o impacto da aeronave destruiu parte de sua estrutura. Não 
+havia chamas no local no momento da chegada da equipe de contra incêndio, que ocorreu 
+no dia seguinte à ocorrência.  
+Tendo em vista a amplitude das evidências de fogo deixadas nos destroços, inferiu-
+se que havia quantidade considerável de combustível nos tanques, no momento da 
+ocorrência. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+As evidências observadas no local da queda, com fragmentação da aeronave e 
+espalhamento dos destroços pelo local do acidente, indicavam que a aeronave colidiu 
+contra o terreno com alta energia. 
+Os motores foram encontrados totalmente separados da aeronave, desconectado das 
+partes elétricas e do sistema de alimentação de combustível, sem a respectiva hélice, e 
+parcialmente enterrado no solo (Figuras 14 e 15). 
+ 
+Figura 14 – Motor #1 totalmente separado da aeronave e sem hélice.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+20 de 31 
+ 
+Figura 15 – Motor #2 totalmente separado da aeronave e sem hélice. 
+A extremidade do eixo virabrequim de um dos motores foi observada rompida na altura 
+da saída do bloco, perdendo o flange de acoplamento da hélice. Essa evidência apontou 
+para ruptura ou falha por sobrecarga, em razão do impacto com alta energia rotacional 
+(Figura 16). 
+ 
+Figura 16 – Eixo de um dos motores partido rente ao bloco. 
+As hélices foram encontradas separadas dos respectivos motores. Uma delas 
+apresentava pás totalmente retorcidas, em virtude do impacto contra o terreno. A outra foi 
+encontrada inteira no local dos destroços, porém arrancada do seu conjunto maior e com 
+deformação acentuada ao longo do seu comprimento (Figuras 17 e 18).
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+21 de 31 
+ 
+Figura 17 – Hélice com pás retorcidas encontrada totalmente separada do respectivo 
+motor. 
+ 
+Figura 18 – Pá de hélice com deformação acentuada e separada de seu conjunto. 
+A separação das hélices dos respectivos motores, que por sua vez, foram arrancados 
+da estrutura da aeronave, assim como os dobramentos e deformações observadas nas pás 
+das hélices, eram compatíveis com o desenvolvimento de potência pelo motor no momento 
+do impacto da aeronave contra o terreno. 
+1.17. Informações organizacionais e de gerenciamento. 
+A empresa operadora da aeronave, fundada em 2015 e sediada em São Paulo, SP, 
+constituía uma filial de organização privada atuante no segmento de comércio exterior, com 
+foco em operações de importação e exportação entre o Brasil e o mercado asiático, 
+especialmente China e Hong Kong.  
+A empresa desenvolvia atividades relacionadas à logística, assessoria aduaneira e 
+suporte tributário, além de possuir estrutura de apoio logístico, incluindo terminal próprio.  
+A estrutura organizacional da empresa caracterizava-se por configuração enxuta, 
+sendo que a responsabilidade pelo gerenciamento das operações aéreas e pelo emprego 
+da aeronave concentrava-se em número reduzido de integrantes. Nesse contexto, o PIC
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+22 de 31 
+exercia papel relevante na condução das atividades relacionadas ao transporte aéreo 
+corporativo. 
+A empresa informou que as rotas mais frequentes compreendiam trechos entre as 
+cidades de Goiânia, GO, São Paulo, SP, e Navegantes, SC. 
+A base principal de hangaragem da aeronave situava-se em Goiânia, havendo, 
+também, estrutura de apoio em SBMT, incluindo hangaragem, hospedagem e pensão 
+completa para o piloto. 
+1.18. Informações operacionais. 
+A Comissão de Investigação obteve registros que indicavam que, no dia anterior ao 
+acidente, a aeronave decolaria do Aeródromo de Canela (SSCN), RS, às 17h00min (UTC), 
+tendo como destino final SBMT. 
+Conforme dados obtidos em SSCN, houve abastecimento de 147 litros de gasolina de 
+aviação. Não foram encontradas pela Comissão de Investigação SIPAER indícios ou 
+comprovantes de novos abastecimentos da aeronave. 
+Considerando os dados de planejamento do Pilot´s Operating Handbook, o tempo de 
+voo entre SSCN e SBMT foi estimado em 2 horas e 20 minutos. 
+Devido às condições da pista em SBMT no dia anterior ao acidente, a aeronave 
+alternou e pousou em SBJD, realizando pernoite nessa localidade. 
+No dia da ocorrência, ainda de acordo com planos de voo obtidos, houve três 
+intenções de decolagens de SBJD para SBMT, com planos para as 10h00min (UTC), 
+20h00min (UTC) e 22h00min (UTC). Nenhuma delas foi realizada em função da condição 
+de contaminação da pista em SBMT, bem como da meteorologia. 
+Conforme o último plano enviado, o voo da ocorrência previa a decolagem de SBJD 
+às 23h15min (UTC), prosseguindo para SBMT em condições VFR. O tempo total de voo 
+estimado era de aproximadamente 10 minutos. 
+Não foram encontradas evidências de que a aeronave operava fora dos limites de 
+peso e balanceamento. 
+A decolagem ocorreu a partir da pista 18 de SBJD. De acordo com a VAC, o perfil de 
+decolagem previa saída em direção à posição TREVO com ascensão para 4.500 ft. Na VAC 
+havia alertas quanto à operação noturna (Figura 19). 
+ 
+Figura 19 – Notas da VAC de SBJD. 
+A partir da Figura 20, é feita a representação da trajetória da aeronave na tela de 
+revisualização radar junto com etiquetas de informações. Em todas as imagens, a primeira 
+linha da etiqueta traz informações do código transponder alocado ou callsign da aeronave. 
+A segunda linha, indicada pela seta vermelha, traz informações de altitude da aeronave. 
+Quando precedida pela letra B, indica que a informação de altitude contempla a correção
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+23 de 31 
+barométrica (altitude corrigida com o QNH). A terceira linha representa a velocidade da 
+aeronave em kt. Todas as velocidades indicadas nas imagens radar referem-se à Ground 
+Speed (GS – velocidade em relação ao solo). Os pontos tracejados contínuos representam 
+as posições anteriores da aeronave e a linha representa o vetor velocidade (estimativa de 
+posição futura da aeronave considerando a velocidade atual). 
+O primeiro contato com o APP-SP ocorreu às 23h33min14s (UTC). Na chamada 
+inicial, o PT-WLP reportou intenções de rota para SBMT e recebeu a informação de que o 
+aeródromo estaria operando visual somente para aeronaves de asas rotativas. Nesse 
+momento, a aeronave estava prosseguindo para a posição TREVO, com 3.600 ft e 115 kt. 
+ 
+Figura 20 – Revisualização radar da aeronave PT-WLP às 23h33min40s (UTC). 
+Às 23h34min38s (UTC), foi confirmada a condição de SBMT ao PT-WLP. O PIC então 
+reportou ao APP-SP que realizaria uma curva de 360° e retornaria para a posição TREVO, 
+prosseguindo para pouso na pista 18 de SBJD. 
+Nesse momento, o serviço de controle de tráfego aéreo foi encerrado e a aeronave 
+orientada a chamar na frequência de coordenação 118,75 MHz de SBJD. De acordo com 
+imagens da revisualização radar, naquele instante, a aeronave encontrava-se próxima à 
+posição TREVO com 4.100 ft e 127 kt (Figura 21). 
+ 
+Figura 21 – Revisualização radar às 23h34min59s (UTC).
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+24 de 31 
+Sequencialmente, a aeronave iniciou a curva à esquerda e às 23h36min15s (UTC) 
+atingiu a altura de 4.600 ft e 158 kt de velocidade. Na sequência das imagens, um minuto 
+após, enquanto a aeronave ainda estava em curva à esquerda, atingiu 4.100 ft e 164 kt de 
+velocidade, conforme Figuras 22 e 23. 
+ 
+Figura 22 – Revisualização radar às 23h36min15s (UTC). 
+ 
+Figura 23 – Revisualização radar às 23h37min15s (UTC). 
+Às 23h38min33s (UTC), a aeronave alcançou o través Oeste da posição TREVO com 
+4.000 ft e 115 kt (Figura 24). Na sequência, às 23h39min22s (UTC), iniciou uma curva à 
+direita com 3.900 ft e 148 kt (Figura 25). A altitude de 3.900 ft foi a menor registrada pela 
+aeronave nos registros de revisualização radar.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+25 de 31 
+ 
+Figura 24 – Revisualização radar às 23h38min33s (UTC). 
+ 
+Figura 25 – Revisualização radar às 23h39min22s (UTC). 
+O último registro da aeronave, com posição estimada, ocorreu às 23h40min00s (UTC) 
+nas coordenadas apresentadas na Figura 26, a cerca de 4,5 NM de SBJD, no setor 
+sudoeste do aeródromo. 
+ 
+Figura 26 – Revisualização radar às 23h40min00s (UTC). 
+A rota aproximada percorrida pela aeronave, do primeiro contato com o APP-SP até 
+o desaparecimento na tela de revisualização radar, incluindo as posições constantes na 
+VAC de SBJD, é apresentada na Figura 27.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+26 de 31 
+ 
+Figura 27 – Rota aproximada do PT-WLP e pontos da VAC de SBJD. 
+Fonte: adaptado de Google Earth. 
+1.19. Informações adicionais. 
+A Federal Aviation Administration (FAA) emitiu, em 01ABR2003, a Advisory Circular 
+(AC – circular de assessoramento) 61-134, denominada General Aviation Controlled Flight 
+into Terrain Awareness, com o objetivo de reduzir os acidentes do tipo Controlled Flight Into 
+Terrain (CFIT – voo controlado contra o terreno) na aviação geral. 
+Segundo o documento, o CFIT ocorria quando uma aeronave em condições 
+adequadas de voo, operada por um piloto qualificado, colide contra o terreno (seja solo, 
+água ou obstáculos) sem que ele tenha consciência da colisão iminente. 
+De acordo com os dados da FAA, os acidentes de CFIT eram responsáveis por 17% 
+de todas as fatalidades na aviação geral, sendo que mais da metade deles aconteciam voos 
+em IMC. 
+As fases mais críticas eram a aproximação final e o pouso, que concentravam 41,4% 
+desses acidentes, embora representassem apenas uma pequena fração do tempo total de 
+voo.  
+O guia dividia os riscos em três grandes categorias: 
+- Pilotos VFR em condições meteorológicas marginais: operadores voando sob VFR 
+que decidiam continuar o voo em condições climáticas deterioradas ou de baixa 
+visibilidade (prática conhecida como scud running). Isso frequentemente levava à 
+desorientação espacial, perda de controle ou impacto direto contra obstáculos 
+enquanto o piloto tentava manter contato visual com o solo; 
+- Operações IFR da aviação geral em condições IMC: riscos associados à perda de 
+consciência situacional, falha em seguir procedimentos de aproximação publicados 
+com precisão ou falta de proficiência para operar em voos por instrumentos; e 
+- Voos de baixa altitude em condições VFR: categoria que incluía helicópteros e 
+aplicações agrícolas, onde os pilotos voavam intencionalmente baixo, ficando 
+vulneráveis a fatores ambientais como ofuscamento pelo sol, sombras e,
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+27 de 31 
+especialmente, cabos de alta tensão e torres de transmissão que muitas vezes não 
+estavam mapeados nos radares. 
+O documento trazia, ainda, que aeronaves operadas por um único piloto (single pilot) 
+exigiam atenção redobrada. 
+Diferentemente das tripulações aéreas de empresas comerciais, que contam com o 
+apoio do piloto Second in Command (SIC – segundo em comando) e empregam técnicas 
+de Crew Resource Management (CRM – gerenciamento de recursos da tripulação), um 
+piloto da aviação geral em voo solo deve arcar com todas as decisões, gerenciamento de 
+voo e supervisão por conta própria.  
+A circular estabelecia ainda as seguintes estratégias e recomendações para a 
+prevenção de CFIT: 
+- Avaliação de Risco: o documento encorajava o uso do Checklist de Risco de CFIT, 
+criado pela Flight Safety Foundation (FSF), para que os pilotos calculassem de 
+forma matemática as ameaças potenciais antes da decolagem (avaliando clima, 
+familiaridade com a rota e equipamentos); 
+- Tomada de Decisão: o uso do modelo aeronáutico DECIDE (Detect – detectar, 
+Estimate – estimar, Choose – escolher, Identify – identificar, Do – fazer, Evaluate – 
+avaliar) era recomendado para estruturar as escolhas do piloto em voo; e 
+- Tecnologia de Segurança: a adoção de Sistemas de Alerta de Proximidade do Solo 
+(como GPWS) associados a mapas digitais via satélite ofereciam a oportunidade 
+de salvar inúmeras vidas na aviação geral, melhorando a percepção horizontal e 
+vertical. 
+A Circular também orientava que os pilotos voassem sempre acima das altitudes 
+mínimas de segurança (pelo menos 1.000 ft acima do ponto mais alto em áreas planas e 
+2.000 ft acima quando em regiões montanhosas) e que não hesitassem em questionar 
+instruções do controle de tráfego aéreo caso houvesse dúvidas. 
+O documento trazia orientações específicas quanto ao voo em áreas montanhosas, 
+regiões essas em que haveria riscos adicionais, que exigiriam planejamento detalhado e 
+preparo técnico do piloto, uma vez que os obstáculos geográficos representavam perigos 
+constantes. 
+Ressalta-se que o clima em regiões com elevações podia se alterar com rapidez, 
+resultando no obscurecimento de montanhas, fenômeno que esconde os cumes sob 
+nuvens mesmo quando o teto parece alto. Essa situação representava um perigo para 
+quem operava sob VFR, pois o terreno podia estar mais próximo do que o aparente. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+O PIC possuía a licença de PLA e estava com as habilitações MLTE e IFRA vigentes. 
+O piloto apresentava proficiência técnica para a operação do equipamento, inclusive em 
+condição noturna e sob IFR, estando qualificado para o voo proposto. O piloto estava com 
+o CMA vigente e sem restrições ao voo.  
+Quanto à aeronave, seu CVA estava válido e os registros nas cadernetas de 
+manutenção estavam atualizados. Adicionalmente, as evidências observadas no local da 
+queda indicaram que os motores desenvolviam potência e que não havia indício de falha 
+mecânica prévia ou falta de combustível.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+28 de 31 
+As informações meteorológicas coletadas indicaram uma degradação progressiva das 
+condições de teto e visibilidade na região da Grande São Paulo e da Serra do Japi. Os 
+reportes das localidades adjacentes registraram a presença de névoa úmida e nuvens 
+baixas com bases variando entre 700 e 1.000 ft.  
+O METAR de SBMT, às 23h00min (UTC), informava que a visibilidade era de 5.000 
+metros com névoa úmida e teto a 1.300 ft. Às 00h00min (UTC) do dia 29, observou-se a 
+redução da visibilidade para 4.000 metros e do teto para 1.000 ft. 
+As previsões de área (GAMET) e cartas meteorológicas significativas (SIGWX), 
+disponíveis antes da realização do voo, alertavam para o obscurecimento de montanhas no 
+setor. Nesse cenário, o ingresso inadvertido em IMC configurou-se como hipótese para a 
+perda de referências visuais com o solo. 
+Sobre esse ponto, ao considerar a disponibilidade prévia das informações, identificou-
+se que os trabalhos relacionados à preparação para o voo foram inadequados, tendo em 
+vista que as condições meteorológicas previstas eram limítrofes para a navegação visual 
+na região em que o voo se desenvolveria. 
+A aeronave decolou de SBJD com destino a SBMT, para um voo de translado sob 
+VFR, após confirmar com o COA de SBMT que a pista já havia voltado a operar 
+normalmente, após interdição por contaminação de óleo. Já em voo, após ser informado 
+pelo APP-SP sobre a impossibilidade de pouso no destino, uma vez que a operação em 
+SBMT só estava autorizada para aeronave de asas rotativas, o piloto iniciou o retorno ao 
+aeródromo de origem. 
+Após iniciar o regresso e informar que estava na posição TREVO, o serviço de controle 
+de tráfego aéreo foi encerrado e aeronave foi orientada a chamar a frequência de 
+coordenação. 
+A análise do perfil de voo, via revisualização radar, demonstrou que a aeronave 
+manteve altitudes entre 4.600 ft e 3.900 ft durante o retorno. Cabe destacar, contudo, que 
+as altitudes representadas na revisualização radar referem-se ao instante em que a 
+aeronave enviou informações ao radar. No último registro da aeronave na visualização 
+radar, antes do impacto, a altitude era de 3.900 ft. Já na imagem seguinte, não havia mais 
+a informação de altimetria da aeronave. 
+Dessa forma, considerando que o relevo na região do acidente apresentava elevações 
+que atingiam 3.959 ft e que o impacto contra a vegetação ocorreu a 3.832 ft de altitude, 
+pode-se concluir que a aeronave atingiu altitudes inferiores às registradas na revisualização 
+radar até a colisão com o terreno. 
+Sob essa ótica, a manutenção de uma trajetória em altitude inferior ao topo das 
+elevações vizinhas, sem o auxílio de equipamentos como Rádio Altímetro ou GPWS, 
+impossibilitou a percepção do PIC da proximidade da aeronave com o terreno. 
+Dados estatísticos da FAA acerca de CFIT indicavam que a maioria desses eventos 
+ocorria quando uma aeronave em perfeitas condições de navegabilidade era conduzida 
+contra um obstáculo sem que a tripulação tivesse consciência da colisão iminente.  
+No presente caso, a transição de um voo VFR para condições de visibilidade restrita 
+em região montanhosa alinhou-se aos parâmetros de CFIT descritos, especialmente 
+considerando que o obscurecimento do relevo atuou como catalisador para a perda da 
+consciência situacional.  
+Nesse contexto, a manutenção do voo em VFR sob condições marginais de teto e 
+visibilidade, caracterizou uma inadequada avaliação dos riscos envolvidos na operação da 
+aeronave, o que reduziu a separação do avião em relação aos obstáculos existentes nas 
+proximidades de SBJD.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+29 de 31 
+O padrão de distribuição dos destroços, por sua vez, reforçou as características de 
+CFIT por sua linearidade e evidências de impacto com elevada energia horizontal. 
+Considerou-se, então, a hipótese de que o piloto tenha sofrido desorientação 
+geográfica ao tentar contornar ou atravessar camadas de nuvens que se posicionavam no 
+entorno da Serra do Japi. Nesse sentido, a ausência de um horizonte definido e de 
+referências externas confiáveis pode ter comprometido a organização dos estímulos 
+sensoriais, impedindo que o tripulante projetasse adequadamente a distância em relação 
+ao solo. Tal cenário agravou-se em função de o voo ter ocorrido em período noturno. 
+No âmbito do desempenho humano, a atitude do piloto refletiu uma persistência na 
+execução do voo, evidenciada pelas três intenções frustradas de decolagem ao longo do 
+mesmo dia. Mesmo após o proprietário sugerir que o trajeto fosse realizado via transporte 
+terrestre, o PIC optou pela operação aérea, demonstrando uma postura de cumprimento de 
+tarefa que subestimou os riscos meteorológicos. 
+Tal comportamento pode ter sido potencializado por uma motivação cujos elementos 
+contextuais, como a recente formalização do vínculo empregatício e os compromissos 
+particulares, podem ter contribuído para uma pressão autoimposta voltada à conclusão do 
+translado. 
+Ao se deparar com a redução do teto no retorno, o processo decisório do piloto pautou-
+se na insistência em manter o voo sob regras visuais em condições críticas, uma vez que 
+existiam alternativas, como abandonar o voo VFR e seguir IFR para outros aeródromos. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações MLTE e IFRA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) as escriturações das cadernetas de célula, motores e hélices estavam atualizadas; 
+f) a aeronave estava realizando translado de SBJD para SBMT; 
+g) as condições meteorológicas estavam abaixo das mínimas para a realização do tipo 
+de voo proposto;  
+h) o teto e a visibilidade na rota apresentaram degradação progressiva; 
+i) havia elementos indicativos de obscurecimento do relevo na região da Serra do Japi; 
+j) a aeronave colidiu com a vegetação a 3.832 ft de altitude; 
+k) a aeronave ficou destruída; e 
+l) o PIC sofreu lesões fatais. 
+3.2. Fatores contribuintes. 
+- Atitude – contribuiu. 
+A insistência na realização do translado, manifestada pelas três intenções 
+consecutivas de decolagem sob condições meteorológicas marginais e pela recusa do 
+transporte terrestre alternativo, demonstrou uma postura de persistência na tarefa. Esse 
+comportamento favoreceu a aceitação de níveis de risco elevados, mesmo diante da 
+deterioração das condições meteorológicas.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+30 de 31 
+- Condições meteorológicas adversas – contribuiu. 
+A presença de névoa úmida e a formação de camadas de nuvens baixas com bases 
+entre 700 e 1.000 ft na região da Serra do Japi atuaram diretamente no obscurecimento do 
+relevo. Tais fenômenos meteorológicos impediram a manutenção das referências visuais 
+necessárias para o voo VFR noturno, resultando na impossibilidade de identificação dos 
+obstáculos à frente da trajetória. 
+- Julgamento de pilotagem – contribuiu. 
+A manutenção do voo sob VFR em condições marginais de teto e visibilidade 
+caracterizou uma inadequada avaliação dos riscos envolvidos na operação da aeronave, o 
+que reduziu a separação do avião em relação aos obstáculos existentes nas proximidades 
+de SBJD e resultou em um cenário clássico de CFIT. 
+- Motivação – indeterminado. 
+A recente formalização do vínculo empregatício do piloto, associada à proximidade de 
+um compromisso familiar, pode ter gerado uma pressão autoimposta para a conclusão do 
+translado, reduzindo a margem de segurança na avaliação dos riscos relacionados à 
+operação. 
+- Percepção – indeterminado. 
+É provável que o PIC tenha sofrido desorientação geográfica ao tentar contornar ou 
+atravessar camadas de nuvens que se posicionavam no entorno da Serra do Japi. Nesse 
+sentido, a ausência de um horizonte definido e de referências externas confiáveis pode ter 
+comprometido a organização dos estímulos sensoriais, impedindo que o tripulante 
+projetasse adequadamente a distância em relação ao solo. 
+- Planejamento de voo – contribuiu. 
+A preparação para o voo mostrou-se insuficiente ao não considerar adequadamente 
+as previsões de rebaixamento de teto e visibilidade, que apontavam para uma tendência de 
+degradação das condições meteorológicas no setor. Além disso, a VAC do Aeródromo 
+SBJD alertava para riscos relacionados à operação noturna devido à proximidade com a 
+Serra do Japi. 
+- Processo decisório – contribuiu. 
+Diante da degradação do teto e da impossibilidade de pouso em SBMT, o piloto optou 
+por retornar à origem mantendo o voo sob regras visuais em altitudes inferiores ao topo do 
+relevo circundante. A falha em analisar as alternativas mais seguras, como a transição para 
+um plano de voo IFR, demonstrou um julgamento inadequado diante da situação. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”.
+
+A-055/CENIPA/2024 
+ 
+PT-WLP 
+28MAR2024 
+ 
+31 de 31 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-055/CENIPA/2024 – 01                                           Emitida em: 16/06/2026 
+Divulgar os ensinamentos obtidos nesta investigação aos Centros de Instrução de Aviação 
+Civil (CIAC) com o objetivo de fortalecer as ações preventivas e educativas relacionadas à 
+perda de consciência situacional, processo decisório, operação single pilot, voo em 
+condições meteorológicas adversas e gerenciamento de risco. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 16 de junho de 2026.

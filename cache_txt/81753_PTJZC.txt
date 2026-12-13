@@ -1,0 +1,923 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-108/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PT-JZC 
+MODELO: 
+PA-28R-200 
+DATA: 
+03JUL2023
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+2 de 22 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+3 de 22 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PT-JZC, modelo PA-
+28R-200, ocorrido em 03JUL2023, tipificado como “[UIMC] IMC não intencional e [CFIT] 
+Voo controlado contra o terreno”. 
+Durante o voo de cruzeiro, sob condições meteorológicas adversas e voando sob 
+Visual Flight Rules (VFR – regras de voo visual), a aeronave colidiu contra uma elevação 
+no terreno a cerca de 3.800 ft de altitude, na Serra do Mar, PR. 
+A aeronave ficou destruída. 
+O piloto e os dois passageiros sofreram lesões fatais. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto e fabricação da aeronave e do motor.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+4 de 22 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 5 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 6 
+1.6. Informações acerca da aeronave. ................................................................................. 6 
+1.7. Informações meteorológicas. ........................................................................................ 7 
+1.8. Auxílios à navegação. ................................................................................................... 9 
+1.9. Comunicações. .............................................................................................................. 9 
+1.10. Informações acerca do aeródromo. ........................................................................... 10 
+1.11. Gravadores de voo. ................................................................................................... 10 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 10 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 12 
+1.13.1. Aspectos médicos. ................................................................................................ 12 
+1.13.2. Informações ergonômicas..................................................................................... 12 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 12 
+1.14. Informações acerca de fogo. ..................................................................................... 12 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 12 
+1.16. Exames, testes e pesquisas. ..................................................................................... 13 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 13 
+1.18. Informações operacionais. ........................................................................................ 13 
+1.19. Informações adicionais. ............................................................................................. 17 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 17 
+3.1. Fatos. .......................................................................................................................... 20 
+3.2. Fatores contribuintes. .................................................................................................. 21
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+5 de 22 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    PA-28R-200 
+Operador: 
+Matrícula: PT-JZC 
+Particular 
+Fabricante:  Piper Aircraft 
+Ocorrência 
+Data/hora: 03JUL2023 – 13:16 (UTC) 
+Tipo(s):  
+Local:  Serra do Mar 
+[UIMC] IMC não intencional   
+[CFIT] Voo controlado contra o terreno  
+Lat. 25°37’34”S 
+Long. 048°41’40”W 
+Município – UF: Guaratuba – PR 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Orlando de Carvalho (SSUM), Umuarama, PR, por 
+volta das 10h50min Universal Time Coordinated (UTC – horário universal coordenado) com 
+destino ao Aeródromo Jorge Luiz Stocco (SJOY), Palmeira, PR, a fim de realizar um voo 
+privado, sob Visual Flight Rules (VFR – regras de voo visual), com um piloto e dois 
+passageiros a bordo. 
+Durante o voo em rota, o piloto modificou o destino para o Aeródromo Santos Dumont 
+(SSPG), Paranaguá, PR, e, voando sob condições meteorológicas adversas, colidiu contra 
+uma elevação no terreno a cerca de 3.800 ft, na Serra do Mar, PR, a, aproximadamente, 
+10,3 NM de SSPG. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+2 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave ficou destruída. 
+ 
+Figura 1 – Vista superior da aeronave no local do acidente. 
+1.4. Outros danos. 
+Não houve.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+6 de 22 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+76:54 
+Totais, nos últimos 30 dias 
+00:00 
+Totais, nas últimas 24 horas 
+00:00 
+Neste modelo de aeronave 
+19:24 
+Neste modelo, nos últimos 30 dias 
+00:00 
+Neste modelo, nas últimas 24 horas 
+00:00 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube Regional de Maringá, PR, em 2022. Seu último exame de 
+proficiência foi para obter a licença de PPR e a habilitação de Avião Monomotor Terrestre 
+(MNTE), na mesma instituição, no dia 30ABR2022. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PPR e estava com a habilitação de MNTE vigente. Ele 
+não possuía a habilitação de Voo por Instrumentos – Avião (IFRA). 
+1.5.4. Qualificação e experiência no tipo de voo. 
+O PIC não estava qualificado para realizar voos sob Instruments Meteorological 
+Conditions (IMC – condições de voo por instrumentos). 
+Segundo a CIV eletrônica do PIC, ele já havia realizado um pouso e uma decolagem 
+em SSPG em outra ocasião, tendo como origem o Aeródromo de Campo Mourão (SSKM), 
+PR, e destino SSUM. 
+Após a checagem das evidências, não foi possível verificar se o piloto atendia aos 
+requisitos regulamentares, impossibilitando afirmar que ele estava qualificado para a 
+realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave PT-JZC, de modelo PA-28R-200, foi fabricada pela Piper Aircraft em 1974, 
+recebeu o Serial Number (SN – número de série) 28R-7435249 e estava inscrita na 
+categoria de registro de Serviço Aéreo Privado (TPP). 
+A aeronave era monomotor a pistão, de construção metálica e trem de pouso retrátil. 
+Tinha capacidade para até um piloto e três passageiros. O PT-JZC era certificado para 
+operar sob Instrument Flight Rules (IFR – regras de voo por instrumentos). 
+O diário de bordo não foi encontrado. O Certificado de Verificação de 
+Aeronavegabilidade (CVA) estava válido. As cadernetas de célula, motor e hélice estavam 
+desatualizadas. 
+A última inspeção da aeronave, do tipo “100 horas”, foi realizada em 02DEZ2022 por 
+Organização de Manutenção (OM) homologada, estando, naquele momento, com 5.062 
+horas totais voadas.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+7 de 22 
+A última inspeção mais abrangente da aeronave, do tipo “Revisão Geral” do motor, foi 
+realizada em 11MAIO2017 por OM homologada, estando com, aproximadamente, 586 
+horas voadas após a revisão. 
+Considerando os tanques cheios e o peso de 100 kg por ocupante, pôde-se estimar 
+que a aeronave se encontrava dentro dos limites de peso e balanceamento. 
+1.7. Informações meteorológicas. 
+O Centro Integrado de Meteorologia Aeronáutica (CIMAER) elaborou um parecer 
+meteorológico com base em informações que estavam disponíveis para o piloto nas 
+páginas da Rede de Meteorologia do Comando da Aeronáutica (REDEMET, 
+https://www.redemet.aer.mil.br) e no Centro de Previsão de Tempo e Estudos Climáticos 
+(CPTEC, https://www.cptec.inpe.br). 
+A Carta de Vento do Flight Level (FL – nível de voo) 050, compatível com o FL055 
+proposto no Plano de Voo da aeronave, do dia 03JUL2023, com validade das 09h00min 
+(UTC) às 15h00min (UTC), apresentava vento oriundo da direção sudeste e com velocidade 
+de 5 kt a 10 kt sobre a região do voo. 
+A mensagem General Aviation Meteorological Information (GAMET – previsão de área 
+(FIR) ou subárea) da Flight Information Region – Curitiba (FIR-CW – região de informação 
+de voo de Curitiba), que era uma previsão de área em linguagem clara e abreviada para 
+voos em níveis baixos, com validade das 12h00min (UTC) às 18h00min (UTC) do dia 
+03JUL2023, trazia para as seguintes informações para a área do voo: 
+- chuva com restrição de visibilidade de 3.000 m para leste do meridiano 050° W; 
+- presença de nevoeiro entre 12h00min (UTC) e 13h00min (UTC) a leste do 
+meridiano 052° W, com 500 m de visibilidade horizontal; 
+- céu nublado, entre 12h00min (UTC) e 14h00min (UTC), com base de 300 ft a 1.000 
+ft de altura a leste do meridiano 052° W; 
+- presença de nuvens cumulus entre 2.000 ft e 7.000 ft; e  
+- presença de nuvens altocumulus entre 7.000 ft e 10.000 ft. 
+As imagens do Geostationary Operational Enviromental Satellite 16 (GOES-16 – 
+satélite geoestacionário operacional de meio ambiente 16), nos canais infravermelho e 
+visível, do dia 03JUL2023, das 13h10min (UTC), na região estudada, apresentam nuvens 
+do tipo stratus e stratocumulus, características de atmosfera em condição de estabilidade, 
+presentes em toda a metade leste dos estados de Santa Catarina e Paraná, conforme 
+Figuras 2 e 3. 
+ 
+Figura 2 – Imagem do satélite GOES-16, canal infravermelho, do dia 03JUL2023, às 
+13h10min (UTC). Destacada em vermelho, a região do acidente, PR.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+8 de 22 
+ 
+Figura 3 – Imagem do satélite GOES-16, canal visível, do dia 03JUL2023, às 13h10min 
+(UTC). Destaque em vermelho para a região do acidente, PR. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+e o Aviation Selected Special Weather Report (SPECI – informe meteorológico especial de 
+aeródromo) destinam-se à divulgação de informações meteorológicas observadas. 
+Na Figura 4 encontram-se as mensagens METAR do dia 03JUL2023, do período 
+compreendido entre 10h00min (UTC) e 13h00min (UTC), para os Aeródromos de 
+Umuarama (SSUM), aeródromo de partida; Afonso Pena (SBCT), no município de São José 
+dos Pinhais, PR, distante 27 NM a oeste do local do acidente; Bacacheri (SBBI), no 
+município de Curitiba, PR, distante 36 NM a oeste do local do acidente; e do Aeródromo 
+Lauro Carneiro de Loyola (SBJV), no município de Joinville, SC, localizado a 36 NM ao sul 
+do local do acidente, todos localizados na região estudada. 
+ 
+Figura 4 – Mensagens METAR de SSUM, SBCT, SBBI e SBJV, das 10h00min (UTC) às 
+13h00min (UTC) do dia 03JUL2023.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+9 de 22 
+O Aeródromo SSUM esteve inoperante entre 10h00min (UTC) e 11h00min (UTC) e 
+nas demais observações registrou visibilidade horizontal acima de 10.000 m e nenhuma 
+nuvem significativa. 
+O Aeródromo SBCT esteve com céu nublado a encoberto em mais de uma camada, 
+a primeira oscilando entre 700 ft e 1.200 ft de altura e a segunda entre 1.500 ft e 2.500 ft 
+de altura. 
+O Aeródromo SBBI esteve com o céu nublado a encoberto em mais de uma camada, 
+a primeira oscilando entre 600 ft e 1.300 ft e a segunda entre 1.500 ft e 2.500 ft. 
+O Aeródromo SBJV apresentou chuva leve na observação das 10h00min (UTC) e 
+névoa úmida com restrição de visibilidade nas demais observações, principalmente a partir 
+de 12h40min (UTC), mantendo-se com nebulosidade esparsa a nublado entre 800 ft e 1.500 
+ft e nublado a encoberto entre 2.000 ft e 3.000 ft. 
+O Aeródromo SSPG não emitia reportes meteorológicos. 
+1.8. Auxílios à navegação. 
+O PIC propôs um plano de voo sob VFR e, de acordo com as gravações das 
+comunicações realizadas entre a aeronave e o Approach Control – Curitiba (APP-CT – 
+controle de área terminal de Curitiba), a aeronave trafegou pelos corredores visuais da 
+Terminal Control Area – Curitiba (TMA- CT – área de controle terminal de Curitiba). 
+Os corredores visuais eram Rotas Especiais de Aeronaves (REA) destinadas à 
+navegação de aeronaves sob VFR em áreas controladas. Esses corredores possuíam uma 
+altitude e uma largura específicas, além de pontos de referência visuais bem definidos no 
+terreno. 
+O PIC fazia uso de um aplicativo de planejamento e navegação aérea, do tipo 
+Electronic Flight Bag (EFB – bolsa de voo eletrônica) em um dispositivo eletrônico portátil 
+do tipo tablet. 
+O EFB fazia uso da conexão de internet do tablet para transmitir, para um banco de 
+dados do piloto, alguns dados da navegação corrente, sendo esses, coordenadas, 
+velocidade e altitude. 
+1.9. Comunicações. 
+A Comissão de Investigação SIPAER teve acesso às gravações das comunicações 
+entre a aeronave e o Area Control Center – Curitiba (ACC-CW – centro de controle de área 
+de Curitiba) e APP-CT. 
+Com a finalidade de fundamentar as análises acerca da sequência de eventos que 
+antecederam o acidente, a Comissão de Investigação SIPAER destacou algumas 
+transmissões que podem auxiliar no entendimento da dinâmica do acidente. Para o registro 
+dos horários descritos neste campo, utilizou-se, como referência, o horário UTC. 
+Às 12h35min42s, o PIC informou ao APP-CT que estava ingressando na TMA-CT. O 
+APP-CT solicitou que a aeronave ingressasse na TMA-CT pelo portão Porto Amazonas, 
+mantendo 5.500 ft de altitude. Após isso, deveria seguir pelo corredor Porto Amazonas e, 
+em seguida, pelo corredor Voçoroca. 
+Às 12h41min31s, o APP-CT questionou o PIC se ele manteria 5.500 ft de altitude até 
+Paranaguá. O PIC respondeu que manteria tal altitude e solicitou ao APP-CT a altitude de 
+Paranaguá. 
+Na sequência, o APP respondeu que a aeronave estava autorizada a descer até 5.500 
+ft de altitude e, abaixo disso, estava a critério do PIC.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+10 de 22 
+Às 12h42min30s, o PIC respondeu à autorização do APP-CT e perguntou, novamente, 
+qual a altitude em Paranaguá, sendo respondido pelo Controle que era a altitude de tráfego. 
+Às 12h51min22s, o PIC solicitou autorização do APP-CT para tomar a proa direta de 
+Paranaguá. A autorização foi negada, e o APP-CT informou que o PT-JZC deveria voar até 
+a posição Voçoroca e, após essa posição, seria autorizado a voar diretamente para 
+Paranaguá. 
+Às 13h04min56s, o APP-CT informou à aeronave que, estando em condições visuais, 
+estava autorizada a voar diretamente para Paranaguá. 
+Às 13h09min14s, o PIC solicitou ao APP-CT descer até 5.000 ft, sendo autorizado na 
+sequência. 
+Às 13h11min52s, o APP-CT informou à aeronave que o serviço radar estava 
+terminado e a aeronave deveria sintonizar a frequência livre (123,450 MHz) para 
+coordenação local do seu voo com as outras aeronaves. Após essa mensagem, a aeronave 
+não voltou a realizar a transmissão de mensagens com o APP-CT. 
+Segundo relatos de um piloto de outra aeronave que estava voando na região do 
+acidente, por volta das 13h00min (UTC), ele recebeu um contato do PT-JZC, via frequência 
+livre, informando que estava a, aproximadamente, 11 NM de Paranaguá e que havia 
+solicitado a proa direta para o aeródromo. 
+Aproximadamente dois minutos após isso, o PT-JZC comunicou-se, novamente, na 
+frequência livre, com tom de desespero na voz, informando não estar em condições visuais 
+com o Aeródromo de Paranaguá e pedindo informações sobre como entrar em condições 
+visuais para chegar ao local, sendo essa a última vez que o PT-JZC efetuou contato. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+De acordo com a última imagem radar, obtida junto ao Segundo Centro Integrado de 
+Defesa Aérea e Controle de Tráfego Aéreo (CINDACTA II), a aeronave estava voando a 
+108 kt de velocidade em relação ao terreno, 3.800 ft de altitude e em descida, com sentido 
+de deslocamento em torno de 090°. 
+Os destroços foram localizados a 10 NM a sudoeste de SSPG, na Serra do Mar, no 
+município de Guaratuba, PR. 
+O impacto se deu contra uma formação rochosa que tinha um pico de 4.767 ft (1.453 
+m). 
+O ponto de impacto, localizado a 3.786 ft (1.154 m) em relação ao nível do mar, 
+apresentava uma inclinação de cerca de 80°, formado por rochas e com uma cobertura 
+vegetal densa. Os destroços encontravam-se concentrados a cerca de 8 m abaixo do ponto 
+de impacto. 
+Devido ao grau de destruição da aeronave, complexidade da cena, riscos envolvidos 
+no resgate das vítimas e materiais, não foi possível coletar os destroços e todos os 
+documentos que haviam a bordo da aeronave.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+11 de 22 
+ 
+Figura 5 – Aeronave no local do acidente. A fita laranja foi deixada pela Equipe de 
+Resgate para sinalização do local. 
+Durante a fase de ação inicial de investigação, realizou-se um voo a bordo de um 
+helicóptero da Força Aérea Brasileira (FAB), para percorrer a rota seguida pela aeronave e 
+sobrevoar a região dos destroços (Figura 6). 
+ 
+Figura 6 – Vista do sítio de destroços da aeronave, na área em destaque.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+12 de 22 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho do PIC. 
+O exame pericial concluiu que a causa mortis do PIC e dos passageiros foi 
+politraumatismo e ferimentos múltiplos causados por ação contundente. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O piloto foi descrito como uma pessoa calma, tranquila, atenciosa, responsável, de 
+bom caráter e competente. Ele valorizava a convivência com a família e amigos, gostava 
+de agradar as pessoas, o que lhe gerava certa dificuldade em dizer não. Segundo relato de 
+pessoas próximas, demonstrava grande dedicação e persistência na busca de seus 
+objetivos pessoais e profissionais. 
+De acordo com as informações coletadas, o piloto obteve sua licença de PPR em 2022 
+pelo Aeroclube Regional de Maringá e estava acumulando horas de voo com o objetivo de 
+obter a licença de Piloto Comercial – Avião (PCM). Ele frequentemente contava com a ajuda 
+de amigos do meio aeronáutico para realizar os voos. 
+Como piloto, era visto por aqueles de seu convívio como cauteloso, evitando 
+comportamentos radicais. Mesmo após formado, aproveitava os momentos de lazer para 
+assistir a vídeos e aprofundar seus conhecimentos sobre pilotagem. 
+De acordo com as informações levantadas, o piloto não apresentava problemas 
+familiares, pessoais, financeiros ou de ordem psicopatológica que pudessem interferir no 
+seu desempenho. 
+Segundo relatos de pessoas próximas, no dia anterior ao acidente, o piloto elaborou 
+um plano de voo para Curitiba. Durante o planejamento, mencionou que um dos 
+passageiros havia solicitado a possibilidade de seguir até Paranaguá devido a um 
+compromisso importante. No entanto, ainda no domingo, o piloto informou que não ajustaria 
+o plano para Paranaguá devido às condições meteorológicas desfavoráveis. 
+Ainda, conforme relatos, na manhã do dia do acidente, pouco antes de sair, o piloto 
+recebeu uma ligação de um dos passageiros e, ao final da conversa, comentou sobre a 
+necessidade de alterar o plano de voo para pousar em Paranaguá, demonstrando certo 
+nervosismo com a situação. 
+Os passageiros eram servidores do alto escalão da administração pública do Estado 
+do Paraná e relatos indicaram que eram amigos do proprietário da aeronave, sendo um 
+deles, amigo pessoal do piloto, com quem ele mantinha uma relação próxima. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após a parada da aeronave. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+As buscas pela aeronave tiveram início no mesmo dia em que ocorreu o acidente. 
+Foram utilizadas aeronaves de asas fixas e rotativas da FAB e do Governo do Estado 
+do Paraná, bem como pessoal da FAB, Polícia Militar, Corpo de Bombeiros Militar e Polícia 
+Civil do Estado do Paraná. A missão de busca foi coordenada pelos militares do 
+Aeronautical Rescue Coordination Centre de Curitiba (ARCC-CW – centro de coordenação 
+de resgate aeronáutico de Curitiba).
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+13 de 22 
+No quinto dia de busca, os militares do ARCC-CW, em contato com os familiares do 
+piloto, conseguiram obter acesso ao EFB utilizado pelo tripulante. Com esse acesso, foi 
+possível consultar o banco de dados e localizar os registros do voo do acidente, onde 
+constava a última coordenada registrada. 
+A informação foi repassada aos militares do 5° Esquadrão do 8° Grupo de Aviação 
+(5°/8° GAv) da FAB, que deslocaram um de seus helicópteros para realizar buscas na 
+região indicada. 
+A aeronave foi encontrada no mesmo dia, por volta das 17h20min (UTC), pelo H-60 
+Black Hawk FAB 8916 do 5°/8° GAv. Para acessar o local dos destroços, a equipe de 
+resgate realizou uma descida de rapel a partir do helicóptero.  
+O emprego desse meio foi motivado pela urgência da situação e pela impossibilidade 
+de acesso ao local por meio terrestre, dadas as características de mata densa, grande 
+inclinação do terreno e da altitude. 
+Foi relatado que havia cheiro de combustível no local do acidente e, dadas as 
+circunstâncias de acesso, com alto risco de acidentes, e do nível de destruição da 
+aeronave, os seus destroços não puderam ser coletados. 
+O Centro Brasileiro de Controle de Missão, responsável pela captação e distribuição 
+dos sinais de emergência transmitidos por aeronaves, não recebeu sinal do Emergency 
+Locator Transmitter (ELT – transmissor de localização de emergência). 
+1.16. Exames, testes e pesquisas. 
+Não foram realizados devido à impossibilidade de resgatar materiais do local do 
+acidente. Contudo, a dinâmica do evento e as gravações registradas não evidenciaram 
+quaisquer indícios de falha ou mau funcionamento de componentes que pudessem ter 
+contribuído para o acidente. 
+1.17. Informações organizacionais e de gerenciamento. 
+De acordo com o Registro Aeronáutico Brasileiro (RAB), a aeronave tinha proprietário 
+e operador particulares e diferentes, os quais tinham relação familiar. 
+Conforme relatos, o PIC não tinha relação empregatícia com o operador ou o 
+proprietário, mas possuía uma relação de amizade com o proprietário da aeronave e com 
+um dos passageiros. Essas relações de amizade teriam gerado a oportunidade de o piloto 
+conduzir este voo. 
+1.18. Informações operacionais. 
+A aeronave operava segundo os requisitos estabelecidos no Regulamento Brasileiro 
+da Aviação Civil (RBAC) nº 91, Requisitos Gerais de Operação para Aeronaves Civis, e 
+apresentou dois planos de voo: um de SSUM para SSKM e outro de SSUM para SJOY. 
+Foi relatado que haveria a necessidade de um pouso intermediário em SSKM e, em 
+determinado momento, esse pouso não se fez mais necessário. 
+Conforme gravações das comunicações entre a aeronave e o ACC-CW, o primeiro 
+plano de voo foi cancelado ainda em solo, de forma que, na decolagem, o plano de voo 
+válido era o plano apresentado com destino a SJOY. 
+Contudo, no registro de movimentação de SSUM (Figura 7), a decolagem do PT-JZC 
+estava registrada com o Aeródromo SSPG como destino.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+14 de 22 
+ 
+Figura 7 – Foto do registro de movimentação de SSUM do dia do acidente. Destacado, 
+em vermelho, a decolagem do PT-JZC com destino a SSPG. 
+A aeronave decolou por volta das 10h50min (UTC) de SSUM e, às 11h03min08s 
+(UTC), confirmou ao ACC-CW o Aeródromo SJOY como destino. Em voo, às 11h07min23s 
+(UTC), a aeronave solicitou ao ACC-CW a mudança de destino para o Aeródromo SSPG, 
+mantendo o FL055. 
+ 
+Figura 8 – Imagem representando os planos de voo da aeronave. Em verde, o primeiro 
+plano de voo de Umuarama para Campo Mourão. Em azul, o segundo plano de voo de 
+Umuarama para Palmeira. Em amarelo, a rota percorrida pela aeronave até a colisão. 
+Destacado em vermelho, a cidade de Paranaguá. 
+Às 13h04min56s (UTC), a aeronave foi autorizada pelo APP-CT, estando em 
+condições visuais, a tomar a proa com destino a SSPG. Essa autorização implicava que a 
+aeronave deveria estar voando sob Visual Meteorological Conditions (VMC – condições 
+meteorológicas visuais) para que pudesse continuar o voo diretamente para SSPG. 
+A Instrução do Comando da Aeronáutica (ICA) 100-12 “Regras do Ar”, publicada em 
+05DEZ2018, trazia como requisitos para o voo em condições visuais, no seu item 5.1.2 (a): 
+5 Regras de Voo Visual 
+5.1 Critérios Gerais 
+5.1.1 Exceto quando operando como voo VFR especial, os voos VFR deverão ser 
+conduzidos de forma que as aeronaves voem em condições de visibilidade e 
+distância das nuvens iguais ou superiores àquelas especificadas no quadro da 
+tabela 1. 
+5.1.2 Não obstante o estabelecido em 5.1.1 anterior, os voos VFR somente serão 
+realizados quando simultânea e continuamente puderem cumprir as seguintes 
+condições: 
+a) manter referência com o solo ou água, de modo que as formações 
+meteorológicas abaixo do nível de voo não obstruam mais da metade da 
+área de visão do piloto;
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+15 de 22 
+[...] 
+A tabela 1 (Figura 9), referenciada abaixo, descreve os mínimos de visibilidade e 
+distância de nuvens em VMC. Os mínimos aplicáveis ao referido voo seriam de, ao menos, 
+5 km de visibilidade e uma distância das nuvens de, pelo menos, 1.500 m horizontais e 300 
+m verticais. 
+ 
+Figura 9 – Tabela 1 da ICA 100-12 constando os mínimos de visibilidade e distância de 
+nuvens em VMC. 
+A mesma ICA, no seu item 5.2, trazia o seguinte texto: 
+5.2 Responsabilidade do piloto 
+Caberá ao piloto em comando de uma aeronave em voo VFR providenciar sua 
+própria separação em relação a obstáculos e demais aeronaves por meio do uso da 
+visão, exceto no espaço aéreo Classe B, em que a separação entre as aeronaves 
+é de responsabilidade do ATC, devendo, no entanto, ser observado o disposto em 
+4.2.1. 
+A aeronave deixou de ser controlada pelo APP-CT às 13h11min52s (UTC), sendo 
+orientada a manter a Frequência Livre (123,45 MHz) para coordenação local com as outras 
+aeronaves. 
+Com o uso dos dados obtidos do banco de dados do EFB e das Imagens Radar do 
+CINDACTA II, foi possível determinar a trajetória da aeronave até momentos antes da 
+colisão (Figuras 10 a 12). 
+ 
+Figura 10 – Rota percorrida pela aeronave, em azul, sobreposta à carta de Rotas 
+Especiais de Aeronaves de Curitiba (REA-CT), com indicações do ingresso na TMA-CT 
+pelo Portão Porto Amazonas, do ponto onde o APP-CT autorizou a proa direta de SSPG 
+e do ponto onde foi informado o fim do Serviço Radar. 
+As imagens radar do CINDACTA II e os dados obtidos do EFB utilizado pelo PIC 
+mostram que, até o fim do serviço radar, o voo se deu com pequenas e poucas mudanças 
+de deslocamento e de manutenção de altitude.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+16 de 22 
+Ainda, com os dados de altimetria obtidos do banco de dados do EFB, foi possível 
+comparar tais dados com o relevo da região do acidente. 
+ 
+Figura 11 – Rota percorrida pela aeronave, em verde, sobreposta à imagem satélite da 
+região. 
+Fonte: adaptado do Google Earth. 
+ 
+Figura 12 – Últimos pontos, em verde, obtidos do EFB, mostrando a rota percorrida pela 
+aeronave e o local onde houve a colisão, destacado em vermelho. 
+Com os dados do EFB, foi possível elencar valores de latitude e longitude, hora (UTC), 
+curso de voo, velocidade em relação ao terreno e altitude medida pelo Global Positioning 
+System (GPS – sistema global de posição), registrados a cada 5 segundos. 
+ 
+Figura 13 – Tabela com os dados obtidos do EFB gravados em intervalos de 5 
+segundos.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+17 de 22 
+Na tabela acima existe um lapso de gravações entre as linhas 972 e 973, equivalentes 
+a cerca de 15 minutos de voo. Não foi possível obter dados do EFB nesse período. Contudo, 
+as imagens radar forneceram as informações que complementaram os dados perdidos 
+nesse período de tempo. 
+As imagens radar registraram que, nesse período de tempo, a aeronave estava 
+mudando sua altitude durante a navegação, realizando descida, de forma que às 13h10min 
+(UTC) estava a 4.800 ft, às 13h12min (UTC) a 4.500 ft e às 13h13min (UTC) a 4.000 ft. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Após a checagem das evidências, não foi possível verificar se o piloto atendia aos 
+requisitos regulamentares, impossibilitando afirmar que ele estava qualificado para a 
+realização do voo. 
+O voo que culminou no acidente era privado para transporte de passageiros. Esses 
+passageiros, que eram servidores da administração pública do Estado do Paraná, e um 
+deles amigo pessoal do piloto, também tinham uma relação de amizade com o proprietário 
+da aeronave.  
+De acordo com os relatos, o PIC estava acumulando horas de voo com o objetivo de 
+obter a licença de PCM e, frequentemente, contava com a ajuda de amigos do meio 
+aeronáutico para realizar voos com a finalidade de acumular a experiência necessária para 
+obter essa licença. 
+A relação de amizade do PIC com o proprietário da aeronave e com um dos 
+passageiros, a relevante posição dos passageiros na administração do Estado e  o perfil do 
+piloto, juntamente com sua busca para a obtenção da licença, apontaram para um cenário 
+em que o PIC teria a sua motivação elevada para a realização do voo. Seria, portanto, uma 
+oportunidade que agregaria na realização de seus objetivos, bem como atenderia aos 
+pedidos de seus amigos e pessoas influentes, tornando o contexto mais propício a 
+desempenhos inadequados. 
+De acordo com relatos, na noite anterior ao acidente, o PIC fez o planejamento do voo 
+com destino a Curitiba, PR, e mencionou que um dos passageiros havia solicitado o 
+prosseguimento até Paranaguá. Porém, como a meteorologia na rota não estaria favorável, 
+mencionou que não atenderia à solicitação. 
+Essa situação demonstrou que o PIC realizou um planejamento adequado às suas 
+capacidades, pois não possuía habilitação para realizar voos IFR e observou que as 
+condições meteorológicas previstas para a rota até Paranaguá não eram favoráveis ao voo 
+VFR, conforme descrito no parecer meteorológico confeccionado pelo CIMAER e com base 
+em fontes de consulta que estavam disponíveis. 
+Para o voo desta ocorrência, o PIC apresentou dois planos de voo: um de SSUM para 
+SSKM e outro de SSUM para SJOY. Os relatos informaram que, inicialmente, haveria a 
+necessidade de um pouso intermediário que não ocorreu em Campo Mourão. 
+Assim, foi decidido prosseguir com o voo direto até SJOY. Esse cenário indicou uma 
+mudança no planejamento realizado pelo PIC, que poderia não ser muito significativa, tendo 
+em vista que as rotas eram bem parecidas, apenas excluindo uma parada e chegando um 
+pouco mais cedo no destino.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+18 de 22 
+Contudo, no registro de pousos e decolagens de SSUM, a partida do PT-JZC já tinha 
+como destino SSPG, indicando que, antes da decolagem, o PIC havia concordado em 
+prosseguir com o voo até essa localidade. 
+Já em voo, ao realizar a coordenação com o ACC, o PIC solicitou mudança do destino 
+para SSPG. Apesar de não ter sido possível conhecer as circunstâncias dessa modificação, 
+foi possível observar uma mudança considerável no voo em relação ao planejamento 
+realizado pelo PIC.  
+Essa solicitação já havia sido negada anteriormente pelo PIC e incluía o 
+prosseguimento do voo em uma região onde as condições meteorológicas eram 
+desfavoráveis ao voo visual, fato que já era de conhecimento por parte do piloto. 
+Considerando a posição dos passageiros na administração do Estado e a relação de 
+amizade com um deles, bem como a oportunidade de realizar um voo que deixaria o piloto 
+mais próximo de atingir seus objetivos pessoais, é possível que ele tenha se sentido 
+pressionado a prosseguir com a mudança no destino do voo, resultando em dificuldades na 
+forma de pensar e reagir aos acontecimentos em seu meio. Tal fato o levou a uma postura 
+de passividade e complacência com as pressões sofridas e inobservância com operações 
+e procedimentos, demonstrando uma atitude inadequada por parte do PIC ao prosseguir 
+no voo sob condições meteorológicas adversas. 
+De acordo com os dados obtidos das imagens radar do CINDACTA II e do banco de 
+dados do EFB, bem como as gravações das comunicações da aeronave com os órgãos de 
+controle, foi possível observar que o prosseguimento do voo até a entrada na TMA-CT foi 
+normal e sem intercorrências. 
+Ao ingressar na TMA-CT, o PIC questionou o APP-CT, em duas oportunidades, sobre 
+a altitude em SSPG, sendo respondido pelo APP, no momento do segundo 
+questionamento, que a altitude era a altitude de tráfego. Esse questionamento incomum, 
+uma vez que o piloto não foi claro quanto a sua solicitação, pode ter atrapalhado a obtenção 
+de um dado importante para a navegação e segurança da aeronave. 
+Esse tipo de informação está geralmente disponível em cartas aeronáuticas, como a 
+Aerodrome Chart (ADC – carta de aeródromo), a Visual Approach Chart (VAC – carta de 
+aproximação visual), a Instrument Approach Chart (IAC – carta de aproximação por 
+instrumentos) ou no Manual Auxiliar de Rotas Aéreas (ROTAER). 
+Como SSPG não possuía uma ADC, VAC ou IAC, o PIC deveria verificar os dados de 
+SSPG no ROTAER, onde obteria a altitude do aeródromo e a altitude de tráfego. 
+Esse questionamento demonstrou desconhecimento do PIC acerca de informações 
+básicas para o prosseguimento do voo até o aeródromo pretendido, além de falta de 
+planejamento ocasionado com a mudança do destino de SJOY para SSPG. 
+Às 12h51min22s (UTC), o PIC solicitou tomar a proa direta para SSPG, sendo o 
+pedido negado pelo APP-CT. É possível que, nesse ponto da navegação, o PIC já não 
+estivesse confiante em prosseguir com navegação visual, seja pela inexistência de 
+planejamento ou por estar entrando em uma região onde as condições meteorológicas já 
+não eram favoráveis ao voo visual, necessitando voar com uma proa direta até o destino 
+final, obtida junto ao APP-CT ou fornecida pelo EFB. 
+O parecer meteorológico do CIMAER, feito com base em informações disponíveis 
+para o piloto, reportou a presença de nevoeiro na região entre 12h00min (UTC) e 13h00min 
+(UTC), céu nublado com base de 300 ft a 1.000 ft e presença de nuvens baixas do tipo 
+cumulus entre 2.000 ft e 7.000 ft.  
+As imagens de satélite e as mensagens METAR dos aeródromos da região, como 
+SBCT, SBBI e SBJV, apresentavam teto baixo que impedia a operação visual nessas
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+19 de 22 
+localidades. A partir desses dados, foi possível observar que a meteorologia na região não 
+era favorável ao voo em condições visuais, haja vista a presença de nevoeiro e nuvens de 
+teto baixo na região que não permitiriam que o piloto pudesse cumprir os mínimos exigidos 
+no que tange à visibilidade e distância de nuvens para o voo visual, conforme descrito na 
+tabela 1 da ICA 100-12. 
+A aeronave seguiu normalmente pelos corredores visuais, conforme a orientação 
+inicial dada pelo APP-CT, até que, às 13h04min56s (UTC), o APP informou que se a 
+aeronave estivesse em condições visuais, poderia prosseguir com proa direta até SSPG, 
+sendo, então, respondido pelo PIC que prosseguiria com a proa direta até o destino. 
+Dessa forma, o PIC deveria seguir até SSPG, realizando todos os desvios de 
+formações meteorológicas para manter-se em VMC, conforme descrito na tabela 1 da ICA 
+100-12 e em coordenação com o APP-CT. 
+Às 13h09min14s (UTC), o PIC solicitou autorização ao APP-CT para descer de 5.500 
+ft para 5.000 ft, em razão das condições meteorológicas encontradas. Na altitude de 5.500 
+ft, a aeronave poderia estar operando próxima à base das nuvens ou, eventualmente, em 
+seu interior, circunstâncias que comprometeriam a manutenção das referências visuais com 
+o terreno, necessárias à condução do voo segundo as regras de voo visual (VFR). Em 
+resposta, o APP-CT autorizou a descida para 5.000 ft. 
+Às 13h11min52s (UTC), o APP-CT informou ao PT-JZC que o Serviço Radar estava 
+terminado e que ele deveria utilizar a frequência livre para realizar a coordenação com as 
+aeronaves voando na região. O PIC repetiu a mensagem e não voltou a utilizar essa 
+frequência, indicando que passou a sintonizar a frequência livre. 
+O PIC era o responsável por manter-se em condições VMC para poder prosseguir 
+com a navegação visual, realizando todos os desvios necessários para manter a distância 
+mínima exigida das nuvens, efetuar os desvios dos acidentes geográficos e coordenações 
+com as aeronaves na região para evitar conflitos de tráfego. 
+O relato do piloto de uma aeronave que voava na região e no momento do acidente, 
+trouxe informações sobre uma última tentativa de comunicação feita pelo PT-JZC. Existe 
+uma incompatibilidade de horários no relato, no qual foi informado que o contato entre as 
+duas aeronaves foi estabelecido por volta das 13h00min (UTC). 
+Porém, essa informação era uma estimativa e, conforme os dados obtidos no EFB, o 
+acidente teria ocorrido por volta das 13h16min (UTC) e o último contato com o APP-CT foi 
+às 13h11min52s (UTC). Assim, inferiu-se que, em um primeiro momento, o PT-JZC estava 
+realizando a coordenação de tráfego, informando sua posição e intenções. Num segundo 
+momento, o contato do PT-JZC foi feito com tom de desespero na voz, informando não 
+estar em condições visuais com SSPG e pedindo informações sobre como entrar em 
+condições visuais para chegar ao local, sendo essa a última vez que o PT-JZC efetuou 
+contato. 
+Essa comunicação evidenciou que a aeronave já não estava mais em condições VMC, 
+bem como havia perdido a capacidade de efetuar desvios das formações meteorológicas 
+para realizar a navegação visual, tendo entrado inadvertidamente em IMC. Considerando 
+que o PIC não possuía habilitação ou experiência em voo IFR, é provável que, a partir da 
+entrada inadvertida em IMC, estivesse desorientado espacialmente em região montanhosa 
+e com dificuldades de manter contato visual com o terreno. 
+A condição de desespero na voz, relatada pelo piloto da outra aeronave, evidenciou 
+um estado emocional abalado, possivelmente pelo medo e tensão de estar voando 
+inadvertidamente e despreparado em condições IMC. Essa condição pode ter afetado 
+negativamente o desempenho do PIC, causando prejuízo na sua capacidade de encontrar 
+soluções para a situação em que se encontrava.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+20 de 22 
+De acordo com as imagens radar obtidas junto ao CINDACTA II e os dados obtidos 
+do EFB, a aeronave prosseguiu na navegação e, gradualmente, realizou uma descida até 
+3.800 ft. É possível que essa descida, realizada em uma região com uma condição 
+meteorológica adversa, tenha se dado justamente para fugir da condição IMC, buscando 
+ficar abaixo da base das nuvens para possibilitar o contato visual com o solo e a navegação 
+visual até o destino. 
+O PIC tinha consciência das condições meteorológicas desfavoráveis na região de 
+Paranaguá quando, no dia anterior ao acidente, decidiu não prosseguir para SSPG. 
+Contudo, momentos antes do voo, decidiu mudar o destino para SSPG, mesmo sem ter 
+planejado o voo para tal localidade. 
+A decisão de prosseguir com o voo e tentar chegar a SSPG, em uma região 
+montanhosa e com condições meteorológicas sabidamente desfavoráveis ao voo visual, 
+evidenciou um processo decisório inadequado, destacando dificuldade para escolher 
+alternativas e agir adequadamente frente às condições vivenciadas. 
+O último dado de voo obtido, registrado pelo EFB, indicou que a aeronave estava, às 
+13h16min04s (UTC), a 3.897 ft de altitude, com 125 kt de Ground Speed (GS – velocidade 
+em relação ao solo), com curso 040°, a, aproximadamente, 1.500 m de distância do ponto 
+de impacto, que foi uma formação rochosa de cerca de 4.700 ft de altura. 
+Os indícios levantados no local dos destroços, evidenciando a presença de 
+combustível, apontaram para um cenário em que não houve falta de combustível na 
+aeronave. 
+Devido aos riscos envolvidos na operação de resgate, os destroços não foram 
+recolhidos, impossibilitando uma análise aprofundada pela Comissão de Investigação 
+SIPAER. Contudo, a dinâmica do evento e as gravações registradas não evidenciaram 
+quaisquer indícios de falha ou mau funcionamento de componentes que pudessem ter 
+contribuído para o acidente. 
+Por fim, tendo em vista o cenário e todos os elementos identificados neste acidente, 
+constatou-se que, uma vez que o voo VFR foi continuado sob IMC, os riscos de colisão 
+contra objetos ou o terreno se tornaram elevados, resultando no acidente. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação MNTE vigente; 
+c) não foi possível afirmar que o PIC estava qualificado para a realização do voo; 
+d) o PIC possuía uma experiência total de 76 horas e 54 minutos de voo, de acordo 
+com a sua CIV digital; 
+e) o PIC não possuía habilitação IFRA; 
+f) a aeronave estava com o CVA válido; 
+g) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+h) o diário de bordo da aeronave não foi encontrado; 
+i) as condições meteorológicas estavam abaixo das mínimas para a realização do voo 
+VFR até SSPG; 
+j) foi relatado que, no dia anterior à ocorrência, um dos passageiros havia solicitado 
+que o voo prosseguisse até SSPG e o pedido foi negado pelo PIC, em virtude das 
+condições meteorológicas da região;
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+21 de 22 
+k) o planejamento do voo feito no dia anterior pelo PIC não contemplava o voo até 
+SSPG; 
+l) o PIC tinha ciência de que as condições meteorológicas da rota até SSPG não eram 
+favoráveis à realização de um voo VFR; 
+m) o PIC apresentou dois planos de voo em SSUM: um para SSKM e outro para SJOY; 
+n) o primeiro plano de voo foi cancelado ainda em solo, de forma que, na decolagem, 
+o plano de voo válido era o plano apresentado com destino a SJOY;  
+o) durante o voo, o PIC solicitou a mudança de destino final de SJOY para SSPG; 
+p) durante o voo em rota, o PIC foi autorizado, estando em condições visuais, a tomar 
+a proa direta até o SSPG; 
+q) às 13h11min52s (UTC), o serviço radar foi terminado e a aeronave foi orientada a 
+sintonizar a frequência livre; 
+r) foi relatado, por outro piloto, que a aeronave solicitou ajuda, com tom de desespero, 
+para voltar a voar em VMC, através da frequência livre; 
+s) a aeronave realizou descida até 3.800 ft, em área montanhosa e próxima a um pico 
+de, aproximadamente, 4.700 ft; 
+t) o último registro de localização foi feito às 13h16min04s (UTC) e apontou que a 
+aeronave estava a 3.897 ft de altitude e a, aproximadamente, 1.500 m do ponto de 
+impacto; 
+u) a aeronave colidiu contra uma formação rochosa com pico de 4.767 ft de altitude; 
+v) o ponto de impacto, localizado a 3.786 ft de altitude, tinha cerca de 80° de inclinação, 
+formado por rochas e cobertura vegetal densa; 
+w) a aeronave ficou destruída; e 
+x) o PIC e os passageiros sofreram lesões fatais. 
+3.2. Fatores contribuintes. 
+- Atitude – contribuiu. 
+O PC adotou uma postura de passividade e complacência com as pressões sofridas 
+e inobservância com operações e procedimentos, demonstrando uma atitude inadequada 
+ao prosseguir no voo sob condições meteorológicas adversas. 
+- Condições meteorológicas adversas – contribuiu. 
+As condições meteorológicas adversas na região de Paranaguá e da Serra do Mar, 
+PR, prejudicaram a capacidade de o piloto manter uma separação visual adequada do solo 
+e seus acidentes geográficos, culminando em um voo controlado contra o terreno. 
+- Estado emocional – indeterminado. 
+É possível que a situação de tensão gerada pela entrada inadvertida em IMC e 
+desorientação espacial tenha afetado o estado emocional do PIC, prejudicando a sua 
+capacidade de tirar a aeronave de uma condição insegura. 
+- Fraseologia da tripulação – indeterminado. 
+É possível que a falta de clareza na comunicação, entre a aeronave e os órgãos de 
+controle de tráfego, quanto aos dados a serem obtidos, tenha atrapalhado a obtenção de 
+informações importantes para a navegação e a segurança da aeronave.
+
+A-108/CENIPA/2023 
+ 
+PT-JZC 
+03JUL2023 
+ 
+22 de 22 
+- Julgamento de pilotagem – contribuiu. 
+A entrada inadvertida em condições IMC evidenciou falhas no julgamento de 
+pilotagem do PIC, pois acarretou em perda da capacidade de realizar a navegação até o 
+destino, uma vez que o piloto não possuía habilitação ou experiência em voo IFR. 
+- Motivação – indeterminado. 
+A presença de um amigo no voo, como passageiro que precisava chegar ao destino, 
+a necessidade de realizar voos para aumentar a experiência e obter a licença de PCM, bem 
+como uma possível pressão para mudar o destino do voo para a cidade de Paranaguá, 
+podem ter impulsionado a motivação do PIC para que ele prosseguisse com o voo em 
+região com condições meteorológicas adversas. 
+- Processo decisório – contribuiu. 
+A decisão de prosseguir com o voo e tentar chegar a SSPG, em uma região 
+montanhosa e com condições meteorológicas sabidamente desfavoráveis ao voo visual, 
+evidenciou um processo decisório inadequado, destacando dificuldade para escolher 
+alternativas e agir adequadamente frente às condições vivenciadas. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-108/CENIPA/2023 – 01                                           Emitida em: 16/11/2023 
+Divulgar os ensinamentos decorrentes desta investigação aos Centros de Instrução de 
+Aviação Civil (CIAC) que ministram curso para obtenção da licença de Piloto Privado, a fim 
+de que sejam utilizados como lições aprendidas nos eventos internos de segurança 
+operacional, com ênfase nos riscos da realização de voos em condições meteorológicas 
+adversas por pilotos não habilitados para esse tipo de operação, abordando aspectos 
+relacionados ao processo decisório, planejamento e gerenciamento de riscos. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 16 de novembro de 2026.

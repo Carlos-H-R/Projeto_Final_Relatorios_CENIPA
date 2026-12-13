@@ -1,0 +1,1438 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-117/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PP-BDL 
+MODELO: 
+407GX 
+DATA: 
+19OUT2022
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+2 de 38 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+3 de 38 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PP-BDL, modelo 
+407GX, ocorrido em 19OUT2022, tipificado como “[SCF-PP] Falha ou mau funcionamento 
+do motor”. 
+Durante voo em rota, houve perda de potência de motor, sendo realizada uma 
+autorrotação seguida de um pouso forçado. 
+A aeronave teve danos substanciais. 
+O piloto e passageiro sofreram lesões graves. 
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) – Canadá, Estado de projeto da aeronave. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto do motor.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+4 de 38 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 6 
+1.2. Lesões às pessoas. ....................................................................................................... 6 
+1.3. Danos à aeronave. ........................................................................................................ 6 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 8 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ...................................................................................... 10 
+1.8. Auxílios à navegação. ................................................................................................. 11 
+1.9. Comunicações. ............................................................................................................ 11 
+1.10. Informações acerca do aeródromo. ........................................................................... 11 
+1.11. Gravadores de voo. ................................................................................................... 12 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 12 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 15 
+1.13.1. Aspectos médicos. ................................................................................................ 15 
+1.13.2. Informações ergonômicas..................................................................................... 15 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 15 
+1.14. Informações acerca de fogo. ..................................................................................... 15 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 15 
+1.16. Exames, testes e pesquisas. ..................................................................................... 16 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 26 
+1.18. Informações operacionais. ........................................................................................ 27 
+1.19. Informações adicionais. ............................................................................................. 32 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 34 
+3.1. Fatos. .......................................................................................................................... 37 
+3.2. Fatores contribuintes. .................................................................................................. 37
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+5 de 38 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ANAC 
+Agência Nacional de Aviação Civil 
+ANP 
+Agência Nacional do Petróleo, Gás Natural e Biocombustíveis 
+AVI 
+Habilitação de Mecânico de Manutenção Aeronáutica na especialidade 
+de Aviônicos 
+CEL 
+Habilitação de Mecânico de Manutenção Aeronáutica na especialidade 
+de Célula 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CIV 
+Caderneta Individual de Voo 
+CMA 
+Certificado Médico Aeronáutico 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+FADEC 
+Full Authority Digital Electronic Control – comando digital eletrônico de 
+controle 
+GMP 
+Habilitação de Mecânico de Manutenção Aeronáutica na especialidade 
+de Grupo Motopropulsor 
+HMNT 
+Habilitação de classe Helicóptero Monomotor a Turbina  
+HMU 
+Hydro-Mechanical Unit – unidade hidromecânica 
+ICAO 
+International Civil Aviation Organization – Organização da Aviação Civil 
+Internacional 
+LMCD 
+Lower Magnetic Chip Detector – detector de limalha magnético inferior 
+MCD 
+Magnetic Chip Detector – detector de limalha magnético  
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de aeródromo 
+MMA 
+Licença de Mecânico de Manutenção Aeronáutica 
+PCH 
+Licença de Piloto Comercial – Helicóptero 
+PIC 
+Pilot in Command – piloto em comando 
+PPH 
+Licença de Piloto Privado – Helicóptero 
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+QAV 
+Querosene de Aviação 
+QNH 
+Pressão reduzida ao nível do mar pelo gradiente vertical da atmosfera 
+padrão 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SBSP 
+Designativo de localidade – Aeródromo Congonhas – Deputado Freitas 
+Nobre, SP 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SN 
+Serial Number – número de série 
+TWR-SP 
+Congonhas Control Tower – torre de controle do Aeródromo Congonhas 
+UMCD 
+Upper Magnetic Chip Detector – detector de limalha magnético superior 
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+6 de 38 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    407GX 
+Operador: 
+Matrícula: PP-BDL 
+Promax Produtos Máximos S/A 
+Indústria e Comércio 
+Fabricante:  Bell Helicopter 
+Ocorrência 
+Data/hora: 19OUT2022 - 13:50 (UTC) 
+Tipo(s):  
+Local:  Campo Belo 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 23°38’23”S 
+Long. 046°39’39”W 
+Município - UF: São Paulo – SP 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Congonhas – Deputado Freitas Nobre (SBSP), 
+São Paulo, SP, às 13h46min (UTC), para um voo local de avaliação de pré-compra, com 
+um piloto e um passageiro a bordo. 
+Durante voo em rota, ocorreu a perda de potência de motor. Após ingressar em 
+autorrotação, a aeronave efetuou um pouso de emergência numa área de lazer. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+1 
+1 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. Houve danos no motor, no rotor principal e no 
+rotor de cauda, que se separou parcialmente da fuselagem.  
+Houve também um amassamento significativo na fuselagem, no sentido vertical. 
+Os esquis desprenderam-se da aeronave durante o pouso de emergência (Figura 1). 
+ 
+Figura 1 – Vista geral da aeronave após a ocorrência. 
+1.4. Outros danos. 
+A aeronave atingiu dois bancos de cimento da praça onde foi realizado o pouso de 
+emergência.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+7 de 38 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+3.524:11 
+Totais, nos últimos 30 dias 
+14:20 
+Totais, nas últimas 24 horas 
+00:13 
+Neste modelo de aeronave 
+298:21 
+Neste modelo, nos últimos 30 dias 
+01:20 
+Neste modelo, nas últimas 24 horas 
+00:13 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital no Sistema Integrado de Informações da Aviação 
+Civil (SACI) da Agência Nacional de Aviação Civil (ANAC) e do diário de bordo. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Helicóptero (PPH) em 2002. Posteriormente, obteve a licença de Piloto Comercial – 
+Helicóptero (PCH) em 2003. 
+A formação prática do piloto foi realizada na Helipoint, na localidade de São Paulo, 
+SP. Esse processo levou, aproximadamente, três anos até a obtenção da licença de PCH. 
+Posteriormente, na ABC Fly, situada em Santo André, SP, complementou sua formação 
+técnica. 
+O passageiro que estava a bordo no voo da ocorrência era mecânico, o qual estava 
+realizando uma avaliação da aeronave em virtude da possível compra/venda desse 
+helicóptero. 
+O mecânico obteve a licença de Mecânico de Manutenção Aeronáutica (MMA) em 
+novembro de 2006, tendo realizado o curso do helicóptero Bell 407 em 2019. O referido 
+profissional possuía 16 anos de experiência e detinha qualificação específica, bem como 
+vivência prática na execução de serviços de manutenção na aeronave Bell 407. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PCH e estava com a habilitação de classe Helicóptero 
+Monomotor a Turbina (HMNT) vigente. 
+O mecânico possuía a licença de MMA e estava com as habilitações de Mecânico de 
+Manutenção Aeronáutica nas especialidades de Célula (CEL), Grupo Motopropulsor (GMP) 
+e Aviônicos (AVI) vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+O primeiro emprego do piloto na aviação ocorreu quando possuía 103 horas de voo, 
+na empresa LoJack, onde atuou por cinco anos, em missões de rastreamento de veículos 
+em áreas urbanas, tendo voado a aeronave Robinson 22 (R22). 
+Em seguida, ingressou na HeliSolutions, que, posteriormente, passou a se chamar 
+Avantto, operando diversas aeronaves, como Robinson 44 (R44), Esquilo (H350) e Agusta 
+(A19S), em regime de táxi-aéreo e cotas compartilhadas, ampliando sua experiência com 
+diferentes perfis de operação e clientes executivos. 
+Após um breve período fora do mercado, foi reintegrado como copiloto da aviação 
+executiva, retornando, posteriormente, à Avantto. Durante o período pós-pandemia, atuou 
+como piloto freelancer na empresa Prime, onde operou aeronaves como o EC20 e o H350.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+8 de 38 
+No ano de 2008, passou a operar aeronaves do modelo Bell 407. 
+Os registros da CIV digital indicaram que o piloto operava a aeronave de matrícula 
+PP-BDL desde março de 2017, quando foi contratado para voar este helicóptero. Nos trinta 
+dias anteriores ao acidente, o PIC havia realizado dezenove voos para diversos destinos e 
+em equipamentos diferentes do Bell 407. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) vigente.  
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 54468, foi fabricada pela Bell 
+Helicopter, em 2013, estava inscrita na Categoria de Registro de Serviços Aéreos Privados 
+(TPP) e era operada pela Promax Produtos Máximos S/A Indústria e Comércio.  
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As escriturações das cadernetas de célula e motor estavam de acordo com as horas 
+lançadas no diário de bordo, no que diz respeito ao registro primário de inspeções e 
+manutenções, porém as partes de controle mensal de utilização estavam desatualizadas, 
+conforme Instrução Suplementar (IS) 43.9-003, Revisão B, item 5.6.2. 
+A atualização da Parte I das cadernetas de célula, de motor e de hélice, 
+obrigatoriamente, deverá ser feita até o quinto dia do mês subsequente, sempre que 
+houver alteração dos tempos de funcionamento citados nos parágrafos 4.4 e 4.5 
+desta IS. Desta forma, caso uma aeronave, motor ou hélice opere, após um período 
+inativo maior que um mês, deverá ser citada essa inatividade numa única linha no 
+campo Controle Mensal das Partes I das respectivas cadernetas. 
+A última inspeção mais abrangente da aeronave, do tipo “150 horas / 300 horas”, foi 
+realizada em 17JUN2022 pela Organização de Manutenção (OM) Líder Táxi Aéreo Ltda., 
+em São Paulo, SP, estando com, aproximadamente, 22 horas e 30 minutos voados após a 
+inspeção. Na ocasião dessa inspeção, também foi efetuada a substituição do óleo do motor 
+da aeronave, referente a “600 horas/12 meses”. 
+A última verificação para a emissão do CVA foi realizada em 22DEZ2021 pela mesma 
+OM, em São Paulo, SP, estando com 102 horas voadas após a inspeção. 
+Entre os dias 29AGO2022 e 06SET2022, a OM Líder Táxi Aéreo Ltda., em São Paulo 
+SP, cumpriu nove subordens de serviço na aeronave, atreladas à MWORK 2342807, dentre 
+as quais realizaram-se tarefas relativas à célula e a última tarefa relacionada ao motor. 
+Nessa ocasião, foi completado o nível de óleo do motor do PP-BDL, sendo tal serviço 
+realizado pela mesma OM. A aeronave voou, aproximadamente, 5 horas e 24 minutos após 
+essa tarefa. 
+Serviços Contratados 
+Na sequência do voo de apresentação da aeronave ao possível “novo proprietário”, 
+no dia 18OUT2022, o operador do PP-BDL solicitou um orçamento à OM Líder Aviação 
+para a execução do serviço de avaliação de pré-compra, por meio de um e-mail datado de 
+18OUT2022, ou seja, na mesma data de execução do voo de apresentação. Após trocas 
+de e-mails entre as partes, a aprovação do orçamento foi autorizada no final do dia 
+18OUT2022.  
+De acordo com documento interno da OM, na ausência de um procedimento formal 
+específico para inspeções de pré-compra, foi adotado o procedimento relativo à Inspeção 
+de “300 horas/12 meses”, conforme estabelecido na documentação técnica DMC-407-A-
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+9 de 38 
+05-40-00-06A-281A-A e MPI PMC-407-97499-01000-00, REV. 005. O referido documento 
+apresentava as seguintes tarefas a serem executadas no processo: 
+1) ORC-ITEM 108261-1 - GUIA PRÉ-COMPRA - UTILIZAR INSPEÇÃO 300H / 12 
+MESES; 
+2) ORC-ITEM 10836-2 - GUIA PRÉ-COMPRA - EFETUAR POWER CHECK 
+(TESTE E ANÁLISE DE PERFORMANCE; 
+[...] 
+ 
+6) ORC-ITEM 10836-6 - INSPEÇÃO/INSPECTION DE 150HORAS/12 MESES RR 
+ENGINE M250-C47B (MONOMOTOR) MODELO: RR-M250-47B SN:CAE-848614, 
+EMM CSP21001 VER.22 - - (ATÉ 995,7 HORAS OU 18MAR2023); 
+7) ORC-ITEM 108367-7 - INSPEÇÃO/INSPECTION DE 300 HORAS / 12 MESES 
+RR ENGINE M250-C47B (MONOMOTOR0 MODELO: RR-M250-C47B SN: CAE-
+848614, EMM CSP21001 VER.22 - - (ATÉ 1.145,7 HORAS OU 18MAR2023); 
+[...] 
+Contudo, não foi possível atestar se alguma das tarefas elencadas foi efetivamente 
+iniciada anteriormente à ocorrência. Tampouco foi apresentada OS que contivesse tais 
+serviços, ainda que já estivessem autorizados. 
+O diário de bordo n° 010 foi encontrado junto aos destroços da aeronave PP-BDL. A 
+última folha preenchida remetia ao voo de apresentação ao “possível comprador” da 
+aeronave, no dia 18OUT2022. Não havia registros de anormalidades ou mau 
+funcionamento que tenham sido reportados no referido voo. 
+Sistemas da Aeronave 
+O PP-BDL era um helicóptero monomotor leve, possuía quatro pás no rotor principal, 
+duas pás no rotor de cauda, equipada com um motor Rolls-Royce Corporation Model M250-
+C47B (Figura 2), NS CAE-849614, que possuía um total de, aproximadamente, 917 horas 
+de voo.  
+ 
+Figura 2 – Corte transversal do motor Rolls-Royce M250-C47B.  
+O sistema de óleo do motor era um sistema de lubrificação do tipo cárter seco, que 
+incluía um tanque de óleo montado externamente, bulbo de temperatura ou plugue, 
+conforme aplicável, válvula de drenagem operada manualmente e resfriador de óleo. O óleo 
+de lubrificação era fornecido para o motor por meio de tubos rígidos e mangueiras flexíveis. 
+O óleo era armazenado em um tanque de 5,7 litros, de onde era bombeado pela 
+bomba de pressão do tipo engrenagem, instalada na parte traseira da caixa de acessórios 
+do motor. O fluido pressurizado era conduzido através do filtro de óleo, cuja finalidade era 
+a de reter eventuais partículas contaminantes, e da válvula reguladora de pressão, que 
+mantinha a pressão do óleo dentro dos limites operacionais.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+10 de 38 
+O óleo lubrificava diversos componentes móveis do motor, sendo posteriormente 
+coletado pela bomba de retorno. Durante o retorno, o óleo passava pelo Magnetic Chip 
+Detector (MCD – detector de limalha magnético), que identificava a presença de partículas 
+metálicas indicativas de desgaste ou falha de componentes internos, e seguia pelo 
+refrigerador de óleo, destinado à dissipação térmica. Após resfriamento, o óleo retornava 
+ao tanque, completando o ciclo de lubrificação (Figura 3). 
+ 
+Figura 3 – Esquema do sistema de óleo do motor.  
+Fonte: BHT - Technical Publications. 
+A indicação da pressão do óleo do motor era fornecida pelo transdutor de pressão do 
+óleo. Já a indicação do torque do motor era fornecida pelo transdutor de torque do motor. 
+O manual de manutenção da fabricante Rolls-Royce informava que o sistema de 
+lubrificação do motor, modelo M250-C47B, contava com dois sensores MCD responsáveis 
+pelo monitoramento da presença de limalha em suspensão na linha de retorno de óleo do 
+motor, eventualmente gerada pelos rolamentos #1, #6, #7 e #8. 
+O acúmulo de partículas metálicas em um dos sensores levava ao acendimento de 
+luzes de alarme no Full Authority Digital Electronic Control (FADEC – comando digital 
+eletrônico de controle) no painel de instrumentos da aeronave. 
+O sistema FADEC do Bell 407 tinha como finalidade controlar e monitorar o motor da 
+aeronave, garantindo sua eficiência, segurança e desempenho em todas as fases do voo. 
+Nesse sentido, o FADEC realizava partidas automáticas, controlava a rotação do rotor 
+principal e monitorava parâmetros críticos como temperatura, torque e rotação (Ng, Np, Nr), 
+além de operar com capacidade de autodiagnóstico. 
+1.7. Informações meteorológicas. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+de SBSP, distante 0,75 NM do local do acidente trazia as seguintes informações: 
+METAR SBSP 191300Z 33005KT 9999 SCT040 19/17 Q1023
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+11 de 38 
+Verificou-se que as condições eram favoráveis ao voo visual, com visibilidade acima 
+de 10 km e nuvens esparsas a 4.000 ft de altura. O vento tinha intensidade de 5 kt. 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+De acordo com as transcrições dos áudios de comunicação entre o PP-BDL e os 
+órgãos de controle, verificou-se que o PIC manteve contato rádio com a Clearence 
+Delivery (CLRD – autorização de tráfego) e com a Congonhas Control Tower (TWR-SP 
+– torre de controle do Aeródromo Congonhas) e que não houve anormalidade técnica 
+de equipamentos de comunicação durante o voo. 
+Com a finalidade de fundamentar as análises acerca da sequência de eventos que 
+antecederam ao acidente da aeronave, a Comissão de Investigação SIPAER destacou 
+algumas transmissões entre o PP-BDL, a administração do referido aeródromo e os 
+Órgãos de Controle, que podem auxiliar no entendimento da dinâmica do acidente e de 
+seus momentos posteriores. 
+Para o registro dos horários descritos neste campo, utilizou-se, como referência, o 
+Universal Time Coordinated (UTC – tempo universal coordenado). 
+Às 13h41min56s, o PP-BDL chamou o CLRD para autorização de tráfego. O órgão 
+de controle perguntou ao tripulante em qual pátio a aeronave encontrava-se e para qual 
+setor se afastaria, e se ingressaria em área controlada. O PP-BDL informou que estava 
+no “heliponto antigo da empresa Líder”, que se afastaria pelo setor “W” e que não 
+ingressaria em área controlada. O órgão de controle autorizou o voo local e solicitou 
+acionar o código 0100 no transponder, com afastamento pelo setor “W” após 
+decolagem, informando o QNH 1022. Houve cotejamento correto por parte do tripulante 
+do PP-BDL. 
+Às 13h45min50s, o PP-BDL chamou a TWR-SP, informou que se encontrava no 
+referido heliponto e que estava pronto para decolar, confirmando o afastamento pelo 
+setor “W”. A TWR-SP solicitou que o PP-BDL reportasse quando estivesse fora do solo. 
+Novamente, houve o cotejamento correto por parte do PIC. 
+Às 13h46min38s, o PP-BDL reportou à TWR-SP que estava fora do solo e que iria 
+chamar a frequência de coordenação de helicópteros (127,35 MHZ). A TWR-SP 
+autorizou a troca de frequência. 
+Às 13h49min51s, o PP-BDL chamou a TWR-SP para pouso no heliponto antigo da 
+empresa Líder. A TWR-SP solicitou que a aeronave reportasse quando no solo do 
+referido heliponto. 
+Às 14h06min40s, a Central de Emergências da INFRAERO-SP ligou para a TWR-
+SP, questionando sobre a queda de um helicóptero, sendo informada pela TWR-SP que 
+não possuía a informação. 
+Às 14h08min22s, a Central de Emergências da INFRAERO-SP ligou para a TWR-
+SP, informando que a Polícia Civil havia confirmado a queda de uma aeronave. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+12 de 38 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Os destroços ficaram concentrados a 0,75 NM de SBSP.  
+Imagens de vídeo obtidas por meio de câmeras de segurança mostraram a trajetória 
+de descida do helicóptero (Figura 4). 
+ 
+Figura 4 – Imagens do PP-BDL durante trajetória de descida. 
+A colisão foi observada por populares e filmada por uma câmera de segurança de um 
+condomínio próximo, que registrou a aproximação final até segundos antes do impacto. 
+Durante a tentativa do pouso de emergência em autorrotação, a aeronave voava na 
+proa aproximada de 175°. Próximo ao solo, houve a colisão quase simultânea da aeronave 
+contra um banco de cimento e o solo, na Área de Lazer Água Espraiada, no município de 
+São Paulo, SP. 
+Sinais de choque da aeronave contra o solo e contra o banco de cimento estenderam-
+se por cerca de 20 m até a parada total do helicóptero (Figura 5). 
+  
+Figura 5 – Vista dos danos do choque da aeronave contra o solo e contra dois bancos da 
+praça.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+13 de 38 
+Após o impacto, a aeronave parou com proa aproximada de 005°, ou seja, defasada 
+cerca de 190° da proa de aproximação. As pás do rotor principal tiveram deformações para 
+baixo, mas permaneceram fixadas à cabeça do rotor (Figura 6). 
+ 
+Figura 6 – Vista dos danos causados na aeronave.  
+Durante a ação inicial de investigação, constatou-se a presença de óleo de 
+lubrificação no compartimento do motor da aeronave. O óleo estava concentrado na parte 
+dianteira do motor, conforme Figuras 7 e 8. 
+ 
+Figura 7 – Vista da lateral direita do motor com sinais de óleo espargido, no local da 
+ocorrência. 
+ 
+Figura 8 – Vista da lateral esquerda do motor com sinais de óleo espargido, no local da 
+ocorrência.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+14 de 38 
+Ainda durante a ação inicial, foi observado que o visor de nível do reservatório não 
+indicava a presença de óleo (Figura 9). 
+ 
+Figura 9 – Vista do visor de nível do reservatório do motor. 
+Adicionalmente, foi verificado que a carenagem de acesso ao reservatório de óleo 
+encontrava-se fechada e travada (Figura 10). 
+ 
+Figura 10 – Destaque em amarelo para a janela de acesso ao reservatório do óleo 
+fechada. 
+O rotor de cauda desprendeu-se da fuselagem durante o impacto (Figura 11). 
+ 
+Figura 11 – Vista do Tail Rotor seccionado após parada final da aeronave. 
+Apesar do estado final dos destroços, em especial da cabine, o painel da aeronave foi 
+parcialmente danificado (Figura 12).
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+15 de 38 
+ 
+Figura 12 – Vista da condição do painel após parada final da aeronave. 
+Não havia evidências de impacto anterior e, apesar de o rotor de cauda ter se 
+desprendido da fuselagem, os destroços ficaram concentrados. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O PIC iniciou sua formação na aviação por volta dos 30 anos de idade, demonstrando 
+desde a infância interesse pela carreira.  
+O PIC informou que não fazia uso de medicação contínua, realizava caminhadas 
+regularmente e que sempre manteve um bom relacionamento familiar. Ele era casado havia 
+27 anos e residia com a esposa e a filha de 19 anos. 
+Após o acidente, disse não se recordar da realização do check pré-voo, nem da 
+ocorrência. Informou ter sofrido perda total de memória, com recuperação apenas sete dias 
+após o evento, já na alta de sua internação hospitalar. 
+O PIC informou que havia cumprido o descanso adequado e apresentava experiência 
+recente compatível com o tipo de operação. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo, ou após o impacto. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+O PIC e o mecânico foram auxiliados a sair da aeronave por transeuntes que estavam 
+próximos ao local do acidente. O piloto relatou não ter conseguido soltar-se do cinto de 
+segurança por meios próprios. 
+Segundo relatos de observadores, a aeronave, após o impacto, apresentava 
+significativa deformação da fuselagem, estando com as portas parcialmente abertas. A 
+abertura da porta principal foi obstruída pela deformação estrutural decorrente do impacto.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+16 de 38 
+Ainda conforme os relatos, os cintos de segurança e os suspensórios permaneceram 
+íntegros após o impacto, sendo os suspensórios do piloto e do ocupante do assento 
+dianteiro cortados pelos próprios socorristas para possibilitar a remoção das vítimas. 
+O piloto sofreu múltiplas fraturas e lacerações, predominantemente nos membros 
+inferiores, enquanto o mecânico apresentava diversas luxações e cortes distribuídos pelo 
+corpo. 
+1.16. Exames, testes e pesquisas. 
+Com a finalidade de identificar os fatores que contribuíram para a falha de motor 
+associada ao acidente, alguns componentes foram analisados. 
+Engine Control Unit (ECU – unidade de controle eletrônico do motor) 
+A ECU foi removida e submetida à extração de dados, os quais revelaram códigos de 
+falha compatíveis com perda de potência decorrente de anomalia mecânica no motor. 
+A análise dos dados extraídos indicou que o motor permaneceu em funcionamento 
+por, aproximadamente, três minutos enquanto registrava os códigos de falha antes da 
+ocorrência de surge e subsequente perda de potência.  
+A análise dos códigos de falha e eventos indicou que esses registros evidenciavam 
+que o motor estaria sofrendo perda de óleo em seu sistema de lubrificação (Figura 13). 
+ 
+Figura 13 – Dados extraídos da ECU do PP-BDL com destaque em vermelho para o 
+momento do surge. 
+Durante a análise dos parâmetros relativos ao desempenho do motor, observou-se a 
+possibilidade de ocorrência de um evento de compressor surge.  
+Segundo a Federal Aviation Administration (FAA), Airplane Flying Handbook, 2021, 
+em tradução nossa: 
+Um estol de compressor severo é capaz de resultar em danos significativos caso 
+não seja rapidamente corrigido, ocorre quando há a completa interrupção ou a 
+reversão do fluxo de ar através do compressor.  
+Nesse contexto, observou-se que tal fenômeno se caracterizava por uma perda 
+substancial da razão de pressão e da continuidade do escoamento de ar no interior do 
+motor.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+17 de 38 
+Análise da Célula 
+Foram analisadas as condições gerais da célula, das instalações dos sistemas 
+elétrico, hidráulico e de combustível, dos rotores e do grupo motopropulsor.  
+Durante a análise, foi constatado que a tampa do bocal do reservatório do óleo 
+lubrificante do motor (Figura 14) encontrava-se fora de posição adequada, apoiada sobre o 
+flange de descanso, localizado na parte traseira do reservatório (Figura 15). 
+ 
+Figura 14 – Localização do reservatório de óleo destacado em amarelo. 
+ 
+Figura 15 – Vista geral do reservatório e da tampa do bocal do reservatório do óleo 
+lubrificante do motor. 
+Não foram identificados indícios de vazamento de óleo no corpo e instalações 
+adjacentes do reservatório, e a quantidade remanescente de óleo lubrificante encontrava-
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+18 de 38 
+se em nível tão reduzido que não permitiu a visualização de qualquer quantidade no visor 
+lateral (Figura 16). 
+ 
+Figura 16 – Vista do visor de quantidade de óleo do reservatório do PP-BDL (a), sem 
+óleo, e uma imagem de aeronave similar com indicação de óleo (b). 
+Durante a análise, a tampa do bocal do reservatório foi instalada, travada e 
+posteriormente removida e reinstalada repetidas vezes, a fim de verificar seu 
+funcionamento. Em todas as vezes, o mecanismo apresentou funcionamento normal. 
+Análise de Óleo e Combustível 
+Foram realizados exames laboratoriais nas amostras coletadas de óleo do motor e de 
+combustível. De acordo com os resultados encontrados, as amostras estavam dentro dos 
+padrões estabelecidos pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis 
+(ANP). 
+Análise do Motor 
+Na inspeção externa do motor, antes de sua remoção da célula da aeronave, foi 
+constatado que o Upper Magnetic Chip Detector (UMCD – detector de limalha magnético 
+superior), pertencente à Gearbox, encontrava-se desacoplado de seu respectivo housing 
+(alojamento), permanecendo conectado ao sistema pelo seu cabo elétrico (Figura 17). 
+ 
+Figura 17 – Vista (destacada pela linha e seta amarela) do UMCD desacoplado.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+19 de 38 
+O Lower Magnetic Chip Detector (LMCD – detector de limalha magnético inferior) 
+estava corretamente instalado em seu alojamento na parte inferior da Gearbox. Em seus 
+contatos, foram encontradas limalhas depositadas, provavelmente oriundas dos rolamentos 
+#2 e #5, de outros rolamentos ou de engrenagens da Gearbox (Figura 18). 
+ 
+Figura 18 – Vista (destacada pela seta amarela) do LMCD com limalhas depositadas. 
+Na entrada de ar do motor, foi observado acúmulo de material de coloração escura, 
+com aspecto semelhante ao grafite (Figura 19), distribuído de forma irregular. A presença 
+desse depósito poderia indicar a ocorrência de estol de compressor, hipótese passível de 
+confirmação por meio de análise técnica detalhada do motor. Por esse motivo, o motor foi 
+extraído da célula a fim de ser analisado. 
+ 
+Figura 19 – Vista (destacada pelas setas amarelas) da entrada de ar do motor com 
+acúmulo de material.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+20 de 38 
+Ainda durante o processo de remoção do motor, procedeu-se à verificação preliminar 
+do sistema de combustível. Nessa etapa, não foi observada a presença de combustível na 
+mangueira de alimentação da Hydromechanical Unit (HMU – unidade hidromecânica). 
+Em seguida, foi realizada a remoção do recipiente do filtro de combustível da célula, 
+ocasião em que se constatou que o indicador de by-pass não havia sido acionado. O copo 
+do filtro encontrava-se completamente preenchido com combustível limpo, de aspecto claro 
+e isento de detritos ou impurezas visíveis (Figura 20). 
+ 
+Figura 20 – Vista (destacada em amarelo) da remoção do filtro de combustível e do 
+recipiente e elemento sem contaminação. 
+No que se refere ao sistema de lubrificação do motor, não foram identificadas 
+obstruções nas linhas e tubulações de óleo que pudessem ter contribuído para uma 
+eventual deficiência de lubrificação nos rolamentos. 
+Foram examinados os cárteres dos rolamentos nº #6, #7 e #8, tendo sido verificado 
+que todos apresentavam condições adequadas para o recebimento do fluxo de óleo, com 
+os jatos direcionais característicos em conformidade, sem indícios de torções, obstruções 
+ou danos estruturais. Havia indícios de que o lubrificante, se estivesse presente, alcançaria 
+normalmente os respectivos rolamentos. 
+Também foi constatada a ausência de óleo lubrificante em diversas regiões e linhas 
+do motor, incluindo as conexões da linha de retorno dos rolamentos nº #6, #7 e #8 na 
+gearbox. Da mesma forma, não foram observados vestígios de óleo residual no tubo de 
+pressão de óleo situado no lado direito da gearbox. 
+Foi realizada uma simulação de pressão de óleo direcionada aos rolamentos nº #6, 
+#7 e #8 e, durante essa simulação, verificou-se que o sistema apresentava condições para 
+que o lubrificante atingisse normalmente esses componentes. Contudo, conforme 
+constatado na inspeção prévia das linhas de alimentação (pressão) e de retorno, os 
+referidos rolamentos encontravam-se sem evidências de lubrificação no momento anterior 
+à simulação. 
+O rolamento nº #8 do motor apresentava danos severos, com suas esferas 
+desalojadas da gaiola e soltas na região do rolamento. A pista interna encontrava-se 
+significativamente danificada e separada do restante do conjunto (Figura 21).
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+21 de 38 
+ 
+Figura 21 – Vista do Rolamento do motor nº #8 danificado com esferas soltas e 
+deformadas. 
+O rolamento nº #2 do motor apresentava danos consideráveis em todas as suas nove 
+esferas, 
+caracterizados 
+por perda 
+de 
+material, 
+laminação 
+metálica, 
+ranhuras 
+circunferenciais e evidências de derrapagem. A pista interna traseira encontrava-se 
+desgastada e com marcas de atrito. A face traseira e a ranhura do separador de óleo 
+apresentavam desgaste acentuado, decorrente do deslocamento longitudinal do rolamento 
+em direção à seção dianteira (Figuras 22 e 23). 
+ 
+Figura 22 – Vista do rolamento nº #2 do motor com pista interna removida.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+22 de 38 
+Figura 23 – Rolamento nº #2 do motor com destaque em amarelo para evidência de 
+desgaste entre as esferas. 
+O rolamento nº #5 do motor apresentava vestígios discretos de óleo lubrificante e 
+encontrava-se, visualmente, em condições normais, girando livremente, quando submetido 
+à movimentação manual. O jato de óleo responsável pela sua lubrificação foi testado e 
+demonstrou fluxo contínuo, sem indícios de obstruções. 
+O eixo de acoplamento entre a turbina e o compressor apresentava sinais de corrosão 
+superficial em sua superfície externa. A região estriada interna encontrava-se seca e isenta 
+de materiais estranhos ou impurezas. A extremidade do eixo, que se conecta ao pinhão, 
+apresentava descoloração característica evidenciando a exposição a elevadas 
+temperaturas. Não foram observados indícios de torção ou danos estruturais no eixo que 
+indicassem a atuação de cargas de torção associadas a corte abrupto ou parada súbita do 
+motor (Figura 24). 
+ 
+Figura 24 – Eixo de acoplamento à turbina com destaque (A) para sinais de corrosão e 
+(B) para evidência de elevadas temperaturas.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+23 de 38 
+As palhetas da turbina do primeiro estágio da seção geradora de gases apresentavam 
+evidentes sinais de deterioração por queima excessiva, com perda de aproximadamente 
+cinquenta por cento do comprimento dos aerofólios. Na turbina do segundo estágio, 
+constatou-se a perda de cerca de um terço das extremidades das palhetas, decorrente de 
+queima excessiva de combustível e estresse térmico (Figura 25). 
+ 
+Figura 25 – Vista do 1º e 2º estágios da turbina geradora de gases, evidenciando a perda 
+de material dos aerofólios.  
+Em função da perda gradual de óleo lubrificante, o rotor N1 sofreu uma desaceleração 
+e, consequentemente, a ECU sinalizou para um aumento no fluxo de combustível a fim de 
+manter a rotação. A mistura de combustível excessivamente rica provocou deterioração 
+térmica das rodas do 1º e 2º estágios da turbina geradora de gases. 
+O bocal do 2º estágio do motor foi removido e se encontrava quebrado em várias 
+partes. Os aerofólios estavam derretidos devido à exposição a temperaturas excessivas, 
+permitindo que o cubo interior do componente se separasse do resto da estrutura. Pedaços 
+de material da banda interna foram encontrados soltos no caminho do fluxo de gases, 
+impedindo efetivamente qualquer rotação do rotor da turbina de potência (Figura 26). 
+ 
+Figura 26 – Bocal do 2º estágio quebrado em várias partes.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+24 de 38 
+Durante a análise, o conjunto do compressor foi separado do coletor de escape. Os 
+tubos de descarga do compressor, bem como os “cotovelos” do difusor, continham pouca 
+quantidade de material do revestimento pulverizado. Os componentes do conjunto do 
+rolamento nº 1 foram removidos durante o processo de desmontagem. O rolamento foi 
+encontrado girando livre e sem problemas. Todos os componentes do rolamento estavam 
+banhados em óleo e apresentavam aspecto normal. 
+A Shroud Housing (carcaça do compressor) apresentava, externamente, várias 
+marcas de calor provocadas por atrito, indicativas de movimento axial (à frente) do 
+compressor centrífugo (Figura 27).  
+ 
+Figura 27 – Carcaça do compressor com marcas de calor provocadas por atrito. 
+Internamente, as marcas de atrito na carcaça do compressor centrífugo ficaram 
+evidentes (Figura 28). 
+ 
+Figura 28 – Vista da parte interna da carcaça do compressor centrífugo com marcas de 
+atrito.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+25 de 38 
+O tubo flexível de alimentação de combustível para o bico de pulverização foi 
+removido, sendo identificado em seu interior combustível com aparência límpida e sem 
+odores. O bico injetor foi igualmente removido e submetido à inspeção visual, constatando-
+se acúmulo significativo de depósitos de carbono e fuligem escura na extremidade desse 
+componente. Não foram observados indícios de obstrução nos orifícios de distribuição de 
+ar (Figura 29). 
+ 
+Figura 29 – Vista do bico injetor com fuligem. 
+A gearbox do motor foi desmontada a fim de viabilizar a inspeção dos componentes 
+internos, incluindo engrenagens, rolamentos e bomba de óleo. Todos os componentes 
+encontravam-se em suas respectivas posições, sem indícios visuais evidentes de desgaste 
+anormal (Figura 30). 
+ 
+Figura 30 – Vista interior da gearbox.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+26 de 38 
+No interior da gearbox foram identificados pequenos fragmentos de material ferroso 
+dispersos aleatoriamente, com maior concentração na parte inferior.  
+Todos os rolamentos apresentaram capacidade de rotação manual, no entanto, 
+alguns demonstraram alguma resistência ao giro, possivelmente em decorrência da 
+presença de partículas metálicas oriundas do desgaste do rolamento nº 2, as quais foram 
+distribuídas pelo sistema de óleo à medida que o fornecimento de lubrificante se reduzia. 
+A carcaça da gearbox foi acoplada a um suporte de rotação e posicionada 
+verticalmente, simulando a configuração operacional normal do motor. A funcionalidade da 
+bomba de óleo foi verificada por meio de rotação manual (simulada) do eixo N1, com os 
+módulos do compressor e da turbina removidos e uma alimentação de óleo conectada à 
+entrada da bomba.  
+O fluxo de óleo foi observado passando por todas as conexões de alimentação 
+destinadas aos rolamentos do compressor e da turbina. O lubrificante também fluiu 
+livremente através do tubo distribuidor de óleo (piccolo tube). 
+Com base nas evidências obtidas durante as análises realizadas na célula da 
+aeronave de matrícula PP-BDL, nos dados extraídos da ECU, nos códigos de falha 
+registrados e na inspeção do motor, concluiu-se que o referido motor sofreu parada por 
+insuficiência de lubrificação. 
+As evidências mais relevantes da insuficiência de lubrificação foram verificadas nos 
+rolamentos #2 e #8. O rolamento #2 apresentava desgaste acentuado, ausência de 
+vestígios de óleo e degradação do material. O rolamento #8 encontrava-se destruído, com 
+sinais de atrito, exposição a elevadas temperaturas e ausência de lubrificação. 
+Foram identificados poucos vestígios de óleo no reservatório e em alguns pontos do 
+sistema de lubrificação interna, como no interior do cárter da gearbox e nas linhas 
+associadas aos rolamentos #1, #6 e #7. 
+Não foi possível determinar o momento em que o bocal do reservatório de óleo 
+lubrificante do motor foi aberto, tampouco quando ocorreu o desacoplamento do UMCD. 
+Dessa forma, a análise concluiu que a parada do motor foi decorrente de lubrificação 
+deficiente em virtude de baixa quantidade de óleo, culminando em danos críticos aos 
+rolamentos #2 e #8 do motor, levando ao seu travamento em voo. Todos os demais danos 
+foram decorrentes dessa discrepância.  
+1.17. Informações organizacionais e de gerenciamento. 
+Do operador da aeronave. 
+Embora o PIC tenha trabalhado no passado para o operador da aeronave, no voo do 
+acidente atuava como freelancer, estando vinculado exclusivamente à operação do PP-
+BDL no processo de venda.  
+Nesse sentido, as atribuições relacionadas ao gerenciamento da operação aérea, das 
+escalas de voo e da coordenação das atividades de manutenção eram desempenhadas por 
+esse profissional. Os acionamentos para os voos partiam de uma secretária da empresa, 
+que mantinha contato direto com o piloto.  
+O operador encaminhava, regularmente, a aeronave PP-BDL para a realização de 
+serviços de manutenção nas instalações da OM Líder Táxi Aéreo, em São Paulo, SP, além 
+de mantê-la hangarada na mesma OM.  
+Era prática designar o piloto para acompanhar, de forma parcial, os serviços 
+executados, ainda que tal acompanhamento não estivesse previsto em procedimento 
+formalizado pelo operador.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+27 de 38 
+Da OM da aeronave. 
+A empresa Líder Aviação funcionava segundo o Certificado de Organização de 
+Manutenção (COM) nº 196512-01/ANAC. A empresa trabalhava com serviços diversos, que 
+variavam desde hangaragem, manutenção, pintura, tapeçaria e táxi-aéreo.  
+Em termos estruturais, a empresa possuía 7 spots (posições) de estacionamento 
+externo às áreas de hangar / hangaragem. Seu heliponto era capaz de receber diversos 
+modelos de helicópteros atendidos pela empresa. 
+Com relação ao processo de formação e capacitação dos profissionais de 
+manutenção, verificou-se ser uma exigência da empresa a apresentação das respectivas 
+habilitações para o exercício das funções a serem contratadas, inclusive para auxiliar de 
+mecânico. 
+A OM estabelecia seus processos internos por meio do Manual da Organização de 
+Manutenção (MOM) e do Manual de Garantia da Qualidade (MGQ), os quais descreviam 
+os procedimentos a serem seguidos desde o recebimento até a entrega das aeronaves aos 
+seus operadores e/ou proprietários. 
+Segundo os relatos coletados durante as entrevistas operacionais, a organização 
+dispunha de estrutura tecnológica e ferramental em condições adequadas, além de suporte 
+organizacional compatível com a execução das atividades. 
+1.18. Informações operacionais. 
+Tratava-se de um voo privado, conduzido sob Visual Flight Rules (VFR – regras de 
+voo visual), que atendia aos requisitos estabelecidos no Regulamento Brasileiro da Aviação 
+Civil (RBAC) nº 91, Requisitos Gerais de Operação para Aeronaves Civis, Emenda nº 03, 
+de 07JUL2021. 
+À época, o PIC já não mantinha vínculo formal com o proprietário do PP-BDL, pois 
+havia sido contratado por outro operador.  
+Contudo, ele havia feito um acordo com o proprietário do PP-BDL para continuar 
+realizando giros de conservação da aeronave. Em cumprimento a esse acordo, o PIC foi 
+acionado para a realização de um voo de apresentação destinado a um potencial 
+comprador. 
+No dia anterior ao acidente, o PIC executou um voo local como tripulante e com mais 
+cinco passageiros a bordo da aeronave, entre os quais havia um interessado na aquisição 
+do PP-BDL.  
+No voo da ocorrência, o perfil do voo seria uma navegação visual diurna em que se 
+verificaria as condições dos instrumentos de bordo, sendo que a aeronave retornaria ao 
+aeródromo de decolagem logo após a averiguação do mecânico a bordo.  
+Segundo informações coletadas, a empresa operadora da aeronave mantinha 
+contrato de hangaragem com a OM Líder Táxi Aéreo Ltda. 
+No dia 18OUT2022, o PIC deslocou-se até as instalações da OM, localizada em 
+SBSP, para a apresentação e voo com a aeronave. Segundo relatos, antes da decolagem 
+deste voo, foi realizado um preflight check e nada de anormal foi identificado. 
+A Comissão de Investigação SIPAER teve acesso às imagens do circuito interno da 
+OM, nas quais foram registrados os momentos de saída e o de retorno da aeronave, 
+referentes a esse voo (Figura 31).
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+28 de 38 
+ 
+Figura 31 – Vista do PP-BDL decolando do pátio da OM. 
+Entre os passageiros que participaram do referido voo, encontrava-se um técnico de 
+manutenção aeronáutica, convidado pelo potencial comprador para verificar as condições 
+gerais da aeronave. 
+Nenhuma anormalidade foi reportada na aeronave após o voo do dia 18OUT2022 pelo 
+PIC ou por outros colaboradores da OM e nem pelo técnico convidado. 
+Durante entrevista operacional realizada com o técnico convidado pelo possível 
+comprador, foi informado à Comissão de Investigação SIPAER que ele não possuía um 
+vínculo empregatício com o interessado em adquirir a aeronave. Informou ainda, que 
+possuía experiência em aeronaves do mesmo modelo e que, em razão do seu 
+conhecimento técnico e da relação pessoal com o interessado, foi convidado a realizar uma 
+avaliação preliminar da aeronave antes da possível negociação. 
+O técnico convidado pelo potencial comprador informou que realizou uma inspeção 
+na aeronave, de caráter semelhante a uma verificação externa de pré-voo, utilizando-se de 
+uma lanterna portátil. Acrescentou que, ao ser questionado pelo futuro comprador, 
+respondeu que o PP-BDL se encontrava em boas condições, circunstância que, em sua 
+avaliação, permitia a continuidade do processo de negociação. 
+No dia seguinte, 19OUT2022, dia da ocorrência, com os acordos comerciais 
+previamente firmados entre o operador da aeronave e a OM para a realização da inspeção 
+de pré-compra, o PIC deslocou-se até as instalações da referida OM, localizadas em SBSP.  
+Conforme relatos de agentes da segurança patrimonial da OM, após a entrada nas 
+instalações, o PIC dirigiu-se diretamente ao pátio, onde a aeronave encontrava-se 
+estacionada em um dos spots, que seria usado para a realização do voo de pré-compra. 
+Cabe mencionar que haviam sido realizadas coordenações por meio de e-mail entre 
+o operador da aeronave e a OM para que fosse realizada a avaliação de pré-compra, 
+baseando-se em uma inspeção de 300 horas. Entretanto, não foi apresentada à Comissão 
+de Investigação SIPAER qualquer OS que comprovasse a execução de alguma 
+manutenção corretiva ou preventiva no referido período ou que formalizasse os 
+procedimentos estabelecidos e descritos no item “Serviços Contratados”, descritos na 
+página 8 desse relatório. 
+De acordo com o Flight Manual (manual de voo) do fabricante (BHT-407-FM-2 – de 
+20AGO2018 – REV 16), Section 2, Normal Procedures, o pré-voo previa a realização de 
+diversas verificações referentes ao sistema de lubrificação do motor (Figura 32).
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+29 de 38 
+ 
+Figura 32 – Trecho do Fuselage – Aft Left Side Preflight Check.  
+Fonte: Flight Manual do B-407 retirado dos destroços. 
+O item 10 previa uma verificação no nível do óleo.  
+Ainda, segundo o manual da aeronave, Section 2, Normal Procedure, REV. 5, p. 2-3, 
+era prevista a verificação das condições gerais do helicóptero antes da decolagem (Figura 
+33).
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+30 de 38 
+ 
+Figura 33 – Sequência do preflight check prevista no manual da aeronave. 
+Com base em imagens disponibilizadas, não foi possível assegurar que tenha sido 
+realizada a inspeção de pré-voo como previa o manual. 
+Durante a entrevista, o PIC não se recordava se havia realizado o preflight check. 
+Não foi possível determinar, com precisão, o momento em que o representante da OM 
+(mecânico designado para acompanhar o voo) apresentou-se ao PIC. 
+Conforme cálculos realizados a partir dos dados disponibilizados pelo operador, 
+constatou-se que a aeronave estava dentro dos limites de peso e balanceamento 
+especificados pelo fabricante. 
+De acordo com a Notificação de Voo VFR, a rota pretendida previa a decolagem de 
+SBSP às 13h40min (UTC), com afastamento pelo setor W, sem ingresso em espaço aéreo 
+controlado. A coordenação do voo seria realizada por meio da frequência destinada à 
+coordenação de helicópteros. 
+Conforme registro no diário de bordo, o último voo da aeronave ocorreu em 
+18OUT2022, com duração de 13 minutos. Na ocasião, a aeronave encontrava-se 
+abastecida com 475 libras de combustível do tipo Querosene de Aviação (QAV). No local 
+do acidente, durante a ação inicial, foi verificada uma grande quantidade de combustível 
+proveniente da aeronave. 
+A aeronave decolou às 13h46min (UTC), em condições de voo visual e sem chuva 
+presente. 
+De acordo com o relato do PIC, durante o voo de cruzeiro a, aproximadamente, 2.800 
+ft, observou uma guinada do nariz da aeronave para a esquerda, acompanhada do início 
+de variação da RPM do motor.  
+Interpretando tais indícios como uma possível falha de motor em voo, iniciou curva à 
+esquerda, direcionando a aeronave para a proa do aeródromo de origem (SBSP).  
+Ao término da curva, já com o ponto de pouso à frente, o helicóptero apresentou 
+aparente perda de potência, seguida de uma rápida razão de descida.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+31 de 38 
+Menos de quatro minutos após a decolagem, o PIC acionou a TWR-SP solicitando 
+autorização para pouso, sem relatar qualquer anormalidade. O órgão de controle orientou 
+que a aeronave efetuasse o pouso e reportasse o final da manobra. 
+Em seguida, o PIC informou ao mecânico a bordo que a aeronave estava perdendo 
+potência e velocidade, enquanto aplicava comandos no coletivo, tentando aumentar, de 
+forma contínua, o torque do motor. 
+Nesse sentido, ele baixou a alavanca do comando coletivo e realizou uma curva à 
+esquerda, com a intenção de realizar uma autorrotação em uma área menos povoada. 
+O perfil observado nas gravações da câmera de segurança era compatível com a 
+manobra de autorrotação. 
+As velocidades de menor razão de descida e de máximo alcance da aeronave em 
+autorrotação, conforme o Bell 407 Rotorcraft Flight Manual (Figura 34), eram, 
+respectivamente, 55 kt e 80 kt.  
+ 
+Figura 34 – Velocidades previstas para autorrotação.  
+Fonte: Bell 407 Rotorcraft Flight Manual, REV.5. 
+A análise das imagens de um circuito de câmeras de um prédio próximo ao local da 
+ocorrência não indicou a possibilidade de perda de controle em voo tampouco houve a 
+percepção de fogo ou fumaça.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+32 de 38 
+Dados do rastreamento da aeronave, obtidos por meio da plataforma FlightAware 
+(https://www.flightaware.com/pt-BR/), foram utilizados de forma complementar para 
+visualização do perfil de voo (Figura 35). Ressalta-se que tais informações têm caráter 
+informativo, não constituindo fonte primária oficial, mas servindo como subsídio à 
+contextualização da trajetória de voo. 
+ 
+Figura 35 – Dados de rastreamento do voo do PP-BDL. 
+Fonte:https://www.flightaware.com/live/flight/PPBDL/history/20221019/1356ZZ/SBSP/L+%2d23.63997+%2d4
+6.66147 
+A Seção 3 (Emergency/Malfunction Procedures) do manual de voo BHT-407-FM-1, no 
+seu tópico 3-3-A-2, Engine Failure – In-Flight, trazia os seguintes procedimentos no item 7: 
+7. Apply collective as flare effect decreases to further reduce forward speed and 
+cushion landing. Upon ground contact, collective shall be reduced smoothly while 
+maintaining cyclic in neutral or centered position. 
+Nesse contexto, o manual orientava para que o coletivo fosse aplicado na medida em 
+que o efeito flare diminuísse e que, após a aeronave estar em contato com o solo, a 
+aplicação de coletivo deveria ser reduzida, suavemente, enquanto se mantinha o cíclico em 
+uma posição neutra ou centralizada. 
+1.19. Informações adicionais. 
+A respeito de regulamentos e normas referentes às inspeções pré-voo, o 
+Regulamento Brasileiro da Aviação Civil (RBAC) nº 91, Emenda n° 03, especificava que o 
+objetivo básico era verificar o estado geral da aeronave antes do voo. 
+Organização de Manutenção 
+O Manual da Organização de Manutenção, Parte II – Seção 18 – Sistema de Inspeção, 
+definia as Inspeções: 
+18.2 Inspeção Preliminar e Contra Danos Ocultos 
+18.2.1 Inspeção Preliminar 
+A inspeção preliminar é a avaliação de uma aeronave, motor ou componente antes 
+da sua entrada na oficina, realizada por pessoal qualificado para determinar o 
+escopo de trabalho solicitado pelo cliente e a manutenção e alterações necessárias, 
+de acordo com o tipo de parada planejada. Cumprimento de Boletins de Serviço e 
+Diretriz de Aeronavegabilidade também deve ser determinado. Essa inspeção pode 
+envolver uma pequena desmontagem ou a desmontagem completa se o artigo é um 
+motor, o módulo, hélice, acessório ou subconjunto de um componente maior.  
+Os resultados desta inspeção devem ser documentados, e podem precisar ser 
+comunicados ao operador para aprovação. As discrepâncias são registradas nas 
+fichas de inspeção preliminar, caso aplicável, de acordo com artigo inspecionado e 
+tipo de serviço planejado. Quaisquer defeitos ou discrepâncias observadas durante 
+a inspeção serão conectados com as ações corretivas tomadas durante a 
+manutenção, usando um sistema de numeração de discrepância.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+33 de 38 
+A LÍDER UME irá notificar o cliente de quaisquer defeitos que estão fora do âmbito 
+da reparação autorizada do operador. A LÍDER UME é responsável apenas pelo 
+trabalho que é contratada para executar, e não por todo o trabalho que precisa ser 
+realizado. 
+O detalhamento das etapas da inspeção preliminar a ser realizada, bem como as 
+áreas inspecionadas de acordo com o tipo de e tempo de parada está descrito no 
+POP LA-334. 
+A Inspeção Preliminar, Entrega e Quanto a Danos Ocultos – POP LA 334 – Revisão 
+10, definia que: 
+1.2.2 EXECUÇÃO 
+O setor de planejamento de cada base é responsável pela programação da Ordem 
+de Serviço (OS) de inspeção preliminar. Os técnicos designados são responsáveis 
+por realizar a inspeção preliminar preenchendo as fichas adequadamente, quando 
+requerido, e emitindo o relatório de discrepâncias para a geração das O.S. 
+correspondentes. 
+1.3 DEFINIÇÕES E ABREVIATURAS 
+Inspeção Preliminar: Inspeção realizada na entrada de um produto ou artigo 
+aeronáutico que será mantido pela oficina, para que seja determinado o escopo dos 
+serviços, discrepâncias não reportadas pelo cliente e a condição geral dos produtos. 
+Autorrotação 
+Para melhor compreensão dos momentos finais do PP-BDL antes do impacto com o 
+solo, é importante pontuar alguns aspectos relacionados aos comandos de voo do 
+helicóptero, bem como as especificidades do procedimento de autorrotação.  
+Na dissertação de mestrado intitulada “Guia Técnico de Investigação de Acidentes 
+Aeronáuticos com Helicópteros para Investigadores do SIPAER”, Lírio (2012)1 comenta o 
+seguinte: 
+[...] o helicóptero possui quatro controles independentes, são eles: longitudinal, 
+lateral, vertical e direcional. O piloto atua nesses controles, com suas mãos e pés, 
+por meio de determinadas alavancas de comando, situadas na cabine de pilotagem. 
+O sistema convencional de comandos é composto de comando cíclico, comando 
+coletivo, pedais e manete de vazão de combustível, descritos a seguir: 
+ 
+Comando cíclico: localizado à frente do piloto, é utilizado para o controle 
+longitudinal e lateral do helicóptero. O piloto desloca a alavanca do 
+comando cíclico na direção de voo desejada (para frente, para os lados ou 
+para trás), alterando ciclicamente o ângulo das pás do rotor principal. É o 
+comando primário de velocidade dos helicópteros. 
+ 
+Comando coletivo: localizado à esquerda do piloto, é utilizado para o 
+controle vertical da aeronave. O piloto move a alavanca do comando 
+coletivo para cima ou para baixo, alterando coletivamente o ângulo de 
+passo de todas as pás do rotor principal. É o comando primário de altura 
+dos helicópteros. 
+ 
+Pedais: utilizado para o controle direcional, atua no passo coletivo do rotor 
+de cauda ou na variação diferencial de passo de dois rotores contra-
+rotativos. Para guinar a aeronave para a direita, o piloto aplica o pedal direito 
+e vice-versa. 
+ 
+Manete de vazão de combustível: localizado no punho do coletivo, no 
+console central ou no painel do teto, permite o controle da aceleração do 
+regime do motor. Nos aparelhos com motores a pistão, o piloto pode ter que 
+atuar conjuntamente no comando coletivo e no manete de combustível, a 
+fim de que alterações de passo coletivo sejam acompanhadas de alterações 
+                                                          
+1 LIRIO, T.A., Guia Técnico de Investigação de Acidentes Aeronáuticos com Helicópteros para 
+Investigadores do SIPAER. Dissertação de Mestrado em Segurança de Aviação e Aeronavegabilidade 
+Continuada - Instituto Tecnológico de Aeronáutica, São José dos Campos -SP, p.31, 2012.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+34 de 38 
+compatíveis na vazão de combustível. Nos helicópteros à turbina, o manete 
+de combustível está associado a um dispositivo automático de regulagem 
+chamado de governador, o que libera o piloto de controla-lo em operação 
+normal. Entretanto, em caso de mau funcionamento do governador, é 
+necessário que este manete passe a ser controlado manualmente pelo 
+piloto. 
+Referente ao procedimento de autorrotação em helicópteros é importante destacar 
+que se trata de uma técnica de voo geralmente empregada quando o motor falha e deixa 
+de fornecer potência às pás do rotor principal. Esse procedimento permite que o helicóptero 
+desça de forma controlada e pouse com segurança, mesmo sem potência do motor. 
+Sobre a autorrotação, Lírio (2012) destaca que ela ocorre mecanicamente, por 
+intermédio da unidade de roda livre, a qual permite que o rotor principal continue girando, 
+ainda que o motor não esteja fornecendo potência. 
+A razão mais comum para a realização do procedimento de autorrotação é a falha do 
+motor, mas outras emergências também podem causar essa necessidade, tais como falhas 
+do rotor de cauda e diminuição de potência disponível. 
+Em falhas súbitas do motor, o tempo de reação do piloto na identificação da 
+emergência e respectiva atuação no abaixamento do comando coletivo é um fator decisivo 
+para evitar a queda acentuada de RPM do rotor principal, estrutura intrinsecamente ligada 
+à sustentação do helicóptero. 
+Lírio (2012) ainda comenta que os últimos 100 a 75 ft da manobra são críticos, por 
+serem o momento em que há a transição da descida em autorrotação para o pouso sem 
+potência. Durante essa fase, denominada flare, o fluxo de ar, através do rotor principal, é 
+revertido e a energia acumulada é trocada por sustentação para diminuir a velocidade à 
+frente e a razão de descida. A desaceleração deve continuar até um pouco antes do toque 
+no solo, atingindo os menores valores de velocidade à frente e a razão de afundamento 
+possíveis para a situação em questão. 
+No voo normal, com potência, o ar é sugado para dentro do disco do rotor por cima e 
+lançado para baixo. Já durante a autorrotação, o ar relativo tem sua passagem através do 
+disco do rotor vindo do deslocamento vertical descendente do helicóptero, à medida que o 
+helicóptero desce (Figura 36). 
+ 
+Figura 36 – Representação do fluxo de ar em torno das pás do rotor principal em um voo 
+normal e em uma aeronave executando uma autorrotação.  
+Fonte: adaptado de FAA Helicopter Flying Handbook, Capítulo 02, 2019. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+35 de 38 
+2. ANÁLISE. 
+Tratava-se de um voo local de avaliação técnica, conduzido no contexto de uma 
+avaliação de pré-compra, com a presença de um piloto e um mecânico a bordo. O voo em 
+questão estava sendo conduzido sob os requisitos estabelecidos no RBAC nº 91. 
+As escriturações das cadernetas de célula e motor estavam de acordo com as horas 
+lançadas no diário de bordo, no que diz respeito ao registro primário de inspeções e 
+manutenções, porém as partes de controle mensal de utilização estavam desatualizadas. 
+A manutenção da aeronave PP-BDL era realizada na sede da OM, que também era 
+contratada para a hangaragem da aeronave.  
+De acordo com os registros de manutenção, as cadernetas de célula e motor estavam 
+com as escriturações desatualizadas na sua parte 1. No diário de bordo não foram 
+identificadas quaisquer discrepâncias que apontassem para mau funcionamento de algum 
+sistema. 
+A Comissão de Investigação SIPAER considerou que o PIC atendia aos critérios 
+estabelecidos nos regulamentos, estando qualificado para a realização deste voo. 
+Em 18OUT2022, véspera da ocorrência, em função de tratativas relativas a uma 
+negociação de venda da aeronave PP-BDL, o PIC foi acionado para realizar um voo de 
+apresentação destinado a um potencial comprador. 
+Durante a apresentação da aeronave em solo e durante o referido voo, embarcou, a 
+convite do interessado na aquisição, um técnico de manutenção aeronáutica, com a 
+finalidade de observar as condições operacionais gerais da aeronave. 
+O voo foi executado sem qualquer registro de anormalidades operacionais, tampouco 
+foram realizadas anotações relativas a possíveis falhas ou eventos no diário de bordo da 
+aeronave. 
+Na mesma data do voo de apresentação, ou seja, 18OUT2022, no período da tarde, 
+imagens captadas pelas câmeras internas do hangar da OM registraram movimentações 
+de pessoal nas proximidades da aeronave. Em um determinado momento da gravação, foi 
+possível observar que uma pessoa subiu sobre o esqui direito da aeronave, bem como 
+podem ser percebidas movimentações no lado esquerdo do PP-BDL. 
+Após a manifestação de interesse do potencial comprador e o avanço das tratativas 
+comerciais com o operador da aeronave, a Líder Aviação foi contratada para realizar a 
+inspeção de pré-compra. 
+Para isso, foi emitido o documento no qual estavam descritas as ações de manutenção 
+a serem executadas para o processo de avaliação técnica de pré-compra. 
+Constava no referido documento que a inspeção a ser utilizada como base para a 
+avaliação técnica seria a de 300 horas ou 12 meses, conforme especificações constantes 
+no manual DMC-407-A-05-40-00-06A-281A-A e no MPI PMC-407-97499-01000-00, REV. 
+005. 
+O PIC não se recordava se havia realizado o pré-voo do helicóptero no dia da 
+ocorrência. A não realização do pré-voo ou a sua execução sem o devido nível de atenção, 
+diferindo do que estava previsto no manual da aeronave, refletiu uma atitude de 
+inobservância com operações e procedimentos e pode ter contribuído para que uma 
+condição insegura para o voo não fosse identificada. 
+Considerando-se que as condições meteorológicas eram propícias à realização do 
+voo, concluiu-se que esse fator não contribuiu para o evento em tela.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+36 de 38 
+No dia da ocorrência, decorridos minutos após a decolagem para o voo de avaliação 
+técnica de pré-compra, foi necessário realizar um pouso de emergência, em área urbana, 
+no município de São Paulo, SP, devido à perda de potência do motor e de indicações 
+simultâneas de anomalias no painel da aeronave. 
+Imagens capturadas por sistema de videomonitoramento de um edifício situado nas 
+proximidades do local da ocorrência evidenciaram a execução, por parte do PIC, de uma 
+manobra de autorrotação. 
+Exames, testes e pesquisas foram realizados nos destroços da aeronave, com o 
+objetivo de determinar se seus sistemas e componentes funcionavam adequadamente no 
+momento da ocorrência. 
+Foram realizados exames laboratoriais nas amostras de óleo lubrificante e de 
+combustível coletadas durante a análise dos destroços. Os resultados obtidos indicaram 
+que ambas as amostras apresentavam características físico-químicas dentro dos padrões 
+especificados pela ANP. 
+A bomba de óleo e os dutos de alimentação não apresentaram indícios de falha ou 
+obstrução, o que reforçou a hipótese de perda de óleo pelo desacoplamento do chip 
+detector. Nenhum outro vazamento ou anomalia no sistema de óleo foram identificados, 
+exceto pela tampa do reservatório de óleo, que também foi encontrada desinstalada, porém 
+sem indicações de vazamento por aquela região. 
+Os dados extraídos da ECU confirmaram perda de sinal de torque minutos antes do 
+registro de surge, consistente com a sequência de falha por insuficiente lubrificação. Não 
+foi possível determinar se o nível de óleo estava adequado antes do voo, tampouco 
+assegurar que tenha sido realizada inspeção de pré-voo em conformidade com o checklist 
+do fabricante. 
+A falha nos rolamentos #2 e #8 do motor indicou uma possível condição de deficiência 
+na lubrificação.  
+Considerando o conjunto de evidências, concluiu-se que a falha generalizada de 
+lubrificação do motor foi ocasionada pela ausência de óleo no sistema, em decorrência do 
+desacoplamento do UMCD, sem que fosse possível determinar em que momento isso 
+ocorreu. 
+Considerando que a OM não procedeu à abertura de OS relativas à inspeção 
+preliminar, conforme previsto no POP LA 334 REV 10, não foi possível vincular tarefas 
+específicas a serem avaliadas no âmbito da investigação. Assim, a ausência de OS para a 
+inspeção preliminar, em desacordo com o POP, impossibilitou a adequada rastreabilidade 
+das tarefas realizadas, não se podendo descartar a hipótese de que ações de manutenção 
+não registradas tenham contribuído para a ocorrência, evidenciando-se fragilidade nos 
+processos de supervisão gerencial da OM. 
+No que tange ao acesso ao ambiente operacional da OM, nos locais onde se 
+realizavam as manutenções das aeronaves, verificou-se a ausência de um controle 
+adequado sobre o ingresso de pessoas e seu acesso às aeronaves. 
+No que se refere às ações de pré-voo, pode-se considerar que a percepção de 
+segurança decorrente do fato de a aeronave PP-BDL estar habitualmente hangarada em 
+uma OM de grande porte, aliada à ausência de anormalidades no voo do dia anterior e ao 
+fato de que iria realizar o voo com um mecânico experiente a bordo, pode ter induzido o 
+piloto a uma redução do seu nível de atenção.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+37 de 38 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com a habilitação HMNT vigente; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor estavam de acordo com as horas 
+lançadas no diário de bordo, no que diz respeito ao registro primário; 
+g) as partes de controle mensal de utilização das cadernetas estavam desatualizadas; 
+h) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+i) a aeronave encontrava-se envolvida em processo de negociação de compra e venda; 
+j) no dia 18OUT2022, a aeronave realizou um voo com um possível comprador e um 
+técnico em manutenção aeronáutica convidado por ele; 
+k) a aeronave foi abastecida, no dia 18OUT2022, com 475 litros de QAV antes da 
+decolagem com um volume compatível para o voo pretendido;  
+l) no voo do dia 18OUT2022, nenhuma anormalidade foi lançada no diário de bordo; 
+m) a OM contratada para realizar a avaliação de pré-compra não possuía, em seus manuais 
+internos, um processo para a referida tarefa; 
+n) o mecânico designado para a tarefa foi orientado a usar o procedimento relativo à 
+Inspeção de “300 horas/12 meses”; 
+o) não houve abertura de uma ordem de serviço para os serviços contratados; 
+p) no dia 19OUT2022, durante o voo de avaliação e recebimento, ocorreu a falha do motor 
+em voo; 
+q) a análise das amostras de combustível e óleo do motor não evidenciou anormalidades; 
+r) o motor teve parada por travamento em razão de danos severos nos rolamentos do 
+motor de números #2 e #8; 
+s) a aeronave teve danos substanciais; e 
+t) o PIC e o passageiro sofreram lesões graves. 
+3.2. Fatores contribuintes. 
+- Atenção – indeterminado.  
+No que se refere às ações de pré-voo, o fato de a aeronave PP-BDL estar habitualmente 
+hangarada em uma OM de grande porte, aliada à ausência de anormalidades no voo do dia 
+anterior e ao fato de que iria realizar o voo com um mecânico experiente a bordo, pode ter 
+induzido o piloto a uma redução do seu nível de atenção em relação à verificação do nível de 
+óleo do motor. 
+- Atitude – indeterminado.  
+O PIC não se recordava se havia realizado o pré-voo do helicóptero no dia da ocorrência. 
+A não realização do pré-voo ou a sua execução sem o devido nível de atenção, diferindo do 
+que estava previsto no manual da aeronave, refletiu uma atitude de inobservância com 
+operações e procedimentos e pode ter contribuído para que uma condição insegura para o voo 
+não fosse identificada.
+
+A-117/CENIPA/2022 
+ 
+PP-BDL 
+19OUT2022 
+ 
+38 de 38 
+- Manutenção da aeronave – indeterminado. 
+Considerando que a OM não procedeu à abertura de OS relativas à inspeção 
+preliminar, conforme previsto no POP LA 334, REV 10, não foi possível vincular tarefas 
+específicas a serem avaliadas no âmbito da investigação.  
+Assim, a ausência de OS para a inspeção preliminar, em desacordo com o POP, 
+impossibilitou a adequada rastreabilidade das tarefas realizadas, não se podendo descartar 
+a hipótese de que ações de manutenção não registradas tenham contribuído para a 
+ocorrência.  
+- Supervisão Gerencial – indeterminado. 
+Considerando-se que não houve abertura de OS previamente ao voo da ocorrência 
+contrariando o que previa o MOM, mesmo tendo-se acordado formalmente que as tarefas 
+de avaliação de pré-compra seriam realizadas pela OM, constatou-se que a supervisão das 
+atividades de planejamento e execução das tarefas da organização foram insuficientes para 
+garantir que o voo ocorresse em condições seguras. Essa circunstância pode ter 
+contribuído para a não identificação de falhas na manutenção da aeronave. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-117/CENIPA/2022 - 01                                            Emitida em: 30/12/2025 
+Divulgar os ensinamentos obtidos na presente investigação à Organização de Manutenção 
+Líder Táxi Aéreo, a fim de que os mesmos sejam utilizados nos eventos internos de 
+promoção da segurança operacional, objetivando implementar, de forma proativa, medidas 
+apropriadas e efetivas para mitigação dos riscos à segurança operacional. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 30 de dezembro de 2025.

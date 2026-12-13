@@ -1,0 +1,592 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+30MAI2023 
+- 
+16:10 (UTC) 
+ 
+SERIPA IV 
+ 
+A-092/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[ARC] CONTATO ANORMAL COM A PISTA 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO DE ATIBAIA 
+(SDTB) 
+ 
+ATIBAIA 
+ 
+SP 
+ 
+23°07’42”S 
+046°34’29”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PP-CLR 
+ 
+CESSNA AIRCRAFT 
+ 
+152 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+AEROCLUBE DE BRAGANÇA PAULISTA 
+ 
+PRI 
+ 
+INSTRUÇÃO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+1 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+2 de 12 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Estadual Arthur Siqueira (SBBP), Bragança 
+Paulista, SP, com destino ao Aeródromo de Atibaia (SDTB), SP, por volta das 15h40min 
+(UTC), a fim de realizar voo de treinamento com Touch-and-Go Landing (TGL – toque e 
+arremetida), com um piloto a bordo.  
+Durante o segundo TGL em SDTB, ocorreu a quebra do trem de pouso auxiliar da 
+aeronave. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Posição final da aeronave após o acidente. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com as habilitações de Avião Monomotor Terrestre (MNTE) e Avião 
+Multimotor Terrestre (MLTE) vigentes. O seu Certificado Médico Aeronáutico (CMA) estava 
+vigente. 
+O PIC também possuía licença de Comissário de Bordo (COM), atividade que era a 
+sua ocupação principal, tendo se habilitado como Piloto Privado – Avião (PPR) em outubro 
+de 2021. A sua habilitação como PCM ocorreu cerca de três meses antes desta ocorrência, 
+em fevereiro de 2023. 
+Ele possuía um total de 200 horas e 42 minutos de voo como piloto, das quais 172 
+horas haviam sido realizadas no mesmo modelo da aeronave de que trata este relatório. 
+O PIC já havia realizado o voo solo em outras ocasiões e estava familiarizado com o 
+Aeródromo de SDTB. Contudo, estava habituado a pousar na pista 02, o que relatou ser 
+uma prática comum do Aeroclube, tanto pela facilidade de regresso a SBBP após os toques 
+e arremetidas quanto pela existência de obstáculos na projeção da pista 20. Ele possuía 
+experiência recente, conforme previsto na seção 61.21 do Regulamento Brasileiro da 
+Aviação Civil (RBAC) nº 61. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PP-CLR era um modelo 152, de Serial Number (SN – número de série) 
+15281723, fabricada pela Cessna Aircraft, em 1978, e estava inscrita na Categoria de 
+Registro de Aeronave Privada Instrução (PRI).
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+3 de 12 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas no 
+que se refere aos registros primários de manutenção. Contudo, não havia a rubrica do 
+responsável técnico pelos lançamentos nas Partes I, no que tange aos registros mensais 
+de horas voadas (Figura 2). 
+ 
+Figura 2 – Caderneta de hélice sem assinatura do responsável técnico. 
+Conforme a Instrução de Serviço (IS) 43.9-003 REV B da Agência Nacional de Aviação 
+Civil (ANAC), em sua seção 5.2.4: 
+5.2.4 Parte I – Controle Mensal de Utilização: Todas as cadernetas de célula, de 
+motor e de hélice deverão conter, logo após o Termo de Abertura, a Parte I, que se 
+constitui no local destinado ao Controle Mensal de utilização. O conteúdo da Parte 
+I deverá conter, no mínimo, o estabelecido nos modelos constantes dos apêndices 
+desta IS, podendo ser adicionadas outras informações julgadas pertinentes e visa 
+ao registro do seguinte: 
+[...]  
+e) Para célula: Tempo Desde Novo (TSN), Ciclos Desde Novo (CSN), Código e 
+Rubrica da pessoa que transcreveu os dados no campo “Controle Total”. Para 
+motor: Tempo Desde Novo (TSN), Ciclos Desde Novo (CSN), Tempo Desde 
+Revisão Geral (TSO), Ciclos Desde Revisão Geral (CSO), Código e Rubrica da 
+pessoa que transcreveu os dados no campo “Controle Total”. Para hélice: 
+Tempo Desde Novo (TSN), Tempo Desde Revisão Geral (TSO), Código e Rubrica 
+da pessoa que transcreveu os dados no campo “Controle Total”, conforme 
+aplicável. (grifo nosso) 
+1.4. Exames, testes e pesquisas 
+A dinâmica de eventos da ocorrência assemelha-se à condição de Bouncing durante 
+o pouso, seguida de porpoising (Figura 3). 
+ 
+Figura 3 – Dinâmica do porpoising.  
+Fonte: Federal Aviation Administration (FAA).
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+4 de 12 
+Conforme o Airplane Flying Handbook, Capítulo 9, da FAA, em livre tradução:  
+Quando o avião entra em contato com o solo com um impacto forte como resultado 
+de uma atitude imprópria ou uma taxa de descida excessiva, ele tende a saltar de 
+volta para o ar. Embora os pneus do avião e os amortecedores proporcionem 
+alguma ação de mola, (...) ele rebate no ar porque o ângulo de ataque da asa foi 
+abruptamente aumentado, produzindo uma adição repentina de sustentação.  
+(...) Em um pouso saltado que é recuperado de maneira inadequada, o avião toca o 
+trem de nariz primeiro, iniciando uma série de movimentos que imitam os saltos e 
+mergulhos de um golfinho. A atitude inadequada do avião no momento do toque 
+pode ser causada por desatenção, não saber onde o solo está, ajuste incorreto, ou 
+pela ação de forçar o retorno do avião à pista. 
+O manual descreve que a ação corretiva a ser tomada nos casos de porpoising 
+depende da severidade do fenômeno. Para casos mais leves, sem mudança abrupta do 
+ângulo de arfagem da aeronave, um pouso subsequente mais à frente da pista poderia ser 
+executado, aplicando-se potência suficiente e ajustando-se a arfagem para se reduzir a 
+razão de descida. Já para casos mais severos, a ação mais segura seria executar uma 
+arremetida imediatamente. De modo geral, a arremetida costuma ser a ação mais 
+conservadora. 
+Ao consultar os manuais e documentos operacionais do operador, não foram 
+encontrados procedimentos ou conteúdos que alertassem os pilotos quanto aos perigos de 
+porpoising ou bounced landing, nem as ações corretivas a serem adotadas em tais 
+situações. Durante interações com o coordenador da instrução, ele informou que o assunto 
+já havia sido abordado em instruções ministradas aos alunos, apesar de não constar nos 
+manuais. 
+A despeito disso, o PIC desconhecia os termos e as possíveis ações corretivas que 
+poderiam ser empregadas naquela situação, razão pela qual não reconheceu o porpoising 
+(atribuindo a situação a uma rajada de vento ascendente) e comandou o manche a picar, o 
+que intensificou o fenômeno. 
+O fenômeno de porpoising, seguido da quebra do trem de pouso auxiliar, é mais 
+provável de ocorrer em aeronaves com trem de pouso triciclo, como é o caso do modelo 
+152. Isso se deve à própria característica de projeto de tais aeronaves, em que as rodas do 
+trem de pouso principal estão situadas atrás do Centro de Gravidade (CG). Essa 
+característica facilita o aumento abrupto de ângulo de ataque se a aeronave tocar o solo 
+com o trem de nariz primeiro. 
+A despeito disso, o Manual de Gerenciamento de Segurança Operacional (MGSO) do 
+Centro de Instrução de Aviação Civil (CIAC) do Aeroclube de Bragança Paulista não 
+mencionava esse risco, nem dispunha de programas ou medidas de mitigação relacionadas 
+a ele. Não foram apresentados documentos adicionais sobre o tema à Comissão de 
+Investigação SIPAER. 
+Nota-se, contudo, que a capacidade de percepção do fenômeno de porpoising e 
+execução dos procedimentos adequados para sanar a situação depende, em grande 
+medida, da experiência e do grau de proficiência do tripulante na operação da aeronave. 
+1.5. Informações meteorológicas 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo de Bragança Paulista (SBBP), SP, localizado a cerca de 9 NM 
+de SDTB, traziam as seguintes informações: 
+METAR SBBP 301500Z 11008KT 060V150 9999 FEW025 BKN080 18/14 Q1024= 
+METAR SBBP 301600Z 12011KT 090V180 9999 FEW025 BKN070 18/14 Q1023= 
+METAR SBBP 301700Z 12006KT 080V160 9999 FEW025 BKN080 18/14 Q1022=
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+5 de 12 
+O referido aeródromo, do qual decolou o PP-CLR, registrava incidência de ventos de 
+11 kt, com direção variando entre 90º e 180º graus. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo 
+Considerando a proximidade de SDTB, uma aproximação para a pista 02 poderia 
+ocorrer sob ventos de través direito ou cauda. 
+1.6. Informações operacionais 
+Tratava-se de voo solo de treinamento, que tinha por objetivo ampliar a experiência 
+em voo de piloto comercial formado pelo CIAC do Aeroclube de Bragança Paulista. 
+A ocorrência se deu durante o segundo TGL de um voo de treinamento em SDTB. 
+Segundo o relato do PIC, após arredondar para pouso, ele sentiu a aeronave “flutuar” 
+e empurrou os comandos para levá-la ao pouso, ocasionando a entrada em porpoising. 
+Durante a ação inicial de investigação, o PIC relatou ter chegado com uma hora de 
+antecedência para a organização do voo, briefing com o instrutor e verificações da 
+aeronave. Ele relatou também ter descansado adequadamente na noite anterior, não se 
+verificando condições de ordem fisiológica que pudessem ter afetado seu desempenho. 
+O plano de voo foi transmitido por meio do aplicativo “FPL BR”, de SBBP para SBBP, 
+incluindo a intenção de TGL em SDTB. Conforme relatos coletados, discutiram-se durante 
+o briefing todas as particularidades do aeródromo, como direção da pista (cabeceiras), 
+altitude do circuito, setor de ingresso e possíveis riscos. Destaca-se que o instrutor 
+permaneceu em SBBP, não constituindo a tripulação do voo. 
+O PIC relatou ter ingressado no circuito de tráfego pelo setor E, realizando 
+coordenações por meio da Frequência de Coordenação Aeronáutica (FCA), conforme a 
+Publicação Auxiliar de Rotas Aéreas (ROTAER). 
+Ao ingressar na perna do vento, o PIC relatou não ter conseguido visualizar a biruta 
+do aeródromo, razão pela qual se utilizou da “Bandeira Nacional” de um supermercado 
+próximo para avaliar a direção e intensidade do vento, ao que optou pelo pouso na 
+cabeceira 02.  
+Durante a ação inicial da ocorrência, que se iniciou cerca de duas horas e meia após 
+a parada da aeronave sobre a pista, a biruta do aeródromo indicava uma intensidade de 
+vento entre 12 kt e 15 kt, com direção predominantemente de través em relação à pista, 
+como registrado na Figura 4. 
+ 
+Figura 4 – Registro da biruta do aeródromo durante a ação inicial de investigação.
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+6 de 12 
+Ressalta-se que a biruta de SDTB encontrava-se em altura inferior às árvores 
+próximas a ela, o que dificultava a sua visualização a partir de certo ponto da perna do 
+vento, perna base e aproximação final para a pista 02. 
+O PIC relatou ter percebido o forte vento de través já na primeira aproximação, mas 
+decidiu prosseguir para uma tentativa de toque e arremetida por já ter experimentado 
+condição semelhante em voos anteriores. Por haver obtido êxito nesse primeiro toque, 
+prosseguiu para a segunda execução. 
+Destaca-se que o tripulante relatou não ter conseguido visualizar a biruta durante o 
+primeiro tráfego, ainda que tenha percebido a condição de vento forte. 
+Durante o segundo tráfego, o PIC relatou ter percebido que a ação do vento desviava 
+a aeronave de sua trajetória, ao que decidiu prolongar a perna do vento, com o objetivo de 
+ter mais tempo hábil para correções. Na execução da aproximação final, que foi mais longa 
+que a habitual, relatou ter realizado diversas correções de vento, aplicando as técnicas 
+aprendidas em voos anteriores. 
+O manual de operação do fabricante da aeronave, em vigor à época do acidente, 
+informava que a máxima velocidade de vento lateral demonstrada era de 12 kt (Figura 5). 
+ 
+Figura 5 -Trecho do manual do fabricante da aeronave, com destaque para a máxima 
+velocidade de vento lateral demonstrada. 
+O toque na pista ocorreu instantes após alinhar a aeronave para o toque, momento 
+em que descreveu ter percebido um súbito ganho de altura, ao qual reagiu imprimindo uma 
+arfagem negativa (manche a picar), com o intuito de retornar ao solo. 
+Nessa tentativa, ocorreu o toque do trem de nariz, seguido do trem de pouso principal, 
+sucedendo-se novo ganho de altura e outros dois novos toques com as mesmas 
+características, até o colapso da perna do trem de nariz. 
+A aeronave percorreu a pista de terra por cerca de 42 metros até a sua parada total. 
+O PIC realizou os procedimentos de corte do motor e abandono da aeronave conforme 
+checklist e não houve impedimento para a sua evacuação. Também não houve princípio de 
+incêndio.  
+As hastes de fixação e conexão da perna do trem de nariz com a aeronave estavam 
+fraturadas (Figura 6). A partir de inspeção visual realizada, não foram identificados indícios 
+de pré-condições que pudessem ter contribuído para a falha estrutural.
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+7 de 12 
+ 
+Figura 6 – Danos nas hastes de conexão da perna do trem de nariz com a aeronave. 
+A Figura 7 apresenta a sequência dos eventos durante a segunda execução de TGL 
+em SDTB. 
+ 
+Figura 7 – Sequência de eventos da ocorrência. 
+1.7. Informações adicionais 
+O Aeródromo SDTB era público e operava sob Visual Flight Rules (VFR – regras de 
+voo visual), em período diurno. Possuía cabeceiras 02/20, com pista de terra de 1.057 m 
+de comprimento por 30 m de largura e altitude de 2.615 ft. 
+Não dispunha de Aerodrome Flight Information Service (AFIS – serviço de informação 
+de voo em aeródromo) nem de serviço de informação meteorológica. 
+Sobre a posição e características da biruta de SDTB, cabe citar o que requeria a 
+Subparte D – Auxílios Visuais para Navegação do Regulamento Brasileiro de Aviação Civil 
+nº 154, Emenda 07, que dispunha sobre as regras a serem adotadas no projeto de 
+aeródromos públicos, em sua seção 154.301:
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+8 de 12 
+154.301 Indicadores e dispositivos de sinalização 
+(a) Indicadores de direção de vento 
+(1) Aplicação 
+Um aeródromo deve estar equipado com, no mínimo, um indicador de direção de 
+vento. 
+(2) Localização  
+Um indicador de direção de vento deve estar localizado de forma a ser visível para 
+uma aeronave em voo ou na área de movimento e de modo que possa estar livre 
+de efeitos de distúrbios de ar causados por objetos nas redondezas. 
+Verificou-se que a biruta se encontrava em altura inferior às árvores próximas, que 
+dificultavam a sua visualização em diversos setores do aeródromo, além de afetarem a 
+indicação de vento em determinadas direções. 
+Das ocorrências registradas no Estado brasileiro com a aeronave C152 nos últimos 
+10 anos, notou-se a predominância de eventos dessa natureza nas fases de pouso e corrida 
+após o pouso (Figura 8). 
+ 
+Figura 8 – Fases de voo das ocorrências com aeronaves C152 nos últimos 10 anos. 
+Fonte: Painel SIPAER. 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e MLTE, 
+bem como seu CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, 
+portanto, qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+Durante o segundo tráfego para TGL em SDTB, o PIC relatou ter percebido que a 
+ação do vento desviava a aeronave de sua trajetória, ao que decidiu prolongar a perna do 
+vento, com o objetivo de ter mais tempo hábil para correções. 
+Verificou-se que a condição do vento indicado pela biruta pode ter sido obstruída pela 
+vegetação local, impedindo a sua visualização e impossibilitado a opção por uma mudança 
+de pista, o que pode ter contribuído para a ocorrência em tela. 
+Visto que a biruta se encontrava em altura inferior às árvores próximas e que 
+dificultavam a sua visualização em diversos setores do aeródromo, além de afetarem a 
+indicação de vento em determinadas direções, constatou-se inadequação da infraestrutura 
+do aeródromo frente ao que dispunha os requisitos citados. Esse fato pode ter contribuído 
+para que o piloto tenha utilizado um auxílio não aeronáutico, o que prejudicou a qualidade 
+da sua seleção de cabeceira e decisão de prosseguir no pouso. 
+Conforme os dados coletados, é possível que o vento predominante no aeródromo 
+tornasse a operação em SDTB acima dos limites demonstrados para a aeronave. Contudo, 
+provavelmente, as condições em SDTB, durante a preparação para o voo, não tenham sido 
+plenamente observadas, o que pode ter propiciado a situação vivenciada no acidente.
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+9 de 12 
+Durante a execução da aproximação final, que foi mais longa que de hábito, o PIC 
+relatou ter realizado diversas correções de vento, aplicando as técnicas aprendidas em 
+voos anteriores. O toque na pista ocorreu instantes após alinhar a aeronave para o toque, 
+momento em que descreveu ter percebido um súbito ganho de altura, ao qual reagiu 
+imprimindo uma arfagem negativa (manche a picar), com o intuito de retornar ao solo. 
+Essa condição de empurrar os comandos para levá-la ao pouso, ocasionou a entrada 
+em porpoising, demonstrando inadequação no uso dos comandos, bem como a escolha de 
+uma alternativa de ação inapropriada. Nessa tentativa, ocorreu o toque do trem de nariz, 
+seguido do trem de pouso principal, sucedendo-se novo ganho de altura e outros dois novos 
+toques com as mesmas características, até o colapso da perna do trem de nariz. 
+Notou-se, contudo, que a capacidade de percepção do fenômeno de porpoising e 
+execução dos procedimentos adequados para sanar a situação depende, em grande 
+medida, da experiência e do grau de proficiência do tripulante na operação da aeronave. 
+Por se tratar de um piloto recém-habilitado como PC, a percepção poderia ter sido facilitada 
+apenas pela abordagem sistemática do conteúdo em instruções, não lhe sendo ofertado o 
+conhecimento necessário para lidar com a situação vivenciada. 
+Assim, a capacidade do PIC de perceber os estímulos ambientais e de interpretar 
+adequadamente os seus significados foi influenciada por sua experiência e conhecimento 
+previamente adquiridos, o que prejudicou a sua compreensão a respeito do que foi 
+percebido, bem como a projeção de seu status em um futuro próximo, levando a uma 
+tomada de decisão inadequada para aquela situação. 
+Apesar de o PIC já ter realizado o voo solo em outras ocasiões e estar familiarizado 
+com o Aeródromo SDTB, ele estava habituado a pousar na pista 02, o que relatou ser uma 
+prática comum do Aeroclube, tanto pela facilidade de regresso à SBBP após os toques e 
+arremetidas quanto pela existência de obstáculos na projeção da pista 20. 
+Por essa razão, considerando as condições de vento registradas em SBBP, no horário 
+da ocorrência, bem como o relato do PIC de que havia forte vento de través durante o 
+tráfego, é possível que isso tenha dificultado o controle da aeronave e propiciado a entrada 
+na condição de porpoising, que foi amplificada pela inadequada aplicação dos comandos. 
+Analisando-se as fichas de avaliação recebidas pelo PIC nos voos que precederam o 
+da ocorrência, não havia menções a eventuais dificuldades de pouso, relatando-se “bom 
+pouso” no voo ocorrido em 01MAIO2023, como destaca a Figura 9. 
+ 
+Figura 9 – Última ficha de avaliação recebida pelo PIC antes do voo da ocorrência.
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+10 de 12 
+Contudo, o intervalo entre aquele voo e o da ocorrência pode ter contribuído para 
+eventual redução da proficiência do piloto, ainda que estivesse no último dia do prazo 
+estabelecido pelo CIAC do Aeroclube para realizar novo voo solo. 
+Nesse ponto, cabe pontuar a hipótese de que o instrutor tenha concordado com a 
+realização de TGL em SDTB por considerar que o PIC já possuía a experiência necessária 
+para isso, mas as condições limítrofes de vento tenham sido minimizadas por se tratar do 
+último dia do prazo para que fosse realizado o voo solo. 
+Ao considerar o planejamento da missão, as variações de vento em SBBP já sugeriam 
+uma possível utilização da cabeceira 20 de SDTB, uma vez que havia componente de 
+cauda na cabeceira 02.  
+A utilização da “Bandeira Nacional” do supermercado para tomar essa decisão, 
+contudo, mostrou-se inadequada por não se tratar de instrumento aeronáutico, não 
+dispondo de calibração ou rigores de uma biruta, por exemplo, evidenciando inadequado 
+julgamento de pilotagem, bem como uma atitude de improvisação por parte do PIC. 
+Cabe ressaltar que a ausência de conteúdos que alertassem os pilotos quanto aos 
+perigos de porpoising ou bounced landing e de ações corretivas a serem adotadas em tais 
+situações indicaram uma inadequação nos manuais e documentos operacionais do CIAC, 
+o que pode ter contribuído para a ocorrência. 
+Além disso, o fato de o MGSO não abordar os riscos atrelados ao fenômeno de 
+porpoising seguido da quebra do trem de pouso auxiliar em aeronaves com trem de pouso 
+triciclo, assim como a ausência de programas ou medidas de mitigação relacionadas a esse 
+risco, refletiu uma ineficiência no delineamento de procedimentos organizacionais 
+importantes à manutenção da segurança operacional, que também pode ter contribuído 
+para o desfecho dessa ocorrência. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações de MNTE e MLTE vigentes; 
+c) o piloto estava qualificado no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas no 
+que se refere aos registros de manutenção; 
+g) não havia rubrica do responsável técnico nos controles mensais de utilização (Parte 
+I) das cadernetas no ano de 2023; 
+h) o conteúdo relacionado com as situações anormais de pouso, como bounced landing 
+e porpoising não fazia parte dos manuais e programas de instrução do CIAC; 
+i) as condições meteorológicas eram favoráveis ao voo visual; 
+j) o plano de voo contemplava uma operação de SBBP para SBBP, com toques e 
+arremetidas em SDTB; 
+k) o METAR de SBBP, distante 9 NM do local da ocorrência, registrava vento variando 
+entre 90º e 180º graus, com intensidade de 11 kt; 
+l) o limite de vento cruzado demonstrado pelo fabricante para a aeronave era de 12 kt; 
+m) a cabeceira selecionada para os TGL em SDTB foi a 02;
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+11 de 12 
+n) o piloto realizou um TGL em SDTB com êxito e prosseguiu para nova execução; 
+o) durante o segundo tráfego, o PIC prolongou a perna do vento para efetuar correções 
+de deriva; 
+p) ao realizar o segundo procedimento de toque e arremetida, a aeronave ganhou altura 
+e retornou ao solo de modo consecutivo, até o colapso do trem de pouso auxiliar; 
+q) a aeronave teve danos substanciais; e 
+r) o piloto saiu ileso. 
+3.2 Fatores Contribuintes 
+- Aplicação dos comandos – contribuiu; 
+- Atitude – contribuiu; 
+- Infraestrutura aeroportuária – indeterminado; 
+- Instrução – indeterminado; 
+- Julgamento de pilotagem – contribuiu; 
+- Percepção – contribuiu; 
+- Planejamento do voo – contribuiu; 
+- Pouca experiência do piloto – indeterminado;  
+- Processo decisório – contribuiu; 
+- Processos organizacionais – indeterminado; e 
+- Sistemas de apoio – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-092/CENIPA/2023 – 01  
+ 
+ 
+ 
+                   Emitida em: 05/10/2026 
+Divulgar os ensinamentos colhidos na presente investigação aos Centros de Instrução de 
+Aviação Civil (CIAC), com a finalidade de alertar quanto aos perigos relacionados à 
+operação de alunos solo em condições limítrofes de vento, bem como ao perigo da entrada 
+em porpoising e possíveis medidas de recuperação. 
+A-092/CENIPA/2023 – 02  
+ 
+ 
+ 
+                    Emitida em: 05/10/2026 
+Atuar junto ao Centro de Instrução de Aviação Civil (CIAC) do Aeroclube de Bragança 
+Paulista, no sentido de garantir a adequação de seus programas de instrução, com ênfase 
+na inclusão de temas relacionadas à aproximação estabilizada, condições anormais 
+durante o pouso e medidas de recuperação.
+
+A-092/CENIPA/2023 
+ 
+PP-CLR 
+30MAI2023 
+ 
+12 de 12 
+A-092/CENIPA/2023 – 03  
+ 
+ 
+ 
+                    Emitida em: 05/10/2026 
+Atuar junto ao operador do Aeródromo de Atibaia (SDTB), no sentido de que sejam 
+adotadas as medidas necessárias para a melhoria das condições de visualização da biruta, 
+notadamente no que se refere a obstáculos que interferem no campo visual, de modo a 
+garantir a segurança das operações aéreas naquele aeródromo. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 5 de outubro de 2026.

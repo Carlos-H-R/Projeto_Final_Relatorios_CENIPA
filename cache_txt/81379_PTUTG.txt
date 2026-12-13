@@ -1,0 +1,345 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+13MAR2023 
+- 
+13:30 (UTC) 
+ 
+SERIPA VI 
+ 
+A-044/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FAZENDA PERDIZES II 
+ 
+PORTO DOS GAÚCHOS 
+ 
+MT 
+ 
+11°30’42”S 
+056°38’15”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-UTG 
+ 
+NEIVA 
+ 
+EMB-202A 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+AEROSAFRA AVIACÃO AGRÍCOLA LTDA. 
+ 
+SAE-AG 
+ 
+AGRÍCOLA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+1 
+- 
+1 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-044/CENIPA/2023 
+ 
+PT-UTG 
+13MAR2023 
+ 
+2 de 8 
+1.1. Histórico do voo 
+A aeronave decolou da área de pouso para uso aeroagrícola da Fazenda Perdizes II, 
+município de Porto dos Gaúchos, MT, por volta das 13h20min (UTC), a fim de realizar 
+aplicação de defensivos agrícolas, com um piloto a bordo. 
+Próximo ao término da segunda passagem, ocorreu a perda de potência do motor, o 
+que ocasionou o pouso forçado em região de mata. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação do motor. 
+ 
+Figura 1 – Aeronave após a parada final. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM). Ele estava com as habilitações de Avião Monomotor Terrestre (MNTE) e 
+Piloto Agrícola – Avião (PAGA) vigentes. O seu Certificado Médico Aeronáutico (CMA) 
+estava vigente. 
+Não foi possível acessar a Caderneta Individual de Voo (CIV) física do piloto. A sua 
+CIV digital registrava um total de 1.056 horas e 13 minutos, sendo 94 horas e 25 minutos 
+na aeronave desta ocorrência.  
+Foi verificado que, nos últimos 4 meses, com exceção de um voo de exame de 
+proficiência para revalidar sua habilitação PAGA, os demais voos foram realizados na 
+aeronave da ocorrência, em operação SAE, totalizando 91 horas e 18 minutos no período. 
+Após a checagem das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-UTG era um EMB-202A, de Serial Number (SN – número de série) 
+20001001, fabricada pela Indústria Aeronáutica Neiva, em 2005, e estava inscrita na 
+Categoria de Registro Privada Serviço Aéreo Especializado Público-Aeroagrícola (SAE- 
+AG). 
+Ela estava com o Certificado de Verificação de Aeronavegabilidade (CVA) válido e 
+operava dentro dos limites de peso e balanceamento.
+
+A-044/CENIPA/2023 
+ 
+PT-UTG 
+13MAR2023 
+ 
+3 de 8 
+As cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 22JAN2023, por 
+pessoal habilitado, estando com 2.999 horas voadas após a inspeção. 
+A última inspeção maior realizada no motor foi uma Revisão Geral, quando este 
+possuía 2.693,6 horas, em 01SET2020, na Organização de Manutenção (OM) Globo 
+Master Manutenção de Aeronaves Ltda., a qual era homologada para manutenção em 
+motores IO-540-K1J5. 
+O motor que equipava a aeronave era um Lycoming IO-540-K1J5, de SN L-30067-
+48A, e foi convertido para etanol em 21MAR2005 pela EMBRAER S.A., sob licença da 
+indústria aeronáutica Neiva Ltda. para uso com etanol, de acordo com o CHST 2004S10-
+01. 
+1.4. Exames, testes e pesquisas 
+Foi feita a coleta de combustível no reservatório do último abastecimento, na sede da 
+fazenda, e também realizada análise de motor para verificação das condições das partes 
+internas, assim como de possíveis fatores que possam ter contribuído para a perda de 
+potência. 
+Na análise do combustível, foi verificado que o Potencial Hidrogeniônico (pH) estava 
+com valores abaixo da faixa de tolerância, o que representa uma mistura mais ácida do que 
+o previsto.  
+Essa situação pode levar a um desgaste excessivo ou precoce de materiais e 
+componentes da bomba de combustível e bicos injetores, porém esse desgaste é resultado 
+de um processo cumulativo não devendo ser atribuído unicamente ao uso de um lote 
+específico, mas de todo um histórico de abastecimentos anteriores. 
+ 
+Figura 2 – Tabela de análise do combustível. 
+Durante a investigação realizada no motor que equipava a aeronave, foram verificadas 
+as seguintes discrepâncias nos componentes: indícios de corrosão ou lubrificação 
+deficitária no eixo de acionamento das válvulas e nos tuchos e balancins, desgaste na parte 
+interna do balancim, indícios de roçamento e sobretemperatura nos pistões 1,3 e 5 e 
+indícios de desgastes e trincas na parte interna das buchas das bielas.
+
+A-044/CENIPA/2023 
+ 
+PT-UTG 
+13MAR2023 
+ 
+4 de 8 
+ 
+Figura 3 – Eixo de acionamento das válvulas do motor. 
+ 
+Figura 4 – Eixo de acionamento das válvulas do motor.
+
+A-044/CENIPA/2023 
+ 
+PT-UTG 
+13MAR2023 
+ 
+5 de 8 
+ 
+Figura 5 – Tuchos de acionamento das válvulas do motor, destacados os sinais de 
+corrosão. 
+ 
+Figura 6 – Balancim do motor. 
+ 
+Figura 7 – Vista lateral dos cilindros 1,3 e 5.
+
+A-044/CENIPA/2023 
+ 
+PT-UTG 
+13MAR2023 
+ 
+6 de 8 
+ 
+Figura 8 – Vista detalhada das bielas do motor. 
+1.5. Informações adicionais 
+Tratava-se de um voo para aplicação de defensivos agrícolas conduzido conforme o 
+Regulamento Brasileiro da Aviação Civil (RBAC) 137, Emenda nº 04, que estabelecia a 
+Certificação e Requisitos Operacionais: Operações Aeroagrícolas. 
+Durante a investigação realizada no motor, foi verificado que o mesmo foi entregue 
+pelo operador com alguns acessórios removidos: magnetos, bomba mecânica de 
+combustível, servo injetor e válvula distribuidora de combustível.  
+Constatou-se, também, que os magnetos e a bomba mecânica de combustível 
+entregues pelo operador não coincidiam com os escriturados em documentação do motor, 
+o que inviabilizou a verificação integral do sistema de combustível. Assim, não foi possível 
+verificar se havia corrosão e/ou desgaste que poderiam ter sido causados pelo fato de o 
+combustível utilizado não estar em conformidade com o previsto. 
+2. ANÁLISE 
+O piloto possuía licença de PCM e estava com as habilitações de MNTE e PAGA, bem 
+como seu CMA, vigentes. O PIC atendia aos requisitos regulamentares, estando, portanto, 
+qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+O abastecimento da aeronave era realizado com etanol, proveniente de reservatório 
+da própria fazenda, utilizado como combustível autorizado conforme modificação certificada 
+do motor. Conforme análise do combustível, foi verificada possível adulteração, o que o 
+tornava mais ácido do que o normal, evidenciado por pH inferior à faixa de tolerância. Essa 
+situação poderia levar a desgaste de mangueiras e até mesmo a entupimento das mesmas.  
+Devido ao fato de os acessórios terem sido removidos e entregues separadamente 
+para avaliação, não foi possível verificar a existência de mais fatores que tenham 
+contribuído para o mau funcionamento do motor. 
+Na análise do motor, foram verificados indícios de lubrificação deficiente, com marcas 
+de desgaste e abrasão em componentes internos críticos, como tuchos, balancins e eixo 
+de comando de válvulas. Esses danos estavam associados a não conformidades na 
+manutenção preventiva, sem evidências diretas de correlação com a adulteração do 
+combustível. 
+A corrosão e a lubrificação deficitária indicavam aumento de atrito entre os 
+componentes, causando resistência ao movimento, o que pode ter levado ao 
+funcionamento irregular do sistema de válvulas, afetando a sincronização da abertura e 
+fechamento destas, ocasionando perda de eficiência na queima da mistura ar-combustível 
+e, consequentemente, redução da potência do motor.
+
+A-044/CENIPA/2023 
+ 
+PT-UTG 
+13MAR2023 
+ 
+7 de 8 
+Com o desgaste excessivo do balancim, pode ter ocorrido folga mecânica, resultando 
+em abertura incompleta e/ou atrasada das válvulas, reduzindo a admissão de ar e escape 
+dos gases, impactando diretamente no desempenho do motor. 
+Os indícios de roçamento e sobretemperatura nos pistões poderiam ter acarretado na 
+carbonização do óleo, reduzindo sua capacidade lubrificante e aumentando sobremaneira 
+o atrito.  
+Os danos nos pistões teriam capacidade de ocasionar perda de compressão e queima 
+irregular de combustível, além de possíveis falhas de ignição, ocasionando perda de 
+potência do motor. 
+Conforme relatado pelo PIC, ocorreu a perda de potência do motor entre as 
+aplicações, situação que implicou a necessidade de ser realizado um pouso forçado. 
+Segundo verificações anteriores, os indícios encontrados corroboram o fato narrado, 
+reforçando a falha do motor por deficiente manutenção preventiva do mesmo.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações de MNTE e PAGA vigentes; 
+c) o piloto estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) a análise do combustível coletado no reservatório constatou valores de pH abaixo 
+da faixa de tolerância; 
+i) o motor foi enviado para verificação com componentes desmontados e não 
+compatíveis com o previsto; 
+j) foram verificados indícios de corrosão ou lubrificação deficitária nos componentes 
+do motor; 
+k) o PIC relatou perda de potência no motor e necessidade de realizar um pouso 
+forçado; 
+l) a aeronave teve danos substanciais; e 
+m) o piloto sofreu lesões leves. 
+3.2 Fatores Contribuintes 
+- Manutenção da aeronave – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar.
+
+A-044/CENIPA/2023
+PT-UTG
+13MAR2023
+Em 14 de outubro de 2026.
+SIPaer
+0)
+0
+8 de 8
+KoMEM
+9
+8

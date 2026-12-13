@@ -1,0 +1,571 @@
+FORMRF 0125 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-142/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-ADK 
+MODELO: 
+A188B 
+DATA: 
+08DEZ2022
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+2 de 15 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+3 de 15 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-ADK, modelo 
+A188B, ocorrido em 08DEZ2022, tipificado como “[SCF-PP] Falha ou mau funcionamento 
+do motor e [RE] Excursão de pista”. 
+Durante a corrida de decolagem, ocorreu o colapso do grupo motopropulsor, afetando 
+a controlabilidade da aeronave, a qual parou na borda direita da área de pouso. 
+A aeronave teve danos substanciais. 
+O piloto saiu ileso.  
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação da aeronave.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+4 de 15 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 6 
+1.2. Lesões às pessoas. ....................................................................................................... 6 
+1.3. Danos à aeronave. ........................................................................................................ 6 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 7 
+1.5.2. Formação. ................................................................................................................ 7 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ........................................................................................ 8 
+1.8. Auxílios à navegação. ................................................................................................... 8 
+1.9. Comunicações. .............................................................................................................. 8 
+1.10. Informações acerca do aeródromo. ............................................................................. 8 
+1.11. Gravadores de voo. ..................................................................................................... 8 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 9 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................... 9 
+1.13.1. Aspectos médicos. .................................................................................................. 9 
+1.13.2. Informações ergonômicas....................................................................................... 9 
+1.13.3. Aspectos Psicológicos. ........................................................................................... 9 
+1.14. Informações acerca de fogo. ....................................................................................... 9 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ..................... 9 
+1.16. Exames, testes e pesquisas. ....................................................................................... 9 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 12 
+1.18. Informações operacionais. ........................................................................................ 12 
+1.19. Informações adicionais. ............................................................................................. 13 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 13 
+3.1. Fatos. .......................................................................................................................... 14 
+3.2. Fatores contribuintes. .................................................................................................. 15
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+5 de 15 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ANAC 
+Agência Nacional de Aviação Civil 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+CIV 
+Caderneta Individual de Voo 
+CMA 
+Certificado Médico Aeronáutico 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+IAE 
+Instituto de Aeronáutica e Espaço 
+INMET 
+Instituto Nacional de Meteorologia 
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de aeródromo 
+MNTE 
+Habilitação de Avião Monomotor Terrestre 
+NTSB 
+National Transportation Safety Board  
+OM 
+Organização de Manutenção 
+PAGA 
+Habilitação de Piloto Agrícola – Avião 
+PCM 
+Licença de Piloto Comercial – Avião 
+PN 
+Part Number – número de peça 
+PPR 
+Licença de Piloto Privado – Avião 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+REDEMET 
+Rede de Meteorologia do Comando da Aeronáutica 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SAE-AG 
+Categoria de Registro de Serviço Aéreo Especializado Público – 
+Aeroagrícola 
+SERIPA VI 
+Sexto Serviço Regional de Investigação e Prevenção de Acidentes 
+Aeronáuticos 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+TSN 
+Time Since New – tempo desde novo 
+TSO 
+Time Since Overhaul – tempo desde revisão geral 
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+6 de 15 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    A188B 
+Operador: 
+Matrícula: PR-ADK 
+Aero Agrícola Rio Verde Ltda. – ME 
+Fabricante:  Cessna Aircraft 
+Ocorrência 
+Data/hora: 08DEZ2022 - 21:30 (UTC) 
+Tipo(s):  
+Local:  Fazenda Amauri 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+[RE] Excursão de pista   
+Lat. 18°24’28”S 
+Long. 049°57’26”W 
+Município - UF: Inaciolândia – GO 
+1.1. Histórico do voo. 
+A aeronave estava decolando da área de pouso para uso aeroagrícola da Fazenda 
+Amauri, Inaciolândia, GO, por volta das 21h30min (UTC), a fim de realizar um voo de 
+aplicação de defensivos agrícolas, com um piloto a bordo.  
+Durante a corrida de decolagem, ocorreu o colapso do grupo motopropulsor, afetando 
+a controlabilidade da aeronave, a qual parou na borda direita da área de pouso. 
+ 
+Figura 1 – Aeronave após a parada total. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+1 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais, incluindo a separação completa do grupo 
+motopropulsor da fuselagem. 
+A seção frontal e inferior da fuselagem apresentou deformações significativas. 
+O trem de pouso colapsou, resultando no desprendimento do conjunto esquerdo.  
+Uma das pás da hélice se desprendeu. 
+A nacele e o cone de cauda permaneceram íntegros. 
+1.4. Outros danos. 
+Não houve.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+7 de 15 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+1.249:50 
+Totais, nos últimos 30 dias 
+46:10 
+Totais, nas últimas 24 horas 
+10:16 
+Neste modelo de aeronave 
+525:49 
+Neste modelo, nos últimos 30 dias 
+46:10 
+Neste modelo, nas últimas 24 horas 
+10:16 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) do piloto. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avi o (PPR) no Aeroclube de Carazinho, RS, em 2014.  
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial – Avião (PCM) e estava com as 
+habilitações de Avião Monomotor Terrestre (MNTE) e de Piloto Agrícola – Avião (PAGA) 
+vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV eletrônica indicaram que o piloto operava a aeronave A188B, de 
+matrícula PR-ADK, desde janeiro de 2020. O PIC acumulou um total de 1.249 horas e 50 
+minutos, sendo 782 horas e 50 minutos como piloto agrícola. 
+A maior parte do seu histórico operacional se desenvolveu trabalhando na aviação 
+agrícola, concentrando os voos nos modelos A-188B, EMB-201 e EMB-202 Ipanema. 
+O piloto possuía experiência no tipo de voo, tendo acumulado 53 horas e 40 minutos 
+nos últimos 90 dias anteriores à ocorrência. 
+Após a análise das evidências, foi verificado que o piloto atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.5.5. Validade da inspeção de saúde. 
+O piloto estava com o Certificado Médico Aeronáutico (CMA) em vigor. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 1880237T, foi fabricada pela 
+Cessna Aircraft, em 1975, e estava inscrita na Categoria de Registro de Serviço Aéreo 
+Especializado Público – Aeroagrícola (SAE-AG). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. As 
+cadernetas de célula, motor e hélice estavam com as escriturações atualizadas. 
+A última inspeção mais abrangente da aeronave, do tipo “200 horas”, executada na 
+mesma época do processo para a revalidação de CVA, foi realizada em 19NOV2022 pela 
+Organização de Manutenção (OM) Conte Aero, em Rio Verde, MT, estando com 47 horas 
+e 24 minutos voados após a inspeção. 
+No que se refere ao grupo propulsor, aeronave estava equipada com uma hélice do 
+tipo bipá de rotação constante, fabricada pela McCauley Propeller Systems, com Part 
+Number (PN – número de peça) B2A34C205-C e SN 961380.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+8 de 15 
+Esse conjunto acumulava 2.308 horas e 48 minutos de Time Since New (TSN – tempo 
+desde novo) e 217 horas e 42 minutos de Time Since Overhaul (TSO – tempo desde revisão 
+geral). Essa revisão foi conduzida entre 08MAIO2020 e 02JUL2020, pela OM Gyn Prop 
+Shop. Na ocasião, ambas as pás foram substituídas por novas, e o cubo da hélice foi 
+submetido a inspeções visuais e a ensaios não destrutivos do tipo líquido penetrante, sem 
+identificação de trincas ou danos relevantes. 
+Após a revisão, o conjunto foi considerado apto para retorno ao serviço, conforme os 
+critérios estabelecidos pelo fabricante no Series C200 Propeller Overhaul Manual 
+(MPC200). Os registros posteriores à revisão indicavam apenas a realização de inspeções 
+regulares de rotina, sem intervenções significativas no conjunto de hélice, até o momento 
+da ocorrência. 
+1.7. Informações meteorológicas. 
+A Fazenda Amauri não dispunha de estação meteorológica local. 
+A imagem de satélite realçada mais próxima ao horário do evento não indicava a 
+presença de formações meteorológicas significativas na região da ocorrência (Figura 2). 
+ 
+Figura 2 – Imagem satélite realçada da região às 21h40min (UTC). 
+Fonte: https://www.redemet.aer.mil.br 
+Conforme os relatos colhidos, as condições meteorológicas, no momento da 
+ocorrência, estavam acima das mínimas para a realização da operação sob as regras do 
+tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar. 
+1.10. Informações acerca do aeródromo. 
+A área de pouso para uso aeroagrícola era de terra, possuía dimensões aproximadas 
+de 900 m x 22 m e estava orientada no sentido 04/22. A altitude aproximada do campo era 
+de 1.549 ft. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+9 de 15 
+1.12. Informações acerca do impacto e dos destroços. 
+De acordo com as evidências físicas do local do impacto, a aeronave permaneceu em 
+solo durante toda a ocorrência, sendo o impacto caracterizado pela interrupção da corrida 
+de decolagem na área de pouso para uso aeroagrícola da Fazenda Amauri.  
+O grupo motopropulsor se separou da estrutura primária da aeronave, sendo 
+localizado à frente da seção de nariz. A hélice apresentava uma pá destacada do cubo, 
+encontrada a curta distância do motor. A região de fixação do motor apresentava evidências 
+de ruptura estrutural por sobrecarga. 
+A seção inferior-frontal da fuselagem apresentava deformações severas, compatíveis 
+com compressão longitudinal. O trem de pouso principal colapsou, com desprendimento 
+completo do conjunto esquerdo. 
+As asas permaneceram fixadas à fuselagem, sem sinais de separação ou ruptura nas 
+conexões estruturais. A nacele e o cone de cauda encontravam-se íntegros, sem evidência 
+de danos ou deformações externas. 
+Os destroços estavam concentrados na área de parada final da aeronave, não sendo 
+identificada dispersão longitudinal significativa. Não foram observados sinais de incêndio, 
+explosão ou derramamento substancial de fluidos operacionais. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+O motor Continental, modelo IO-520-D (26), SN 1006666, que equipava a aeronave 
+PR-ADK, foi submetido à análise técnica, e os procedimentos foram conduzidos pela 
+Comissão de Investigação SIPAER. 
+Nas instalações de uma OM certificada no modelo da aeronave, a análise técnica 
+incluiu inspeções visuais, testes funcionais e desmontagem parcial dos sistemas de ignição, 
+alimentação de combustível, lubrificação e seção da hélice.  
+As evidências coletadas durante a desmontagem do motor indicaram que o propulsor 
+operava em regime de potência no momento da ocorrência, apresentando características 
+compatíveis com funcionamento normal. Foi verificada a compressão uniforme em todos os 
+cilindros, ausência de resíduos metálicos no elemento filtrante do óleo lubrificante e aspecto 
+regular das velas de ignição, sem sinais de carbonização anormal. 
+Os magnetos foram submetidos a testes em bancada e demonstraram funcionamento 
+satisfatório em todas as saídas. As conexões dos tubos capilares do sistema de 
+combustível estavam devidamente torqueadas e livres de obstruções.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+10 de 15 
+Adicionalmente, uma das pás da hélice exibia marcas de abrasão e dobramento 
+voltado para a frente, indicando que o conjunto hélice-motor desenvolvia potência no 
+momento do contato com o solo.  
+Durante a inspeção do grupo motopropulsor, foi observada a ruptura do cubo da 
+hélice, acompanhada do desprendimento de uma das pás. Essa condição resultou num 
+desbalanceamento acentuado do conjunto e na fratura do eixo de manivelas na região do 
+flange de acoplamento com a hélice. 
+A superfície de fratura apresentava característica inclinada em, aproximadamente, 
+45°, compatível com esforços de torção, provavelmente, ocasionados pelo choque da pá 
+remanescente contra o solo (Figura 3). 
+ 
+Figura 3 – Vista das trincas sobre a superfície externa do eixo, indicando ruptura a 45°. 
+O cubo da hélice foi encaminhado ao laboratório de materiais para exame 
+metalográfico complementar (Figura 4).  
+ 
+Figura 4 – Vista geral da ruptura encontrada no cubo da hélice.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+11 de 15 
+A análise da superfície da fratura indicou características típicas de fadiga, com 
+evidências de origem em uma mossa localizada na face interna do cubo, possivelmente 
+decorrente de impacto físico (Figura 5). 
+ 
+Figura 5 – Fotografia (A): vista geral da superfície de fratura. Foto estereografia (B): 
+detalhe do início da fratura, observa-se uma mossa (seta). 
+A morfologia da fratura indicava propagação progressiva a partir do ponto de origem, 
+com formação de marcas de praia (beach marks) até o ponto de ruptura completa (Figura 
+6).
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+12 de 15 
+ 
+Figura 6 - Fotografia (A): visão geral da superfície de fratura. Foto estereografia (B): 
+detalhe da superfície de fratura, observa-se marcas de praia, indicativas de falha pelo 
+mecanismo de fadiga. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+Tratava-se de voo conduzido sob os requisitos do Regulamento Brasileiro da Aviação 
+Civil (RBAC) 137. A aeronave estava dentro dos limites de peso e balanceamento. 
+De acordo com as declarações do piloto, o voo previsto consistia na aplicação de 
+defensivos agrícolas, com decolagem e pouso programados na área de pouso para uso 
+aeroagrícola da Fazenda Amauri, localizada no município de Inaciolândia, GO.
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+13 de 15 
+A área de operação não era pavimentada, sem balizamento luminoso, equipamentos 
+de auxílio visual ou recursos de infraestrutura aeroportuária adicional. 
+Segundo o relato do PIC, durante a corrida de decolagem, após a elevação da cauda 
+e em fase de aceleração para a sustentação, ele percebeu um comportamento anormal da 
+aeronave.  
+Em seguida, ele observou o contato da hélice com o solo e a perda de alinhamento 
+direcional. Houve a interrupção da decolagem, resultando em saída lateral da faixa e em 
+uma trajetória fora do eixo, com a aeronave percorrendo cerca de 100 metros até parar na 
+borda direita dessa área de pouso. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo aeroagrícola para aplicação de defensivos. O piloto estava com 
+suas habilitações e CMA vigentes, era qualificado, possuía experiência no tipo de operação 
+e não foram verificadas evidências de ordem fisiológica, psicológica ou de incapacitação 
+que tenham afetado o seu desempenho.  
+O relato prestado pelo PIC coincidiu com as evidências observadas no local, quanto 
+à existência de anormalidade durante a corrida de decolagem, seguida por perda de 
+alinhamento direcional e interrupção do procedimento.  
+A área de pouso para uso aeroagrícola apresentava dimensões compatíveis com o 
+tipo de aeronave e operação. As condições meteorológicas, no momento da ocorrência, 
+estavam acima das mínimas para a operação proposta, e não foram reportados fatores 
+ambientais adversos. 
+Não foram identificados obstáculos na faixa de pista ou em sua área de escape que 
+tivessem interferido na trajetória da aeronave.  
+A aeronave estava com a documentação técnica em conformidade, incluindo o CVA 
+e os registros de manutenção. A última inspeção de “200 horas” havia sido realizada dentro 
+do prazo regulamentar e não constavam pendências no histórico técnico. 
+A análise dos sistemas do grupo motopropulsor permitiu evidenciar compressões 
+uniformes nos cilindros, ausência de limalhas no elemento filtrante do óleo, velas com 
+aspecto funcional e magnetos com funcionamento regular em bancada. Os injetores e 
+conexões de combustível não apresentavam obstruções. 
+A falha foi caracterizada pela ruptura do cubo da hélice, com o desprendimento de 
+uma das pás e posterior separação do grupo motopropulsor da célula. A análise 
+metalográfica da superfície de fratura do cubo da hélice identificou características típicas 
+de falha por fadiga, com origem em uma mossa localizada na parte interna do componente, 
+a qual atuou como ponto de concentração de tensões mecânicas. 
+O desprendimento da pá ocasionou desbalanceamento severo do conjunto 
+motopropulsor. A fratura do eixo de manivelas ocorreu na região do flange de acoplamento, 
+com padrão de ruptura a 45°, característico de falha por torção. 
+A porção interna do cubo era acessível apenas mediante desmontagem do conjunto, 
+como substituição de pás. Assim, a presença da mossa interna sugeriu dano mecânico
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+14 de 15 
+durante a montagem ou desmontagem, durante manuseio inadequado com ferramentas 
+impróprias ou durante transporte e armazenamento do componente.  
+No momento da ocorrência, a hélice McCauley, modelo B2A34C205-C, SN 961380, 
+do tipo bipá de rotação constante, possuía 2.308 horas e 48 minutos de TSN e 217 horas 
+e 42 minutos de TSO, realizado entre 08MAIO2020 e 02JUL2020. 
+Na ocasião, ambas as pás foram substituídas e o cubo submetido à inspeção visual e 
+ensaio não destrutivo por líquido penetrante, sem registro de trincas ou avarias. O conjunto 
+foi considerado aeronavegável conforme os critérios do manual Series C200 Propeller 
+Overhaul Manual (MPC200). 
+Apesar do histórico regular, não foi possível determinar, com precisão, quando ou 
+como a mossa foi originada. As hipóteses levantadas apontam para dano inadvertido em 
+intervenções de manutenção ou condições inadequadas de manuseio ou transporte. 
+Assim, pôde-se inferir que o evento foi desencadeado por uma falha estrutural 
+progressiva no cubo da hélice, induzida por mecanismo de fadiga com origem em uma 
+mossa localizada na face interna do componente. Esse dano pré-existente, de causa 
+indeterminada, atuou como ponto de concentração de tensões, favorecendo o surgimento 
+e crescimento de uma trinca ao longo dos ciclos operacionais.  
+O desprendimento repentino de uma das pás, durante a aplicação de potência na 
+corrida de decolagem, resultou em desbalanceamento dinâmico acentuado do conjunto 
+motopropulsor. A pá remanescente, segundo o que indicou a análise dos destroços, 
+chocou-se contra o solo, o que excedeu a capacidade estrutural do eixo de manivelas e 
+levou à sua fratura. Essa sequência comprometeu diretamente a capacidade de controle 
+direcional da aeronave, forçando a interrupção da decolagem. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) o piloto estava com o CMA em vigor; 
+b) o piloto estava com as habilitações MNTE e PAGA em vigor; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) a área de pouso para uso aeroagrícola era compatível com o tipo de aeronave; 
+i) durante a corrida de decolagem, ocorreu o colapso do grupo motopropulsor, 
+resultando na parada da aeronave na borda da pista; 
+j) a análise técnica identificou falha estrutural progressiva no cubo da hélice por 
+mecanismo de fadiga, com origem em mossa localizada na parte interna do 
+componente; 
+k) a falha no cubo da hélice provocou o desprendimento de uma pá, resultando em 
+desbalanceamento severo; 
+l) o motor operava em regime de potência no momento do impacto; 
+m) os demais sistemas complementares do motor apresentaram funcionamento normal 
+durante os testes e inspeções;
+
+A-142/CENIPA/2022 
+ 
+PR-ADK 
+08DEZ2022 
+ 
+15 de 15 
+n) a aeronave teve danos substanciais; e 
+o) o piloto saiu ileso. 
+3.2. Fatores contribuintes. 
+- Manutenção da aeronave - indeterminado. 
+Não foram encontradas evidências documentais ou materiais que apontassem falhas 
+procedimentais diretas na manutenção. Entretanto, devido à origem interna da mossa 
+identificada no cubo da hélice, as hipóteses incluem um dano inadvertido ocorrido durante 
+intervenções de manutenção, manuseio inadequado ou transporte impróprio do 
+componente. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 30 de dezembro de 2025.

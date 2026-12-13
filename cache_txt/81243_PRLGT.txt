@@ -1,0 +1,461 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-004/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-LGT 
+MODELO: 
+R22 
+DATA: 
+11JAN2023
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+2 de 12 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas 
+individuais, psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário 
+favorável ao acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de 
+providências de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas 
+desta investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação 
+de perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da 
+Convenção de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do 
+Decreto n º 21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em 
+vista que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por 
+essa razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, 
+além de macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", 
+albergado pela Constituição Federal, pode desencadear o esvaziamento das contribuições 
+voluntárias, fonte de informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+3 de 12 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-LGT, modelo 
+R22, ocorrido em 11JAN2023, tipificado como “[SCF-PP] Falha ou mau funcionamento do 
+motor”. 
+Durante o voo, o Piloto in Command (PIC – piloto em comando) percebeu perda de 
+potência do motor, vindo a realizar um pouso em uma chácara próxima ao aeródromo de 
+decolagem. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões graves e o passageiro lesões leves. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação da aeronave e do motor.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+4 de 12 
+ 
+ÍNDICE 
+1. INFORMAÇÕES FACTUAIS. ......................................................................................... 5 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 6 
+1.6. Informações acerca da aeronave. ................................................................................. 6 
+1.7. Informações meteorológicas. ........................................................................................ 6 
+1.8. Auxílios à navegação. ................................................................................................... 7 
+1.9. Comunicações. .............................................................................................................. 7 
+1.10. Informações acerca do aeródromo. ............................................................................. 7 
+1.11. Gravadores de voo. ..................................................................................................... 7 
+1.12. Informações acerca do impacto e dos destroços. ....................................................... 7 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................... 8 
+1.13.1. Aspectos médicos. .................................................................................................. 8 
+1.13.2. Informações ergonômicas....................................................................................... 8 
+1.13.3. Aspectos Psicológicos. ........................................................................................... 8 
+1.14. Informações acerca de fogo. ....................................................................................... 8 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ..................... 8 
+1.16. Exames, testes e pesquisas. ....................................................................................... 9 
+1.17. Informações organizacionais e de gerenciamento. ..................................................... 9 
+1.18. Informações operacionais. .......................................................................................... 9 
+1.19. Informações adicionais. ............................................................................................. 10 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 10 
+2. ANÁLISE. ..................................................................................................................... 10 
+3. CONCLUSÕES. ............................................................................................................ 11 
+3.1. Fatos. .......................................................................................................................... 11 
+3.2. Fatores contribuintes. .................................................................................................. 12 
+4. RECOMENDAÇÕES DE SEGURANÇA ...................................................................... 12 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. .......................................... 12
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+5 de 12 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    R22 
+Operador: 
+Matrícula: PR-LGT 
+T & T Administracão e Participacões 
+Ltda. 
+Fabricante:  Robinson Helicopter 
+Ocorrência 
+Data/hora: 11JAN2023 – 10:00 (UTC) 
+Tipo(s):  
+Local:  Chácara próxima ao Condomínio 
+Aeronáutico Monte Cristo 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 02º56’22”N 
+Long. 060º43’46”W 
+Município - UF: Boa Vista – RR 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Condomínio Aeronáutico Monte Cristo (SJ3M), 
+Boa Vista, RR, para realizar um voo local, com um piloto e um passageiro a bordo. 
+Durante o voo, o PIC percebeu perda de potência do motor, vindo a realizar um 
+pouso em uma chácara distante 0,3 NM do local de decolagem. 
+ 
+Figura 1 – Vista geral da aeronave no local do acidente. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+1 
+- 
+- 
+Leves 
+- 
+1 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. 
+Houve danos nas pás do rotor principal, a quebra do eixo de transmissão traseiro e a 
+separação do rotor de cauda. 
+A cabine de pilotagem apresentou torção e danos no painel de instrumentos.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+6 de 12 
+1.4. Outros danos. 
+Não houve.  
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+36:05 
+Totais, nos últimos 30 dias 
+desconhecido 
+Totais, nas últimas 24 horas 
+desconhecido 
+Neste modelo de aeronave 
+36:05 
+Neste modelo, nos últimos 30 dias 
+desconhecido 
+Neste modelo, nas últimas 24 horas 
+desconhecido 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do PIC, na qual o último voo registrado foi 
+realizado em 23NOV2021. 
+A Comissão de Investigação SIPAER  não teve acesso ao diário de bordo da 
+aeronave. 
+1.5.2. Formação. 
+O PIC realizou o curso de Piloto Privado – Helicóptero (PPH) em 2021. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía licença de PPH e estava com a habilitação de Helicóptero 
+Monomotor Convencional (HMNC), que incluía o modelo R22, vigente. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Não foi possível verificar se o PIC possuía qualificação para realizar o voo por não 
+ter sido comprovado se ele atendia aos critérios estabelecidos na Seção 61.21, Emenda 
+nº 13, Subparte A, do Regulamento Brasileiro de Aviação Civil (RBAC) nº 61, referente à 
+experiência recente, em razão dos voos realizados nos últimos noventa dias não terem 
+sido registrados. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) em vigor.  
+1.6. Informações acerca da aeronave. 
+A aeronave, Serial Number (SN – número de série) 3960, foi fabricada pela 
+Robinson Helicopter Company em 2005 e estava inscrita na Categoria de Registro de 
+Serviços Aéreos Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava vencido desde 
+abril de 2017. 
+A Comissão de Investigação SIPAER não teve acesso às cadernetas de célula e 
+motor da aeronave, portanto não foi possível verificar a sua última inspeção. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo de Atlas Brasil Cantanhede (SBBV), Boa Vista, RR, distante 6 
+NM do local do acidente traziam as seguintes informações: 
+METAR SBBV 110900Z 09006KT 9999 SCT030 BKN040 BKN100 24/22 Q1013
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+7 de 12 
+METAR SBBV 111000Z 09005KT 9999 SCT030 BKN040 BKN100 23/22 Q1013 
+Conforme as informações obtidas, as condições meteorológicas estavam acima das 
+mínimas para a realização do voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar.   
+1.9. Comunicações. 
+Nada a relatar.  
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+De acordo com as evidências físicas do local do impacto, a aeronave colidiu contra o 
+solo em área de vegetação rasteira. Os destroços foram localizados concentrados (Figura 
+2). 
+ 
+Figura 2 – Disposição dos destroços. 
+As marcas de nacionalidade e de matrícula da aeronave foram encontradas cobertas 
+com tinta preta (Figura 3). 
+ 
+Figura 3 – Marcas de nacionalidade e de matrícula da aeronave cobertas com tinta preta.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+8 de 12 
+No sítio do acidente, havia marcas do primeiro impacto localizadas a cerca de 20 
+metros antes do local da parada final da aeronave (Figura 4). 
+ 
+Figura 4 – Marcas do primeiro impacto da aeronave PR-LGT. 
+O eixo do rotor de cauda se desprendeu do cone de cauda e ficou localizado 
+próximo à aeronave. 
+Logo após o acidente, os destroços foram movimentados sem autorização da 
+Autoridade de Investigação SIPAER, contrariando o artigo 88-N do Código Brasileiro de 
+Aeronáutica (CBA). 
+Art. 88-N. Exceto para efeito de salvar vidas, preservação da segurança das 
+pessoas ou preservação de evidências, nenhuma aeronave acidentada, seus 
+destroços ou coisas que por ela eram transportadas podem ser vasculhados ou 
+removidos, a não ser com a autorização da autoridade de investigação Sipaer, que 
+deterá a guarda dos itens de interesse para a investigação até a sua liberação nos 
+termos desta Lei. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Nada a relatar. 
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após o impacto. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+No local da ocorrência, as equipes dos Bombeiros Militares realizaram os 
+procedimentos de segurança contra incêndio e o resgate das vítimas que ocupavam a 
+aeronave, as quais foram conduzidas até um hospital da região para receberem 
+atendimento médico especializado.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+9 de 12 
+1.16. Exames, testes e pesquisas. 
+Não foi possível realizar quaisquer exames, testes e pesquisas, em função da 
+movimentação da aeronave após a ocorrência, sem autorização da Autoridade de 
+Investigação SIPAER. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+Tratava-se de um voo local conduzido sob os requisitos do RBAC 91 – Requisitos 
+gerais de operação para aeronaves civis. 
+Com relação ao voo realizado, não foi apresentado plano de voo aos órgãos de 
+controle de tráfego aéreo. 
+Sobre o tema, a Aeronautical Information Circular (AIC – circular de informação 
+aeronáutica) nº 16/17, de 04AGO2017, que versava sobre a Mudança nos Critérios de 
+Apresentação de Plano de Voo, publicada pelo Departamento do Controle do Espaço 
+Aéreo (DECEA), vigente na data da ocorrência, tornava compulsória a apresentação de 
+plano de voo em áreas que estivessem sujeitas aos serviços de controle de tráfego aéreo 
+(Figura 5). 
+ 
+Figura 5 – Critérios de obrigatoriedade de apresentação de plano de voo. 
+Fonte: adaptado da AIC nº 16/17, 04AGO2017, DECEA. 
+O voo se deu em espaço aéreo classe D, situado na Área de Controle de Boa Vista 
+(CTR-BV), com o centro localizado em SBBV, com raio de 15 NM, do solo até 3.500 ft 
+(Figura 6). 
+ 
+Figura 6 – CTR Boa Vista. 
+Fonte: adaptado do AISWEB. 
+O espaço aéreo classe D previa comunicação rádio bilateral entre a aeronave e os 
+órgãos de controle de tráfego aéreo, conforme a Aeronautical Information Publication (AIP 
+– informação de publicação aeronáutica) Brasil, do DECEA, que versava sobre os 
+requisitos para utilização do espaço aéreo.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+10 de 12 
+Havia, ainda, as seguintes observações listadas no sistema AISWEB para operação 
+em SJ3M: 
+RMK - REGULAMENTOS LOCAIS DE AERÓDROMO 
+PRB OPS de ACFT WO RDO e WO EQPT transponder. 
+PRB a apresentação de PLN via radiotelefonia (AFIL). 
+CTC compulsório com o APP Boa Vista BFR de iniciar TKOF. 
+Segundo informações coletadas, o pouso forçado foi realizado nas proximidades do 
+aeródromo onde ocorreu a decolagem, após o PIC ter percebido perda de potência do 
+motor, conforme croqui da Figura 7. 
+ 
+Figura 7 – Croqui da ocorrência. 
+Fonte: adaptado do Google Earth. 
+Não foi possível verificar se a aeronave estava dentro dos limites de peso e 
+balanceamento especificados pelo fabricante. 
+1.19. Informações adicionais. 
+De acordo com informações apuradas, a aeronave teria sido vendida dias antes do 
+acidente. Entretanto, na data da ocorrência, constava nos registros da ANAC que ela 
+permanecia sendo de propriedade/operada pela T & T Administração e Participações 
+Ltda. 
+Ao chegar ao local do acidente, a equipe de ação inicial da investigação observou 
+um grupo de pessoas removendo os destroços da aeronave sem prévio contato com a 
+Autoridade de Investigação SIPAER. Um indivíduo, que se identificou como proprietário 
+da aeronave, estava entre o grupo, mas retirou-se do local logo após. 
+No curso da investigação houve dificuldade no estabelecimento de comunicação 
+com o PIC, bem como com o suposto novo proprietário/operador da aeronave. Tal 
+aspecto inviabilizou o aprofundamento da investigação, notadamente quanto à realização 
+de exames, testes e pesquisas. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE.  
+Tratava-se de um voo local conduzido sob os requisitos do RBAC 91.
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+11 de 12 
+A aeronave, com dois ocupantes, decolou de SJ3M para realizar um voo local. Após 
+a decolagem, segundo informações coletadas, o PIC percebeu perda de potência do 
+motor, realizando um pouso em uma chácara a 0,3 NM de distância do aeródromo de 
+partida. 
+O PIC estava com sua habilitação e CMA vigentes. 
+A impossibilidade de comprovar o cumprimento dos critérios de experiência recente 
+do PIC inviabilizou a verificação de sua qualificação para o voo. Tal impedimento decorreu 
+da ausência de registro dos voos realizados nos últimos 90 dias. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+A aeronave estava com o CVA vencido, portanto não se encontrava aeronavegável. 
+O voo se deu em espaço aéreo classe D. Contudo, não foi apresentado plano de 
+voo para a realização do voo em questão, contrariando o estabelecido na AIC nº 16/17, 
+de 04AGO2017. 
+Além disso, não houve comunicação rádio bilateral entre a aeronave e os órgãos de 
+controle de tráfego aéreo, contrariando o disposto no sistema AISWEB, que versava 
+sobre os requisitos para utilização do espaço aéreo. 
+Logo após o acidente, os destroços foram movimentados sem autorização da 
+Autoridade de Investigação SIPAER, contrariando o artigo 88-N do CBA. 
+A movimentação dos destroços da aeronave sem a autorização da Autoridade de 
+Investigação SIPAER e a dificuldade em estabelecer comunicação com o PIC e com o 
+suposto novo proprietário/operador da aeronave, durante a investigação impediu o 
+aprofundamento das análises. 
+Por fim, esses aspectos inviabilizaram a coleta de dados essenciais, notadamente 
+para a realização de exames, testes e pesquisas necessários para o esclarecimento 
+completo dos fatores contribuintes do acidente, o que prejudicou sobremaneira a 
+investigação. 
+A operação em desacordo com as legislações aeronáuticas em vigor pode implicar 
+níveis de segurança abaixo dos mínimos aceitáveis estabelecidos pelo Estado Brasileiro. 
+Ao se deixar de atender aos níveis mínimos de segurança definidos pelo Estado 
+Brasileiro, garantidos por meio do cumprimento das normas e regulamentos do Sistema 
+da Aviação Civil Brasileira, podem-se criar condições inseguras latentes as quais deverão 
+ser eliminadas ou mitigadas por meio do cumprimento da própria regulamentação. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA em vigor; 
+b) o PIC estava com a habilitação HMNC vigente; 
+c) não foi possível determinar se o PIC estava qualificado no tipo de voo; 
+d) a aeronave não estava com o CVA válido; 
+e) não foi possível determinar se a aeronave estava dentro dos limites de peso e 
+balanceamento; 
+f) a Comissão de Investigação SIPAER não teve acesso às escriturações das 
+cadernetas de célula e motor da aeronave; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do 
+voo;
+
+A-004/CENIPA/2023 
+ 
+PR-LGT 
+11JAN2023 
+ 
+12 de 12 
+h) a aeronave com dois ocupantes decolou de SJ3M para realizar um voo local 
+conduzido sob o RBAC 91; 
+i) após a decolagem, segundo informações coletadas, o PIC percebeu perda de 
+potência do motor, realizando pouso em uma chácara a 0,3 NM de distância do 
+aeródromo de partida; 
+j) não foi apresentado plano de voo; 
+k) o voo se deu em espaço aéreo classe D; 
+l) não houve comunicação rádio bilateral entre a aeronave e os órgãos de controle de 
+tráfego aéreo; 
+m) a aeronave teve danos substanciais; e 
+n) o PIC sofreu lesões graves e o passageiro lesões leves. 
+3.2. Fatores contribuintes. 
+- Outro – (Falta de aderência às normas e regulamentos) – contribuiu. 
+O acidente ocorreu em um cenário no qual a aeronave não se encontrava 
+aeronavegável, implicando operação aquém dos requisitos mínimos estabelecidos pela 
+regulamentação do Estado Brasileiro. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 16 de novembro de 2026.

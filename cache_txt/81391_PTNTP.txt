@@ -1,0 +1,447 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+23MAR2023 
+- 
+12:00 (UTC) 
+ 
+SERIPA IV 
+ 
+A-052/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+PRÓXIMO AO CENTRO DO 
+BAIRRO BARRÂNIA 
+ 
+CACONDE 
+ 
+SP 
+ 
+21°32’16”S 
+046°31’51”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-NTP 
+ 
+INDUSTRIA AERONÁUTICA NEIVA LTDA. 
+ 
+EMB-712 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+AEROCLUBE DE POÇOS DE CALDAS 
+ 
+PRI 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Leve 
+Total 
+2 
+- 
+2 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+2 de 10 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Fazenda Platô Azul (SSWM), Tiros, MG, com 
+destino ao Aeródromo Embaixador Walther Moreira Salles (SBPC), Poços de Caldas, MG, 
+por volta das 10h30min (UTC), para um voo privado com um tripulante e um passageiro a 
+bordo.  
+Durante o voo, o piloto identificou uma forte vibração e realizou um pouso de 
+emergência em área descampada. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Condição final da aeronave após a parada total. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Comand (PIC – piloto em comando) possuía a licença de Piloto de Linha 
+Aérea – Avião (PLA) e estava com as habilitações de Avião Monomotor Terrestre (MNTE), 
+Voo por Instrumento – Avião (IFRA) e Instrutor de Voo – Avião (INVA) vigentes. O seu 
+Certificado Médico Aeronáutico (CMA) estava vigente. 
+A sua Caderneta Individual de Voo (CIV) digital, constante no Sistema Integrado de 
+Informações da Aviação (SACI) da Agência Nacional de Aviação Civil (ANAC), registrava 
+um total de 1.150 horas e 20 minutos de experiência total de voo. O PIC relatou que possuía 
+cerca de 7.950 horas de experiência total de voo, sendo 1.800 horas no modelo envolvido 
+no acidente. O último voo lançado na CIV digital ocorreu em 20MAR2023 entre os 
+aeródromos de SBPC e SSWM. 
+Quanto à experiência recente de pilotos, o Regulamento Brasileiro da Aviação Civil 
+(RBAC) 61, Emenda nº 16, de 15AGO2024, que tratava das Licenças, Habilitações e 
+Certificados para Pilotos, estabelecia o seguinte: 
+61.21 Experiência recente 
+(a) Ressalvados os prazos estabelecidos na seção 61.19 deste Regulamento, um 
+piloto somente pode atuar como piloto em comando de uma aeronave se dentro dos 
+90 (noventa) dias precedentes ele tiver realizado: 
+(1) para operações em voo diurno: 
+[...] 
+(ii) no caso das demais aeronaves, no mínimo 3 (três) decolagens e 3 (três) 
+aterrissagens no período diurno ou noturno, durante as quais tenha efetivamente 
+operado os comandos da aeronave da mesma categoria e classe/tipo;
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+3 de 10 
+[...] 
+(3) adicionalmente, para aviões com trem de pouso convencional: no mínimo, 3 
+(três) decolagens e 3 (três) aterrissagens em aviões com trem de pouso 
+convencional, no período diurno ou noturno. 
+Após a checagem das evidências, foi verificado que o tripulante atendia aos requisitos 
+regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave, monomotora de asa baixa, equipada com trem de pouso tipo fixo 
+convencional, de marcas PT-NTP, modelo EMB-712, Serial Number (SN – número de série) 
+712011, foi fabricada pela Industria Aeronáutica Neiva Ltda., em 1978, e estava inscrita na 
+Categoria de Registro de Aeronave Privada Instrução. O seu Certificado de Verificação de 
+Aeronavegabilidade (CVA) estava válido. 
+Não foram disponibilizados comprovantes de abastecimento nem cálculos de peso e 
+balanceamento realizados pelo tripulante antes do voo. Entretanto, considerando os dados 
+coletados, o PT-NTP estaria abastecido no momento da decolagem com cerca de 110 litros 
+(79,2 kg) de Gasolina de Aviação (AvGas), com duas pessoas a bordo (192 kg), carregando 
+carga (33 kg) e teria voado cerca de 1 hora e 30 minutos até o momento do acidente. 
+O peso básico do PT-NTP, conforme ficha de peso e balanceamento, era de 644,36 
+kg. Após descontar o consumo de combustível previsto na Seção 5 “Desempenho” do 
+Manual de Operação (M.O. – 712/474), Revisão 5, de 04FEV1993, emitido pelo fabricante, 
+considerou-se que o PT-NTP estaria com, aproximadamente, 914,5 kg no momento da 
+colisão, dentro do limite de 1.157 kg para pousos e decolagens. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 26MAIO2022 por 
+mecânico particular, no município de Poços de Caldas, MG, tendo voado 58 horas e 54 
+minutos após a inspeção. 
+A emissão do Certificado de Verificação de Aeronavegabilidade (CVA) foi realizada 
+pela Organização de Manutenção (OM) BSA – Bandola Serviços de Manutenção 
+Aeronáutica Ltda., em Varginha, MG, no dia 08SET2022, tendo voado 30 horas e 12 
+minutos após a inspeção.  
+Dentre os itens a serem cumpridos para a emissão do CVA, constavam as seguintes 
+verificações específicas para “hélice”: 
+55 – Conjunto da(s) hélice(s) quanto a trinca e vazamento. 
+56 – Parafusos de fixação quanto ao estado geral e frenagem. 
+57 – Dispositivo anti-gelo quanto ao estado geral. 
+58 – Mecanismos de controles quanto ao estado geral. 
+As cadernetas de célula, motor e hélice disponibilizadas não estavam corretamente 
+escrituradas, conforme preconizava a Instrução Suplementar (IS) ANAC 43.9-003B. Não 
+havia lançamentos na “Parte I” das cadernetas. Entretanto, as escriturações da “Parte II” e 
+da “Parte III” estavam atualizadas. 
+O PT-NTP era equipado com uma hélice Sensenich, SN 20843K, modelo 76EM8S5-
+0-62, de passo fixo, fabricada em alumínio. A última revisão geral da hélice foi registrada 
+em 28NOV2014, realizada pela OM Hélices Costa Ltda., em Campo Grande, MS. Na 
+ocasião, foram realizados os Ensaios não Destrutivos (END) dos tipos líquido penetrante e 
+partículas magnéticas. De acordo com a Ordem de Serviço OHC 486/14 (Figura 2), a hélice 
+encontrava-se com Time Since New (TSN – tempo desde novo) de 3.324 horas e 54 
+minutos e, após a revisão, foi liberada para retorno ao serviço.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+4 de 10 
+ 
+Figura 2 – Ordem de Serviço OHC 486/14. 
+Ao analisar os registros constantes na caderneta de hélice, verificou-se que, entre as 
+intervenções de manutenção realizadas em 27AGO2020 e 01SET2021, as horas totais da 
+hélice TSN passaram de 3.832 horas e 6 minutos para 11.584 horas e 36 minutos, 
+totalizando 7.752 horas e 30 minutos de diferença. As horas contadas em relação à 
+realização da revisão geral Time Since Overhaul (TSO – tempo desde a revisão geral) 
+passaram de 428 horas e 42 minutos para 437 horas e 12 minutos, totalizando 8 horas e 
+30 minutos de diferença, conforme as Figuras 3 e 4. 
+ 
+Figura 3 – Ordem de Serviço BSA49/2020. 
+ 
+Figura 4 – Ordem de Serviço BSA43/2021. 
+O diário de bordo nº 07/PTNTP/2021 possuía registros a partir de 18SET2021, ou 
+seja, o controle desse diário foi iniciado após a emissão do CVA em 03SET2021. 
+Confrontando os dados desse documento com a caderneta de hélice, verificou-se uma 
+discrepância de horas registradas entre as manutenções de 2021 e 2022.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+5 de 10 
+Conforme a caderneta de hélice, em 08SET2022, o PT-NTP realizou a revalidação do 
+CVA e, na época, registrou TSN de 11.662 horas e 48 minutos e TBO de 515 horas e 24 
+minutos, totalizando 78 horas e 12 minutos de voo (Figura 5). Entretanto, o mesmo período 
+registrado no diário de bordo contabilizava apenas 63 horas e 18 minutos de voo. 
+ 
+Figura 5 – Ordem de Serviço BSA77/2022. 
+Devido às incoerências apresentadas nos registros da caderneta de hélice, não foi 
+possível determinar o total de horas voadas após revisão geral. Entretanto, considerando o 
+volume médio de voo registrado nesse documento, considerou-se que a hélice se 
+encontrava dentro do limite determinado pelo Boletim de Serviço nº R-17, de 16MAR1999, 
+emitido pelo fabricante, que estipulava o tempo entre revisões gerais de 2.000 horas. 
+1.4. Exames, testes e pesquisas 
+Durante análise dos destroços, foi constatado que houve ruptura de uma das pás da 
+hélice. A extremidade da pá que se separou não foi encontrada no local dos destroços 
+(Figuras 6 e 7).  
+O PIC afirmou que essa condição se configurou antes do impacto contra o solo. 
+ 
+Figura 6 – Posição final dos destroços após a parada total.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+6 de 10 
+ 
+Figura 7 – Hélice que sofreu a ruptura. 
+A hélice Sensenich, que equipava o PT-NTP, foi analisada em laboratório pela 
+Comissão de Investigação SIPAER. Durante a análise, verificou-se que a fratura ocorreu 
+por mecanismo de fadiga, iniciado em defeito na superfície da hélice (Figuras 8 e 9). O 
+amassamento coincidia com o ponto de origem das “marcas de praia”, característico do 
+mecanismo citado. 
+ 
+Figura 8 – Detalhe do defeito na superfície da hélice que resultou na sua ruptura. 
+ 
+Figura 9 – Amassamento que originou a trinca por fadiga.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+7 de 10 
+Foram observados outros riscos e amassamentos, com presença de corrosão, em 
+outros locais próximos à superfície da fratura, bem como em outros locais da hélice (Figura 
+10). 
+ 
+Figura 10 – Marcas de amassamento com corrosão e riscos próximos à origem da trinca.  
+A análise técnica concluiu que a fratura da hélice ocorreu pelo mecanismo de fadiga, 
+iniciado em defeitos na sua superfície. Os defeitos na superfície (amassamentos, corrosão 
+e riscos) deram origem à trinca, que se propagou até atingir um tamanho crítico, que 
+culminou na falha por sobrecarga da área ainda não separada pela trinca de fadiga. 
+O M.O. – 712/474, Revisão 5, de 04FEV1993, estabelecia na Seção 8 – Manuseio, 
+Serviços e Manutenção da aeronave (Figura 11), os seguintes cuidados e atenção em 
+relação aos serviços na hélice: 
+ 
+Figura 11 – M.O. 712/474 – Seção 8 – Manuseio, Serviços e Manutenção da Aeronave. 
+1.5. Informações adicionais 
+O início da jornada teria ocorrido a partir do Aeródromo Fazenda Platô Azul (SSWN), 
+Tiros, MG, aproximadamente, às 10h20min (UTC). O PIC realizou um sobrevoo sobre uma 
+área específica próxima à pista e seguiu para o Aeródromo de Poços de Caldas, MG. 
+Relatos e informações referentes às condições meteorológicas indicavam que a 
+operação ocorria acima dos níveis previstos para a operação pretendida.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+8 de 10 
+Quando próximo ao través do município de Cabo Verde, MG, foi sentida uma forte 
+vibração na aeronave. Segundo informações, o PIC identificou que poderia ser algo 
+relacionado à hélice e procedeu o corte do motor em voo.  
+Após a parada total do conjunto motopropulsor, foi observado que uma das pás estava 
+quebrada. Nesse momento, o voo ocorria a 6.500 ft de altitude, aproximadamente, 4.000 ft 
+de altura com uma velocidade de 100 kt. 
+Depois do corte do motor, o PIC buscou por uma área para realizar o pouso de 
+emergência. Com cerca de 1.500 ft de altura, o PIC realizou uma curva à esquerda com a 
+intenção de alcançar uma área descampada, porém, devido a obstáculos (linhas de alta 
+tensão), optou-se por outra área, à direita da rota. Contudo, a área pretendida não foi 
+alcançada, tendo o pouso de emergência ocorrido em um vale. 
+A aproximação final deu-se com o trem de pouso baixado e flapes na posição 30º. 
+Antes do pouso, houve o choque da asa esquerda contra uma árvore, levando o PT-NTP a 
+colidir contra o solo e se arrastar por cerca de 15 metros, parando na posição invertida e 
+com defasagem de 90º em relação à trajetória inicial. 
+2. ANÁLISE 
+O PIC possuía a licença de PLA e estava com habilitações MNTE, IFRA e INVA e o 
+seu CMA vigentes. 
+Embora sua CIV digital apresentasse registros desatualizados, a experiência total, 
+conforme relato, ultrapassava 7.900 horas de voo, sendo 1.800 horas no modelo EMB-712. 
+Com base nos dados informados e nos registros da CIV digital, identificou-se que os 
+requisitos de experiência recente estabelecidos pelo RBAC 61 foram atendidos, que o PIC 
+possuía experiência no tipo de voo e estava qualificado para realizá-lo. 
+O PT-NTP encontrava-se com o CVA válido e, segundo os dados fornecidos, estava 
+dentro dos limites de peso e balanceamento previstos pelo fabricante no momento do 
+acidente. Foram identificadas inconsistências nos registros de manutenção, especialmente 
+nas cadernetas de célula, motor e hélice, que não estavam devidamente atualizadas 
+conforme preconizava a IS ANAC 43.9-003B. 
+Durante o voo, foi identificada uma vibração da aeronave e efetuado o corte do motor 
+em voo, sendo confirmada a ruptura de uma das pás do conjunto de hélice. 
+Exames laboratoriais constataram que a fratura ocorreu por mecanismo de fadiga, 
+iniciado em defeitos superficiais, como amassamentos, riscos e corrosão presentes na 
+hélice. Esses danos favoreceram o surgimento e a propagação de trinca por fadiga, 
+culminando na ruptura do componente durante o voo. 
+Com base na análise técnica, foi possível identificar que a fadiga foi iniciada em pontos 
+de dano superficial não detectados ou não tratados adequadamente durante inspeções e 
+manutenções anteriores, o que culminou na falha estrutural da hélice e concorreu para o 
+acidente. Todavia, não foi possível determinar em qual das manutenções realizadas não 
+foram adequadamente realizados todos os procedimentos previstos. 
+Os registros indicavam que a última revisão geral da hélice havia sido realizada em 
+2014 e, apesar de discrepâncias nas horas registradas na caderneta de hélice, baseando-
+se em outros controles de utilização da aeronave, estimou-se que o componente se 
+encontrava dentro do limite de horas estabelecido pelo fabricante, não atingindo os 
+parâmetros para a realização de outra revisão geral, incluindo um END. 
+As inconsistências em tais registros de manutenção e a presença de corrosão, 
+amassamentos e riscos no conjunto de hélice apontam para a inadequação dos serviços
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+9 de 10 
+realizados, tanto no controle técnico quanto nos procedimentos de manutenção, destoando 
+também, das recomendações previstas no Manual de Operação da Aeronave. 
+Portanto, concluiu-se que o acidente pode ter resultado de uma combinação de fatores 
+ligados ao controle e manutenção inadequada que, por sua vez, inibiram a oportuna 
+detecção de danos críticos no componente do grupo motopropulsor. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações MNTE, IFRA e INVA vigentes; 
+c) o PIC estava qualificado e possuía experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+f) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+g) durante o voo de cruzeiro, foi percebida vibração na aeronave, o que levou o PIC a 
+realizar o corte do motor, tendo sido observada a ruptura em uma das pás da hélice; 
+h) o PIC optou por realizar um pouso de emergência em um campo não preparado;  
+i) durante o pouso, a asa esquerda da aeronave colidiu contra a vegetação e, após, 
+contra o solo, vindo a parar cerca de 15 metros na posição invertida; 
+j) a análise da hélice partida identificou que a fratura do componente ocorreu por fadiga 
+e que o processo teve início em um ponto de amassamento e corrosão; 
+k) a aeronave teve danos substanciais; e 
+l) o PIC e o passageiro sofreram lesões leves. 
+3.2 Fatores Contribuintes 
+- Manutenção da aeronave – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-052/CENIPA/2023 – 01  
+ 
+ 
+ 
+                    Emitida em: 21/09/2026 
+Atuar junto à Organização de Manutenção (OM) BSA – Bandola Serviços de Manutenção 
+Aeronáutica Ltda., no sentido de que aquela OM garanta a adequação dos serviços de 
+manutenção realizados nas aeronaves modelo EMB 712, particularmente, no que refere às 
+inspeções do conjunto de hélice, em consonância com o Manual de Serviços da aeronave, 
+visando identificar a presença de amassamentos, corrosão e riscos que venham a 
+comprometer a segurança operacional.
+
+A-052/CENIPA/2023 
+ 
+PT-NTP 
+23MAR2023 
+ 
+10 de 10 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 21 de setembro de 2026.

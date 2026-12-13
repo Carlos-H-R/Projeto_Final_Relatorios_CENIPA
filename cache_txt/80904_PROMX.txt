@@ -1,0 +1,744 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-088/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-OMX 
+MODELO: 
+1124 
+DATA: 
+07AGO2022
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+2 de 17 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+3 de 17 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-OMX, modelo 
+1124, ocorrido em 07AGO2022, tipificado como “[LOC-G] Perda de controle no solo e [RE] 
+Excursão de pista”. 
+Durante a corrida de pouso, a aeronave saiu pela lateral direita da pista, vindo a colidir 
+contra um muro. 
+A aeronave teve danos substanciais. 
+Os pilotos e o passageiro saíram ilesos.  
+Houve a designação de Representante Acreditado da Civil Aviation Authority – 
+Ministry of Transport (CAA-MT) – Israel, Estado de fabricação da aeronave.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+4 de 17 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 7 
+1.2. Lesões às pessoas. ....................................................................................................... 7 
+1.3. Danos à aeronave. ........................................................................................................ 7 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 8 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 8 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 9 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 9 
+1.6. Informações acerca da aeronave. ................................................................................. 9 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................. 10 
+1.9. Comunicações. ............................................................................................................ 10 
+1.10. Informações acerca do aeródromo. ........................................................................... 10 
+1.11. Gravadores de voo. ................................................................................................... 10 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 11 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 12 
+1.13.1. Aspectos médicos. ................................................................................................ 12 
+1.13.2. Informações ergonômicas..................................................................................... 12 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 12 
+1.14. Informações acerca de fogo. ..................................................................................... 12 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 12 
+1.16. Exames, testes e pesquisas. ..................................................................................... 12 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 12 
+1.18. Informações operacionais. ........................................................................................ 12 
+1.19. Informações adicionais. ............................................................................................. 14 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 14 
+3.1. Fatos. .......................................................................................................................... 16 
+3.2. Fatores contribuintes. .................................................................................................. 16
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+5 de 17 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ACC-BS 
+Centro de Controle de Área de Brasília 
+AFIS 
+Aerodrome Flight Information Service – serviço de informação de voo de 
+aeródromo 
+ANAC 
+Agência Nacional de Aviação Civil 
+APP-AN 
+Controle de Aproximação de Anápolis 
+AVSEC 
+Segurança contra Atos de Interferência Ilícita 
+CAVOK 
+Ceiling and Visibility OK – condições meteorológicas favoráveis (céu 
+limpo, sem restrições significativas) 
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CG 
+Centro de Gravidade 
+CIV 
+Caderneta Individual de Voo 
+CMA 
+Certificado Médico Aeronáutico 
+CRM 
+Crew Resource Management – gerenciamento de recursos de equipe 
+/tripulação 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+CVR 
+Cockpit Voice Recorder – gravador de voz da cabine 
+DLA 
+Delay - mensagem de atraso (plano de voo) 
+FDR 
+Flight Data Recorder - gravador de dados de voo 
+GPWS 
+Ground Proximity Warning System – sistema de alerta de proximidade 
+do solo 
+IFRA 
+Habilitação de Voo por Instrumentos – Avião 
+IMC 
+Instrument Meteorological Conditions – condições meteorológicas por 
+instrumentos 
+LABDATA 
+Laboratório de Leitura e Análise de Dados de Gravadores de Voo 
+LDA 
+Landing Distance Available – distância utilizável para pouso 
+MLTE 
+Habilitação de Avião Multimotor Terrestre 
+NSCA 
+Norma de Sistema do Comando da Aeronáutica 
+OM 
+Organização de Manutenção 
+PBN 
+Performance Based Navigation – navegação baseada em performance 
+PF 
+Pilot Flying – piloto que opera 
+PIC 
+Pilot in Command – piloto em comando 
+PLA 
+Licença de Piloto de Linha Aérea – Avião 
+PN 
+Part Number – número da peça 
+PPR 
+Licença de Piloto Privado – Avião 
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+RVSM 
+Reduced Vertical Separation Minimum – separação vertical mínima 
+reduzida 
+SBGO 
+Designativo de localidade – Aeródromo Santa Genoveva, Goiânia, GO
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+6 de 17 
+SBNV 
+Designativo de localidade – Aeródromo Nacional de Aviação, Goiânia, 
+GO 
+SIC 
+Second in Command – segundo em comando 
+SMS 
+Sistema de Gerenciamento da Segurança Operacional  
+SN 
+Serial Number – número de série 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+TPX 
+Categoria de Registro de aeronave de Transporte Aéreo Público não 
+Regular 
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual 
+VMC 
+Visual Meteorological Conditions – condições meteorológicas visuais
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+7 de 17 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    1124 
+Operador: 
+Matrícula: PR-OMX 
+Brasil Vida Táxi Aéreo Ltda. 
+Fabricante:  Israel Aircraft 
+Ocorrência 
+Data/hora: 07AGO2022 - 14:50 (UTC) 
+Tipo(s):  
+Local:  Aeródromo Nacional de Aviação 
+(SBNV) 
+[LOC-G] Perda de controle no solo   
+[RE] Excursão de pista   
+Lat. 16°37’23”S 
+Long. 049°21’07”W 
+Município - UF: Goiânia – GO 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Nacional de Aviação (SBNV), Goiânia, GO, com 
+destino ao Aeródromo Santa Genoveva (SBGO), Goiânia, GO, por volta das 14h10min 
+(UTC), a fim de realizar um voo de translado e teste de pressurização, com dois pilotos e 
+um passageiro a bordo.  
+Ao atingir o FL340, foi verificado mau funcionamento do sistema de pressurização, 
+sendo coordenado retorno para pouso em SBNV, no intuito de dar seguimento à 
+manutenção do avião. 
+Na corrida após o pouso, realizado na cabeceira 32, houve a excursão de pista pela 
+lateral direita e colisão contra um muro, vindo a parar próximo à cerca patrimonial do 
+aeródromo. 
+ 
+Figura 1 – Condições da aeronave após a parada total. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+2 
+1 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais no conjunto do trem de pouso principal, no bordo 
+de ataque das asas, na seção do nariz e no para-brisas. Houve danos leves na entrada de 
+ar do motor direito e o trem de pouso auxiliar colapsou. 
+1.4. Outros danos. 
+Devido ao impacto, um muro do aeroporto ficou destruído, conforme Figura 2.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+8 de 17 
+ 
+Figura 2 – Vista do muro destruído. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+3.071:20 
+1.212:00 
+Totais, nos últimos 30 dias 
+48:30 
+22:24 
+Totais, nas últimas 24 horas 
+00:50 
+00:50 
+Neste modelo de aeronave 
+106:20 
+1.029:10 
+Neste modelo, nos últimos 30 dias 
+33:40 
+22:24 
+Neste modelo, nas últimas 24 horas 
+00:50 
+00:50 
+Obs.: os dados relativos às horas voadas foram obtidos por meio da declaração dos 
+pilotos. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube de Eldorado do Sul, RS, em 2011. Em janeiro de 2022, concluiu, 
+na empresa Simcom Aviation Training, o treinamento inicial de equipamento na aeronave 
+1124 e, em fevereiro do mesmo ano, cumpriu o treinamento inicial de instrutor no 
+equipamento.  
+No treinamento em simulador, também em janeiro de 2022, foi observado um 
+excelente conhecimento das cartas de performance e CRM. Após a obtenção da habilitação 
+e realização dos exames de proficiência local e em rota, foi designado pelo operador como 
+comandante no modelo, em janeiro de 2022. 
+O Second in Command (SIC – segundo em comando) realizou o curso de PPR no 
+Aeroclube de Goiás, GO, em 2017. Em março de 2020, concluiu, na empresa Simcom 
+Aviation Training, o treinamento inicial de equipamento na aeronave 1124. Em dezembro 
+de 2021, realizou o treinamento periódico de reciclagem no modelo, sendo constatado no 
+treinamento em simulador que ele possuía bom conhecimento dos sistemas da aeronave. 
+Após a obtenção da habilitação e realização de exames de proficiência local e em 
+rota, foi designado pelo operador como SIC no modelo, em junho de 2020. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto de Linha Aérea – Avião (PLA) e estava com a 
+habilitação de aeronave tipo AI24 (que incluía o modelo 1124), Avião Multimotor Terrestre 
+(MLTE) e Voo por Instrumentos – Avião (IFRA) vigentes. 
+O SIC possuía a licença de Piloto Comercial – Avião (PCM) e estava com as 
+habilitações de aeronave tipo AI24 e IFRA vigentes.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+9 de 17 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Apesar de ter realizado aproximadamente 1.000 horas de voo antes de 2019, grande 
+parte do histórico operacional do PIC se desenvolveu após esse período, quando ele 
+trabalhou para o operador e acumulou 150 horas como SIC e mais de 2.000 horas como 
+PIC. 
+Nessas condições, voou os seguintes modelos de aeronaves: PA42, PA31, B200 e 
+1124. 
+Além do treinamento realizado durante a obtenção da habilitação de tipo AI24, 
+realizou, em maio de 2022, um curso de Performance Based Navigation (PBN – navegação 
+com base em desempenho) e de Crew Resource Management (CRM – gerenciamento de 
+recursos de equipe/tripulação). 
+Com relação ao SIC, grande parte do seu histórico operacional também se 
+desenvolveu durante o período em que trabalhou para o operador, a partir de junho de 
+2020, quando acumulou mais de 1.000 horas de voo no modelo 1124. 
+Além do treinamento de reciclagem realizado em dezembro de 2021, cumpriu um 
+treinamento de CRM em maio de 2022. 
+A empresa atualizava anualmente as horas voadas na CIV digital dos pilotos, razão 
+pela qual o último registro datava de 04NOV2021. Não foram fornecidas pelo operador as 
+horas de voo realizadas pelos pilotos após essa data, impossibilitando a comprovação da 
+experiência recente da tripulação, conforme previsto na Seção 61.21 do Regulamento 
+Brasileiro da Aviação Civil (RBAC) nº 61, Emenda nº 13, Subparte A.  
+Com isso, não se pôde afirmar que eles estavam qualificados para o voo. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 363, foi fabricada pela Israel 
+Aircraft, em 1981, e estava inscrita na Categoria de Registro de Transporte Aéreo Público 
+Não Regular (TPX). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula e motores estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “Check C – 800 horas”, foi realizada em 
+02AGO2022 pela Organização de Manutenção (OM) Brasil Aviation, em Goiânia, GO, 
+estando com 2 horas e 40 minutos voados após a inspeção. 
+A última inspeção do tipo “Structural Inspecion C” foi realizada em 06MAIO2005 pela 
+OM TRIMEC, em Fort Worth, Texas, EUA, estando com 4.477 horas e 5 minutos voados 
+após a inspeção. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) de SBNV traziam as seguintes informações: 
+METAR SBNV 071400Z 07004KT CAVOK 30/08 Q1018 
+METAR SBNV 071500Z 35006KT 9999 FEW040 31/07 Q1017 
+Durante a aproximação final, o Aerodrome Flight Information Service (AFIS – serviço 
+de informação de voo de aeródromo) reportou que o aeródromo possuía condições visuais, 
+direção do vento de 280° e 4 kt de intensidade, temperatura de 31°C e pressão de 1.018 
+Hpa.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+10 de 17 
+Verificou-se que as condições estavam acima das mínimas para a realização do voo 
+com visibilidade acima de 10 km e poucas nuvens a 4.000 ft.  
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+De acordo com as transcrições dos áudios de comunicação entre o PR-OMX e os 
+órgãos de controle, verificou-se que a tripulação manteve contato rádio com o Controle de 
+Aproximação de Anápolis (APP-AN) e com o Centro de Controle de Área de Brasília (ACC-
+BS). 
+Segundo relato do piloto, a única anormalidade observada durante o voo foi de 
+pressurização não eficiente (sistema que estava sendo verificado), motivo pelo qual os 
+coordenadores do operador orientaram para que fosse realizado o regresso para SBNV. 
+Não houve reporte de outro mau funcionamento. 
+1.10. Informações acerca do aeródromo. 
+O aeródromo era público e operava sob Visual Flight Rules (VFR – regras de voo 
+visual), em período diurno. 
+A pista era de asfalto, pavimento flexível com resistência média e cabeceiras 14/32, 
+dimensões de 1.100 x 32 m, com elevação de 2.733 ft. A pista 32, utilizada para o pouso, 
+possuía uma Landing Distance Available (LDA – distância utilizável para pouso) de  
+1.100 m (Figura 3). 
+ 
+Figura 3 – Informações sobre LDA da pista utilizada. 
+1.11. Gravadores de voo. 
+A aeronave estava equipada com um Cockpit Voice Recorder (CVR – gravador de voz 
+da cabine), Part Number (PN – número de peça) GA100-0000, SN 01729. 
+O gravador de voz, que era requerido e estava instalado, foi encaminhado ao 
+Laboratório de Leitura e Análise de Dados de Gravadores de Voo (LABDATA) do Centro de 
+Investigação e Prevenção de Acidentes Aeronáuticos (CENIPA). 
+Apesar de o download dos dados ter sido possível, observou-se que havia sinais de 
+áudio apenas no canal 2, dos quatro existentes. Nos demais canais foi encontrado apenas 
+ruído. 
+Com relação à operacionalidade dos gravadores de voo, o RBAC 91, seção 91.609, 
+parágrafo (e), previa que: 
+(e) Salvo se autorizado pela ANAC, somente é permitido operar uma aeronave civil 
+registrada no Brasil, multimotora, com motores a turbina, possuindo uma 
+configuração aprovada para passageiros com 6 ou mais assentos e para a qual são 
+requeridos 2 pilotos pelos requisitos de certificação ou por uma regra operacional, 
+se ela for equipada com um gravador de voz aprovado na cabine dos pilotos que: 
+(1) seja instalado de acordo com os parágrafos 23.1457(a)(1) e (2), (b), (c), (d)(1)(i), 
+(2) e (3), (e), (f) e (g) do RBAC nº 23; 25.1457(a)(1) e (2), (b), (c), (d)(1)(i), (2) e (3), 
+(e), (f) e (g) do RBAC nº 25; 27.1457(a)(1) e (2), (b), (c), (d)(1)(i), (2) e (3), (e), (f) e 
+(g) do RBAC nº 27; ou 29.1457(a)(1) e (2), (b), (c), (d)(1)(i), (2) e (3), (e), (f) e (g) do 
+RBAC nº 29, como aplicável; e 
+(2) seja operado continuamente desde a utilização do checklist antes do voo 
+até a finalização do checklist no final do voo. (grifo nosso)
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+11 de 17 
+Apesar de não ser requerido, a aeronave estava equipada com um Flight Data 
+Recorder (FDR – gravador de dados de voo), PN 17M900-274, SN 661, porém não foi 
+possível realizar a conversão dos dados, pois a Comissão de Investigação não teve acesso 
+ao seu dataframe layout, apesar das inúmeras tentativas efetuadas pelos investigadores 
+junto ao operador.  
+1.12. Informações acerca do impacto e dos destroços. 
+O pouso foi realizado na cabeceira 32 e a aeronave percorreu aproximadamente 790 
+m até o ponto de excursão de pista (Figura 4).  
+ 
+Figura 4 – Vista geral do aeródromo. 
+Fonte: adaptado do Google Earth. 
+Após a excursão pela lateral direita, a aeronave percorreu aproximadamente 160 m 
+em área descampada, passou pela pista de táxi e novamente em área descampada até o 
+ponto em que colidiu contra um muro e parou (Figura 5).  
+ 
+Figura 5 – Trajetória da aeronave após excursão de pista. 
+As pernas do trem de pouso estavam baixadas e travadas e os flapes estavam na 
+posição de 40°. Houve danos no sistema hidráulico, no trem de pouso principal, além do 
+colapso do trem de pouso auxiliar. A fuselagem na parte inferior teve amassamentos em 
+sua estrutura. O cone de cauda e seus componentes permaneceram preservados (Figura 
+6). 
+ 
+Figura 6 – Vista dos danos na aeronave após sua parada total.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+12 de 17 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho dos tripulantes. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Não houve evidência de que questões de ordem psicológica tenham afetado o 
+desempenho dos tripulantes. 
+1.14. Informações acerca de fogo. 
+O fogo iniciou-se imediatamente após o impacto e a parada da aeronave, sendo que 
+o material de combustão foi o seu combustível. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Os pilotos e o passageiro evacuaram a aeronave logo após o acidente, pela porta 
+principal. 
+1.16. Exames, testes e pesquisas. 
+Devido à extensão dos danos no trem de pouso principal, não foi possível realizar a 
+análise do anti-skid e do sistema de freios. 
+1.17. Informações organizacionais e de gerenciamento. 
+A Comissão de Investigação SIPAER constatou que o operador mantinha um conjunto 
+estruturado de ações de capacitação voltadas à proficiência operacional de seus tripulantes 
+e ao suporte às operações conduzidas. 
+Foram identificados programas recorrentes de CRM e Line Oriented Flight Training 
+(LOFT – treinamento de voo orientado para a linha), bem como reciclagens periódicas 
+relacionadas ao transporte aeromédico e de enfermos.  
+Constatou-se, ainda, que os tripulantes realizavam instruções teóricas e sessões de 
+simulador para atualização de suas habilitações, além de um programa periódico de 
+atualização de conhecimentos gerais, abrangendo emergências, operações, treinamento 
+de solo e currículo de nacele. 
+Adicionalmente, foi verificado que os tripulantes participavam de diversos cursos 
+específicos e regulamentares, dentre eles: Segurança contra Atos de Interferência Ilícita 
+(AVSEC); Transporte Aéreo de Artigos Perigosos; PBN; Reduced Vertical Separation 
+Minimum (RVSM – separação vertical mínima reduzida); Sobrevivência na Selva e no Mar; 
+Sistema de Gerenciamento da Segurança Operacional (SMS); e Tráfego Aéreo 
+Internacional. Tais cursos compunham um programa amplo de qualificação voltado à 
+manutenção da proficiência operacional e ao atendimento aos requisitos aeronáuticos 
+aplicáveis. 
+1.18. Informações operacionais. 
+A rota pretendida, conforme plano de voo VFR, previa a decolagem de SBNV às 
+13h15min (UTC) e manutenção de 3.500 ft de altura, com destino a SBGO. Às 13h31min 
+(UTC), foi passada uma mensagem Delay (DLA – atraso), alterando o horário de decolagem 
+das 13h15min (UTC) para as 14h00min (UTC). 
+Após a decolagem, houve a solicitação de troca para regras de voo por instrumentos 
+e ascensão para o FL340, para verificação do sistema de pressurização. Foi verificado mau
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+13 de 17 
+funcionamento do sistema, sendo solicitada a descida e o retorno para pouso em SBNV ao 
+invés de SBGO. 
+Em contato com o APP-AN, houve a troca para regras de voo visual, sendo realizado 
+o circuito visual padrão, com curvas pela esquerda. Na final, a tripulação informou a 
+condição de trem de pouso baixado e travado, sendo solicitado pelo AFIS que reportasse 
+quando no solo. O PIC era o Pilot Flying (PF – piloto que opera).  
+Após ser cotejada a mensagem de final, soaram os avisos de altitude do Ground 
+Proximity Warning System (GPWS – sistema de alerta de proximidade do solo) de “five 
+hundred”, “four hundred”, “three hundred”, “two hundred”, “one hundred” e “fifty”. 
+Entre os avisos de 500 ft e 400 ft, passaram-se 17 segundos, resultando em uma 
+razão de descida média de aproximadamente 350 ft/min. Em seguida, entre os avisos de 
+400 ft e 300 ft, o tempo decorrido foi de 7 segundos, com uma razão média de 850 ft/min. 
+Em contexto mais amplo, entre os avisos de 400 ft e 50 ft, transcorreram 22 segundos, 
+obtendo-se uma razão média de aproximadamente 950 ft/min. 
+Conforme previsto na ANACpédia (base de dados que reúne termos e siglas 
+característicos da produção textual na área da aviação), o termo “aproximação estabilizada” 
+possuía a seguinte definição: 
+“Procedimento e técnica de voo que visam assegurar que a aproximação e a 
+descida final para pouso sejam efetuadas em conformidade com a trajetória de voo 
+pretendida e sem a necessidade de manobras excessivas, tais como curvas 
+bruscas ou mudanças repentinas na razão de descida já nas proximidades da 
+pista de pouso. Nestes casos, ocorrendo a "desestabilização", uma arremetida 
+deverá ser executada.” (Grifo nosso). 
+Entende-se também, pelo conceito de aproximação estabilizada, que o voo deve estar 
+estabilizado em altura de 1.000 ft em relação à pista se for realizada uma aproximação em 
+Instrument Meteorological Conditions (IMC – condições meteorológicas por instrumentos) 
+ou 500 ft em caso de aproximação em Visual Meteorological Conditions (VMC – condições 
+meteorológicas visuais), que era o caso do voo realizado, conforme pode ser observado no 
+Approach-and-landing accident reduction tool kit (manual de redução de acidentes de 
+aproximação e pouso) da Flight Safety Foundation: 
+Todos os voos devem estar estabilizados quando 1.000 ft acima da elevação do 
+aeroporto em condições meteorológicas de voo por instrumento (IMC) e 500 ft acima 
+da elevação do aeroporto em condições meteorológicas de voo visual (VMC). [...]. 
+(Tradução livre). 
+Conforme o cartão de decolagem, o peso era de 16.676 lb (7.564 kg), sendo 
+requeridos 1.091 m de pista. De acordo com o cartão de pouso, o peso de pouso era 15.476 
+lb (7.019 kg), sendo requeridos 672 m de pista (Figura 7). 
+ 
+Figura 7 – Cartões de pouso e decolagem (com destaque para o comprimento de pista).
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+14 de 17 
+Durante a preparação para o voo, conforme a Figura 7, a aeronave foi abastecida com 
+3.000 lb de combustível e, durante o voo, foram consumidas 1.200 lb. Os pesos de 
+decolagem e de pouso e o cálculo do Centro de Gravidade (CG) da aeronave indicaram 
+que ela estava dentro dos parâmetros previstos. 
+Com a finalidade de calcular os parâmetros para a realização do pouso em SBNV, foi 
+utilizada a tabela do Operational Planning Manual (manual de planejamento) da aeronave, 
+para a obtenção do comprimento de pista requerido. Cabe ressaltar que os valores 
+aplicados nessa tabela se referiam às condições de pista seca, inclinação zero e vento de 
+proa de 5 kt (componente de proa obtido pela informação de vento informada de 290° com 
+6 kt e a proa na final de 320°).  
+De maneira conservadora, foi utilizada a tabela de 4.000 ft de elevação (altitude do 
+campo era de 2.733 ft), peso de pouso de 16.000 lb (conforme mostra o cartão de pouso e 
+decolagem da Figura 7, o valor era de 15.476 lb) e vento de 10 kt de proa, sendo encontrado 
+o valor de 2.250 ft (685 m) de pista requerida (Figura 8). 
+ 
+Figura 8 – Tabela de distância de pouso do manual da aeronave. 
+Os 240 metros finais antes da excursão foram percorridos em 6 segundos, conforme 
+registrado por câmera de segurança do aeródromo. Isso corresponde a uma velocidade 
+média de 80 kt no trecho, momento em que, de acordo com as tabelas de desempenho do 
+manual, a aeronave já poderia estar completamente parada (Figura 9). 
+ 
+Figura 9 – Imagem de câmera de segurança do aeródromo. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+15 de 17 
+2. ANÁLISE. 
+Tratava-se de um voo de translado entre SBNV e SBGO, no qual também seria 
+realizada a verificação do sistema de pressurização, com dois pilotos e um passageiro a 
+bordo. A operação estava sendo realizada segundo os requisitos estabelecidos no RBAC 
+91, Emenda 03. 
+Após constatar uma falha na pressurização, a aeronave realizou o pouso no sentido 
+da pista 32 de SBNV e saiu pela sua lateral direita, vindo a parar após o impacto contra um 
+muro. 
+De acordo com os registros de manutenção, as cadernetas de célula e motores 
+estavam com as escriturações atualizadas. Ademais, não houve relato de anormalidade 
+que afetasse a controlabilidade da aeronave durante o pouso, bem como não havia 
+registros de mau funcionamento de sistemas da aeronave em sua documentação técnica. 
+Os pesos de decolagem e pouso estavam dentro dos limites definidos pelo fabricante 
+e a aeronave operava dentro dos limites de peso e balanceamento. 
+Conforme pôde ser analisado nos METAR e nas informações repassadas pelo AFIS, 
+as condições meteorológicas encontravam-se favoráveis para a realização do voo visual e 
+a pista utilizada para pouso era compatível com o vento predominante. 
+Embora o download dos dados do CVR tenha sido realizado com sucesso, verificou-
+se que apenas o canal 2 (de um total de quatro) apresentava sinais de áudio válidos. Os 
+demais canais continham apenas ruído, o que comprometeu a captura de informações para 
+a investigação, situação que descumpria os requisitos estabelecidos no RBAC 91. 
+Ao realizar a análise da distância de pouso requerida, foi encontrado o valor 
+aproximado de 670 m, compatível com o valor de 672 m calculado pela tripulação. O 
+comprimento da pista era de 1.100 m, valor superior ao necessário para o pouso, segundo 
+o manual. 
+Ao analisar o GPWS, foi observada uma grande variação na razão de descida da 
+aeronave num curto espaço de tempo e em altura inferior a 500 ft, evidenciando inadequado 
+uso dos comandos para manutenção e correção da trajetória de aproximação. Conforme 
+os parâmetros de uma aproximação estabilizada em VFR, abaixo de 500 ft não deveriam 
+ocorrer alterações abruptas de velocidade, inclinação ou razão de descida. Caso tais 
+variações se tornassem inevitáveis, o procedimento de arremetida deveria ser 
+imediatamente executado. 
+Conforme o vídeo do momento da ocorrência, foi verificada a velocidade média de 80 
+kt no último terço da distância percorrida durante o pouso. De acordo com as tabelas de 
+desempenho do manual, nesse trecho, a aeronave já poderia estar completamente parada. 
+O PIC acumulava mais de 3.000 horas totais de voo, porém possuía aproximadamente 
+100 horas de experiência no modelo específico, que representava sua única experiência 
+em aeronaves a jato. 
+A decisão de prosseguir para o pouso com a aeronave não estabilizada abaixo de  
+500 ft de altura devido às grandes variações de razão de descida, caracterizou uma 
+inadequada avaliação de parâmetros importantes relacionados à operação da aeronave, o 
+que contribuiu para a excursão de pista. 
+Essa decisão pode ter sido influenciada pela pouca experiência do piloto no tipo de 
+aeronave, levando-o a uma avaliação equivocada para a realização do pouso. 
+Diante desse cenário, é possível inferir que a cadeia de eventos que culminou na 
+excursão de pista teve origem em uma aproximação não estabilizada, agravada pela 
+manutenção de velocidade elevada na corrida após o pouso. Esses elementos, em
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+16 de 17 
+conjunto, reduziram a margem de segurança da operação e resultaram na perda de controle 
+direcional no solo, a excursão da pista pela lateral direita e a consequente colisão contra o 
+muro. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações de aeronave tipo AI24 e IFRA vigentes; 
+c) não foi possível contatar se os pilotos estavam qualificados para a realização do voo; 
+d) o PIC acumulava mais de 3.000 horas totais de voo, porém possuía 
+aproximadamente 100 horas de experiência no modelo específico, que representava 
+sua única experiência em aeronaves a jato; 
+e) a aeronave estava com o CVA válido; 
+f) a aeronave estava dentro dos limites de peso e balanceamento; 
+g) as escriturações das cadernetas de célula e motores estavam atualizadas; 
+h) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+i) a aeronave decolou de SBNV com destino a SBGO; 
+j) no trajeto, iria ser realizado um cheque no sistema de pressurização; 
+k) após verificado o mau funcionamento do sistema, foi solicitada a descida e retorno 
+para pouso em SBNV; 
+l) durante a aproximação, houve variação expressiva na razão de descida da aeronave 
+abaixo de 500 ft de altura; 
+m) a aeronave estava em alta velocidade nos momentos que antecederam a excursão 
+de pista; 
+n) ocorreu a excursão de pista pela lateral direita e colisão contra um muro; 
+o) não houve indícios de mau funcionamento de sistemas e motores; 
+p) a aeronave teve danos substanciais; e 
+a) os pilotos e o passageiro saíram ilesos. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – contribuiu. 
+Não foi realizada uma correção efetiva durante a aproximação final, evidenciada pelas 
+grandes variações de razão de descida, demonstrando inadequado uso dos comandos 
+frente à situação. 
+- Julgamento de pilotagem – contribuiu. 
+O fato de os pilotos terem optado por realizar o pouso, mesmo não tendo uma 
+aproximação estabilizada, havendo a possibilidade de realizar o procedimento de 
+aproximação perdida, denotou uma avaliação inadequada dos parâmetros de pouso. 
+- Pouca experiência do piloto – indeterminado. 
+O PIC acumulava mais de 3.000 horas totais de voo, porém possuía aproximadamente 
+100 horas de experiência no modelo específico, que representava sua única experiência 
+em aeronaves a jato.
+
+A-088/CENIPA/2022 
+ 
+PR-OMX 
+07AGO2022 
+ 
+17 de 17 
+A decisão de prosseguir no pouso, mesmo com uma aproximação não estabilizada, 
+pode ter sido influenciada pela pouca experiência do piloto no tipo de aeronave, levando-o 
+a uma avaliação equivocada para a realização do pouso. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-088/CENIPA/2022 - 01                                            Emitida em: 18/05/2026 
+Atuar junto à Brasil Vida Táxi Aéreo Ltda., a fim de certificar-se de que aquele operador 
+atende aos requisitos estabelecidos nos regulamentos em vigor, em especial no que tange 
+à qualificação de seus tripulantes, à importância da realização de aproximações 
+estabilizadas, ao gerenciamento de risco e à necessidade de manter, em condições de uso, 
+os gravadores de voz e dados, bem como as documentações pertinentes, conforme as 
+especificações previstas. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 18 de maio de 2026.

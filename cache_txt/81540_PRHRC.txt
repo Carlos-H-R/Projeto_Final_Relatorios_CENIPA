@@ -1,0 +1,1096 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-074/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-HRC 
+MODELO: 
+AS 350 B2 
+DATA: 
+03MAI2023
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+2 de 27 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+3 de 27 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-HRC, modelo 
+AS 350 B2, ocorrido em 03MAIO2023, tipificado como “[LOC-I] Perda de controle em voo”. 
+Durante o voo, a aeronave colidiu contra o solo. 
+A aeronave ficou destruída. 
+O piloto e o passageiro sofreram lesões fatais.  
+Houve a designação de Representante Acreditado do Bureau d'Enquêtes et 
+d'Analyses pour la Sécurité de l'Aviation Civile (BEA) – França, Estado de projeto da 
+aeronave.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+4 de 27 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 5 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 7 
+1.7. Informações meteorológicas. ...................................................................................... 11 
+1.8. Auxílios à navegação. ................................................................................................. 11 
+1.9. Comunicações. ............................................................................................................ 11 
+1.10. Informações acerca do aeródromo. ........................................................................... 12 
+1.11. Gravadores de voo. ................................................................................................... 12 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 12 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 15 
+1.13.1. Aspectos médicos. ................................................................................................ 15 
+1.13.2. Informações ergonômicas..................................................................................... 15 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 16 
+1.14. Informações acerca de fogo. ..................................................................................... 16 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 16 
+1.16. Exames, testes e pesquisas. ..................................................................................... 17 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 19 
+1.18. Informações operacionais. ........................................................................................ 20 
+1.19. Informações adicionais. ............................................................................................. 21 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 21 
+3.1. Fatos. .......................................................................................................................... 25 
+3.2. Fatores contribuintes. .................................................................................................. 26
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+5 de 27 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    AS 350 B2 
+Operador: 
+Matrícula: PR-HRC 
+Particular e SILTOMAC Locações 
+Ltda.  
+Fabricante:  Helibras 
+Ocorrência 
+Data/hora: 03MAI2023 - 20:25 (UTC) 
+Tipo(s):  
+Local:  Área rural, próximo ao Km 259 da 
+Rod. Eng. Thales de Lorena Peixoto 
+Júnior (SP-318) 
+[LOC-I] Perda de controle em voo   
+Lat. 21°47’01”S 
+Long. 047°53’19”W 
+Município - UF: : São Carlos – SP 
+1.1. Histórico do voo. 
+A aeronave decolou do pátio da empresa SILTOMAC Locações Ltda., em São Carlos, 
+SP, com destino ao Aeródromo Agrishow (SIHW), Ribeirão Preto, SP, por volta das 
+20h15min (UTC), a fim de realizar um voo de translado, com um piloto e um passageiro a 
+bordo. 
+Aproximadamente 10 minutos após a decolagem, a aeronave colidiu contra o solo em 
+uma região a 15 NM de distância do local de pouso. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+1 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+Após a colisão do PR-HRC contra o solo, houve fogo resultando na destruição da 
+aeronave. 
+ 
+Figura 1 – Visão geral da aeronave após o impacto contra o solo. 
+1.4. Outros danos. 
+Não houve.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+6 de 27 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+351:41 
+Totais, nos últimos 30 dias 
+Desconhecido 
+Totais, nas últimas 24 horas 
+Desconhecido 
+Neste modelo de aeronave 
+08:18 
+Neste modelo, nos últimos 30 dias 
+Desconhecido 
+Neste modelo, nas últimas 24 horas 
+Desconhecido 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto, a qual estava desatualizada, tendo seu 
+último lançamento sido feito em agosto de 2021. 
+O diário de bordo da aeronave foi consumido pelo fogo após o impacto contra o solo. 
+Segundo relatos, o Pilot in Command (PIC – piloto em comando) havia realizado 
+alguns voos na aeronave após a verificação para revalidação de Certificado de Verificação 
+de Aeronavegabilidade (CVA) em 27ABR2023, bem como havia transladado a aeronave 
+até São Paulo, SP, naquele período, não sendo possível contabilizar a quantidade de horas 
+voadas nessas ocasiões. 
+1.5.2. Formação. 
+O PIC realizou o curso de Piloto Privado – Helicóptero (PPH), na empresa Voo Solo 
+Helicópteros Escola de Aviação Civil Ltda., em Ribeirão Preto, SP, em 2015. 
+Ele obteve a licença de PPH no ano de 2015 e, em 2016, obteve a habilitação de 
+Helicóptero Monomotor a Turbina (HMNT). 
+O PIC registrou a sua primeira instrução em aeronaves AS 350 B2 em 2017, tendo 
+recebido o endosso nesse tipo de equipamento em abril de 2023. 
+Ressalta-se que em sua CIV digital constavam apenas 8 horas e 18 minutos de voo 
+registradas no modelo AS 350 B2, sendo o último lançamento datado de 04MAIO2017. 
+Todos esses voos foram registrados como voos de instrução. 
+O passageiro, que ocupava um dos assentos de pilotagem, realizou o curso de Piloto 
+Privado – Avião (PPR) no Aeroclube de Rio Claro, SP, em 2012 e possuía 86 horas e 25 
+minutos de voo lançadas em sua CIV digital. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PPH e estava com a habilitação de HMNT vigente. 
+Além disso, estava com a habilitação de HMNC e R44 fora do período de vigência. 
+O PIC não possuía habilitação de Instrutor de Voo – Helicóptero (INVH), bem como 
+não possuía licença de Piloto Comercial – Helicóptero (PCH). 
+A formação e habilitação de piloto de helicóptero como instrutor de voo estavam 
+previstas no Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, especialmente pela 
+seção 61.233, que estabelecia os requisitos para a concessão da habilitação de instrutor 
+de voo. 
+O passageiro, que ocupava um dos assentos de pilotagem, possuía a licença de PPR 
+e estava com a habilitação de Avião Monomotor terrestre (MNTE) vigente. 
+Ressalta-se que o passageiro não possuía uma licença PPH.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+7 de 27 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Tendo em vista que o registro do último voo constante na CIV digital do PIC estava 
+datado de 01AGO2021 e o diário de bordo da aeronave ter sido destruído na ocorrência, 
+não foi possível verificar a sua experiência recente, conforme critérios estabelecidos na 
+seção 61.21, Emenda nº 14, Subparte A, do RBAC 61, vigente desde 03ABR2023, o que 
+impediu atestar a sua qualificação para a realização do voo. 
+Durante as entrevistas, verificou-se que a aeronave era utilizada com base em um 
+acordo informal de cessão e uso firmado entre os sócios da empresa proprietária da 
+aeronave e o PIC. 
+Sobre as prerrogativas do titular da licença de PPR, o RBAC 61, em sua seção 
+61.85(a), Emenda nº 14, vigente desde 03ABR2023, estabelecia uma limitação quanto à 
+sua atuação, restringindo-a a voos sem remuneração e sem aproveitamento comercial, nos 
+seguintes termos: 
+61.85 Prerrogativas do titular da licença de piloto privado e condições que devem 
+ser observadas para exercê-las 
+(a) As prerrogativas do titular de uma licença de piloto privado limitam-se a atuar, 
+sem remuneração, como piloto em comando ou segundo em comando de aeronave 
+da categoria apropriada à sua licença e que realize voos não remunerados e sem 
+qualquer tipo de aproveitamento comercial. 
+De acordo com os dados levantados, inferiu-se que o PIC realizava o voo da 
+ocorrência com aproveitamento comercial sem ter a licença correspondente (PCH). Nessa 
+condição, ele não estaria qualificado para o tipo de voo em questão. 
+O passageiro, que ocupava um dos assentos de pilotagem, não possuía licença de 
+PPH, tampouco habilitação para voar helicópteros, portanto não era qualificado para 
+exercer funções a bordo. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC e o passageiro estavam com os seus respectivos Certificados Médicos 
+Aeronáuticos (CMA) vigentes. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 3972, foi fabricada pela 
+Helibras, em 2005, e estava inscrita na Categoria de Registro de Serviços Aéreos Privados 
+(TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+O diário de bordo estava dentro da aeronave e foi consumido pelo fogo, não sendo 
+possível identificar o total de horas voadas entre a última inspeção e a ocorrência. 
+As cadernetas de célula e motor apresentavam as escriturações atualizadas em 
+relação às manutenções realizadas. Contudo, verificou-se que as partes I das respectivas 
+cadernetas estavam desatualizadas, em desacordo com o correto preenchimento das 
+informações exigidas pela Instrução Suplementar (IS) Nº 43.9-003, Revisão B da ANAC, 
+vigente desde 28FEV2020, que trazia o seguinte texto: 
+A atualização da Parte I das cadernetas de célula, de motor e de hélice, 
+obrigatoriamente, deverá ser feita até o quinto dia do mês subsequente, sempre que 
+houver alteração dos tempos de funcionamento citados nos parágrafos 4.4 e 4.5 
+desta IS. Desta forma, caso uma aeronave, motor ou hélice opere, após um período 
+inativo maior que um mês, deverá ser citada essa inatividade numa única linha no 
+campo Controle Mensal das Partes I das respectivas cadernetas. Ex: Não 
+totalizadas horas de 30/04/02 a 30/09/02 – motivo IAM.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+8 de 27 
+Verificando a linha do tempo de intervenções no motor, constatou-se que, em 
+14ABR2019, foi registrado um evento de limalha em voo no motor de SN 19013. Em razão 
+desse evento, a Safran Helicopter Engines solicitou o retorno completo do motor para 
+análise no seu centro de reparo. 
+Em 24ABR2019, foram registradas as inspeções dos tipos “15 horas/7 dias, 30 horas, 
+100 horas, 150 horas, 200 horas, 300 horas, 300 horas/12 meses”, estando a aeronave 
+com 2.502 horas e 18 minutos totais de operação. 
+Em 2020, não houve registros de manutenção da aeronave. 
+Em 20JAN2021, foi executada uma verificação para revalidação do CVA. Nessa data, 
+a aeronave possuía um total de 2.520 horas e 54 minutos de voo. Nesse contexto, verificou-
+se que foram registradas, aproximadamente, 18 horas de voo em um intervalo de um ano 
+e nove meses entre 24ABR2019 e 20JAN2021. 
+Em outubro de 2021, houve alteração de operador, ocasião em que a SILTOMAC 
+Locações Ltda. adquiriu a aeronave. 
+Em dezembro de 2021, houve a remoção dos módulos 01, 02 e 03 do motor, estando 
+a aeronave com 2.541 horas e 54 minutos de voo. 
+Entre 21ABR2022 e 19MAIO2022, os módulos 01 e 03 foram removidos e reparados 
+pela Safran Helicopter Engines no Brasil. Na ocasião, nada foi encontrado em relação ao 
+evento de limalha em voo (ocorrido em 2019), sendo esses três módulos reinstalados 
+posteriormente no motor original. 
+Em agosto de 2022, os módulos 04 e 05 foram removidos do motor e enviados para 
+a realização de manutenção na Safran Helicopter Engines, na Austrália, não sendo 
+encontrada informação sobre a inspeção do módulo 02 na caderneta de motor apresentada. 
+Na última intervenção de manutenção da aeronave, foram executadas as 
+manutenções dos tipos “5.000 horas/72 meses”, “2.400 horas” de célula”, “1.200 horas/48 
+meses”, “1.200 horas/24 meses”, verificação para a revalidação do CVA, modulação 
+(instalação) dos módulos 04 e 05 do motor e reinstalação de motor na aeronave. A 
+intervenção foi iniciada em 15AGO2022 e finalizada em 27ABR2023 pela Organização de 
+Manutenção (OM) Rotors Assessoria e Manutenção, estando com um total de 2.541 horas 
+e 54 minutos de voo no momento dessa intervenção. 
+Não foram registrados voos entre dezembro de 2021 e 27ABR2023. 
+Em 23ABR2023, novos módulos 04 e 05 foram instalados no motor, substituindo os 
+anteriores. 
+Em 27ABR2023, foi observada uma gravação em uma rede social da aeronave PR-
+HRC em voo, com as luzes de indicação de limalha e pressão de combustível acesas no 
+painel de alarmes. Cabe destacar que não foi possível afirmar que o voo do vídeo havia 
+sido gravado no dia da postagem. 
+Não há registros nas documentações da aeronave sobre a realização de manutenção 
+corretiva da condição de acendimento das luzes supracitadas. 
+A seção 43.5 do RBAC 43, Emenda 05, vigente desde 26MAIO2021, trazia o seguinte 
+texto com relação aos registros de manutenção de uma aeronave: 
+43.5 Aprovação para retorno ao serviço após manutenção, manutenção preventiva, 
+reconstrução e alteração 
+Uma pessoa somente pode aprovar o retorno ao serviço de algum artigo que tenha 
+sido submetido à manutenção, manutenção preventiva, reconstrução e alteração 
+se:
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+9 de 27 
+(a) a anotação nos registros de manutenção requerida na seção 43.9 ou seção 
+43.11, conforme aplicável, tenha sido feita; 
+A seção 43.11 do RBAC 43, Emenda 05, vigente desde 26MAIO2021, trazia o 
+seguinte texto em relação aos registros de manutenção de uma aeronave: 
+43.11 Conteúdo, forma e distribuição de registros de inspeções conduzidas 
+conforme o RBAC nº 91 [...] 
+(a) Anotação nos registros de manutenção. Uma pessoa que for aprovar ou reprovar 
+o retorno ao serviço de um artigo que tenha sido submetido a uma inspeção 
+realizada conforme o RBAC nº 91 [...] deve anotar nos registros de manutenção 
+desse artigo as seguintes informações: 
+[...] 
+(4) exceto no caso de inspeção progressiva, se a aeronave for considerada 
+aeronavegável e aprovada para retorno ao serviço, uma declaração equivalente a: 
+"Certifico que a aeronave (identificação) foi inspecionada de acordo com a inspeção 
+(tipo) e concluo que ela está em condições aeronavegáveis"; 
+Observou-se que não houve registro de voo nas cadernetas da aeronave entre 
+20JAN2021 e 27ABR2023, embora tenha havido relatos de que foram realizados voos no 
+referido período. 
+A aeronave possuía um quadrante de manetes composto por manete de corte de 
+combustível, manete de vazão de combustível e manete do freio rotor, conforme Figura 2. 
+ 
+Figura 2 – Modelo de quadrante de manetes similar ao quadrante de manetes da 
+aeronave PR-HRC. 
+O manete de vazão de combustível possuía dois entalhes. O entalhe mais próximo 
+aos pilotos correspondia à posição fechada, enquanto o entalhe à frente correspondia à 
+posição aberta, denominada posição “em voo”. O curso do manete após o entalhe “em voo” 
+correspondia à faixa de emergência, na qual o piloto poderia comandar manualmente o 
+fluxo de combustível. 
+O manete de vazão de combustível era ligado mecanicamente à Fuel Control Unit 
+(FCU – unidade de controle de combustível) por um sistema de comando composto por 
+cabos, hastes, alavancas e articulações de ligação. Esse conjunto era responsável por 
+transmitir o movimento do manete à FCU, convertendo o deslocamento aplicado pelo piloto 
+em movimento mecânico no indicador da alavanca de controle da FCU. 
+Assim, ao ser movimentado, o manete alterava mecanicamente a posição de 
+comando da FCU. Durante a partida, sua função era permitir a entrada inicial de
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+10 de 27 
+combustível no motor no momento adequado, liberando a alimentação necessária para a 
+ignição e para a aceleração inicial do gerador de gases. 
+Após a estabilização do motor, o manete deveria ser levado ao entalhe “em voo”. 
+Depois da partida, em operação normal, o piloto não atuaria mais no manete de vazão de 
+combustível. O controle do combustível passava a ser realizado automaticamente pela 
+FCU, com a finalidade de manter a rotação do rotor dentro do regime previsto. 
+A FCU era responsável por dosar e regular o fluxo de combustível enviado ao motor, 
+conforme as condições de operação e a demanda de potência, de forma a manter o 
+funcionamento estável do motor, controlar as fases de aceleração e desaceleração e 
+contribuir para a proteção contra condições anormais de operação. 
+No exterior da carcaça da FCU havia um mostrador mecânico, que funcionava como 
+indicador angular da posição do comando manual da unidade. Esse mostrador não media 
+diretamente a vazão de combustível. Ele indicava, em graus, a posição mecânica do 
+conjunto acionado pelo manete. 
+Em termos funcionais, o manete de vazão de combustível movimentava 
+mecanicamente um eixo na FCU. Esse eixo atuava sobre válvulas internas, principal e 
+manual e sobre a control lever (alavanca de controle) da FCU. 
+Nesse sentido, a indicação angular refletia a posição mecânica desse conjunto, a qual 
+determinava a abertura das válvulas e, por consequência, influenciava a vazão de 
+combustível enviada ao motor. 
+Segundo o fabricante do motor, as posições indicadas no mostrador correspondiam, 
+de forma geral, às seguintes condições: 
+- 0° a 5°: posição de corte/parada, com as válvulas fechadas; 
+- 27°: posição de marcha lenta, ou idle; 
+- 27° a 52°: faixa de aceleração, com abertura progressiva da válvula principal; 
+- 52°: posição de voo, com a válvula principal totalmente aberta; e 
+- 62° a 90°: faixa de comando manual, com abertura progressiva da válvula manual, 
+destinada ao controle manual de combustível em condição de emergência. 
+A Figura 3 apresenta uma correlação aproximada de posições mecânicas entre o 
+manete de vazão de combustível em uma posição física correspondente a 30° no indicador 
+da alavanca de controle da FCU. 
+ 
+Figura 3 – Correspondência aproximada de posições entre o manete de vazão de 
+combustível e o indicador da alavanca de controle da FCU.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+11 de 27 
+Essa correlação entre as posições do manete de vazão de combustível e o indicador 
+da alavanca de controle da FCU poderia apresentar pequenas variações, dependendo do 
+ajuste de rigagem feito pela manutenção, devendo-se manter dentro dos parâmetros 
+supracitados e estabelecidos pelo fabricante. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo EMBRAER – Unidade Gavião Peixoto (SBGP), SP, distante 14 
+NM do local do acidente, do Aeródromo Campo Fontenelle (SBYS), Pirassununga, SP, 
+distante 32 NM do local do acidente, e do Aeródromo Leite Lopes (SBRP), Ribeirão Preto, 
+SP, distante 34 NM do local do acidente (destino do voo), traziam as seguintes informações: 
+METAR SBGP 032000Z 25003KT 9999 FEW045 27/12 Q1015 
+METAR SBYS 032000Z 31003KT CAVOK 28/13 Q1015 
+METAR SBRP 032000Z 26005KT 210V310 CAVOK 28/12 Q1014 
+Verificou-se que as condições gerais da região estavam acima das mínimas para a 
+realização do voo, com visibilidade acima de 10 km e poucas nuvens a 4.500 ft. O vento de 
+superfície tinha intensidade entre 3 e 5 kt. 
+Na imagem de radar meteorológico não havia presença de nuvens com formações 
+meteorológicas na região. 
+Verificou-se que as condições meteorológicas nessa localidade estavam acima das 
+mínimas para a realização da operação sob as regras do tipo de voo proposto. 
+ 
+Figura 4 – Referência geográfica das localidades. Em pontilhado amarelo, a suposta rota 
+da aeronave. 
+Fonte: adaptado de Google Earth. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+12 de 27 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+De acordo com as evidências físicas do local do impacto, foi possível observar, 
+próximo ao conjunto maior da fuselagem, marcas no solo condizentes com o toque do tail 
+skid, do rotor de cauda, do esqui direito e das pás do rotor principal da aeronave. 
+Além disso, o alinhamento das marcas de toque no solo indicava que a aeronave 
+realizou o contato contra o solo na proa magnética aproximada de 123° (Figura 5). 
+ 
+Figura 5 – Destroços da aeronave no local do acidente. 
+O padrão de dispersão dos destroços se apresentava de forma linear, com pouca 
+distância percorrida no solo, indicando uma alta razão de afundamento e pouca velocidade 
+à frente. Além disso, tal padrão era condizente com um ligeiro deslocamento à esquerda no 
+momento do impacto (Figura 6). 
+ 
+Figura 6 – Padrão de dispersão dos destroços.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+13 de 27 
+A distância entre a marca do toque do tail skid no solo e a marca do toque do esqui 
+direito da aeronave no solo era de, aproximadamente, 6 metros, conforme Figura 7. 
+ 
+Figura 7 – Distância entre as marcas de toque do tail skid e do esqui direito. 
+A deriva inferior foi segregada da aeronave, sendo possível verificar uma marca de 
+dobramento no sentido da direita para a esquerda da aeronave, conforme Figura 8. 
+ 
+Figura 8 – Marca de dobramento na deriva inferior da aeronave. 
+Ambas as molas dos esquis da aeronave apresentavam deformação, sendo também 
+observado que a sapata do esqui direito apresentava a presença de terra e grama (Figura 
+9). 
+ 
+Figura 9 – Molas traseiras de ambos os esquis da aeronave.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+14 de 27 
+O estabilizador horizontal direito apresentava deformações condizentes com impacto 
+contra o solo e o estabilizador horizontal esquerdo não apresentava deformações. O rotor 
+de cauda apresentava danos decorrentes do incêndio apenas em uma das pás, enquanto 
+a outra possuía acúmulo de terra em sua extremidade (Figura 10). 
+ 
+Figura 10 – Condição final dos estabilizadores horizontais e pás do rotor de cauda. 
+O indicador da alavanca de controle da FCU foi encontrado travado em uma posição 
+de 30° (Figura 11). 
+ 
+Figura 11 – Indicador da alavanca de controle da FCU travado em 30°. 
+O manete de corte de combustível foi encontrado na posição “aberta”, o manete de 
+vazão de combustível foi encontrado na posição “em voo” e o manete do freio rotor na 
+posição “embaixo”, conforme Figura 12.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+15 de 27 
+ 
+Figura 12 – Quadro de manetes após o acidente. 
+Tendo em vista que os ocupantes da aeronave foram lançados a 6 metros de distância 
+dos destroços principais, não foi possível determinar em que assentos o PIC e o passageiro 
+estavam ocupando no momento do acidente. 
+A aeronave se afastou, aproximadamente, 2 NM à esquerda da rota que ligava 
+diretamente a empresa SILTOMAC à feira Agrishow, rota na qual supostamente estaria 
+voando, segundo relatos. 
+Além disso, foi possível observar que o PR-HRC voava em direção perpendicular a 
+essa rota, com proa magnética aproximada de 123°, nas proximidades do Aeródromo 
+Fazenda Pixoxó (SWOX), São Carlos, SP, conforme Figura 13. 
+ 
+Figura 13 – Posição do local do acidente em relação à suposta rota SILTOMAC – 
+Agrishow. 
+Fonte: adaptado de Google Earth. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+16 de 27 
+1.13.3. Aspectos Psicológicos. 
+Segundo informações coletadas, o PIC possuía um histórico de comportamento 
+arrojado, perfil ansioso e impaciência com normas e regras operacionais, elementos que 
+podiam indicar tendência a práticas de risco, baixa adesão às prescrições regulatórias e 
+viés de otimismo na avaliação dos perigos. 
+Conforme dados coletados, a motivação e o engajamento do piloto eram elevados, 
+refletindo-se na frequência dos voos realizados e na prática de treinamentos de 
+autorrotação conduzidos sem vinculação a uma atividade formal de instrução. 
+Ainda de acordo com relatos, o PIC solicitou a um terceiro piloto que ministrasse 
+instrução na aeronave PR-HRC, a fim de que ele pudesse aprender a voar o equipamento 
+mais rapidamente, o que indicava aparente intenção de priorizar a prática de voo em 
+detrimento de maior aprofundamento teórico. Nessa ocasião, o outro piloto não aceitou 
+realizar a instrução, circunstância que teria contribuído para o afastamento da relação 
+interpessoal entre ambos. 
+O passageiro era tido como um entusiasta da aviação e possuía experiência prévia 
+em aeronaves de asa fixa, demonstrando interesse em avançar na habilitação para 
+pilotagem de helicópteros. 
+Segundo relatos, o passageiro havia aprendido a pilotar a aeronave modelo R44 com 
+o PIC e recebia instrução informal dele, inclusive em manobras complexas, como 
+autorrotação. Adicionalmente, foi relatado pelo passageiro a terceiros que, em algumas 
+ocasiões, sentia dificuldade na realização do voo pairado. 
+Também foi relatado que, no voo anterior, ainda no dia do acidente, o PIC ocupava a 
+cadeira esquerda da aeronave, enquanto o passageiro estava na cadeira da direita. 
+Levantou-se que havia uma relação de amizade estreita e cooperação entre o PIC e o 
+passageiro. 
+Não foram identificados registros de contrato do PIC pela empresa SILTOMAC, 
+havendo relatos de que os serviços eram prestados em razão de um relacionamento de 
+cooperação entre as partes. 
+Do ponto de vista psicossocial, a operação do helicóptero mostrava-se baseada em 
+um arranjo informal de cessão e uso da aeronave entre os sócios da SILTOMAC e o PIC, 
+sem contratos formais que delimitassem claramente as responsabilidades das partes. 
+Essa dinâmica revelava um ambiente organizacional permissivo e flexível, típico de 
+estruturas com baixo grau de formalização, podendo favorecer lacunas na gestão 
+operacional, na definição de atribuições e na padronização dos procedimentos relacionados 
+ao uso do helicóptero. 
+Também foram relatadas práticas de voos recreativos, circunstâncias que poderiam 
+conflitar com a adoção de padrões estritos de segurança operacional, especialmente em 
+um ambiente já marcado por informalidade operacional e relações pessoais próximas. 
+1.14. Informações acerca de fogo. 
+O fogo iniciou-se imediatamente após o impacto. 
+O material de combustão foi o combustível da aeronave, e a fonte de ignição originou-
+se em decorrência do forte atrito da aeronave contra o solo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Após o impacto contra o solo, o PIC e o passageiro foram lançados para a frente da 
+aeronave, quebrando a carenagem do para-brisa e teto, tendo parado a, aproximadamente, 
+6 metros distantes do helicóptero. Ambos foram atingidos pelo fogo decorrente do acidente.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+17 de 27 
+1.16. Exames, testes e pesquisas. 
+O motor da aeronave foi inspecionado, sendo verificado que estava severamente 
+danificado pelo fogo ocorrido após o impacto. Apesar dos danos estruturais no conjunto de 
+transmissão entre o motor e a Main Gearbox (MGB – caixa de transmissão principal), 
+verificou-se que o eixo de potência ainda mantinha conexão com a unidade de roda livre. 
+Após remoção e teste, a unidade de roda livre apresentou funcionamento normal, indicando 
+que ela não estava travada ou inoperante no momento da inspeção. 
+A presença de marcas internas de roçamento na carcaça da roda livre indicavam 
+contato dinâmico entre os componentes, sugerindo que o eixo de potência do motor ainda 
+estava girando no impacto, ou seja, havia movimento rotacional no conjunto de transmissão 
+naquele momento, conforme Figura 14. 
+ 
+Figura 14 – Carcaça da roda livre e eixo de potência do motor. 
+O conjunto do eixo do gerador de gases (N1) apresentava restrição inicial de rotação 
+associada à presença da FCU. Após a remoção da FCU, o eixo passou a girar 
+normalmente, sem travamento, embora com leve ruído de roçamento. Já o conjunto do eixo 
+da turbina de potência (N2) e a roda livre apresentaram funcionamento conforme esperado, 
+sem evidências de travamento, interferência mecânica ou atrito anormal relevante. 
+Foi realizada uma inspeção boroscópica, a qual indicou que o caminho do fluxo de ar 
+do motor permanecia estruturalmente íntegro, sem perda de blades, sem obstrução da 
+injection wheel (roda de injeção) ou erosões relevantes. 
+Contudo, foram identificados depósitos de fuligem/carbonização e evidências de 
+roçamento radial no compressor centrífugo, o qual era compatível com contato interno entre 
+componentes em rotação, sugerindo que o motor apresentava rotação no momento do 
+impacto. 
+A inspeção do sistema de lubrificação indicou alteração térmica do óleo no interior do 
+filtro, compatível com exposição ao incêndio após a queda. Contudo, não foram observados 
+indícios de contaminação relevante no óleo.  Além disso, observou-se que o indicador de 
+pré-obstrução não estava ativado, sugerindo a ausência de evidência de entupimento do 
+filtro antes do acidente. 
+A inspeção dos plugues magnéticos não evidenciou presença de limalha nos pontos 
+verificados. Ressalta-se que o plugue do Módulo 01 estava ausente, não tendo sido 
+encontrado. 
+A inspeção buscou verificar se houve sobretorque na transmissão de potência por 
+meio do eventual desalinhamento das marcas da porca estriada do Módulo 05. Como as
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+18 de 27 
+marcas permaneceram alinhadas, não houve evidência de sobretorque no conjunto da 
+caixa de redução durante a sequência do acidente, conforme Figura 15. 
+ 
+Figura 15 – Eixo de acionamento do Módulo 05 e sua porca estriada. 
+O filtro da FCU foi analisado, sendo encontrado resíduos de combustível degradado 
+termicamente, compatíveis com exposição a calor/incêndio pós-impacto. Contudo, não 
+foram observados outros contaminantes relevantes, como partículas, detritos ou impurezas 
+que indicassem poluição do sistema de combustível antes do acidente. 
+O indicador da alavanca de controle da FCU foi observado travado em uma posição 
+de 30°, próximo da condição de marcha lenta/idle (27°), e não em posição de potência de 
+voo. 
+A inspeção não identificou danos aparentes nas estrias de acoplamento da FCU aos 
+eixos N1 e N2. Contudo, após a remoção da FCU, foi constatado bloqueio do eixo N1, 
+enquanto o N2 apresentava rotação normal, sugerindo uma restrição associada ao conjunto 
+N1 ou ao mecanismo correspondente dentro da FCU, sem evidência visual de dano nas 
+estrias. Dessa forma, a FCU foi encaminhada para análise complementar.  
+Durante a análise da FCU, verificou-se que as vedações internas de material 
+polimérico, localizadas entre as câmaras e o corpo da unidade, encontravam-se 
+completamente degradadas, apresentando desintegração ou fusão em seus respectivos 
+alojamentos, condição compatível com exposição a temperaturas elevadas. Tais 
+temperaturas não seriam atingidas durante a operação normal da FCU. 
+Considerando que não foram encontrados danos por torção, deformações ou 
+desgaste mecânicos compatíveis com o travamento do eixo em funcionamento da FCU e, 
+considerando o estado geral do componente, concluiu-se que os danos apresentados foram 
+resultados do incêndio pós-acidente ao qual o componente foi submetido.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+19 de 27 
+ 
+Figura 16 – Estado geral da FCU durante análise. 
+Com a finalidade de avaliar a integridade dos componentes mecânicos e identificar 
+possíveis falhas pré-existentes que pudessem ter contribuído para o acidente, também 
+foram realizadas inspeções nos conjuntos de transmissão, eixo de potência, caixa de 
+engrenagens e demais componentes associados. A análise buscou distinguir danos 
+decorrentes de falha anterior ao impacto daqueles produzidos pela dinâmica do acidente e 
+pelo incêndio subsequente. 
+Foram identificadas fraturas e deformações por sobrecarga nesses componentes, 
+incluindo a conexão do eixo de potência do rotor de cauda com o motor, além de danos na 
+caixa de engrenagens e transmissão. 
+Também foram observados danos decorrentes do incêndio pós-impacto, que atingiu 
+a aeronave e a área da ocorrência. Nas engrenagens analisadas, não foram encontradas 
+evidências de falha por fadiga. 
+Dessa forma, os danos observados foram compatíveis com esforços gerados após o 
+impacto da aeronave contra o solo, seguidos de degradação térmica causada pelo fogo. 
+Não houve indicação de que os danos encontrados tivessem origem anterior ao acidente. 
+1.17. Informações organizacionais e de gerenciamento. 
+O proprietário e operador da aeronave era a empresa SILTOMAC Locações Ltda., que 
+operava segundo os requisitos estabelecidos no RBAC 91 – “Requisitos gerais de operação 
+para aeronaves civis”. 
+A sede da empresa SILTOMAC localizava-se na cidade de São Carlos, SP, e foi 
+utilizada como último ponto de decolagem da aeronave PR-HRC. 
+O PIC era responsável pela sua manutenção, gerenciamento dos voos e operação da 
+aeronave, sendo que os serviços de manutenção, aquisição de peças e despesas 
+operacionais eram custeados pela empresa SILTOMAC. 
+Segundo relatos, o passageiro encontrava-se a bordo por atuar no apoio às operações 
+em solo, auxiliando o PIC e os demais passageiros em atividades como abertura e 
+fechamento de portas e apoio à partida da aeronave. 
+Ainda, de acordo com relatos, o passageiro costumava voar na cadeira da direita, com 
+a intenção de se tornar piloto de helicóptero futuramente.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+20 de 27 
+Por fim, não havia relação empregatícia registrada entre a empresa SILTOMAC e o 
+PIC, tampouco entre a empresa e o passageiro. Contudo, verificou-se a existência de um 
+arranjo informal de colaboração entre o PIC e a empresa SILTOMAC, por meio do qual 
+eram viabilizadas as operações de voo. 
+1.18. Informações operacionais. 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis. 
+Não foi possível determinar com precisão o peso de decolagem da aeronave. Porém, 
+com base nas informações disponíveis, estimou-se que tenha decolado entre 1.700 kg e 
+1.900 kg, estando dentro dos limites de peso e balanceamento da aeronave. 
+O acidente ocorreu próximo ao pôr do sol, que era às 20h46min (UTC), e a aeronave 
+tinha como destino a Agrishow, onde realizaria o transporte de mais passageiros. 
+Com relação aos procedimentos descritos pelo fabricante, o manual da aeronave 
+apresentava instruções para a realização de treinamento de pouso em autorrotação com o 
+uso do manete de vazão de combustível. 
+Quanto ao procedimento em questão, o manual do fabricante elucidava que se tratava 
+de um treinamento com a finalidade de simular uma condição de perda de potência ou 
+apagamento do motor, permitindo que o piloto treinasse a entrada, a manutenção e o pouso 
+em autorrotação. 
+Embora o procedimento tratasse especificamente do treinamento dessa condição, o 
+manual também descrevia que, em caso de perda súbita de potência ou apagamento do 
+motor, a aeronave tenderia a guinar para a direita, ocorreria a redução da rotação do rotor 
+principal e o alarme de baixa rotação seria acionado caso a NR diminuísse para valores 
+inferiores a 360 RPM (Figura 17). 
+ 
+Figura 17 – Procedimento de treinamento de pouso em autorrotação com o uso do 
+manete de vazão de combustível (em vermelho a ação de reduzir o manete de vazão de 
+combustível). 
+Fonte: adaptado de AS 350 B2 Flight Manual. 
+Para iniciar o procedimento de treinamento, o piloto deveria baixar o coletivo e reduzir 
+o passo das pás, permitindo a entrada da aeronave em autorrotação.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+21 de 27 
+A partir desse momento, caberia ao piloto manter a NR dentro da faixa verde do 
+indicador, controlando a energia do rotor durante a descida. 
+Em seguida, a potência deveria ser reduzida por meio do manete de vazão de 
+combustível, porém mantendo o Ng acima de 67%. Essa limitação era relevante porque o 
+objetivo do procedimento era simular a perda de potência, e não realizar o corte completo 
+do motor. 
+Após a redução de potência, o piloto deveria aplicar o procedimento de autorrotação 
+previsto no manual de voo, excetuando-se os itens relacionados ao motor, à válvula de 
+corte de combustível e aos sistemas elétricos, justamente por se tratar de um treinamento 
+e não de uma pane real. 
+Depois do pouso, com o coletivo totalmente abaixado, o piloto deveria reposicionar o 
+manete de vazão de combustível no entalhe “em voo”. Com isso, a rotação do rotor 
+aceleraria até retornar ao seu valor normal governado. 
+Por fim, o procedimento descrevia que o treinamento deveria ser conduzido sempre 
+dentro da distância de planeio de uma área adequada para pouso corrido, considerando 
+que a aeronave estaria em uma condição simulada de perda de potência. 
+Ainda, conforme previsto nesse documento, a aeronave era certificada para operar 
+com a tripulação mínima de um piloto, o qual deveria ocupar a cadeira da direita (Figura 
+18). 
+ 
+Figura 18 – Tripulação mínima da aeronave modelo AS 350 B2. 
+Fonte: AS 350 B2 Flight Manual. 
+1.19. Informações adicionais. 
+Nada a relatar. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo privado com a decolagem ocorrendo da sede da empresa 
+SILTOMAC, em São Carlos, SP, com destino a SIHW, Ribeirão Preto, SP, com um piloto e 
+um passageiro a bordo. 
+Considerando que o PIC possuía apenas licença de PPH, sua atuação deveria estar 
+limitada às prerrogativas previstas no RBAC 61, especialmente na seção 61.85(a), que 
+restringia o titular dessa licença à operação sem remuneração, em voos não remunerados 
+e sem qualquer tipo de aproveitamento comercial. 
+Embora não houvesse registro de vínculo empregatício ou remuneração formal, os 
+relatos indicaram a existência de um arranjo informal de colaboração, no qual a realização 
+dos voos estava associada a benefícios indiretos concedidos ao PIC. 
+De acordo com os dados levantados, inferiu-se que o PIC realizava o voo da 
+ocorrência com aproveitamento comercial sem ter a licença correspondente (PCH). Nessa 
+condição, ele não estaria qualificado para o tipo de voo em questão.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+22 de 27 
+O passageiro, que ocupava um dos assentos de pilotagem, não possuía licença ou 
+habilitação para operar helicópteros, portanto não era qualificado para exercer funções a 
+bordo. 
+Com relação à aeronave, desde 2019 havia registro em suas documentações de 
+manutenção que o acendimento da luz de limalha era comum na operação, sendo verificado 
+que, entre dezembro de 2021 e abril de 2023, a aeronave havia passado por diversas 
+inspeções, buscando corrigir as indicações de presença de limalha no motor. 
+Os módulos do motor da aeronave foram encaminhados para a empresa SAFRAN, 
+com a finalidade de serem realizadas manutenções para correção das discrepâncias 
+existentes, porém nenhuma anormalidade foi encontrada, sendo que os módulos 01 e 03 
+foram reinstalados na aeronave e os módulos 04 e 05 foram substituídos, não havendo 
+registros de manutenção do módulo 02. 
+Em 27ABR2023, foi observada uma publicação em uma rede social que mostrava a 
+aeronave PR-HRC em voo, com as luzes de indicação de limalha e pressão de combustível 
+acesas no painel de alarmes. Não foi possível afirmar se a data de publicação correspondia 
+à mesma data do voo filmado. 
+Não foram encontrados registros nas documentações da aeronave sobre a realização 
+de manutenção corretiva dessa condição de acendimento das luzes supracitadas, estando 
+em desacordo com o que preconizava a seção 43.5 do RBAC 43, Emenda 05, onde era 
+previsto que uma aeronave somente poderia retornar ao serviço após manutenção, se a 
+anotação nos registros de manutenção tivesse sido feita. 
+Ainda, no dia 27ABR2023, foi realizada uma verificação para revalidação de CVA, 
+tendo sido registrada a mesma quantidade de horas de voo que a aeronave possuía em 
+20JAN2021, correspondente a um total de 2.541 horas e 54 minutos de voo, ficando a 
+aeronave por, aproximadamente, 2 anos e 3 meses sem registro de acréscimo de horas de 
+voo. 
+Com relação ao voo do acidente, a meteorologia nas proximidades do local da 
+ocorrência era propícia à realização do voo visual, estando a visibilidade superior a 10 km 
+e o vento calmo. 
+Segundo dados levantados, o passageiro havia aprendido a pilotar a aeronave modelo 
+R44 com o PIC e recebia instrução informal dele, inclusive em manobras complexas, como 
+autorrotação. Além disso, no voo anterior ao do acidente, foi relatado que o passageiro 
+ocupava a cadeira da direita, sugerindo que ele estivesse recebendo instrução do PIC. 
+Dessa forma, inferiu-se que havia uma relação de amizade estreita e cooperação 
+entre o PIC e o passageiro que, associada a práticas de treinamento informal em voo, 
+indicava a presença de fatores psicossociais de confiança mútua, sem que houvesse, 
+contudo, formalização e qualificação clara das funções desempenhadas a bordo. 
+Ao analisar as evidências encontradas no local dos destroços, observou-se que a 
+marca de impacto do esqui direito e a marca de impacto do rotor de cauda no solo distavam, 
+aproximadamente, 6 metros entre si, compatível com as dimensões da aeronave. 
+Assim, a equivalência entre a dimensão longitudinal da aeronave e a distância entre 
+as marcas de impacto no solo indicou que o helicóptero apresentava deslocamento 
+horizontal reduzido no momento do impacto, compatível com uma trajetória de descida 
+predominantemente vertical.  
+Além disso, ambas as molas dos esquis da aeronave, bem como o tail skid, 
+apresentavam deformações significativas, evidenciando que o helicóptero tocou o solo com 
+atitude cabrada.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+23 de 27 
+O padrão de dispersão dos destroços apresentava-se de forma linear, com pouca 
+distância percorrida no solo, indicando elevada razão de afundamento e corroborando a 
+indicação de pouca velocidade à frente. Foi possível observar também que o padrão de 
+dispersão dos destroços era compatível com ligeiro deslocamento à esquerda no momento 
+do impacto, uma vez que eles ficaram espalhados à esquerda e à frente do ponto de toque 
+da aeronave no solo. 
+Ainda, os primeiros componentes da aeronave a tocarem o solo foram o esqui direito, 
+o estabilizador horizontal direito e as pás do rotor principal no lado direito da aeronave. 
+Somado a isso, a deriva inferior apresentava dobramento da direita para a esquerda. A 
+partir desse conjunto de evidências, verificou-se que a aeronave também tocou o solo com 
+inclinação à direita.  
+Nesse sentido, inferiu-se que a aeronave tocou o solo com alta razão de afundamento, 
+inclinação à direita, atitude cabrada e movimento à frente e à esquerda. 
+Segundo relatos obtidos durante a investigação, o PIC realizava treinamentos de 
+autorrotação de maneira informal, sem vinculação a uma atividade formal de instrução. A 
+realização desse tipo de treinamento demandava conhecimento técnico e experiência 
+específicos, uma vez que o pouso em autorrotação requer o toque no solo com os esquis 
+nivelados e, normalmente, com algum deslocamento à frente. 
+Os relatos de que o passageiro ocupava, ocasionalmente, a cadeira da direita durante 
+os voos sugerem que o PIC poderia estar exercendo, de forma informal e esporádica, 
+funções associadas à instrução de voo, tendo em vista que, nas operações com apenas 
+um piloto, o posto de pilotagem da aeronave AS 350 B2 situava-se na cadeira da direita. 
+Esses relatos, associados às evidências de que a aeronave tocou o solo com 
+inclinação à direita, levaram à formulação da hipótese de que o passageiro pudesse estar 
+atuando nos comandos da aeronave no momento do acidente. 
+Essa hipótese decorre da possibilidade de que uma pessoa menos familiarizada com 
+a execução desse tipo de treinamento pudesse adotar, instintivamente, comandos voltados 
+à autoproteção no momento do impacto, como puxar o cíclico para trás e para a direita, o 
+que pode ter contribuído para a redução da efetividade do pouso em autorrotação. 
+Além disso, a ausência de deslocamento horizontal expressivo, o padrão de dispersão 
+dos destroços e as deformações observadas nos esquis e no tail skid indicaram que a 
+aeronave atingiu o solo com pouca velocidade à frente e elevada razão de afundamento, 
+corroborando a hipótese de um treinamento de pouso em autorrotação por uma pessoa 
+sem experiência. 
+O voo em questão tinha como finalidade o translado da aeronave, não existindo 
+previsão para a realização de treinamento ou instrução durante a operação. 
+Adicionalmente, o PIC não possuía licença de instrutor de voo, tampouco foram 
+identificados elementos que justificassem a realização de uma possível instrução ao 
+passageiro. 
+A formação e habilitação de piloto de helicóptero como instrutor de voo eram 
+reguladas principalmente pelo RBAC 61, especialmente pela seção 61.233, que estabelecia 
+os requisitos para a concessão da habilitação de instrutor de voo.  
+Esse conjunto de elementos reforçou o cenário de instrução informal, especialmente 
+considerando os relatos de que o passageiro vinha recebendo orientações práticas do PIC, 
+inclusive em treinamentos de autorrotação, sem que houvesse estrutura formal de instrução 
+ou habilitação específica para essa finalidade. 
+Para tanto, o PIC deveria ser titular de licença compatível com a instrução pretendida, 
+possuir as habilitações vigentes aplicáveis, estar habilitado como PIC da aeronave utilizada
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+24 de 27 
+na instrução, cumprir os requisitos de conhecimento teórico, treinamento, experiência e 
+instrução prática, condições essas que não cumpria, o que pode ter contribuído para o 
+acidente. 
+Com a finalidade de identificar possíveis falhas no motor, na transmissão e em seus 
+componentes, foram realizadas análises nesses sistemas, não sendo encontradas 
+evidências de mau funcionamento que pudessem estar associadas ao acidente. 
+As evidências materiais identificadas apontaram uma condição em que havia rotação 
+do conjunto motor, porém com baixa ou reduzida potência efetivamente transmitida ao 
+sistema rotor, levantando a hipótese de que essa condição era resultado de um comando 
+realizado por um dos ocupantes da aeronave, possivelmente no contexto de um 
+treinamento de autorrotação. 
+Embora o manete de vazão de combustível tenha sido encontrado no entalhe “em 
+voo”, os elementos analisados indicaram que essa posição decorreu da dinâmica do 
+impacto da aeronave contra o solo, não refletindo, necessariamente, a posição em que o 
+manete se encontrava antes da colisão. 
+Ademais, o indicador da alavanca de controle da FCU foi encontrado travado em uma 
+posição de 30°, posição próxima à de marcha lenta/idle (27°) e não em posição de potência 
+de voo (52°).  
+Tendo em vista que o manete de vazão de combustível era ligado mecanicamente ao 
+indicador da alavanca de controle da FCU, considerou-se que o manete de vazão de 
+combustível foi comandado para próximo da posição de marcha lenta/idle ainda em voo, o 
+que contribuiu para o acidente. 
+Quanto aos exames realizados na FCU, constatou-se que havia sinais de sobre 
+temperatura compatíveis com a exposição ao fogo pós-impacto, não tendo sido 
+identificadas evidências de mau funcionamento prévio à ocorrência. 
+O treinamento de autorrotação, conforme previsto no manual do fabricante, destinava-
+se a simular uma condição de perda de potência ou apagamento do motor, permitindo ao 
+piloto praticar a entrada, a manutenção e o pouso em autorrotação. 
+Para sua execução, o piloto deveria baixar o coletivo, manter a NR dentro da faixa 
+verde e reduzir a potência por meio do manete de vazão de combustível, mantendo a Ng 
+acima de 67%, de forma a simular a perda de potência sem realizar o corte completo do 
+motor. 
+Nesse contexto, a redução do manete de vazão de combustível durante um voo 
+destinado ao translado da aeronave evidenciou julgamento inadequado, ao introduzir 
+deliberadamente uma condição operacional crítica sem que o voo tivesse finalidade de 
+instrução. Essa ação reduziu as margens de segurança disponíveis e dificultou a 
+percepção, a análise e a resposta adequada à situação, contribuindo para o acidente. 
+A partir dessa hipótese, as evidências analisadas sugeriram que o manete de vazão 
+de combustível tenha sido reduzido além do necessário para a execução controlada do 
+treinamento de autorrotação, reduzindo a potência disponível ao rotor, além do previsto. 
+A análise dos aspectos organizacionais indicou a ausência de contratos formais, 
+indicando um ambiente operacional informal. Não foram identificados registros de 
+remuneração ao piloto, tendo sido relatado que os voos eram realizados no contexto de um 
+arranjo informal de colaboração entre as partes. 
+A realização de treinamentos informais e a prática de manobras de autorrotação com 
+o passageiro, sem supervisão de instrutor de voo habilitado, refletiam lacunas no controle 
+e na observância de normas e regras no ambiente operacional, demonstrando uma
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+25 de 27 
+ineficiência na gestão dos processos organizacionais, afetando a segurança operacional e 
+contribuindo para o acidente. 
+Verificou-se, ainda, que a aeronave havia passado por manutenção recente, incluindo 
+substituição de módulos do motor em organização de manutenção certificada. Entretanto, 
+em voo gravado nas redes sociais, foi possível observar que a aeronave voava com a luz 
+de limalha e a luz de pressão de combustível acesas. Tal circunstância indicou fragilidade 
+no acompanhamento técnico-operacional e no tratamento adequado de discrepâncias 
+observadas em voo, impactando a confiabilidade quanto à condição de aeronavegabilidade 
+do equipamento. 
+Ademais, a operação apresentava condições limítrofes, tendo em vista que o voo 
+ocorreu próximo ao pôr do sol, aumentando a carga operacional sobre o PIC. A aeronave 
+tinha como destino a Agrishow, onde realizaria o transporte de mais passageiros, o que 
+poderia ter aumentado a pressão operacional relacionada ao cumprimento de horário. 
+No tocante às pessoas envolvidas, a dinâmica interpessoal era marcada por relações 
+pessoais informais. O piloto assumia múltiplas responsabilidades, envolvendo operação, 
+manutenção e gerenciamento dos voos, enquanto o passageiro encontrava-se em 
+processo de instrução não formalizada. 
+O perfil psicológico arrojado do piloto, somado aos laços afetivos com os envolvidos, 
+contribuiu para uma tomada de decisão influenciada por elevada confiança e menor 
+percepção do risco, contribuindo para o acidente. Esse contexto favoreceu a normalização 
+de práticas informais, inclusive a execução de manobras complexas sem a devida estrutura 
+de instrução, o que corrobora a hipótese de treinamento de pouso em autorrotação. 
+Corrobora com a hipótese a constatação de voos anteriores realizados pelos 
+envolvidos neste acidente, onde o passageiro recebeu instrução na cadeira da direita sem 
+estar habilitado para pilotar a aeronave, assim como o PIC atuou em contexto de instrução 
+sem estar habilitado para ministrá-la. Esse cenário pode ter ocasionado sobreposição de 
+funções e riscos não mitigados, o que pode ter contribuído para o acidente. 
+Portanto, a análise indicou um ambiente operacional marcado por informalidade, 
+ausência de padronização e fragilidade na delimitação de responsabilidades, sendo 
+observadas lacunas nos procedimentos, na supervisão das atividades e na segregação de 
+funções. Somados às condições operacionais do voo, é possível afirmar que esses fatores 
+contribuíram para a redução da percepção de risco e para a adoção de decisões 
+operacionais sem adequada avaliação. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o piloto e o passageiro, que ocupava um dos assentos de pilotagem, estavam com 
+os CMA vigentes; 
+b) o PIC estava com a habilitação de HMNT vigente; 
+c) o passageiro não possuía licença e/ou habilitação para operar helicóptero; 
+d) o PIC não era qualificado para realizar voos com aproveitamento comercial e nem 
+para ministrar instrução; 
+e) a aeronave estava com o CVA válido; 
+f) estimou-se que a aeronave estava dentro dos limites de peso e balanceamento; 
+g) as escriturações das cadernetas de célula e motor estavam atualizadas no que se 
+refere aos registros de manutenções, porém desatualizadas no que se refere aos 
+controles mensais de utilização;
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+26 de 27 
+h) não havia relação empregatícia formal entre o PIC e a empresa SILTOMAC; 
+i) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+j) o indicador da alavanca de controle da FCU foi encontrado travado em 30°; 
+k) a posição de marcha lenta/idle no indicador da alavanca de controle da FCU 
+correspondia a 27°; 
+l) a aeronave tocou o solo com alta razão de afundamento, inclinação à direita, atitude 
+cabrada e movimento à frente e à esquerda; 
+m) a aeronave ficou destruída; e 
+n) o PIC e o passageiro sofreram lesões fatais. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – contribuiu. 
+O padrão de impacto no solo, com elevada razão de afundamento, pouca velocidade 
+à frente, atitude cabrada e inclinação lateral, indicaram uma aplicação inadequada dos 
+comandos na fase final, impedindo a dissipação adequada da energia antes do toque no 
+solo. 
+- Atitude – contribuiu. 
+A redução do manete de vazão de combustível em um voo que era destinado 
+primariamente ao translado da aeronave evidenciou uma atitude operacional inadequada 
+em um contexto de elevada confiança e baixa margem para erro. 
+A prática de treinamento informal em voo, indicou a presença de fatores psicossociais 
+de confiança mútua, sem que houvesse, contudo, formalização e qualificação clara das 
+funções desempenhadas a bordo. 
+- Julgamento de pilotagem – contribuiu. 
+A redução do manete de vazão de combustível em um voo que era destinado 
+primariamente ao translado do helicóptero demonstrou um julgamento inadequado dos 
+parâmetros relacionados à operação da aeronave. 
+- Pouca experiência do piloto – indeterminado. 
+O PIC não possuía experiência como instrutor de voo habilitado, fato que pode ter 
+contribuído para a redução do manete de vazão de combustível para além do necessário 
+para a execução controlada de um treinamento. 
+A ausência de deslocamento horizontal expressivo, o padrão de dispersão dos 
+destroços e as deformações observadas nos esquis e no tail skid indicaram que a aeronave 
+atingiu o solo com pouca velocidade à frente e elevada razão de afundamento, 
+corroborando a hipótese de um treinamento de pouso em autorrotação por uma pessoa 
+sem experiência. 
+- Processos organizacionais – contribuiu. 
+A informalidade na relação entre as partes, a ausência de estrutura formal de instrução 
+e a inexistência de contratos empregatícios demonstraram uma ineficiência na gestão dos 
+processos organizacionais e operacionais, afetando a segurança do voo. 
+- Relações interpessoais – indeterminado. 
+O excesso de informalidade na relação entre o piloto e o passageiro possibilitou 
+práticas com características de instrução informal, reduzindo a percepção de risco, o que 
+pode ter incentivado a execução de treinamentos de autorrotação com redução do manete 
+de vazão de combustível em voo.
+
+A-074/CENIPA/2023 
+ 
+PR-HRC 
+03MAI2023 
+ 
+27 de 27 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-074/CENIPA/2023 – 01                                            Emitida em: 01/12/2026 
+Divulgar os ensinamentos obtidos nesta investigação aos Centros de Instrução de Aviação 
+Civil (CIAC) certificados para ministrarem instrução prática em helicópteros, a fim de 
+incrementar a cultura de segurança operacional em relação ao cumprimento dos requisitos 
+estabelecidos. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 1 de dezembro de 2026.

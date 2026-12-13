@@ -1,0 +1,1044 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-166/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-HDB 
+MODELO: 
+R44 
+DATA: 
+31DEZ2023
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+2 de 25 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+3 de 25 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-HDB, modelo 
+R44, ocorrido em 31DEZ2023, tipificado como “[UIMC] IMC não intencional e [CFIT] Voo 
+Controlado Contra o Terreno”. 
+Durante a realização de um voo de transporte de passageiros, a aeronave colidiu 
+contra uma elevação. 
+Constatou-se que a aeronave operava em Instrument Meteorological Conditions (IMC 
+– condições meteorológicas de voo por instrumentos), quando colidiu com uma plantação 
+de árvores localizada em região montanhosa, vindo a impactar contra o solo com alta 
+velocidade. 
+A aeronave teve danos substanciais. 
+O piloto e os três passageiros sofreram lesões fatais. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto da aeronave.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+4 de 25 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 5 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 8 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ........................................................................................ 9 
+1.8. Auxílios à navegação. ................................................................................................. 12 
+1.9. Comunicações. ............................................................................................................ 13 
+1.10. Informações acerca do aeródromo. ........................................................................... 13 
+1.11. Gravadores de voo. ................................................................................................... 13 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 13 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 14 
+1.13.1. Aspectos médicos. ................................................................................................ 14 
+1.13.2. Informações ergonômicas..................................................................................... 14 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 14 
+1.14. Informações acerca de fogo. ..................................................................................... 15 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 15 
+1.16. Exames, testes e pesquisas. ..................................................................................... 15 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 16 
+1.18. Informações operacionais. ........................................................................................ 16 
+1.19. Informações adicionais. ............................................................................................. 18 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 18 
+3.1. Fatos. .......................................................................................................................... 22 
+3.2. Fatores contribuintes. .................................................................................................. 23
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+5 de 25 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    R44 
+Operador: 
+Matrícula: PR-HDB 
+CBA Investimentos Ltda. 
+Fabricante:  Robinson Helicopter 
+Ocorrência 
+Data/hora: 31DEZ2023 – 17:50 (UTC) 
+Tipo(s):  
+Local:  Parque Estadual Serra do Mar 
+[UIMC] IMC não intencional   
+[CFIT] Voo controlado contra o terreno  
+Lat. 23°31’41”S 
+Long. 045°38’21”W 
+Município – UF: Paraibuna – SP 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Campo de Marte (SBMT), São Paulo, SP, por volta 
+das 16h03min Universal Time Coordinated (UTC – horário universal coordenado), com 
+destino ao Heliponto Maroum (SJDO), llhabela, SP, a fim de realizar transporte de 
+passageiros, com um piloto e três passageiros a bordo. 
+Cerca de 1 hora e 50 minutos após a decolagem, a aeronave colidiu contra uma 
+elevação em região montanhosa. 
+ 
+Figura 1 – Destroços da aeronave no local do acidente. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+1 
+3 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais. 
+1.4. Outros danos. 
+Não houve.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+6 de 25 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+804:41 
+Totais, nos últimos 30 dias 
+Desconhecido 
+Totais, nas últimas 24 horas 
+Desconhecido 
+Neste modelo de aeronave 
+503:39 
+Neste modelo, nos últimos 30 dias 
+Desconhecido 
+Neste modelo, nas últimas 24 horas 
+Desconhecido 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital do piloto. O último lançamento constava de 
+14OUT2023. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou seu primeiro curso de Piloto 
+Privado – Helicóptero (PPH) em 2012, porém, em 15SET2021, foi publicado no Diário 
+Oficial da União (DOU) a efetivação de uma decisão administrativa da ANAC de cassação 
+de licença e de todos e quaisquer certificados de habilitação técnica averbados à licença 
+do aeronauta. 
+O PIC teve sua licença cassada em razão de evasão de fiscalização da ANAC, tendo 
+decolado com o helicóptero no momento em que os fiscais o abordavam. 
+A seção 61.13 do Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, Emenda n° 
+13, vigente desde 01ABR2020, ao discorrer sobre o período necessário para requerer nova 
+licença/certificado após uma cassação, trazia o seguinte texto: 
+61.13 Solicitação de licenças, certificados e/ou habilitações 
+(c) O titular de uma licença/certificado expedido em conformidade com este 
+Regulamento, que tenha tido essa licença/certificado cassado, somente pode 
+requerer nova licença/certificado após decorridos pelo menos 2 (dois) anos da data 
+do ato administrativo que determinou a cassação do documento, e desde que fique 
+comprovado que os motivos que levaram à cassação não mais existam ou não 
+produzam mais efeito. 
+Dessa forma, após transcorrer o período legal de cassação, em 20SET2023, o PIC 
+iniciou a fase prática de um novo curso para a aquisição de PPH, em um Centro de 
+Instrução de Aviação Civil (CIAC) localizado na cidade de São Paulo, SP, e recebeu a 
+licença em 24OUT2023. 
+No curso de PPH mais recente, os voos podiam ser avaliados com graus que iam de 
+1 a 4, sendo os graus 1 e 2 – insatisfatórios, 3 – satisfatório com comentários e 4 – 
+satisfatório. De maneira geral, ele recebeu poucos graus 3, nos quais não houve 
+comentários desabonadores, sendo a maioria dos voos classificada como 4. 
+Os instrutores desses voos relataram que o PIC tinha boa habilidade psicomotora, que 
+os voos, de maneira geral, ocorreram sem problemas e que ele executava seu papel de 
+aluno conforme o padrão que o CIAC exigia, não havendo reportes negativos a esse 
+respeito. 
+Cabe ressaltar que anteriormente à cassação, o PIC possuía as habilitações de 
+Helicóptero Multimotor (HMLT), Helicóptero Monomotor a Turbina (HMNT), Helicóptero 
+Monomotor Convencional (HMNC) e as habilitações de tipo R22, R44 e RHBS.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+7 de 25 
+Não havia registros de que o PIC tivesse obtido licença de Piloto Comercial – 
+Helicóptero (PCH) e de habilitação de Voo por Instrumentos – Helicóptero (IFRH). 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença PPH e estava com a habilitação HMNC vigente. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o PIC operou a aeronave R44 de matrícula 
+PR-HDB entre maio de 2013 e fevereiro de 2020, totalizando 468 horas e 21 minutos de 
+voo nesse período, não havendo lançamentos após essa data. 
+Além disso, o diário de bordo foi encontrado junto à aeronave, doze dias após o 
+acidente. Dessa forma, seu estado de degradação, devido às chuvas, não permitiu que 
+fossem analisados os últimos lançamentos de voo feitos nesse documento, não sendo 
+possível verificar se o PIC possuía experiência recente nesse modelo de helicóptero. 
+Foi verificado que o voo em questão envolveu uma operação comercial de transporte 
+aéreo público de passageiros conforme evidências coletadas e que serão abordadas em 
+seções posteriores deste Relatório. 
+O RBAC 135 "Operações de transporte aéreo público com aviões com configuração 
+máxima certificada de assentos para passageiros de até 19 assentos e capacidade máxima 
+de carga paga de até 3.400 kg (7.500 lb), ou helicópteros", Emenda nº 13, regia as 
+operações de transporte aéreo público não regular realizadas por detentores de Certificado 
+de Operador Aéreo (COA), conforme sua seção 135.1(a): 
+135.1 Aplicabilidade 
+(a) Este Regulamento estabelece regras que regem: 
+(1) as operações de um solicitante ou detentor de um certificado de operador aéreo 
+(COA) segundo o RBAC nº 119 que emprega aviões com configuração máxima 
+certificada de assentos para passageiros de até 19 assentos e capacidade máxima 
+de carga paga de até 3.400 kg (7.500 lb), ou helicópteros; 
+(2) cada pessoa vinculada ou prestando serviços a um detentor de certificado na 
+condução de operações segundo este Regulamento, incluindo manutenção, 
+manutenção preventiva e alterações de uma aeronave; 
+[...] 
+A exigência do COA se justificava, entre outros aspectos, pela necessidade de a 
+empresa demonstrar capacidade operacional adequada, manter seus tripulantes treinados 
+e qualificados, implementar um Sistema de Gerenciamento da Segurança Operacional e 
+assumir formalmente a responsabilidade pelo controle operacional dos voos, incluindo a 
+decisão de autorizar ou não uma operação em condições adversas. 
+O RBAC 135, Emenda n° 13, em sua seção 135.243, também trazia os seguintes 
+requisitos de qualificação para o PIC: 
+135.243 Qualificações para piloto em comando 
+[...] 
+(b) Exceto como previsto no parágrafo (a) desta seção, o detentor de certificado 
+somente pode utilizar uma pessoa e uma pessoa somente pode trabalhar como 
+piloto em comando de uma aeronave operando VFR, se essa pessoa: 
+(1) possuir pelo menos uma licença de piloto comercial, na categoria 
+apropriada, com habilitação classe ou tipo, conforme aplicável, válida; (grifo 
+nosso). 
+Na mesma linha, a exigência da licença de PCH para operações de táxi-aéreo se 
+justificava, entre outros aspectos, pelo nível mais elevado de conhecimentos técnicos e de 
+experiência requeridos, em especial quanto à tomada de decisão em condições
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+8 de 25 
+meteorológicas adversas. A obtenção dessa licença pressupunha um treinamento mais 
+aprofundado em meteorologia e no desenvolvimento de critérios mais rigorosos para a 
+decisão de realizar ou não um voo. 
+Nesse sentido, foi verificado que o PIC não atendia aos requisitos regulamentares e, 
+portanto, não estava qualificado para a realização do voo da ocorrência. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) vigente. 
+1.6. Informações acerca da aeronave. 
+A aeronave, de Serial Number (SN – número de série) 1104, foi fabricada pela 
+Robinson Helicopter, em 2001, e possuía aproximadamente 2.562 horas e 48 minutos de 
+voo totais.  
+A aeronave não era certificada para voar sob Instrument Flight Rules (IFR – regras de 
+voo por instrumentos). 
+Conforme sua inscrição no Registro Aeronáutico Brasileiro (RAB), a aeronave estava 
+registrada na Categoria de Registro de Serviços Aéreos Privados (TPP), destinada a 
+serviços aéreos privados pelo RBAC 91, não sendo autorizada para a realização de 
+operações de táxi-aéreo, as quais exigiam a Categoria de Registro Transporte Aéreo 
+Público Não Regular Táxi Aéreo (TPX).  
+A exigência de uma Categoria de Registro específica para operações de táxi-aéreo se 
+justificava pela necessidade de submeter a aeronave a padrões mais rigorosos de 
+aeronavegabilidade e manutenção, compatíveis com o transporte remunerado de 
+passageiros. 
+O operador da aeronave constante do RAB era empresa CBA Investimentos Ltda., 
+que tinha, no quadro de sócios e administradores, o próprio PIC da aeronave, além de seus 
+pais. 
+O PR-HDB estava equipado com um motor Lycoming, modelo O-540-F1B5, SN L-
+26127-40A, Time Since New (TSN – tempo desde novo) de aproximadamente 1.506 horas 
+e 30 minutos. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+A última inspeção no motor da aeronave, do tipo “50 horas”, foi realizada em 
+18MAIO2023 por mecânico autônomo, na cidade de São Paulo, SP. No dia 24DEZ2023 a 
+aeronave possuía 8h de voo após a inspeção.  
+A última inspeção mais abrangente da aeronave foi a verificação para a revalidação 
+do CVA em conjunto com uma inspeção de 12 anos, realizada em 15MAIO2023 pela 
+Organização de Manutenção (OM) VK Aviation, em Avaré, SP. Não havia registro dessa 
+inspeção nas cadernetas de célula e motor, apenas uma Ordem de Serviço foi apresentada 
+à Comissão de Investigação SIPAER. 
+Os registros referentes à utilização da aeronave não foram encontrados na parte I das 
+cadernetas. 
+Com relação às horas de voo da aeronave, observou-se uma discrepância entre as 
+horas de voo lançadas nos relatórios da aeronave e as horas de voo lançadas na CIV digital 
+do PIC.  
+Nos registros do CVA, observou-se que a aeronave havia voado 102 horas e 54 
+minutos entre 04OUT2016 e 20OUT2023. Entretanto, no mesmo período, o PIC havia 
+registrado em sua CIV digital um total de 301 horas e 57 minutos de voo na mesma 
+aeronave (PR-HDB).
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+9 de 25 
+Além disso, tendo em vista que a Comissão de Investigação SIPAER não teve acesso 
+aos diários de bordo da aeronave, não foi possível verificar se outros pilotos também 
+operaram o PR-HDB no referido período, bem como não foi possível determinar se a 
+aeronave estava dentro dos parâmetros de peso e balanceamento, visto que a sua ficha de 
+pesagem não pôde ser obtida. 
+Cabe citar que o registro de horas totais da aeronave foi baseado em página do diário 
+de bordo, datada do dia 24DEZ2023, encontrada durante a ação inicial. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) de SBMT, local de decolagem, e do Aeródromo Professor Urbano Ernesto 
+Stumpf (SBSJ), São José dos Campos, SP, distante aproximadamente 22 NM ao norte do 
+local do acidente, traziam as seguintes informações: 
+METAR SBMT 311600Z 08010KT 040V120 9999 BKN033 24/15 Q1018  
+METAR SBMT 311700Z 11008KT 9999 BKN030 24/16 Q1017 
+METAR SBMT 311800Z 14008KT 9999 BKN030 23/17 Q1017 
+METAR SBSJ 311600Z 10006KT 9999 OVC030 24/17 Q1017 
+METAR COR SBSJ 311600Z 10006KT 9999 BKN030 BKN036 24/17 Q1017 
+METAR SBSJ 311700Z VRB03KT 9999 SCT035 BKN040 26/18 Q1017 
+METAR SBSJ 311800Z 13009KT 9999 OVC033 24/18 Q1016 
+ 
+Figura 2 – Posição geográfica relativa aos aeródromos com informações meteorológicas 
+e o local do acidente. 
+Fonte: adaptado de Google Earth. 
+Verificou-se que as condições no momento da decolagem estavam acima das 
+mínimas para a realização do voo visual, com a direção do vento de 080° com 10 kt, 
+variando entre 040° e 120°, visibilidade maior que 10 km, nublado, com base das nuvens 
+de 3.300 ft, temperatura de 24°C, ponto de orvalho 15°C e ajuste altimétrico de 1018 hPa. 
+Além disso, foi possível verificar, por meio de um vídeo realizado por passageiro 
+(Figura 3) durante a decolagem, que as condições meteorológicas estavam propícias à 
+realização do voo sob Visual Flight Rules (VFR – regras de voo visual), havendo a presença 
+de céu encoberto na região.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+10 de 25 
+ 
+Figura 3 – Captura do vídeo realizado por passageiro ao passar pelo estádio do Canindé 
+em São Paulo, SP. 
+As imagens de satélite (Figura 4), na frequência do infravermelho (Canal 16), 
+mostravam que às 16h09min (UTC) e às 17h59min (UTC) não havia indícios de tempo 
+severo convectivo, ou seja, não havia Cumulonimbus (tempestade) na região. Já as 
+imagens (Figura 4) na frequência do visível (Canal 01) mostravam uma área densa de 
+nebulosidade baixa, caracterizada por qualquer tipo de nuvem com base que não 
+ultrapassasse a altura de 6.561,68 ft, o que corroborava as informações de METAR de 
+SBMT e SBSJ, que informavam uma situação de tempo nublado em torno de 3.000 ft.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+11 de 25 
+ 
+Figura 4 – Imagens satélite entre 16h00min (UTC) e 17h59min (UTC). 
+A Significant Weather Chart (SIGWX – carta meteorológica significativa) das 
+18h00min (UTC), com período de utilização das 15h00min (UTC) às 21h00min (UTC), 
+ilustrava a previsão de precipitação do tipo pancada (chuva), poucas nuvens Towering 
+Cumulus (TCU) com base a 2.500 ft e nuvens Cumulus (CU) e Stratocumulus (SC) esparsas 
+com base a 2.000 ft. Havia também uma outra camada de Altocumulus (AC) com base em 
+9.000 ft, conforme Figura 5. 
+ 
+Figura 5 – Carta meteorológica SIGWX com destaque para a região do acidente no 
+círculo vermelho.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+12 de 25 
+Os informes Terminal Aerodrome Forecast (TAF – previsão terminal de aeródromo) 
+de SBMT e SBSJ, emitidos às 15h00min (UTC), traziam as seguintes informações: 
+TAF SBMT 311500Z 3118/0106 15013KT 9999 BKN018 TX26/3118Z TN19/0106Z 
+BECMG 3121/3124 10008KT BKN013 BECMG 0101/0104 09004KT 8000 NSC 
+TAF SBSJ 311500Z 3118/0106 15012KT 9999 BKN020 TX27/3118Z TN19/0106Z 
+PROB30 TEMPO 3118/3122 VCSH BKN020 FEW040TCU BECMG 3123/0102 
+12005KT 8000 NSC 
+Foi possível observar que, em SBMT, havia previsão de que o vento mudaria para 
+150° de direção e 13 kt de intensidade no momento da decolagem. Além disso, o teto estaria 
+a aproximadamente 1.800 ft, com visibilidade maior que 10 km e às 21h00min (UTC) o teto 
+tenderia a baixar até 1.300 ft. 
+Em SBSJ, o TAF indicava a previsão de que o vento mudaria para 150° de direção e 
+15 kt de intensidade, o teto estaria a 2.000 ft e a visibilidade acima de 10 km. Entre 
+18h00min (UTC) e 22h00min (UTC) havia 30% de probabilidade de chuva nas vizinhanças 
+do aeródromo, sendo essa mudança uma condição temporária, com duração inferior a uma 
+hora, dentro da janela de tempo indicada. 
+Nesse sentido, observou-se que havia condições de voo visual, mas com 
+possibilidade de chuvisco local em alguns pontos próximos a SBSJ, não sendo registradas 
+condições de fenômenos meteorológicos severos na região. 
+Não havia indicação de Significative Meteorological Information (SIGMET – 
+informação meteorológica significativa) ou General Aviation Meteorological Information 
+(GAMET – informação meteorológica para a aviação geral) cobrindo o ponto do acidente. 
+1.8. Auxílios à navegação. 
+Foi possível verificar, por meio de imagens disponibilizadas nas redes sociais, que, 
+durante o voo, enquanto a visibilidade local estava degradada, o PIC estava utilizando 
+equipamento eletrônico sobre sua perna, conforme mostra a Figura 6. 
+ 
+Figura 6 – Equipamento eletrônico posicionado na perna do PIC durante o voo.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+13 de 25 
+1.9. Comunicações. 
+Foi verificado, por meio das gravações das comunicações com os órgãos de controle, 
+que o PIC fez contato rádio apenas com o Controle de Solo e com a Torre de Controle de 
+SBMT. Nessas ocasiões, as comunicações foram realizadas sem qualquer discrepância. 
+Após chamar o Controle de Solo de SBMT, o PIC confirmou que havia passado o 
+plano de voo com destino ao Heliponto Helicentro ALLTA (SDWS), Barueri, SP, zona oeste 
+da capital paulista, não havendo qualquer correção, por parte do PIC, com relação à sua 
+intenção de prosseguir para SJDO. 
+Durante o voo, o PIC efetuou contato com SJDO, via telefone celular, conforme 
+detalhado no item 1.18 Informações operacionais. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+A aeronave foi encontrada doze dias após o acidente. Os destroços foram localizados 
+a 9,6 NM ao sul da cidade de Paraibuna, SP. 
+De acordo com as evidências físicas do local do impacto, a aeronave voava no rumo 
+002° quando colidiu contra árvores, em uma região montanhosa do município. 
+O ponto do primeiro impacto que continha árvores atingidas encontrava-se a cerca de 
+1.107 m (3.631 ft) de altitude e as árvores mais altas atingidas apresentavam altura média 
+de 20 m (65 ft), medida do solo à copa, totalizando cerca de 3.696 ft de altitude, no momento 
+do impacto. 
+Após o impacto, a aeronave percorreu cerca de 67 metros de forma retilínea entre as 
+árvores, vindo a se chocar contra o solo, onde os destroços ficaram concentrados. 
+ 
+Figura 7 – Vista aérea do local do acidente, com destaque em vermelho para o rumo final 
+da aeronave antes do impacto contra a vegetação. 
+Devido ao impacto contra o solo, o assoalho dobrou-se em direção à parte inferior da 
+aeronave (Figura 8).
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+14 de 25 
+ 
+Figura 8 – Detalhe do assoalho dobrado em direção à parte debaixo da aeronave. 
+O estado de degradação do painel impediu a verificação dos instrumentos e 
+equipamentos da aeronave. 
+O tanque de combustível da aeronave foi encontrado com uma quantidade 
+significativa de combustível. 
+O cone de cauda e o estabilizador horizontal foram encontrados seccionados junto à 
+aeronave. 
+As pás do rotor de cauda foram encontradas separadas da aeronave e o rotor principal 
+encontrava-se com deformações e quebra, devido ao impacto contra as árvores, sendo 
+algumas de suas partes encontradas a 41 metros da aeronave. 
+Parte do esqui foi encontrado a 33 metros da aeronave, enquanto parte do para-brisa 
+estava a cerca de 60 m de distância. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+O PIC foi descrito como comunicativo e sociável no convívio cotidiano, mantendo boa 
+interação com as pessoas ao seu redor. Entretanto, demonstrava postura discreta e 
+reservada em relação às suas atividades profissionais, conduzindo a gerência da empresa 
+de forma centralizada, sem compartilhar informações ou envolver outros profissionais com 
+quem convivia, procurando não chamar atenção para si.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+15 de 25 
+A relação do PIC com as pessoas ao seu redor era tida como amigável, havendo 
+reportes positivos, tanto de conhecidos como de familiares, sendo conhecido como alguém 
+prestativo e amigável, que estava constantemente ajudando os demais. 
+No que se refere ao perfil profissional, foi relatado que o PIC era entusiasta da 
+atividade aérea e era confiante quanto à sua capacidade operacional de pilotagem. Além 
+disso, foi descrito como um piloto habilidoso e experiente, mas de perfil arrojado, por vezes 
+forçando limites de segurança da operação aérea, especialmente no que se referia às 
+restrições impostas pela meteorologia, sendo relatado que era costumeiro o PIC realizar 
+voos em condições meteorológicas degradadas. 
+Segundo relatos, o PIC realizava voos VFR sem atender aos padrões mínimos de 
+visibilidade. Foram relatados episódios em que foram executados voos sem a avaliação 
+adequada dos riscos, tendo como objetivo agradar os passageiros. 
+De acordo com as informações levantadas, os passageiros da aeronave não tinham 
+planejado o voo com antecedência e procuraram outras empresas para a realização do voo 
+no dia 31DEZ2023. Porém, devido às condições meteorológicas existentes, apenas o PIC, 
+por meio da empresa VOE-SP Helicópteros Ltda., aceitou realizar o voo até o litoral, fato 
+que corroborou o perfil do PIC ora levantado. 
+O PIC chegou a ter as suas licenças cassadas e apresentava dificuldades em se 
+adequar às regras estabelecidas pelo órgão regulador para a obtenção da autorização para 
+realizar serviços de táxi-aéreo, tendo sido relatado que um colega havia desistido de criar 
+uma sociedade com ele devido a essa falta de adesão às regulações impostas pela ANAC. 
+Foi relatado, ainda, que o PIC apresentava dificuldade em lidar com críticas, tendo 
+sido advertido pelos colegas, em algumas oportunidades, quanto à baixa adesão aos 
+procedimentos de segurança operacional e planejamento adequado dos voos. 
+Com relação ao voo do acidente, todas as negociações e gerenciamento do voo foram 
+feitas diretamente entre um dos passageiros e o PIC. A equipe do hangar, onde ficava o 
+helicóptero, havia sido liberada para as comemorações de réveillon, tendo em vista que, 
+após levantamento entre os usuários do hangar, não havia previsão de voos para aquela 
+data. 
+Dessa forma, o PIC realizou a preparação da aeronave sozinho, fato confirmado pelas 
+filmagens das câmeras de segurança. Por ser dono da aeronave e por ter a chave do 
+hangar, ele tinha liberdade para realizar seus voos dessa forma. 
+Por fim, antes da decolagem do voo do acidente, o PIC ligou para um familiar e 
+informou que tinha intenções de retornar para São Paulo entre 18h30min (UTC) e 19h00min 
+(UTC), o que sugeriu um compromisso pessoal do PIC de voltar para casa ainda no dia 
+31DEZ2023. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+Com a finalidade de identificar se houve contribuição com o acidente, amostras do 
+combustível foram enviadas para análise, de forma a verificar suas conformidades com as 
+especificações e/ou a presença de agentes contaminantes. 
+Após a conclusão das análises, verificou-se que as amostras de combustível eram 
+compatíveis com os padrões estabelecidos pelas normas vigentes.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+16 de 25 
+1.17. Informações organizacionais e de gerenciamento. 
+O operador (CBA Investimentos Ltda.) era uma empresa de pequeno porte e operava 
+segundo os requisitos estabelecidos no RBAC 91 – Requisitos Gerais de Operação para 
+Aeronaves Civis, Emenda n° 03, em vigor desde 01JUL2021. 
+A sua sede localizava-se no Aeródromo SBMT, de onde ocorreu a decolagem da 
+aeronave no dia do acidente. 
+O PIC também gerenciava os voos contratados pela empresa VOE-SP Helicópteros 
+Ltda., da qual o seu pai era sócio e administrador. A empresa VOE-SP Helicópteros Ltda. 
+possuía um sítio eletrônico, bem como um perfil em rede social, por meio dos quais as 
+atividades da empresa eram divulgadas. 
+Anteriormente, a empresa era denominada VOE-SP Táxi Aéreo e Serviços Aéreos 
+Especializados Ltda. Porém, em 28JAN2021, foi publicado no DOU, seção 1, página 60, a 
+portaria Nº 4.065/SPO, de 22JAN2021, a qual tornava pública a cassação da revisão 
+original das Especificações Operativas, emitidas em favor da sociedade empresária VOE-
+SP Táxi Aéreo e Serviços Aéreos Especializados Ltda. Devido a esse fato, houve a 
+mudança da razão social da empresa, passando a ser denominada VOE-SP Helicópteros 
+Ltda., porém ela não possuía um COA. 
+No dia do acidente, as empresas CBA Investimentos Ltda., VOE-SP Helicópteros 
+Ltda. e VOE-SP Táxi Aéreo e Serviços Aéreos Especializados Ltda. não possuíam 
+autorização da ANAC para a realização de táxi-aéreo. 
+Ainda, à época do acidente, nenhuma das empresas possuía um Manual de 
+Gerenciamento da Segurança Operacional (MGSO) devidamente aceito pela ANAC, uma 
+vez que não havia exigência regulamentar, pois as empresas operavam sob os requisitos 
+do RBAC 91. 
+1.18. Informações operacionais. 
+A rota pretendida, conforme plano de voo simplificado, conhecido também como 
+notificação de voo, previa a decolagem de SBMT às 16h00min (UTC), via Rota Especial de 
+Helicópteros (REH) até SDWS, lado oeste da capital paulista, com duração prevista de 10 
+minutos de voo. A antecedência mínima de apresentação do plano de voo simplificado era 
+de 10 minutos do horário de “calços fora” pretendido e, nesse tipo de plano, SJDO não 
+poderia ser colocado como destino. 
+Por meio de um vídeo captado por um dos passageiros, foi possível verificar que, após 
+a decolagem, o PIC realizou uma curva para o lado oposto ao destino declarado, 
+prosseguindo em sentido à zona leste da capital. 
+Não foi possível identificar a posição da aeronave nas imagens de radar, uma vez que 
+o plano de voo simplificado não obrigava o controle a atribuir um código transponder 
+específico. 
+Analisando as conversas realizadas pelos passageiros da aeronave e seus 
+conhecidos por meio de um aplicativo de mensagens, foi possível verificar algumas 
+posições que a aeronave passou, bem como o horário em que esteve nesses pontos. Tais 
+informações foram amplamente divulgadas à época nas mídias sociais e imprensa. 
+Durante as conversas, foi possível verificar que houve a tentativa de cruzamento da 
+Serra do Mar, próximo a Caraguatatuba, SP, em uma posição denominada Fazendinha. 
+Porém, sem obter sucesso, o PIC optou por prosseguir até a entrada da cidade de Ubatuba, 
+onde também não conseguiu transpor a serra, em virtude do mau tempo na região. 
+O vídeo mostra, às 16h43min (UTC), que a aeronave já estava retornando da entrada 
+de Ubatuba e prosseguia sentido à Rodovia dos Tamoios, sendo possível observar que a
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+17 de 25 
+visualização do horizonte estava degradada e o teto na localidade estava encoberto com 
+nuvens (Figura 9). 
+Às 17h07min (UTC), uma fotografia revelou que a aeronave estava cruzando a 
+Rodovia dos Tamoios e que a meteorologia estava mais degradada que no vídeo enviado 
+anteriormente, sendo possível observar a presença de névoa na parte superior de duas 
+torres de telefonia (em destaque na Figura 9). 
+Às 17h09min (UTC), após cruzar a Rodovia dos Tamoios, a aeronave realizou um 
+pouso às margens da represa de Paraibuna (em destaque na Figura 9). 
+ 
+Figura 9 – Pontos de passagem da aeronave PR-HDB e o local do acidente. 
+Fonte: adaptado de Google Earth. 
+Além dessas mensagens, aproximadamente às 17h40min (UTC), o PIC se 
+comunicou, via ligação telefônica, com o operador do Heliponto Maroum, e informou que 
+não conseguia cruzar a serra, através da posição Fazendinha. 
+O operador do heliponto informou que iria sair da edificação em que se encontrava 
+para observar visualmente a meteorologia no local. Segundos após, informou que havia 
+uma abertura na camada de nuvens na vertical do heliponto, ao que o PIC respondeu que 
+estar ciente. 
+Minutos depois, o PIC entrou em contato novamente com o operador do heliponto por 
+meio de ligação telefônica e informou que as condições meteorológicas estavam fechadas 
+na posição em que se encontrava e que não seria possível “passar”. Nesse momento, o 
+operador do heliponto reforçou que havia uma abertura na camada de nuvens na vertical 
+do heliponto e sugeriu que o PIC sobrevoasse a camada. O PIC respondeu que não era 
+possível “subir” na posição em que estava. 
+Durante essa ligação, o operador do heliponto sugeriu, por algumas vezes, que o PIC 
+sobrevoasse a camada de nuvens, afirmando que as condições meteorológicas estavam 
+boas em Ilhabela e que o teto estava alto. O PIC rebateu em todas as ocasiões afirmando 
+não ser possível passar por cima das nuvens e finalizou perguntando sobre a 
+disponibilidade de combustível na localidade, sendo informado que não havia 
+abastecimento disponível.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+18 de 25 
+Às 17h47min (UTC), momentos antes do acidente, foi possível verificar no vídeo, 
+conforme Figura 10, que a aeronave estava voando sob IMC, não sendo possível observar 
+o horizonte, bem como qualquer porção do solo. 
+ 
+Figura 10 – Montagem realizada com as capturas de tela do vídeo gravado momentos 
+antes do acidente. 
+Às 17h51min (UTC), as comunicações por aplicativo de mensagens pararam de ser 
+trocadas. 
+1.19. Informações adicionais. 
+A Comissão de Investigação SIPAER verificou a existência de um comprovante de 
+transferência no valor de R$16.300,00, enviado dia 31DEZ2023 por um dos passageiros à 
+empresa VOE-SP Helicópteros Ltda., referente ao pagamento do voo do acidente. 
+Com relação ao histórico do PIC, em 16JAN2020, ele havia se envolvido em um 
+acidente com um helicóptero modelo R44, de matrícula PP-WFM. Nessa ocorrência, após 
+realizar a decolagem, houve a perda de controle da aeronave e o PIC realizou um pouso 
+de emergência na cobertura de um prédio, que era desprovido de heliponto, localizado na 
+Avenida Faria Lima, em São Paulo, SP. 
+O Relatório Final número A-006/CENIPA/2020 apontou que o PIC não havia realizado 
+corretamente os cálculos de peso e balanceamento da aeronave, vindo a decolar com peso 
+acima do máximo permitido, tendo sido elencados julgamento de pilotagem e planejamento 
+de voo como fatores contribuintes ao acidente. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo de transporte de passageiros de SBMT para SJDO, com um 
+piloto e três passageiros a bordo. 
+Tendo em vista que havia um comprovante de transferência no valor de R$ 16.300,00, 
+que saiu da conta bancária de um dos passageiros com destino à conta bancária da 
+empresa VOE-SP, foi possível inferir que se tratava de um voo comercial de transporte 
+aéreo público não regular de passageiros (táxi-aéreo), o qual deveria cumprir os requisitos 
+do RBAC 135.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+19 de 25 
+As empresas CBA Investimentos Ltda. e VOE-SP Helicópteros Ltda. não possuíam 
+COA emitido pela ANAC, que autorizaria a realização de táxi-aéreo, sendo autorizadas a 
+voar apenas segundo as regras do RBAC 91. 
+A exigência do COA se justificava, entre outros aspectos, pela necessidade de a 
+empresa demonstrar capacidade operacional adequada, manter seus tripulantes treinados 
+e qualificados, implementar um Sistema de Gerenciamento da Segurança Operacional e 
+assumir formalmente a responsabilidade pelo controle operacional dos voos, incluindo a 
+decisão de autorizar ou não uma operação em condições adversas.  
+A realização de um voo comercial de transporte aéreo público não regular de 
+passageiros (táxi-aéreo) sem a devida certificação caracterizou um descumprimento dos 
+regulamentos e é possível que a ausência de mecanismos formais de controle operacional, 
+decorrente da inexistência do COA, tenha comprometido a decisão de realizar o voo nas 
+condições meteorológicas daquele dia, podendo ter contribuído para o acidente. 
+O PIC teve sua licença cassada em razão de evasão de fiscalização da ANAC, tendo 
+decolado com o helicóptero no momento em que os fiscais o abordavam. Após transcorrido 
+o período legal de afastamento da atividade aérea relativo à cassação da sua licença e 
+habilitações, ele realizou novo curso de PPH e obteve nova licença em 24OUT2023. Dessa 
+maneira, ele estava com a licença PPH e o CMA vigentes, porém não possuía a licença de 
+PCH e nem a habilitação IFRH. 
+O PIC demonstrava nas suas atitudes que não ocorreram mudanças significativas na 
+sua maneira de operar, apresentando um comportamento considerado arrojado e tolerante 
+ao risco, sendo conhecido por realizar voos sob VFR abaixo dos mínimos de visibilidade e 
+por adotar padrões de comportamento contrários às boas práticas de segurança 
+operacional. Com isso, os motivos que levaram à cassação da sua licença não foram 
+corrigidos, o que pode indicar a ausência de mecanismos formais de acompanhamento e 
+controle operacional após a emissão da nova licença. 
+De acordo com relatos, bem como a partir das fichas de avaliação do segundo curso 
+de PPH, observou-se que o PIC não possuía dificuldades psicomotoras para a pilotagem 
+de helicópteros. Contudo, não foi possível comprovar que o PIC tenha realizado as horas 
+requeridas para experiência recente. 
+Cabe destacar ainda que, durante toda a sua vida operacional, mesmo após mais de 
+800 horas de voos registradas em sua CIV digital, ele nunca obteve a licença de PCH, 
+tampouco a habilitação IFRH, sendo a licença de PCH requisito para a operação de táxi-
+aéreo, conforme o RBAC 135, Emenda nº 13. Dessa forma, o PIC não atendia aos 
+requisitos regulamentares, não estando qualificado para a realização do voo. 
+A exigência da licença de PCH para operações de táxi-aéreo se justificava, entre 
+outros aspectos, pelo nível mais elevado de conhecimentos técnicos e de experiência 
+requeridos, em especial quanto à tomada de decisão em condições meteorológicas 
+adversas. A obtenção dessa licença pressupunha um treinamento mais aprofundado em 
+meteorologia e no desenvolvimento de critérios mais rigorosos para a decisão de realizar 
+ou não um voo.  
+A realização de um serviço de transporte aéreo público de passageiros sem a devida 
+licença, refletiu uma postura de inobservância dos requisitos regulamentares estabelecidos. 
+Além disso, é possível que a ausência dessa qualificação tenha comprometido a 
+capacidade do PIC de avaliar adequadamente os riscos associados às condições 
+meteorológicas no dia do acidente, podendo ter contribuído para o desfecho da ocorrência. 
+Em 16JAN2020, o PIC havia se envolvido em um acidente com um helicóptero do 
+mesmo modelo do presente relatório. Naquela investigação, foi constatado que ele não 
+havia realizado corretamente os cálculos de peso e balanceamento da aeronave, vindo a
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+20 de 25 
+decolar com peso acima do máximo permitido para aquela ocasião, demonstrando um perfil 
+de baixa adesão aos princípios da segurança operacional. 
+Além disso, o PIC foi descrito como um piloto entusiasta, habilidoso e experiente, mas 
+de perfil arrojado, sendo relatado, por diversas vezes, que já havia entrado em condições 
+meteorológicas adversas, passando por situações de risco. Apresentava resistência em se 
+adequar às regras estabelecidas pela ANAC, tendo sido relatado, ainda, que demonstrava 
+dificuldade em lidar com críticas quanto à sua baixa adesão aos procedimentos de 
+segurança operacional e ao planejamento adequado dos voos. Esse histórico também 
+refletiu uma postura consolidada de inobservância de operações e procedimentos. 
+No dia do acidente, dentre as empresas consultadas, o PIC foi o único operador que 
+aceitou realizar o voo até Ilhabela, SP, devido às condições meteorológicas degradadas, o 
+que evidenciou uma inadequada avaliação dos parâmetros e riscos da operação. 
+Dado o seu histórico operacional, é possível inferir que seu perfil arrojado e a 
+determinação em realizar o voo, independentemente das condições meteorológicas, 
+denotaram excesso de confiança por parte do PIC. Essa atitude influenciou negativamente 
+sua tomada de decisão, sobrepondo-se à avaliação objetiva dos riscos. Na ocorrência em 
+questão, houve tentativas repetidas de cruzamento da Serra do Mar, mesmo diante de 
+condições meteorológicas degradadas, essa condição refletiu dificuldades no processo de 
+análise e escolha de alternativas diante da situação, contribuindo para o acidente. 
+Conforme inscrição no RAB, a aeronave estava registrada na Categoria de Registro 
+TPP, destinada a serviços aéreos privados pelo RBAC 91, não sendo autorizada para a 
+realização de operações de táxi-aéreo, as quais exigiam a Categoria de Registro TPX. A 
+exigência de uma Categoria de Registro específica para operações de táxi-aéreo se 
+justificava pela necessidade de submeter a aeronave a padrões mais rigorosos de 
+aeronavegabilidade e manutenção, compatíveis com o transporte remunerado de 
+passageiros.  
+A utilização de uma aeronave fora da Categoria de Registro adequada caracterizou o 
+descumprimento dos requisitos regulamentares aplicáveis à operação, embora essa 
+condição não tenha tido relação direta com o acidente, pois não houve evidências de que 
+fatores de manutenção tenham contribuído para o acidente. 
+Cabe destacar que entre 04OUT2016 e 20OUT2023, nos documentos de verificação 
+para revalidação do CVA observou-se que a aeronave havia voado apenas 102 horas e 54 
+minutos de voo, porém, no mesmo período, o PIC havia registrado em sua CIV digital um 
+total de 301 horas e 57 minutos de voo na aeronave PR-HDB, o que evidenciou uma 
+discrepância que não pôde ser esclarecida. 
+Com relação ao voo do acidente, todas as negociações e gerenciamento do voo foram 
+feitas diretamente entre um dos passageiros e a empresa VOE-SP Helicópteros Ltda., por 
+intermédio do PIC, sendo que a gerência do hangar, onde estava a aeronave, tomou ciência 
+da existência do voo pouco antes dele acontecer. 
+Com isso, a recepção dos passageiros e a preparação da aeronave para o voo foram 
+realizadas pelo próprio PIC, sem ajuda de qualquer colaborador do hangar, tendo em vista 
+que eles estavam de folga para as festividades do dia 31DEZ2023. Essa situação e o pouco 
+tempo para a decolagem podem não ter permitido uma adequada preparação para o voo. 
+No voo do acidente, o PIC havia submetido um plano de voo simplificado com 
+decolagem de SBMT, via rota especial de helicópteros até SDWS, para a realização de 10 
+minutos de voo. Após a decolagem, no entanto, realizou curva para o lado oposto ao destino 
+declarado e com a intenção de realizar um voo de duração superior à notificada.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+21 de 25 
+É possível que ele tenha escolhido passar o plano de voo simplificado devido à 
+antecedência mínima de só 10 minutos que era exigida nesse tipo de plano, o que corrobora 
+a escassez de tempo.  
+As condições meteorológicas, que estavam disponíveis ao PIC, eram compatíveis 
+com voo visual em SBMT e próximo ao aeroporto de SBSJ, que ficava a 22 NM de distância 
+ao sul do local do acidente. Porém, segundo os TAF de SBMT e SBSJ, havia a previsão de 
+que a meteorologia pudesse piorar em ambas as localidades. 
+A nebulosidade vista pelo satélite, informada no METAR e prevista em TAF e SIGWX, 
+apresentava indícios de que poderia afetar a visibilidade durante o voo. Havia probabilidade 
+menor de chuva (30%) em pequenas áreas próximas a SBSJ, porém sem indicação de 
+tempestade intensa, bem como não havia a previsão de fenômenos meteorológicos severos 
+na rota da aeronave. 
+Dessa forma, é provável que um planejamento inadequado não tenha permitido uma 
+análise mais criteriosa das condições meteorológicas, o que pode ter contribuído para o 
+acidente. 
+Ao entrar em contato com o controle de solo de SBMT no início do voo, o PIC informou 
+que seguiria para SDWS, sem corrigir a informação para o destino que efetivamente 
+pretendia alcançar. Dessa forma, o PIC operou em rota e duração distintas das declaradas 
+no plano de voo simplificado, sem comunicar as alterações ao órgão de controle, refletindo 
+uma postura de inobservância dos procedimentos operacionais estabelecidos. 
+Verificou-se que o PIC havia tentado cruzar a Serra do Mar nas proximidades da 
+posição denominada Fazendinha, sem obter sucesso. Na sequência, prosseguiu até a 
+entrada da cidade de Ubatuba, onde nova tentativa de transposição da serra foi novamente 
+frustrada pelas condições meteorológicas da região. Durante o regresso em direção à 
+entrada de Caraguatatuba, constatou-se que a meteorologia foi se degradando ao longo do 
+trajeto, sendo observado que duas torres de telefonia localizadas na Rodovia dos Tamoios 
+apresentavam formações meteorológicas em suas partes superiores. 
+Após cruzar essas torres, a aeronave realizou um pouso na represa de Paraibuna e, 
+nesse ínterim, o PIC entrou em contato com o Heliponto Maroum, para buscar informações 
+referente às condições meteorológicas na região de Ilhabela. 
+O operador do Heliponto sugeriu algumas vezes ao PIC que sobrevoasse a camada 
+de nuvens, afirmando que as condições meteorológicas estavam boas em Ilhabela e que o 
+teto estava alto. O PIC, no entanto, informou que não seria possível. 
+É possível que a sugestão do operador do heliponto, ao indicar que as condições 
+meteorológicas estavam boas em SJDO e que havia possibilidade de sobrevoo da camada 
+de nuvens, tenha influenciado o processo de análise e tomada de decisão do PIC, 
+encorajando-o a prosseguir em busca de uma alternativa para completar o voo em 
+detrimento de uma avaliação objetiva das condições reais enfrentadas. Essa influência 
+pode ter comprometido seu julgamento quanto aos parâmetros e riscos da operação, 
+podendo ter contribuído para o acidente. 
+Ademais, ressalta-se que o PIC havia informado a um familiar que retornaria para casa 
+ainda naquele dia, 31DEZ2023, fato que pode tê-lo motivado a decolar após o pouso às 
+margens da represa Paraibuna, independentemente das condições meteorológicas, a fim 
+de concluir a viagem para a qual já havia sido pago e retornar para casa a tempo, o que 
+também pode ter contribuído para o acidente. 
+Momentos antes da ocorrência, observou-se no vídeo que a aeronave voava em IMC, 
+com a visibilidade horizontal e vertical degradadas. A entrada em IMC sem que o PIC 
+possuísse habilitação IFRH e sem que a aeronave estivesse certificada para voo IFR 
+evidenciou uma inadequada avaliação dos riscos da operação.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+22 de 25 
+Nessas condições, a progressiva redução das referências visuais externas 
+comprometeu a capacidade do PIC de manter a consciência situacional necessária para 
+conduzir a aeronave com segurança, tornando-o incapaz de identificar e reagir à 
+proximidade do terreno em tempo hábil, resultando na colisão contra as árvores e no 
+subsequente impacto contra o solo. 
+Nessa ocasião, verificou-se que o PIC operava com um equipamento eletrônico 
+apoiado sobre a perna esquerda. Tendo em vista que a aeronave não dispunha de recurso 
+de navegação com mapa georreferenciado, é possível que o PIC estivesse usando um 
+aplicativo de navegação em seu equipamento eletrônico para se localizar no terreno. 
+Ainda nesse sentido, o PIC pode ter apresentado rebaixamento do nível de atenção, 
+ao direcionar a atenção ao dispositivo, considerando que a aeronave não dispunha de 
+recursos para voo em IMC, e deixado de observar outros aspectos do voo, o que pode ter 
+contribuído para a ocorrência. 
+A presença de fenômenos meteorológicos na região interferiu diretamente na 
+operação, reduzindo as referências visuais disponíveis ao PIC. Nessas condições, o 
+helicóptero colidiu contra árvores em região montanhosa e impactou o solo com elevada 
+energia, fato evidenciado pelas características dos destroços, especialmente pela 
+deformação do assoalho da aeronave. 
+A hipótese de falha de motor foi descartada com base no rastro retilíneo na copa das 
+árvores e na presença de quantidade significativa de combustível no tanque da aeronave. 
+Dessa forma, a investigação concluiu que o acidente se enquadrou como CFIT, 
+caracterizado pela operação em IMC por um PIC sem habilitação IFRH e com uma 
+aeronave não certificada para voo IFR, condições que comprometeram a consciência 
+situacional do PIC e contribuíram para o desfecho da ocorrência. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com a habilitação HMNC vigente; 
+c) o PIC não possuía a licença de PCH para realizar voos de táxi-aéreo; 
+d) o PIC não possuía a habilitação IFRH; 
+e) o PIC não estava qualificado para o tipo de voo; 
+f) a aeronave estava com o CVA válido; 
+g) não foi possível determinar se a aeronave estava dentro dos limites de peso e 
+balanceamento; 
+h) as escriturações das cadernetas de célula e motor não estavam atualizadas; 
+i) houve pagamento para a realização do voo; 
+j) o operador não possuía autorização da ANAC para realizar voos de táxi-aéreo; 
+k) a empresa VOE-SP helicópteros Ltda. não possuía autorização para realizar voos 
+de táxi-aéreo; 
+l) o PIC teve suas licenças e habilitações cassadas em 2021; 
+m) o PIC obteve nova licença de PPH em 2023; 
+n) as condições meteorológicas na rota estavam degradadas; 
+o) o PIC não cumpriu a notificação de voo transmitida ao controle do tráfego aéreo;
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+23 de 25 
+p) a aeronave estava voando em IMC, momentos antes do impacto; 
+q) a aeronave não era certificada para voar sob IFR; 
+r) a aeronave colidiu contra árvores em região montanhosa; 
+s) a aeronave teve danos substanciais; e 
+t) o PIC e os passageiros sofreram lesões fatais. 
+3.2. Fatores contribuintes. 
+- Atenção – indeterminado. 
+Verificou-se que o PIC operava com um equipamento eletrônico apoiado sobre a 
+perna esquerda e, considerando que a aeronave não dispunha de recursos para voo em 
+IMC, ao direcionar a atenção ao dispositivo, o PIC pode ter apresentado rebaixamento do 
+nível de atenção, deixando de observar outros aspectos do voo, o que pode ter contribuído 
+para a ocorrência. 
+- Atitude – contribuiu. 
+O PIC apresentava comportamento considerado arrojado e tolerante ao risco, sendo 
+conhecido por realizar voos sob VFR abaixo dos mínimos de visibilidade e por adotar 
+padrões de comportamento contrários às boas práticas de segurança operacional. Esse 
+histórico evidenciou uma postura de excesso de confiança na pilotagem e um padrão 
+habitual de exposição a condições adversas que influenciou negativamente sua tomada de 
+decisão, sobrepondo-se à avaliação objetiva dos riscos e contribuindo para a aceitação do 
+voo nas condições meteorológicas encontradas. 
+- Condições meteorológicas adversas – contribuiu. 
+A presença de fenômenos meteorológicos na região interferiu diretamente na 
+operação, reduzindo as referências visuais disponíveis ao PIC, o que contribuiu para a 
+colisão do helicóptero contra as árvores e o terreno.  
+- Julgamento de pilotagem – contribuiu. 
+No dia do acidente, dentre as empresas consultadas, o PIC foi o único operador que 
+aceitou realizar o voo até Ilhabela, SP, devido às condições meteorológicas degradadas, o 
+que evidenciou uma inadequada avaliação dos parâmetros e riscos da operação. 
+Além disso, as tentativas durante o voo de ultrapassar a serra, entrando em IMC, 
+demonstraram um inadequado julgamento das condições do voo, o que contribuiu para a 
+perda das referências visuais, levando à colisão.  
+É possível que a sugestão do operador do heliponto também tenha comprometido seu 
+julgamento quanto aos parâmetros e riscos da operação, podendo ter contribuído para o 
+acidente. 
+- Motivação – indeterminado. 
+Minutos antes da decolagem, o PIC comunicou a um familiar sua intenção de retornar 
+a São Paulo ainda no mesmo dia. A informação indica a possibilidade de pressão 
+autoimposta, que pode ter influenciado a decisão de decolar e insistir na continuidade do 
+voo sob condições adversas, a fim de concluir a viagem para a qual havia sido pago, e 
+retornar a tempo para casa, reforçando o quadro de tomada de decisão inadequada, que 
+pode ter contribuído para o acidente. 
+- Planejamento de voo – indeterminado. 
+A recepção dos passageiros e a preparação da aeronave para o voo foram realizadas 
+pelo próprio PIC, sem o auxílio de colaboradores do hangar. Essa situação, aliada ao pouco 
+tempo disponível para a decolagem, pode ter resultado em um planejamento inadequado
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+24 de 25 
+que não permitiu uma análise mais criteriosa das condições meteorológicas, o que pode ter 
+contribuído para o acidente. 
+- Processo decisório – contribuiu. 
+Dado o seu histórico operacional, é possível inferir que seu perfil arrojado e a 
+determinação em realizar o voo, independentemente das condições meteorológicas, 
+influenciaram negativamente sua tomada de decisão, sobrepondo-se à avaliação objetiva 
+dos riscos. 
+Na ocorrência em questão, houve tentativas repetidas de cruzamento da Serra do 
+Mar, mesmo diante de condições meteorológicas degradadas. Essa condição refletiu 
+dificuldades no processo de análise e escolha de alternativas diante da situação, 
+contribuindo para o acidente. 
+É possível que a sugestão do operador do heliponto tenha influenciado o processo de 
+análise e tomada de decisão do PIC, encorajando-o a prosseguir em busca de uma 
+alternativa para completar o voo em detrimento de uma avaliação objetiva das condições 
+reais enfrentadas. 
+- Outro / Inobservância de normas e procedimentos – contribuiu. 
+A realização do voo de táxi-aéreo sem o COA exigido pelo RBAC 135 caracterizou o 
+descumprimento dos requisitos regulamentares aplicáveis à operação, sendo possível que 
+a ausência de mecanismos formais de controle operacional decorrente dessa inexistência 
+tenha comprometido a decisão de realizar o voo nas condições meteorológicas daquele dia. 
+Da mesma forma, a operação sem a licença de PCH pode ter comprometido a 
+capacidade do PIC de avaliar adequadamente os riscos associados às condições 
+meteorológicas, uma vez que a obtenção dessa licença pressupõe treinamento mais 
+aprofundado em meteorologia e no desenvolvimento de critérios mais rigorosos para a 
+decisão de realizar ou não um voo.  
+A operação em condições IMC sem habilitação IFRH e com aeronave não certificada 
+para voo IFR, somada ao histórico de resistência em se adequar às regras estabelecidas 
+pela ANAC e de baixa adesão aos procedimentos de segurança operacional, evidenciou 
+um padrão consolidado de inobservância de normas e regulamentos que contribuiu para o 
+acidente. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-166/CENIPA/2023 – 01                                           Emitida em: 04/12/2026 
+Verificar a pertinência e viabilidade de criar mecanismos de monitoramento dos regulados 
+que obtenham nova licença e/ou certificado após o período de cassação, a fim de permitir 
+a comprovação de que os motivos que levaram à cassação não mais existam ou não 
+produzam mais efeito, conforme estabelecido na letra c da seção 61.13 do RBAC 61.
+
+A-166/CENIPA/2023 
+ 
+PR-HDB 
+31DEZ2023 
+ 
+25 de 25 
+A-166/CENIPA/2023 – 02                                           Emitida em: 04/12/2026 
+Divulgar os ensinamentos obtidos nesta investigação às empresas que operam segundo 
+os requisitos estabelecidos no RBAC 135, a fim de reforçar as campanhas educativas que 
+demonstram as consequências do transporte clandestino, incentivando a denúncia de 
+operações suspeitas e o uso dos canais oficiais de informação, objetivando promover uma 
+cultura de segurança e responsabilidade, fortalecendo o compromisso coletivo pela aviação 
+civil segura e regular. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 4 de dezembro de 2026.

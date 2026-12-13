@@ -1,0 +1,638 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+19MAR2024 
+- 
+15:00 (UTC) 
+ 
+SERIPA II 
+ 
+A-050/CENIPA/2024 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[OTHR] OUTROS    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+BAIRRO BRASIL 
+ 
+VITÓRIA DA CONQUISTA 
+ 
+BA 
+ 
+14°51’36”S 
+040°51’59”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-NKQ 
+ 
+NEIVA 
+ 
+EMB-711C 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+SOUTO MAIOR CONSULTORIA SOC. DE ADVOGADOS 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+2 
+2 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando a identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+2 de 13 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo João Duval Carneiro (SDIY), Feira de Santana, 
+BA, com destino ao Aeródromo Glauber de Andrade Rocha (SBVC), Vitória da Conquista, 
+BA, por volta das 13h30min Universal Time Coordinated (UTC – horário universal 
+coordenado), a fim de realizar um voo privado, com um piloto e um passageiro a bordo. 
+Foi realizada uma aproximação visual para uma pista de pouso e decolagem 
+permanentemente interditada, localizada a, aproximadamente, 4 NM a nordeste de SBVC. 
+Durante a corrida de pouso, as pernas do trem de pouso quebraram logo após a 
+aeronave atravessar uma “vala” transversal existente na pista. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Aeronave no local do acidente. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com as habilitações de Avião Monomotor Terrestre (MNTE) e de 
+Avião Multimotor Terrestre (MLTE) fora do período de vigência desde março de 2021. O 
+seu Certificado Médico Aeronáutico (CMA) estava vigente. 
+De acordo com os dados apurados na Caderneta Individual de Voo (CIV) digital, 
+constantes no Sistema Integrado de Informações da Aviação (SACI) da Agência Nacional 
+de Aviação Civil (ANAC), o PIC contava com 1.351 horas totais de voo, sendo 274 horas e 
+57 minutos no modelo envolvido neste acidente. 
+A Comissão de Investigação SIPAER verificou, por meio da CIV digital e do relato do 
+PIC, que ele não havia efetivamente operado os comandos de voo de aeronave de mesma 
+categoria e classe do modelo envolvido no acidente nos 90 (noventa) dias precedentes 
+àquela ocorrência.  
+Quanto à experiência recente de pilotos, o Regulamento Brasileiro da Aviação Civil 
+(RBAC) nº 61, Emenda nº 14, de 13FEV2023, que tratava das Licenças, Habilitações e 
+Certificados para Pilotos, estabelecia o seguinte: 
+61.21 Experiência recente 
+(a) Ressalvados os prazos estabelecidos na seção 61.19 deste Regulamento, um 
+piloto somente pode atuar como piloto em comando de uma aeronave se dentro dos 
+90 (noventa) dias precedentes ele tiver realizado: 
+(1) para operações em voo diurno: 
+[...]
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+3 de 13 
+(ii) no caso das demais aeronaves, no mínimo 3 (três) decolagens e 3 (três) 
+aterrissagens no período diurno ou noturno, durante as quais tenha efetivamente 
+operado os comandos da aeronave da mesma categoria e classe/tipo; 
+(2) ... 
+(3) adicionalmente, para aviões com trem de pouso convencional: no mínimo, 3 
+(três) decolagens e 3 (três) aterrissagens em aviões com trem de pouso 
+convencional, no período diurno ou noturno. 
+[...] 
+Após a checagem das evidências, foi verificado que o piloto não atendia aos requisitos 
+regulamentares, não estando, portanto, qualificado para a realização do voo.  
+1.3. Informações acerca da aeronave 
+A aeronave PT-NKQ, um EMB-711C, de Serial Number (SN – número de série) 
+711126, foi fabricada pela Indústria Aeronáutica Neiva, em 1977, e estava inscrita na 
+Categoria de Registro de Serviços Aéreos Privados (TPP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e operava dentro dos limites de peso e balanceamento. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 04JAN2024, na 
+cidade de Santa Rita, PB, por um mecânico de manutenção aeronáutica habilitado pela 
+ANAC em célula e grupo motopropulsor, estando com 45 horas e 50 minutos voados após 
+a inspeção.  
+Essa inspeção não estava registrada na documentação da aeronave. As escriturações 
+das cadernetas de célula, motor e hélice não estavam atualizadas. 
+Na data do acidente, a aeronave perfazia um total de 3.798 horas e 20 minutos de 
+voo. 
+1.4. Exames, testes e pesquisas 
+Não houve indícios de que falhas ou mau funcionamento dos sistemas da aeronave 
+tenham contribuído para esta ocorrência. 
+1.5. Informações meteorológicas 
+De acordo com os dados coletados, as condições meteorológicas estavam acima das 
+mínimas para a realização do voo. 
+1.6. Informações operacionais 
+Tratava-se de um voo privado conduzido conforme o RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis.  
+Segundo o relato do PIC, no dia 19MAR2024, ele chegou ao Aeródromo Clube 
+Estância Ouro Verde (SNWE), Santa Rita, PB, por volta das 08h30min (UTC), a fim de 
+transportar o proprietário da aeronave daquela localidade para SBVC, aeródromo no qual 
+o PIC não havia operado anteriormente. 
+De acordo com informações prestadas por ele, a jornada de voo havia sido dividida 
+em dois segmentos, devido à autonomia da aeronave, sendo o primeiro segmento entre o 
+Aeródromo SNWE e o Aeródromo SDIY, e o último entre SDIY e SBVC. 
+Vale pontuar que nos planos de voo apresentados aos órgãos dos serviços de tráfego 
+aéreo, referentes aos trechos citados, estava descrito, no campo “Informações 
+Suplementares – Piloto em Comando”, um código ANAC distinto do código do PIC.
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+4 de 13 
+O PIC recordou, ainda, que, após finalizados a preparação da aeronave e o embarque 
+do passageiro no assento traseiro, ele ocupou o posto de pilotagem esquerdo do PT-NKQ 
+e decolou de SNWE por volta de 09h20min (UTC), pousando em SDIY às 12h40min (UTC). 
+Quanto aos trabalhos de preparação realizados pelo PIC para a condução do voo, ele 
+acrescentou que não havia verificado a Carta de Aeródromo de SBVC e que desconhecia 
+a existência de uma pista de pouso e decolagem permanentemente interditada em Vitória 
+da Conquista.  
+Vale mencionar que a referida pista interditada era de asfalto, com cabeceiras 15/33, 
+dimensões de 1.775 m x 30 m e fazia parte da infraestrutura do Aeroporto Pedro Otacílio 
+Figueiredo, desativado em 24JUL2019, após a transferência das operações para SBVC 
+(Figura 2). 
+ 
+Figura 2 – Vista do local do acidente em relação ao aeródromo de destino (SBVC). 
+Fonte: adaptado do Google Earth. 
+O PIC lembrou que o voo de SBIY para SBVC transcorria normalmente no Flight Level 
+(FL – nível de voo) 085 e, durante a descida, ao se aproximar da cidade de Vitória da 
+Conquista, já alcançando a altitude de tráfego padrão, visualizou uma pista de pouso e 
+decolagem, que julgou ser o aeródromo de destino pretendido. 
+Ele acrescentou que, a partir daquele momento, deixou de utilizar o dispositivo 
+eletrônico (tablet) que dispunha de um GPS com mapa para auxiliá-lo na navegação visual 
+e passou a conduzir a aeronave de modo a enquadrar a perna base da cabeceira 15 
+daquela pista interditada, pensando estar ingressando no circuito de tráfego padrão de 
+SBVC. 
+Com relação à dinâmica do acidente, o PIC declarou que, após cruzar a cabeceira 15, 
+já perto do pouso, desconfiou que estaria se aproximando de uma pista interditada ao 
+visualizar a sinalização horizontal em formato de “X”.  
+O PIC mencionou que, após sobrevoar a primeira “vala”, a aeronave tocou o solo. 
+Acrescentou que, naquele momento, percebeu a irreversibilidade do acidente. Em seguida, 
+ele aplicou ambos os freios com a máxima pressão disponível nos pedais. Contudo, não 
+conseguiu evitar a colisão das pernas do trem de pouso contra a vala transversal 
+subsequente (Figura 3).
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+5 de 13 
+ 
+Figura 3 – Vala transversal existente na pista de pouso interditada na qual houve a 
+colisão do trem de pouso do PT-NKQ.  
+Por conseguinte, as pernas do trem de pouso quebraram, vindo a aeronave a arrastar-
+se de “barriga”, por cerca de 67 metros, parando à esquerda do centro da pista, na proa 
+magnética 100° (Figura 4). 
+ 
+Figura 4 – Croqui do acidente. 
+Com a finalidade de fundamentar as análises acerca da sequência de eventos que 
+antecederam 
+o 
+referido 
+acidente 
+aeronáutico, 
+elencaram-se 
+as 
+comunicações 
+estabelecidas entre o PT-NKQ e a Rádio Conquista (RDO-VCA). 
+Para o registro dos tempos, utilizou-se como referência o horário Universal Time 
+Coordinated (UTC – horário universal coordenado) obtido pela Transcrição de Gravação de 
+Comunicações Orais ATS disponibilizada pela RDO-VCA. 
+Às 14h51min32s, houve o contato inicial do PT-NKQ com a RDO-VC. Na sequência, 
+o PT-NKQ reportou à RDO-VC que estava em descida para tráfego em Vitória da 
+Conquista, cruzando o FL075, estimando pouso em mais 8 minutos. 
+Às 14h52min04s, a RDO-VC informou ao PT-NKQ que Vitória da Conquista operava 
+visual, com vento de 090º/02 kt, temperatura 28º C, ajuste do altímetro 1.017 HPa e que 
+havia tráfego do BOMBEIRO 02, procedente de João Pessoa, PB, estimando pouso em 
+Vitória da Conquista às 15h10min.
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+6 de 13 
+Às 14h52min32s, o PT-NKQ cotejou à RDO-VC que estava ciente do tráfego e das 
+condições e que informaria na perna do vento da pista 15. 
+Às 14h52min43s, a RDO-VC informou ao PT-NKQ que estava ciente. 
+Às 14h56min53s, o PT-NKQ cotejou à RDO-VC que estava na perna do vento da pista 
+15. 
+Naquele momento, apesar de o PIC ter reportado à RDO-VC a posição “perna do 
+vento”, a aeronave se aproximava pelo setor Leste do aeródromo interditado e estava se 
+dirigindo para ingresso direto na perna base da cabeceira 15.  
+Às 14h57min01s, a RDO-VC informou ao PT-NKQ que estava ciente, informou o vento 
+de 110º/05 kt e solicitou para confirmar na perna base. 
+Às 14h57min53s, o PT-NKQ cotejou à RDO-VC que estava “girando base baixado e 
+travado”. 
+Às 14h57min57s, a RDO-VC informou ao PT-NKQ que estava ciente e solicitou ao 
+PT-NKQ para confirmar na final. 
+Às 14h58min00s, o PT-NKQ cotejou à RDO-VC que informaria na final. 
+Às 14h58min46s, o PT-NKQ informou à RDO-VC “final”. 
+Às 14h58min57s, o PT-NKQ fez o último contato com a RDO-VC, confirmando que 
+iria informar no solo. 
+1.7. Informações adicionais 
+O Aeródromo de SBVC era público, operava sob Visual Flight Rules (VFR – regras de 
+voo visual) e Instrument Flight Rules (IFR – regras de voo por instrumentos), nos períodos 
+diurno e noturno. A pista era de asfalto, cabeceiras 15/33, dimensões de 2.100 x 45 m, com 
+elevação de 2.934 ft. 
+O referido aeródromo contava com Aerodrome Flight Information Service (AFIS – 
+serviço de informação de voo em aeródromo) e era operado pela Estação Prestadora de 
+Serviços de Telecomunicações e de Tráfego Aéreo (EPTA) Rádio Conquista (RDO-VCA), 
+por meio da frequência VHF 130,85 MHz. 
+De acordo com a Instrução do Comando da Aeronáutica (ICA) nº 100-37/2020 – 
+“Serviços de Tráfego Aéreo”, o AFIS tinha por finalidade proporcionar informações que 
+assegurassem a condução eficiente do tráfego aéreo nos aeródromos que não dispunham 
+de órgão de controle de tráfego aéreo ou que este não estivesse no seu horário de 
+funcionamento. 
+Além das informações sobre as condições do aeródromo essenciais para a operação 
+segura da aeronave, a ICA 100-37/2020 também previa que outras informações que 
+contribuíssem para a segurança poderiam ser transmitidas aos tráfegos.  
+Segundo o Sistema de Gerenciamento dos Imóveis de Uso Especial da União 
+(SPIUNet), na data do acidente, a Superintendência do Patrimônio da União do Estado da 
+Bahia (SPU/BA) era a Unidade Gestora (UG) da pista de pouso e decolagem 
+permanentemente interditada de Vitória da Conquista. 
+No tocante ao circuito de tráfego padrão, a ICA 100-37/2020 estabelecia o seguinte: 
+6.24 CIRCUITO DE TRÁFEGO PADRÃO 
+6.24.1 Os elementos básicos do circuito de tráfego são: 
+a) perna contra o vento – trajetória de voo paralela à pista em uso, no sentido do 
+pouso;
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+7 de 13 
+b) perna de través – trajetória de voo perpendicular à pista em uso, compreendida 
+entre a perna contra o vento e perna do vento; 
+c) perna do vento – trajetória de voo paralela à pista em uso, no sentido contrário 
+ao do pouso; 
+d) perna base – trajetória de voo perpendicular à pista em uso, compreendida 
+entre a perna do vento e a reta final (grifo nosso); e. 
+e) reta final – trajetória de voo no sentido do pouso e no prolongamento do eixo da 
+pista compreendida entre a perna base e a cabeceira da pista em uso. 
+ 
+[...] 
+6.24.3 O circuito de tráfego padrão será efetuado a uma altura de 1.000 pés para 
+aeronaves à hélice e a uma altura de 1.500 pés para todas as aeronaves a jato e as 
+turboélices com categoria de esteira de turbulência MÉDIA ou PESADA, sobre a 
+elevação do aeródromo, sendo todas as curvas realizadas pela esquerda. 
+6.24.4 Durante a execução do circuito de tráfego padrão, compete ao piloto em 
+comando ajustar a velocidade para cada elemento do circuito, segundo a 
+performance da aeronave.  
+[...] 
+Sobre esse tema, o anexo “C” da ICA 100-37/2020, que tratava sobre operação de 
+voo em aeródromo não controlado, caso do SBVC, estabelecia os seguintes requisitos 
+sobre ingresso no circuito em aeródromos com AFIS: 
+2.1 ... visando dar maior flexibilidade para as aeronaves em aeródromos providos 
+com AFIS, uma vez que a comunicação bilateral é compulsória e o piloto tenha se 
+assegurado, junto ao prestador do AFIS, de que não haverá conflito com outro 
+tráfego que entre ou esteja evoluindo no circuito, a aeronave também poderá 
+ingressar no circuito:  
+a) alinhada com o início da perna do vento;  
+b) no ponto médio da perna do vento, em direção formando 45 graus em relação ao 
+eixo da pista; ou  
+c) alinhado com a perna base (grifo nosso).  
+NOTA: Nesses casos, para o ingresso, a aeronave deverá estar em voo nivelado 
+na altura do circuito, sendo que esta altura deverá ser mantida até a descida para o 
+pouso.  
+2.2 Não havendo outros tráfegos e se a tripulação estiver familiarizada com o 
+aeródromo, uma aeronave, caso voando VFR, poderá ingressar diretamente na reta 
+final ou, caso voando IFR, poderá realizar uma aproximação direta.
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+8 de 13 
+ 
+O RBAC 154, Emenda 07, de 11JUN2021, Subparte “E”, que estabelecia as regras a 
+serem adotadas no projeto de aeródromos de uso público, descrevia os seguintes requisitos 
+sobre auxílios visuais para indicar áreas de uso restrito: 
+154.401 Pistas de pouso e decolagem e pistas de táxi, ou partes delas, 
+interditadas  
+(a) Aplicação 
+(1) Uma sinalização horizontal de interdição deve ser colocada em uma pista de 
+pouso e decolagem ou pista de táxi (ou em parte delas) que esteja 
+permanentemente interditada para o uso de todas as aeronaves. 
+[...] 
+(b) Localização  
+Em uma pista de pouso e decolagem, ou parte dela, declarada interditada, deve ser 
+colocada uma sinalização horizontal de interdição em cada extremidade da pista, 
+ou da parte interditada, e outras sinalizações devem ser colocadas de forma que o 
+intervalo máximo entre elas não exceda 300 m. (...)  
+(c) Características  
+(1) A sinalização horizontal de interdição deve ter o formato e proporções mostrados 
+na Ilustração 
+(a) da Figura E-1, quando exibida em uma pista de pouso e decolagem, bem como 
+o formato e proporções mostrados na Ilustração (Figura 6). 
+(b) da Figura E-1, quando exibida em uma pista de táxi. A sinalização deve ser 
+branca quando exibida em uma pista de pouso e decolagem e amarela quando 
+exibida em uma pista de táxi.  
+[...] 
+(2) Quando uma pista de pouso e decolagem ou pista de táxi, ou parte delas, estiver 
+permanentemente interditada, todas as sinalizações normais dessas pistas devem 
+ser removidas.  
+[...]
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+9 de 13 
+ 
+A seção 154.401 do RBAC 154 não dispunha sobre a existência de “valas” 
+transversais em pistas permanentemente interditadas. 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e MLTE 
+fora do período de vigência. O seu CMA estava vigente. O PIC não atendia aos requisitos 
+regulamentares, não estando, portanto, qualificado para a realização do voo. 
+As condições meteorológicas estavam acima das mínimas para a realização do voo. 
+O PIC relatou que, durante a descida, ao se aproximar da cidade de Vitória da 
+Conquista, já alcançando a altitude de tráfego padrão, visualizou uma pista de pouso e 
+decolagem, que julgou ser o aeródromo de destino pretendido. 
+Ele acrescentou que, a partir daquele momento, deixou de utilizar o dispositivo 
+eletrônico (tablet) que dispunha de um GPS com mapa para auxiliá-lo na navegação visual 
+e passou a conduzir a aeronave de modo a enquadrar a perna base da cabeceira 15 
+daquela pista interditada, pensando estar ingressando no circuito de tráfego padrão de 
+SBVC. 
+Dessa maneira, identificou-se que a postura inadequada, caracterizada pelo excesso 
+de confiança, fator identificado quando ocorre crença exagerada em si mesmo e na 
+situação, induzindo à perda da capacidade de realizar uma análise crítica do contexto, 
+tenha levado o PIC a prosseguir para o pouso em um aeródromo interditado, abrindo mão 
+dos auxílios que lhe disponibilizariam informações adequadas para a conclusão do voo com 
+sucesso. 
+Verificou-se que o ingresso do PT-NKQ no circuito de tráfego pela perna base, apesar 
+de ir ao encontro do estabelecido pela ICA 100-37/2020, pode ter reduzido a capacidade 
+do PIC de reconhecer as sensações provenientes dos estímulos externos que indicariam 
+que aquela pista estava interditada.
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+10 de 13 
+Assim, a realização da entrada preferencial no circuito de tráfego para um aeródromo 
+com AFIS aumentaria a probabilidade de o PIC visualizar uma das quatro sinalizações 
+horizontais de interdição, representadas pelo “X” e/ou uma das cinco valas transversais 
+existentes (Figura 5). 
+ 
+Figura 5 – Vista da pista de pouso e decolagem interditada de Vitória da Conquista, com 
+destaque para as sinalizações horizontais de interdição (círculos) e para as valas 
+transversais (setas). 
+Fonte: adaptado do Google Earth  
+Entretanto, observou-se que as sinalizações horizontais de interdição da pista 
+permanentemente interditada de Vitória da Conquista não estavam em consonância com o 
+estabelecido na seção 154.401 do RBAC 154, no tocante à localização e às características. 
+Além disso, as sinalizações normais da citada pista interditada não foram removidas 
+– sinalização horizontal de cabeceira; de pista de pouso e decolagem; de eixo; de ponto de 
+toque; e de borda de pista – em desacordo com o descrito na letra c, nº 2, da seção 154.401 
+(Figura 6). 
+ 
+Figura 6 – Vista da cabeceira 15 da pista de pouso interditada de Vitória da Conquista.  
+Fonte: imagem capturada por “drone” em 05JUL2024. 
+Sobre esse tema, no tocante à seção 154.401, a ANAC informou que o aeródromo 
+público em tela foi submetido a processo de exclusão cadastral e que “não existia
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+11 de 13 
+regulamento ou rotina organizacional no âmbito daquela Agência relacionado(a) a 
+descaracterização de pistas de pouso e decolagem submetidas à exclusão cadastral”. 
+De acordo com as comunicações realizadas entre o PT-NKQ e a RDO-VCA, verificou-
+se que o fato de a pista permanentemente interditada ser paralela e próxima do aeródromo 
+de destino (SBVC), com cabeceiras coincidentes, concorreu para que essas interações 
+fluíssem normalmente, sem que se percebesse que a aeronave prosseguiria para um local 
+indevido. 
+A Comissão de Investigação SIPAER concluiu que a Rádio Conquista cumpriu sua 
+finalidade preconizada pela ICA 100-37. 
+Diante do exposto, verificou-se que a inadequação das sinalizações horizontais que 
+evidenciariam a condição de interdição permanente da pista de pouso e decolagem de 
+Vitória da Conquista, bem como a não remoção das sinalizações normais da citada pista 
+comprometeram o desempenho do PIC a ponto de concorrer para o acidente. 
+Ressalta-se que os pilotos devem estar sempre atentos quanto à importância do 
+adequado planejamento de voo, particularmente no tocante às informações sobre o 
+aeródromo de destino, de modo a evitarem a realização de um pouso inadvertido em uma 
+pista interditada. 
+Ainda, com relação à não qualificação do PIC para o tipo de voo, a operação em 
+desacordo com as regulamentações aeronáuticas em vigor pode implicar níveis de 
+segurança abaixo dos mínimos aceitáveis estabelecidos pelo Estado Brasileiro. 
+Ao se deixar de observar os níveis mínimos de segurança definidos pelo Estado 
+Brasileiro, garantidos por meio do cumprimento dos Regulamentos Brasileiros da Aviação 
+Civil (RBAC), podem-se criar condições inseguras latentes, as quais deverão ser eliminadas 
+ou mitigadas por meio do cumprimento da própria regulamentação.     
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente; 
+b) o piloto estava com as habilitações de MNTE e MLTE fora do período de vigência 
+desde março de 2021; 
+c) o PIC não estava qualificado no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motor e hélice não estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) o PIC não havia operado anteriormente em SBVC;  
+i) o PIC não verificou a Carta de Aeródromo de SBVC e desconhecia a existência de 
+uma pista de pouso e decolagem permanentemente interditada em Vitória da 
+Conquista, BA; 
+j) o PIC relatou que, durante a descida, ao se aproximar da cidade de Vitória da 
+Conquista, já alcançando a altitude de tráfego padrão, visualizou uma pista de pouso 
+e decolagem que julgou ser o aeródromo de destino pretendido; 
+k) a pista permanentemente interditada era paralela e distante 4 NM a nordeste do 
+aeródromo de destino (SBVC) e as cabeceiras de ambos os aeródromos eram 
+coincidentes;
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+12 de 13 
+l) o PT-NKQ ingressou no circuito de tráfego visual para a pista permanentemente 
+interditada pela perna base; 
+m) as sinalizações horizontais de interdição da pista interditada de Vitória da Conquista 
+não estavam em consonância com o estabelecido na seção 154.401 do RBAC 154, 
+no tocante à localização e características; 
+n) as sinalizações horizontais normais da pista interditada de Vitória da Conquista 
+estavam presentes, contrariando o estabelecido no RBAC 154; 
+o) havia cinco valas transversais na pista interditada de Vitória da Conquista, sendo 
+que no RBAC 154 não existia previsão sobre esse tema;  
+p) o PIC realizou o pouso na pista interditada de Vitória da Conquista e, após o pouso, 
+houve a colisão das pernas do trem de pouso da aeronave contra uma das valas 
+transversais da pista;  
+q) houve a quebra do trem de pouso e a aeronave arrastou-se pela pista, de “barriga”, 
+por cerca de 67 metros, parando à esquerda do centro da pista, na proa magnética 
+100°; 
+r) a aeronave teve danos substanciais; e 
+s) os ocupantes saíram ilesos. 
+3.2 Fatores Contribuintes 
+- Atitude – contribuiu; 
+- Percepção – indeterminado; e 
+- Planejamento de voo – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-050/CENIPA/2024 – 01  
+ 
+ 
+ 
+                    Emitida em: 08/12/2026 
+Realizar gestões junto à Superintendência de Patrimônio da União do Estado da Bahia no 
+sentido de adequar a pista de pouso e decolagem permanentemente interditada de Vitória 
+da Conquista, BA, aos requisitos atinentes a auxílios visuais para indicar áreas de uso 
+restrito, estabelecidos na seção 154.401 do RBAC 154, que trata sobre pistas de pouso e 
+decolagem e pistas de táxi, ou partes delas, interditadas. 
+A-050/CENIPA/2024 – 02  
+ 
+ 
+ 
+                    Emitida em: 08/12/2026 
+Divulgar os ensinamentos obtidos na presente investigação ao operador da aeronave, com 
+o propósito de alertá-lo sobre a importância do cumprimento dos requisitos estabelecidos e 
+do adequado planejamento de voo, particularmente no tocante às informações sobre o
+
+A-050/CENIPA/2024 
+ 
+PT-NKQ 
+19MAR2024 
+ 
+13 de 13 
+aeródromo de destino, de modo a evitar a realização de um pouso inadvertido em uma pista 
+interditada. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Ações preventivas adotadas: 
+Implementadas pelo Terceiro Centro Integrado de Defesa Aérea e Controle de Tráfego 
+Aéreo (CINDACTA III): 
+- publicação do Notice to Airman (NOTAM – aviso aos aeronavegantes) B1430/24 N, 
+em 05JUL2024, que alertava quanto ao uso indevido e não intencional de pista 
+pavimentada desativada nas coordenadas geográficas 14°51’49”S/040°51’47”W, 
+distante aproximadamente 04 NM nordeste de SBVC (Figura 7); e  
+ 
+Figura 7 – NOTAM B1430/24 N de SBVC. 
+- divulgação na Publicação Auxiliar de Rotas Aéreas (ROTAER) referente ao SBVC, 
+em 22AGO2024, na seção Regulamentos Locais de Aeródromo, letra “d”, de 
+informação aeronáutica com conteúdo similar ao supradescrito no NOTAM 
+B1430/24 N (Figura 8). 
+ 
+Figura 8 – Extrato do ROTAER de SBVC. 
+Implementada pelo Operador do Aeródromo Glauber de Andrade Rocha (SBVC), 
+responsável pela EPTA/RDO-VCA: 
+- inclusão, em 20AGO2024, de informação para os tráfegos em aproximação para o 
+SBVC, com conteúdo similar ao descrito na seção Regulamentos Locais de 
+Aeródromo, letra “d”, do ROTAER daquele aeródromo. 
+ 
+Em 8 de dezembro de 2026.

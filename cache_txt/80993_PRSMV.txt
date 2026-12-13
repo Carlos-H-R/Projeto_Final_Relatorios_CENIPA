@@ -1,0 +1,1518 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-106/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-SMV 
+MODELO: 
+AS-350 B2 
+DATA: 
+20SET2022
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+2 de 35 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+3 de 35 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-SMV, modelo 
+AS-350 B2, ocorrido em 20SET2022, tipificado como “[LOC-I] Perda de controle em voo”. 
+Durante o pouso, ocorreu a perda de controle e o helicóptero colidiu contra o solo. 
+A aeronave teve danos substanciais. 
+Os dois tripulantes, os dois operadores aerotáticos e o passageiro saíram ilesos. 
+Houve a designação de Representante Acreditado do Bureau d'Enquêtes et 
+d'Analyses pour la Sécurité de l'Aviation Civile (BEA) – França, Estado de projeto da 
+aeronave.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+4 de 35 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 7 
+1.2. Lesões às pessoas. ....................................................................................................... 7 
+1.3. Danos à aeronave. ........................................................................................................ 7 
+1.4. Outros danos. ................................................................................................................ 7 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 7 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 8 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 8 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 9 
+1.6. Informações acerca da aeronave. ................................................................................. 9 
+1.7. Informações meteorológicas. ...................................................................................... 13 
+1.8. Auxílios à navegação. ................................................................................................. 14 
+1.9. Comunicações. ............................................................................................................ 14 
+1.10. Informações acerca do aeródromo. ........................................................................... 14 
+1.11. Gravadores de voo. ................................................................................................... 14 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 14 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 16 
+1.13.1. Aspectos médicos. ................................................................................................ 16 
+1.13.2. Informações ergonômicas..................................................................................... 16 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 16 
+1.14. Informações acerca de fogo. ..................................................................................... 17 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 17 
+1.16. Exames, testes e pesquisas. ..................................................................................... 17 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 21 
+1.18. Informações operacionais. ........................................................................................ 22 
+1.19. Informações adicionais. ............................................................................................. 26 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 28 
+3.1. Fatos. .......................................................................................................................... 32 
+3.2. Fatores contribuintes. .................................................................................................. 32
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+5 de 35 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ANAC 
+Agência Nacional de Aviação Civil 
+BEA 
+Bureau d'Enquêtes et d'Analyses pour la Sécurité de l'Aviation Civile  
+CENIPA 
+Centro de Investigação e Prevenção de Acidentes Aeronáuticos 
+CIV 
+Caderneta Individual de Voo  
+CMA 
+Certificado Médico Aeronáutico  
+COA 
+Certificado de Operador Aéreo  
+COA-MT 
+Centro de Operações Aeroportuárias Marte  
+CRM 
+Crew Resources Management – gerenciamento de recursos de equipe 
+CVA 
+Certificado de Verificação de Aeronavegabilidade  
+DECEA 
+Departamento de Controle do Espaço Aéreo 
+DOE 
+Divisão de Operações Especiais  
+DOPE 
+Departamento de Operações Policiais Estratégicas  
+GSO 
+Gestor de Segurança Operacional  
+HIEG 
+Hover In Ground Effect – pairado no efeito solo 
+HMNT 
+Habilitação de classe de Helicóptero Monomotor a Turbina  
+INVH 
+Habilitações de Instrutor de Voo – Helicóptero  
+LTE 
+Loss of Tail Rotor Effectiveness – perda de eficácia do rotor de cauda 
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de aeródromo 
+MGB 
+Main Gear Box – caixa de redução principal 
+MGSO 
+Manual de Gerenciamento da Segurança Operacional  
+MOP 
+Manual de Operações  
+MRH 
+Main Rotor Hub – cabeça do rotor principal 
+NR 
+Velocidade do Rotor  
+NSCA 
+Norma de Sistema do Comando da Aeronáutica 
+PCH 
+Licença de Piloto Comercial – Helicóptero  
+PF 
+Pilot Flying – piloto que opera 
+PIC 
+Pilot in Command – piloto em comando 
+PM 
+Pilot Monitoring – piloto que monitora 
+PPH 
+Licença de Piloto Privado – Helicóptero  
+PSO-BR 
+Programa Brasileiro para a Segurança Operacional da Aviação Civil 
+RBAC 
+Regulamento Brasileiro da Aviação Civil  
+REH 
+Rota Especial de Helicópteros  
+ROTAER 
+Manual Auxiliar de Rotas Aéreas  
+SAT 
+Serviço Aerotático  
+SBMT 
+Designativo de localidade – Aeródromo Campo de Marte, São Paulo, SP
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+6 de 35 
+SBSP 
+Designativo de localidade – Aeródromo Deputado Freitas Nobre - 
+Congonhas, São Paulo, SP 
+SCU 
+System Control Unit – unidade de controle do sistema 
+SMS  
+Sistema de Gerenciamento da Segurança Operacional 
+SIC 
+Second in Command – segundo em comando 
+SIPAER 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos 
+SN 
+Serial Number – número de série 
+SOP 
+Standard Operating Procedures – procedimentos operacionais padrão 
+SPECI 
+Aviation Selected Special Weather Report – informe meteorológico 
+aeronáutico especial selecionado 
+SRM 
+Single Pilot Resources Management – gerenciamento de recursos de 
+piloto solo 
+TGB 
+Tail Gearbox – caixa de redução do rotor de cauda 
+TMA-SP 
+São Paulo Terminal Control Area – área de controle terminal de São 
+Paulo 
+TRDS 
+Tail Rotor Drive Shaft – eixo de acionamento do rotor de cauda 
+TRH 
+Tail Rotor Hub – cabeça do rotor de cauda 
+TWR-MT 
+Marte Aerodrome Control Tower – torre de controle de aeródromo Marte 
+UAP 
+Unidade Aérea Pública  
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VFR 
+Visual Flight Rules – regras de voo visual 
+VNE 
+Velocity Not to Exceed – velocidade a não exceder
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+7 de 35 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    AS-350 B2 
+Operador: 
+Matrícula: PR-SMV 
+Polícia Civil do Estado de São Paulo 
+Fabricante:  Eurocopter France 
+Ocorrência 
+Data/hora: 20SET2022 - 09:05 (UTC) 
+Tipo(s):  
+Local:  Aeródromo Campo de Marte 
+(SBMT) 
+[LOC-I] Perda de controle em voo   
+Lat. 23°30’33”S 
+Long. 046°38’15”W 
+Município - UF: São Paulo – SP 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Campo de Marte (SBMT), São Paulo, SP, a fim de 
+realizar um voo local em operação especial de aviação de segurança pública, por volta das 
+08h50min (UTC), com dois pilotos, dois operadores aerotáticos e um passageiro a bordo.  
+Durante o pouso, ocorreu a perda de controle, o toque das pás do rotor principal no 
+solo e posterior capotamento.  
+1.2. Lesões às pessoas. 
+Lesões 
+Pilotos 
+Operadores 
+Aerotáticos 
+Passageiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+2 
+2 
+1 
+1.3. Danos à aeronave. 
+As pás do rotor principal foram severamente danificadas pelo impacto contra o solo e 
+foram seccionadas na raiz. A região frontal da cabine e a seção inferior da fuselagem 
+também tiveram danos substanciais. 
+O rotor de cauda, o estabilizador horizontal direito e o cone de cauda foram 
+amassados durante o tombamento da aeronave. A parte frontal de ambos os esquis foi 
+fraturada, separando-se do conjunto principal.  
+1.4. Outros danos. 
+Houve danos causados por estilhaços projetados em dois hangares próximos ao local 
+do acidente. Também houve danos a veículos civis e viaturas da Polícia Militar que estavam 
+estacionadas nas proximidades dos hangares. 
+1.5. Informações acerca do pessoal envolvido.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+8 de 35 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+1.039:49 
+1.139:27 
+Totais, nos últimos 30 dias 
+15:05 
+17:05 
+Totais, nas últimas 24 horas 
+01:18 
+01:18 
+Neste modelo de aeronave 
+517:43 
+506:04 
+Neste modelo, nos últimos 30 
+dias 
+15:05 
+17:05 
+Neste modelo, nas últimas 24 
+horas 
+01:18 
+01:18 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros das 
+Cadernetas Individuais de Voo (CIV) digitais dos pilotos e de informações fornecidas pelos 
+próprios.  
+1.5.2. Formação. 
+Tanto o Pilot in Command (PIC – piloto em comando) quanto o Second in Command 
+(SIC – segundo em comando) realizaram o curso de Piloto Privado – Helicóptero (PPH) na 
+escola de formação da Polícia Militar e Polícia Civil do Estado de São Paulo, no ano de 
+2008. 
+Os primeiros voos de ambos os tripulantes exercendo a função de PIC ocorreram em 
+2010. Eles obtiveram a licença de Piloto Comercial – Helicóptero (PCH) em janeiro de 2014. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de PCH e estava com a habilitação de Helicóptero Monomotor 
+a Turbina (HMNT) vigente.  
+O SIC possuía a licença de PCH e estava com as habilitações de HMNT e Instrutor 
+de Voo – Helicóptero (INVH) vigentes.  
+De acordo com o Regulamento Brasileiro da Aviação Civil (RBAC) nº 90, Emenda 00, 
+vigente desde 11JUL2019, que tratava dos Requisitos para Operações Especiais de 
+Aviação Pública, o exercício da função de operador aerotático não exigia licenças ou 
+habilitações específicas. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o PIC operava aeronaves HB 350B e AS 350 
+B2 desde o início de sua atuação como piloto e que tinha o Aeródromo SBMT como origem 
+ou destino da grande maioria de seus voos. Nos 30 dias anteriores ao acidente, ele operou 
+em dezesseis oportunidades, sendo quatro delas no PR-SMV. O PIC também possuía 
+registros de voos em aeronaves EC130 B4. 
+O SIC, de modo semelhante, também havia realizado a maior parte de seus voos em 
+aeronaves AS 350 B2 e a partir de SBMT, que também era sua base operacional. Nos 30 
+dias que antecederam o voo da ocorrência, ele operou dezessete vezes, quatro das quais 
+no PR-SMV. Ele também operou aeronaves EC130 B4. 
+As seções 90.23 e 90.25 do RBAC nº 90, Emenda 00, ao apresentarem os Requisitos 
+para Exercício de Função na Unidade Aérea Pública (UAP), estabeleciam o seguinte: 
+90.23 Requisitos para exercício da função de piloto em comando  
+(a) São requisitos mínimos para exercício da função de piloto em comando na UAP: 
+(1) ser agente público segundo a UAP;  
+(2) ser detentor da licença de PCA/H;
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+9 de 35 
+(3) ter concluído, na função de piloto em comando, o treinamento inicial, 
+periódico, elevação de nível ou de transição, previstos neste Regulamento; 
+(4) ser detentor da habilitação de categoria, tipo e/ou classe válida, segundo o RBAC 
+nº 61; 
+(5) estar com o CMA de 1ª Classe válido, segundo o RBAC nº 67; 
+[...] 
+90.25 Requisitos para exercício da função de piloto segundo em comando 
+(a) São requisitos mínimos para exercício da função de piloto segundo em comando 
+em aeronaves certificadas com tripulação mínima de 1 (um) piloto (single pilot): 
+[...] 
+(3) ter concluído, na função de piloto segundo em comando, o treinamento 
+inicial, periódico ou de transição, previstos neste Regulamento; (grifo nosso) 
+(4) ser detentor da habilitação de categoria, tipo e/ou classe válida, segundo o RBAC 
+nº 61; 
+(5) estar com o CMA de 1ª Classe válido, segundo o RBAC nº 67; (grifos nossos) 
+[...] 
+À época do acidente, a UAP não dispunha de um Programa de Treinamento 
+formalmente estabelecido, razão pela qual ele não poderia ter sido cumprido pelos 
+tripulantes do PR-SMV. 
+Conforme os relatos obtidos, o último treinamento periódico dos pilotos que incluiu o 
+treinamento de emergências, ocorreu cerca de três anos antes do acidente, na sede da 
+Helibras, não havendo previsão em documento interno quanto à periodicidade ou conteúdo 
+de eventuais treinamentos. 
+Desse modo, embora ambos os pilotos tivessem experiência no tipo de voo e também 
+experiência recente, constatou-se que eles não estavam qualificados e não atendiam aos 
+requisitos necessários para a realização do voo considerando-se os requisitos operacionais 
+constantes do RBAC 90, Emenda 00.  
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes.  
+1.6. Informações acerca da aeronave. 
+A aeronave modelo AS 350 B2, de Serial Number (SN – número de série) 4098, foi 
+fabricada pela Eurocopter France, em 2006, e estava inscrita na Categoria de Registro 
+Pública Administração Direta Estadual (ADE). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula e motor estavam com as escriturações atualizadas. 
+As últimas inspeções da aeronave, dos tipos “7 Dias/10 Horas/100 Horas”, foram 
+realizadas em 13SET2022 pela Organização de Manutenção (OM) Helibras, em São Paulo, 
+SP, estando com 2 horas e 5 minutos voados após as inspeções. 
+A verificação para revalidação do CVA foi realizada em 05NOV2021 pela OM Helibras, 
+em São Paulo, SP, estando com 287 horas e 5 minutos voados após a inspeção. 
+Grupo motopropulsor: 
+A aeronave era equipada com um motor Arriel 1D1, turboeixo, com um compressor 
+axial de estágio único, um compressor centrífugo de estágio único, uma câmara de 
+combustão anular, uma turbina geradora de gases de dois estágios, uma turbina de 
+potência de estágio único e uma caixa de redução com uma saída nominal de 6.000 RPM
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+10 de 35 
+(100% N2), com transmissão de potência primária para a frente e roda livre incorporada a 
+um eixo de potência secundário para trás. 
+O motor Arriel 1D1 era composto por cinco módulos, quais sejam: caixa de acessórios 
+e eixo de transmissão, compressor, gerador de gases, turbina de potência e caixa de 
+redução. Os módulos 2 (conjunto compressor) e 3 (gerador de gases) eram conectados 
+mecanicamente (Figura 1).  
+ 
+Figura 1 – Descrição dos componentes do motor Arriel 1D1.  
+Fonte: adaptado do material instrucional Ground School AS350 Rev. 02-14OUT2023. 
+O sistema de ignição era de baixa tensão, alta energia, e incluía um gerador de alta 
+energia, dois injetores e dois ignitores. A partida do motor se dava por meio de uma 
+eletroválvula. 
+Sistema de Alarmes e Avisos 
+A aeronave possuía um sistema de indicação que permitia a detecção de uma 
+condição anormal de operação que contava com indicação visual e sonora. Para a 
+indicação visual, existia um Warning-Caution Advisory Panel (Figura 2). 
+ 
+Figura 2 – Imagem do painel mostrando a posição do Warning-Caution Advisory Panel. 
+O alarme sonoro, por sua vez, se dava por meio de uma buzina.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+11 de 35 
+Segundo o Manual de Voo da aeronave, o alarme sonoro poderia tocar nas seguintes 
+condições: 
+- velocidade do rotor principal (NR) entre 250 e 360 RPM (som contínuo); 
+- velocidade do rotor acima de 410 RPM (som intermitente); 
+- queda de pressão hidráulica abaixo de 30 bar (som contínuo); e 
+- durante o teste do painel de avisos com o rotor em velocidade nominal. 
+A Figura 3 apresenta uma representação pictorial das situações que poderiam levar 
+ao acionamento da buzina, associando-as ao eventual acionamento da luz HYD, 
+relacionada à queda da pressão hidráulica. 
+ 
+Figura 3 – Lógica de acionamento da buzina.  
+Fonte: Manual de Voo da aeronave. 
+Sistema Hidráulico 
+O sistema hidráulico da aeronave tinha por objetivo reduzir a carga de trabalho do 
+piloto, por meio da assistência hidráulica aos comandos de voo. De acordo com a descrição 
+técnica da fabricante, o sistema era composto por: 
+- Reservatório separado fixado na parte superior da carcaça da MGB - Main Gear 
+Box (caixa de redução principal). 
+- Bomba de engrenagem de fluxo constante que gerava a potência hidráulica. A 
+bomba era acionada por correia de transmissão montada entre a polia da bomba e 
+polia no eixo de potência do motor (engine power drive shaft), próximo à entrada 
+de potência da MGB. 
+- Unidade reguladora equipada com: 
+- 
+válvula reguladora de pressão ajustada para 40 bar (580 psi);  
+- 
+interruptor de pressão (pressostato);
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+12 de 35 
+- 
+filtro de 3 mícrons (que podia ser equipado com indicador de 
+entupimento); e  
+- 
+eletroválvula solenoide. 
+- Sistema de distribuição que compreendia mangueiras flexíveis de pressão e 
+retorno, e alimentava os quatro servocomandos de corpo único e compensador de 
+carga do rotor de cauda. 
+- Três servos de cilindro único para controlar o rotor principal, que moviam a placa 
+oscilante estacionária. Cada servo era equipado com uma unidade de segurança 
+composta por: 
+- 
+acumulador hidráulico; 
+- 
+válvula de retenção; e 
+- 
+eletroválvula solenoide. 
+Estas unidades permitiam a continuidade da assistência por tempo limitado em caso 
+de perda de pressão hidráulica no sistema. 
+- Servo de guinada (yaw servo) de cilindro único. Em caso de perda de pressão 
+hidráulica, sistema de compensação de carga (load compensating system) provia 
+a redução das forças nos pedais por período indefinido.  
+- O sistema de compensação de esforço consistia em: 
+- 
+acumulador hidráulico; 
+- 
+válvula de retenção; 
+- 
+válvula de alívio de pressão; 
+- 
+eletroválvula solenoide de queda de pressão no acumulador; e 
+- 
+compensador de carga. 
+Pressão do compensador de carga podia ser descarregada apenas selecionando 
+interruptor de teste do acumulador (HYD TEST) para posição TEST. 
+O sistema hidráulico era controlado por meio de dois interruptores: 
+- Avisos do sistema hidráulico (Hydraulic system warnings): Se o pressostato da 
+unidade reguladora detectar que a pressão caiu abaixo de 30 bars, as seguintes 
+indicações são fornecidas no cockpit: 
+- 
+acendimento da luz vermelha HYD no painel de avisos (Warning-
+Caution-Advisory); e 
+- 
+o alarme sonoro (HORN) soa continuamente (o mesmo alarme é usado 
+para indicar rotação de rotor baixa ou alta). 
+- Interruptor de corte hidráulico (Hydraulic Cut-off): Interruptor com capa de proteção 
+(guarded) montado no coletivo com duas posições: ON e OFF.  
+- 
+posição ON - permitia que os servos do rotor principal fossem 
+alimentados em operação normal; e 
+- 
+posição OFF - o sistema era despressurizado e os acumuladores das 
+unidades de segurança dos servos do rotor principal eram 
+despressurizados simultaneamente, mas o sistema de compensação 
+do rotor de cauda mantinha sua função de assistência (durante 
+cheques pré-voo, procedimentos de emergência ou treinamento de voo 
+"hidráulico fora").
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+13 de 35 
+- Interruptor de teste do acumulador (HYD TEST) localizado no console central 
+possuía as posições TEST (pressionado) e OFF (liberado). 
+- 
+Posição TEST - a eletroválvula na unidade reguladora abria, 
+despressurizando o sistema. Também abria a solenoide do rotor de 
+cauda, despressurizando o servo de compensação de esforço da 
+cauda. 
+Comandos de Voo 
+Os comandos de voo da aeronave tinham por finalidade permitir o controle da atitude 
+e trajetória por meio da variação dos passos cíclico e coletivo do rotor principal, bem como 
+do passo do rotor de cauda. 
+O sistema era dividido em três canais principais: 
+- canal lateral e longitudinal (comando cíclico); 
+- canal de passo coletivo; e 
+- canal de guinada (pedais - controle do rotor de cauda). 
+Os comandos do rotor principal eram do tipo rígido (control rod), enquanto os 
+comandos do rotor de cauda utilizavam hastes articuladas (ball type control rod). 
+Três servomecanismos hidráulicos de de dupla ação estavam integrados à estrutura 
+da MGB, sendo acionados diretamente pelo conjunto de transmissão. Esses 
+servomecanismos permitiam a atuação nos comandos do rotor principal e do rotor de 
+cauda. 
+O comando do rotor de cauda era transmitido por meio de hastes até o compensador 
+de carga, localizado na extremidade do sistema de transmissão do rotor de cauda. Esse 
+compensador era alimentado por um acumulador hidráulico. A pressão do compensador de 
+carga podia ser descarregada apenas selecionando o interruptor de teste do acumulador 
+(HYD TEST) para a posição TEST. 
+A integração entre os comandos cíclico e coletivo era realizada automaticamente, sem 
+necessidade de intervenção do piloto. 
+1.7. Informações meteorológicas. 
+O Meteorological Aerodrome Report (METAR – reporte meteorológico de aeródromo) 
+do Aeródromo SBMT trazia as seguintes informações: 
+METAR SBMT 200900Z 06008KT 6000 -RA FEW007 BKN100 14/14 Q1014 
+Após a decolagem de SBMT, já em rota, a tripulação decidiu abortar a missão e 
+regressar à base. Conforme relatos obtidos, tal decisão deveu-se à degradação das 
+condições meteorológicas, em especial da visibilidade horizontal. 
+Não havia informação meteorológica em SBMT durante a decolagem do PR-SMV, que 
+ocorreu por volta de 08h50min (UTC).  
+Os METAR do Aeródromo Deputado Freitas Nobre – Congonhas (SBSP), São Paulo, 
+SP, distante 7 NM do local da ocorrência e próximo ao ponto em que a tripulação decidiu 
+pela abortiva e retorno à base, traziam as seguintes informações: 
+METAR SBSP 200800Z AUTO 15003KT 110V200 4000 RA FEW002 OVC039 
+14/13 Q1016= 
+METAR SBSP 200900Z 06010KT 030V090 5000 RA BR FEW002 BKN083 14/14 
+Q1014 RERA=
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+14 de 35 
+Cerca de vinte minutos antes da decolagem do PR-SMV, um Aviation Selected Special 
+Weather Report (SPECI – informe meteorológico aeronáutico especial selecionado) foi 
+publicado para SBSP: 
+SPECI SBSP 200827Z AUTO 04007KT 3900 -RA SCT001 14/14 Q1015 RERA 
+Essa mensagem indicava visibilidade horizontal predominante de 3.900 metros, 
+precipitação com chuva leve e chuva recente, camada de nuvens mais baixa esparsa 
+(SCT), com base a 100 ft (30 metros). 
+Portanto, considerando as informações disponíveis, observou-se que as condições 
+meteorológicas estavam degradas, especialmente em relação à visibilidade horizontal. 
+1.8. Auxílios à navegação. 
+Nada a relatar.  
+1.9. Comunicações. 
+De acordo com as transcrições dos áudios de comunicação entre o PR-SMV e os 
+órgãos de controle, verificou-se que a tripulação manteve contato rádio com a Marte 
+Aerodrome Control Tower (TWR-MT – torre de controle de aeródromo Marte) e que não 
+houve anormalidade técnica de equipamentos de comunicação durante o voo. 
+Conforme relato da equipe operacional da TWR-MT, às 08h59min (UTC), a aeronave 
+SAT05 (código de chamada do PR-SMV) efetuou pouso no heliponto e seguiu para o pátio. 
+Às 09h08min (UTC), o Centro de Operações Aeroportuárias Marte (COA-MT) entrou 
+em contato com a TWR-MT informando que a aeronave havia tombado na taxiway F. A 
+Seção de Contra Incêndio foi acionada, e o SAT07 informou que a tripulação estava bem.  
+1.10. Informações acerca do aeródromo. 
+O aeródromo era público, administrado pela Infraero e operava sob Visual Flight Rules 
+(VFR – regras de voo visual), em período diurno e noturno. 
+A pista era de asfalto, com cabeceiras 12/30, dimensões de 1.600 x 45 m, com 
+elevação de 2.372 ft. 
+Conforme informações disponíveis no Manual Auxiliar de Rotas Aéreas (ROTAER), o 
+horário de início do funcionamento do aeródromo ocorria às 09h00min (UTC), diariamente. 
+O pouso do PR-SMV ocorreria no heliponto 02 do hangar da Polícia Civil, no sentido 
+da cabeceira 12, após táxi pelas taxiways H e F.  
+1.11. Gravadores de voo. 
+Não requeridos e não instalados.  
+1.12. Informações acerca do impacto e dos destroços. 
+Após tentativa de pouso no spot mais a noroeste do pátio em frente ao hangar do 
+Serviço Aerotático (SAT), a aeronave cabrou em rápida guinada à esquerda, alinhando-se 
+a seguir para colisão com o solo, em atitude picada e com deslocamento à frente (Figura 
+4).
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+15 de 35 
+ 
+Figura 4 – Representação pictorial do trajeto percorrido pela aeronave até o impacto com 
+o solo, com posições em sequência numérica. 
+Após o impacto da região inferior da cabine de pilotagem, as pás do rotor principal 
+atingiram o solo com rotação elevada. A aeronave tombou para a direita e parou com proa 
+defasada cerca de 180° em relação àquela na qual ocorreu o primeiro impacto contra o 
+terreno. 
+O contato das pás do rotor principal com o solo causou a sua destruição e lançou 
+detritos com elevada energia contra veículos estacionados e edificações próximas. 
+Desse modo, ainda que tenha ocorrido a ruptura e lançamento de partes das pás do 
+rotor principal, os demais destroços ficaram concentrados (Figura 5).  
+ 
+Figura 5 – Vista geral dos destroços.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+16 de 35 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar.  
+1.13.2. Informações ergonômicas. 
+Nada a relatar.  
+1.13.3. Aspectos Psicológicos. 
+A equipe já havia realizado diversos voos em conjunto. 
+No momento da ocorrência, o SIC era o Pilot Flying (PF – piloto que opera) enquanto 
+o PIC era o Pilot Monitoring (PM – piloto que monitora). A cultura do grupo de trabalho 
+previa que os pilotos revezassem a pilotagem da aeronave, alternando-se entre os trechos 
+de ida e regresso de cada missão. 
+O PIC havia entrado na aviação juntamente com o SIC. Ele relatou que sua carreira 
+inicial estava relacionada ao direito, mas que, por meio de concurso interno, migrou para 
+as atividades de aviação.  
+No dia da ocorrência, ele abortou a missão em consequência da deterioração das 
+condições climáticas. Nesse momento, passou os comandos para o SIC para que ele 
+realizasse o voo de retorno. 
+O SIC estava envolvido com a operação aérea havia, aproximadamente, dez anos. 
+Segundo seu relato, ele iniciou suas atividades aéreas após um concurso interno. Apesar 
+de sentir-se adaptado à tarefa, o piloto relatou que a atividade aérea não era um objetivo 
+pessoal.  
+Ele informou estar satisfeito com seu trabalho e seu momento de vida, não havendo 
+dificuldades de natureza pessoal. Além disso, o piloto relatou que a escala de serviço era 
+bastante adequada, havendo tempo para o descanso e atividades fora do trabalho. 
+Conforme relato do SIC, ao perceber o enrijecimento dos controles e o início do 
+movimento de rotação para a esquerda da aeronave, ele iniciou o procedimento previsto 
+para casos de pane hidráulica. Dessa forma, ele buscou afastar a aeronave do hangar e 
+realizar um pouso corrido, puxando o coletivo. 
+Nesse ínterim, os relatos obtidos indicaram a ocorrência de um breve conflito de 
+cabine, em que o PIC perguntava ao SIC repetidamente o que ele estava fazendo, 
+chegando a sugerir o pouso imediato mais de uma vez, mas sem intervir nos comandos. 
+Após a colisão com o solo, o PIC relatou ter questionado se havia algum ferido entre 
+os tripulantes, o que foi respondido negativamente. Nesse momento, o SIC soltou o seu 
+cinto e saiu da aeronave por sua porta, que estava posicionada na direção oposta ao solo, 
+em razão de a aeronave ter parado de lado após o contato com o chão. 
+O SIC afirmou que buscou se afastar rapidamente da aeronave temendo um possível 
+incêndio e que não se lembrava como o PIC havia abandonado o helicóptero, mas se 
+recordava da equipe de resgate retirando os demais ocupantes. 
+Ao serem questionados quanto aos procedimentos previstos para abandono de 
+aeronave, ambos os pilotos afirmaram não haver um procedimento previsto após o corte 
+de motor. 
+Segundo relatos da equipe presente no dia do voo, o SIC teria demonstrado sinais de 
+estresse e descontentamento. Os pilotos não confirmaram esses relatos.  
+O SIC afirmou que estava disposto e alerta no dia da ocorrência, que havia dormido e 
+se alimentado de forma adequada.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+17 de 35 
+Conforme se apurou, na época da ocorrência, havia um total de três tripulações 
+disponíveis para as missões operacionais e alerta diário. Uma vez que o PIC e o SIC do 
+PR-SMV eram os pilotos de alerta no dia anterior, eles deixaram a base por volta das 
+22h00min (hora local).  
+Dentre os relatos coletados, houve menção ao fato de que o SIC teria manifestado 
+insatisfação frente à necessidade de chegar às 05h00min da manhã (hora local) do dia 
+seguinte para aquela missão. 
+Durante a investigação, foi relatado que alguns membros da equipe vinham 
+apresentando resistência em voar com o SIC e que essa situação era consequência de sua 
+personalidade “estressada”. Apesar disso, os dois pilotos envolvidos na ocorrência 
+afirmaram ter bom relacionamento.  
+1.14. Informações acerca de fogo. 
+Não houve evidência de fogo em voo ou após a parada da aeronave.  
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Conforme relatos dos tripulantes, todos os ocupantes foram capazes de deixar a 
+aeronave pelas portas do lado esquerdo, que ficaram voltadas para cima. 
+A saída dos ocupantes dos assentos traseiros, contudo, foi dificultada pelo fato de 
+estarem equipados e armados, tendo ficado uns sobre os outros após a parada do 
+helicóptero. 
+Poucos instantes após o impacto, equipes de solo do próprio operador e do Comando 
+de Aviação da Polícia Militar dirigiram-se até a aeronave com extintores e auxiliaram a saída 
+dos ocupantes.  
+1.16. Exames, testes e pesquisas. 
+Com a finalidade de identificar os fatores que contribuíram para o acidente, a 
+aeronave, alguns de seus sistemas e componentes foram examinados e/ou testados 
+juntamente com os investigadores da Airbus Helicopters, detentora do Certificado de Tipo, 
+Helibras e Safran, fabricante do motor, sob a coordenação e supervisão da Comissão de 
+Investigação SIPAER.  
+Inicialmente, constatou-se a continuidade mecânica entre a turbina de potência do 
+motor (Free Turbine), a Main Rotor Hub (MRH – cabeça do rotor principal) e a Tail Rotor 
+Hub (TRH – cabeça do rotor de cauda), assim como o funcionamento adequado do sistema 
+roda livre. 
+Os componentes dinâmicos (motor, MGB, Tail Rotor Drive Shaft – TRDS, eixo de 
+acionamento do rotor de cauda), Tail Gearbox (TGB – caixa de redução do rotor de cauda) 
+e TRH) estavam devidamente acoplados e apresentavam danos leves e marcas de 
+interferência de rotação causadas pelo impacto. 
+As pás e a cabeça do rotor principal foram destruídas no impacto (Figura 6).
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+18 de 35 
+ 
+Figura 6 – Transmissão principal e os danos na cabeça do rotor principal. 
+Sobre o sistema dos controles de voo, verificou-se que os comandos cíclico, coletivo 
+e dos pedais estavam conectados e sem danos. 
+O pedal direito estava totalmente à frente e se moveu livremente após o acionamento 
+do sistema hidráulico, ativando os servocontroles e movimentando as hastes de ajuste de 
+passo do rotor de cauda. 
+O teste funcional confirmou boa conexão dos componentes, sem folgas ou 
+deslocamentos anormais. 
+Foram colhidas duas amostras de fluido do sistema hidráulico da aeronave, que foram 
+encaminhadas para análise. Os resultados obtidos nos ensaios físico-químicos realizados 
+mostraram que elas estavam de acordo com suas especificações e livres de contaminação. 
+Também foram conduzidas análises dos sistemas hidráulico e elétrico da aeronave, 
+bem como do grupo motopropulsor. Os trabalhos foram acompanhados pelos 
+investigadores dos fabricantes citados e pela Comissão de Investigação SIPAER. 
+Os seguintes componentes do sistema elétrico foram encaminhados para análise: Box 
+PN 704A47720100 (Figura 7) e Printed Circuit PN 350A67614403.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+19 de 35 
+ 
+Figura 7 – Box PN 704A47720100, SN 1249, componente do alarme sonoro. 
+A Box PN 704A47720100 recebia informações de rotação do sensor magnético 
+instalado no mastro do rotor principal, processava o sinal e acionava a buzina e a luz de 
+alarme de rotação do rotor principal no painel de avisos. 
+O Printed Circuit PN 350A67614403 era um circuito bastante simples, contendo 
+apenas um relé de acionamento da buzina. 
+Durante a verificação funcional, a Box apresentou valores considerados dentro da 
+normalidade. 
+O circuito foi verificado quanto à continuidade e ao funcionamento do relé e observou-
+se que ele funcionava normalmente. 
+Durante a inspeção inicial no sistema hidráulico, verificou-se que as suas conexões 
+estavam íntegras e não foram observados vazamentos.  
+O teste funcional indicou fluxo normal de fluido hidráulico, acionamento da luz HYD 
+conforme especificações, alertas funcionando corretamente e os servocontroladores 
+responderam adequadamente aos comandos do cíclico, coletivo e pedais. 
+As eletroválvulas foram ativadas e o comando do cíclico apresentou rigidez com a 
+redução progressiva de pressão.  
+Nos pedais, observou-se carga elevada e queda imediata de pressão no acumulador. 
+O teste de corte por meio da chave HYD CUT OFF funcionou conforme esperado, 
+com rigidez imediata do cíclico e queda de pressão nos servocontroladores. O 
+compensador permaneceu pressurizado até o rearme da chave, quando a luz HYD apagou 
+em poucos segundos. 
+Assim, durante a realização do cheque funcional do sistema hidráulico da aeronave, 
+não foi observada qualquer anormalidade ou vazamento de fluído hidráulico em toda a sua 
+extensão. Enquanto o sistema hidráulico estava pressurizado, a possibilidade de mau 
+funcionamento das eletroválvulas foi checada. Ainda assim, nenhuma anormalidade foi 
+observada. 
+Durante o teste do Warning-Caution Advisory Panel, todas as luzes se acenderam, 
+inclusive a que indicava falha no sistema hidráulico (Figura 8).
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+20 de 35 
+ 
+Figura 8 – Imagem do Warning-Caution Advisory Panel durante o teste. 
+O motor foi inspecionado visualmente e por boroscópio com a aeronave montada. Não 
+foram observados danos aparentes nos montantes e conexões com a MGB e transmissão 
+traseira, exceto por leve deformação no flector.  
+O sistema de combustível estava corretamente instalado, com selos preservados e 
+sem obstruções.  
+O sistema de lubrificação apresentou plugs magnéticos limpos, tubulações e 
+mangueiras em boas condições e indicador de pré-bloqueio não ativado. 
+Os conectores elétricos estavam corretamente instalados.  
+Os módulos 1 a 5 estavam em boas condições, com rotação livre e sem pontos duros. 
+A análise do motor apontou que não havia danos aparentes. Não foram encontradas 
+discrepâncias que pudessem ter comprometido o desempenho do motor. 
+Investigadores do BEA e Safran conduziram uma análise do espectro sonoro nos 
+vídeos que continham os registros do acidente. Por meio dessa análise, constatou-se que 
+a NR permaneceu dentro de sua faixa normal de operação, oscilando em torno de 100%, 
+com súbito aumento apenas após o impacto das pás do rotor principal com o solo (Figura 
+9). 
+ 
+Figura 9 – Representação da NR obtida por meio de análise espectral.  
+Fonte: adaptado de documento técnico do BEA.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+21 de 35 
+1.17. Informações organizacionais e de gerenciamento. 
+O SAT era uma unidade orgânica da Polícia Civil do Estado de São Paulo responsável 
+pelas missões aéreas táticas e de apoio médico, integrada ao Departamento de Operações 
+Policiais Estratégicas (DOPE), por meio da Divisão de Operações Especiais (DOE).  
+Sua natureza institucional foi formalmente definida pelo Decreto nº 64.359, de 
+02AGO2019, que estabeleceu sua organização e suas atribuições dentro da estrutura da 
+Polícia Civil, incluindo a execução de atividades operacionais de aeronaves da corporação, 
+operações aéreas de inteligência e o gerenciamento de sistemas de aeronaves 
+remotamente pilotadas. 
+Como UAP do Estado, o SAT/SP operava sob os requisitos do RBAC 90, estando 
+autorizado a realizar evacuações aeromédicas, patrulhamento tático e suporte logístico em 
+incursões policiais. 
+A base de operações da UAP situava-se no Aeródromo SBMT, em São Paulo, onde 
+mantinha hangar para manutenção leve, sala de briefing com integração aos serviços de 
+inteligência da Polícia Civil e central de despacho de voos, garantindo coordenação 24 
+horas por dia, todos os dias da semana. 
+Em 2022, a UAP contava com uma frota composta por três helicópteros Esquilo AS-
+350 B2 e um Bell 407, todos registrados sob Certificados de Operador Aéreo (COA) 
+específicos para a Polícia Civil do Estado de São Paulo. 
+O RBAC 90, aprovado pela Resolução nº 512, de 11ABR2019, determinava o prazo 
+de 48 (quarenta e oito) meses para que as UAP criadas após 12ABR2019, a contar da data 
+de formalização da referida UAP, cumprissem as disposições da Subparte, que tratava do 
+Pessoal de Administração Requerido, desde que mitigados os riscos à segurança 
+operacional. 
+Essa Resolução trazia, em seu Art. 2º, as seguintes disposições: 
+Art. 2º Aplicam-se as seguintes disposições transitórias ao RBAC nº 90, Emenda nº 
+00: 
+[...] 
+V - as etapas do plano de implantação do MOP deverão se efetivar nos seguintes 
+prazos: (grifo nosso) 
+[...] 
+d) até 12 de abril de 2021, para a implantação de todos os procedimentos e 
+políticas definidos nos MOP pela UAP; (grifo nosso) 
+VI - as etapas do plano de implantação dos SOP deverão se efetivar nos 
+seguintes prazos: (grifo nosso) 
+[...] 
+d) até 12 de abril de 2021, para a implantação de todos os procedimentos e 
+políticas definidos nos SOP pela UAP; (grifo nosso) 
+VII - os órgãos e entes públicos devem cumprir as disposições da Subparte K 
+do RBAC nº 90 a partir de 12 de abril de 2020; (grifo nosso) 
+VIII - os órgãos e entes públicos terão até o dia 12 de julho de 2020 para cumprir 
+com as disposições da Subparte M do RBAC nº 90, sendo permitido o uso de 
+programas de treinamento aprovados segundo a Subparte K do RBHA 91 durante 
+a vigência dessa disposição transitória; 
+IX - os pilotos em comando e pilotos segundo em comando das UAP que concluíram 
+os treinamentos até 12 de abril de 2019 e em consonância com a subparte K do 
+RBHA 91, terão prazo máximo de 24 (vinte e quatro) meses, contados a partir da 
+data de início do currículo de solo dos treinamentos inicial, periódico, elevação de 
+nível ou transição para realizar o treinamento periódico previsto na seção 90.179 do
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+22 de 35 
+RBAC nº 90. Vencido esse prazo, o piloto deverá realizar o treinamento inicial, 
+previsto na seção 90.171 do RBAC nº 90; 
+[...] 
+O Manual de Operações (MOP) tinha seus requisitos gerais estabelecidos na 
+Subparte I, seção 90.111, do RBAC 90. 
+Os Standard Operating Procedures (SOP – procedimentos operacionais padrão) 
+tinham os seus requisitos gerais estabelecidos na Subparte J, seção 90.121, do RBAC 90. 
+Na data da ocorrência, o gestor da UAP era o delegado titular da Unidade. Não havia, 
+formalmente, um Gestor de Segurança Operacional (GSO). Durante a investigação, 
+relatou-se haver uma pessoa externa à UAP que prestava apoio nos assuntos relacionados 
+à segurança operacional. Também se apresentou um investigador da equipe com 
+experiência nessa área, mas que exercia outras funções na UAP.  
+Na data deste acidente, a Unidade não dispunha de qualquer dos documentos 
+previstos na Subparte H do RBAC 90, que estabelecia o sistema de manuais da UAP, em 
+sua seção 90.101, dentre os quais destacamos MOP, Programa de Treinamento, SOP e 
+Manual de Gerenciamento da Segurança Operacional (MGSO). 
+Ao tratar do MOP e SOP, as seções 90.111 e 90.121 do RBAC 90 descreviam que 
+tais documentos deveriam padronizar as atividades da UAP, com foco na segurança 
+operacional. Ambos deveriam ser aprovados pelo gestor, integrados ao Sistema de 
+Gerenciamento da Segurança Operacional (SMS) e utilizados nos treinamentos.  
+Os SOP deveriam refletir a rotina da UAP, contemplar todos os tipos de procedimentos 
+e estar disponíveis aos tripulantes.  
+Quanto às atividades de Gerenciamento da Segurança Operacional, pilotos e 
+operadores da unidade relataram a existência de práticas de reporte informais, em que 
+situações de perigo observadas eram transmitidas em grupo de aplicativo de mensagens e 
+comentadas pelos gestores. 
+Dentre os relatos coletados, constatou-se que havia preocupação com a segurança 
+operacional por parte da gestão, mas isso se restringia a ações pontuais e a comunicações 
+informais. 
+Conforme relatos obtidos, nenhum dos pilotos da UAP havia tido contato com os 
+conceitos de Crew Resources Management (CRM – gerenciamento de recursos de equipe). 
+A seção 90.173 da Subparte M do RBAC 90, ao se referir ao treinamento inicial 
+previsto para os pilotos, estabelecia que o currículo de solo do treinamento inicial deveria 
+conter, dentre outros temas, o CRM ou Single Pilot Resources Management (SRM – 
+gerenciamento de recursos de piloto solo), conforme aplicável. 
+1.18. Informações operacionais. 
+Tratava-se de uma Operação Especial de Aviação de Segurança Pública, conduzida 
+conforme os requisitos do RBAC 90, na qual havia dois pilotos, dois operadores aerotáticos 
+e um passageiro a bordo. 
+Conforme relatos coletados, os pilotos chegaram à base do SAT/SP por volta das 
+08h00min (UTC) para compor a tripulação do SAT-05. O passageiro era um integrante da 
+Polícia Civil do Paraná, que seria responsável por estabelecer contato com os policiais de 
+seu Estado durante a operação. 
+Também estava engajado na missão o PP-OCZ, indicativo de chamada SAT-04, 
+tripulado pelo delegado titular da Unidade. O acionamento e decolagem do PP-OCZ ocorreu 
+minutos antes da saída do PR-SMV.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+23 de 35 
+Conforme relatos colhidos, a inspeção externa e o preparo da aeronave foram 
+realizados por um dos operadores aerotáticos que compunha a tripulação operacional e 
+não houve um briefing com todos os componentes da equipe. Os pilotos informaram ter 
+conversado sobre aspectos operacionais do voo entre eles. 
+De acordo com os operadores aerotáticos, o acionamento do PR-SMV foi iniciado 
+antes que todos estivessem a bordo e, ao perceber o início do movimento dos rotores, os 
+ocupantes do banco traseiro rapidamente dirigiram-se para ocupar suas posições na 
+aeronave, equipados com armas e coletes à prova de balas. 
+Segundo informações colhidas na ação inicial de investigação e cálculos realizados a 
+partir da ficha de peso e balanceamento fornecida pelo operador, a aeronave operava 
+acima do limite de peso. De acordo com os cálculos realizados, o Centro de Gravidade da 
+aeronave estava à frente do limite dianteiro.  
+No momento da decolagem, o helicóptero estava com 2.310 kg. No momento do 
+acidente, o peso era 2.291 kg. O Peso Máximo de Decolagem estabelecido pelo fabricante 
+era de 2.250 kg.  
+A aeronave decolou por volta das 08h50min (UTC). A intenção do voo era seguir até 
+um bairro da região sul de São Paulo pela Rota Especial de Helicópteros (REH) Marte. 
+Contudo, com poucos minutos de voo, a tripulação decidiu abortar a missão e retornar à 
+sede, em virtude da degradação das condições meteorológicas. 
+Conforme relatos, as condições de visibilidade horizontal não eram adequadas para a 
+continuidade segura do voo. O SAT-04, por haver decolado em momento anterior, estava 
+à frente do PR-SMV e prosseguiu normalmente com a missão. 
+Havia uma prática informal da Unidade que previa o revezamento da função de Pilot 
+Flying durante as missões. Dessa forma, o PIC, que atuava como PF na perna de ida, 
+passou os comandos para o SIC realizar o retorno e o pouso. O PIC ocupava a cadeira da 
+direita e o SIC a da esquerda. 
+A despeito de a aeronave ser duplo comando, possuindo comando cíclico e coletivo 
+em ambos os postos de pilotagem, apenas o coletivo da direita era equipado com todos os 
+controles da System Control Unit (SCU – unidade de controle do sistema). O comando de 
+coletivo do posto de pilotagem da esquerda não incluía o botão de corte hidráulico 
+(hydraulic cut-off switch), conforme Figura 10. 
+ 
+Figura 10 – Imagem mostrando os comandos de passo coletivo de cada posto de 
+pilotagem.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+24 de 35 
+Após o regresso, a aeronave efetuou sua aproximação para o heliponto localizado 
+próximo ao Comando de Aviação Militar João Negrão e prosseguiu pelas taxiways H e F 
+até o hangar da Polícia Civil (Figura 11). 
+ 
+Figura 11 – Croqui da trajetória até o pátio do hangar. 
+Na chegada ao pátio do hangar, o helicóptero foi recebido por um balizador, que o 
+direcionou para o spot da esquerda, mais próximo ao hangar. 
+Durante a tentativa de pouso no spot, ocorreu um breve afundamento da aeronave. 
+Por meio dos registros em vídeo de câmeras do sistema de vigilância do hangar 
+vizinho, foi possível observar que, após alinhar-se para pouso e esboçar uma primeira 
+aproximação dos esquis com o solo, a aeronave iniciou uma rápida subida, acompanhada 
+de uma guinada súbita de nariz à esquerda (Figura 12). 
+ 
+Figura 12 – Croqui dos momentos finais do voo.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+25 de 35 
+Sobre esse movimento, o SIC, que era o Pilot Flying, relatou ter escutado o alarme 
+sonoro contínuo (falha hidráulica) e percebido o enrijecimento dos comandos, razão pela 
+qual informou ter realizado o procedimento de emergência relativo à perda do sistema 
+hidráulico, que, segundo relatou, previa um pouso corrido em frente. 
+Dentre os relatos dos tripulantes a bordo, houve divergências quanto ao momento 
+exato em que ocorreu o toque contínuo da buzina. Dois deles acreditavam ter ouvido o 
+primeiro toque da buzina entre a rápida ascensão da aeronave e o giro para a esquerda, 
+enquanto dois acreditavam tê-la escutado durante a primeira aproximação com o solo. O 
+quinto ocupante não soube precisar em que momento a escutou primeiro. 
+Nenhum dos ocupantes relatou ter observado a luz HYD se acender. 
+Conforme o Manual de Voo da aeronave, em livre tradução: 
+A falha convencional do sistema hidráulico é causada pela queda da pressão do 
+sistema hidráulico abaixo de 30 bar, com funcionamento normal dos 
+servomecanismos, acumuladores, unidades de segurança, eletroválvulas e 
+interruptor de corte hidráulico. 
+Indicações ao piloto: 
+. Luz HYD acesa, 
+. Som contínuo do alarme (HORN), 
+. Controles permanecem alimentados pelos acumuladores. 
+O Manual previa que, diante da perda de pressão hidráulica (luz de advertência HYD 
+acesa), o piloto deveria executar o procedimento de emergência correspondente.  
+Ainda segundo o Manual, o tempo médio para atingir a faixa de velocidade segura 
+recomendada (40 a 60 kt) a partir da Velocity Not to Exceed (VNE – velocidade a não 
+exceder) ou do voo pairado seria inferior a 30 segundos. Caso os acumuladores estivessem 
+devidamente mantidos, eles sustentariam os controles durante essa manobra.  
+O Manual também previa que, ao sentir resistência nos comandos antes de atingir a 
+velocidade segura, o piloto deveria acionar imediatamente o interruptor de corte hidráulico 
+para OFF. Após atingir a velocidade segura, o corte do sistema hidráulico deveria ser feito 
+para evitar forças assimétricas nos comandos e silenciar o alarme sonoro (HORN), 
+mantendo o alerta de RPM do rotor ativo. 
+Apesar da menção de que os acumuladores sustentariam os controles durante algum 
+tempo, o Manual de Voo informava ser possível que o endurecimento dos comandos 
+pudesse ser sentido imediatamente após a falha de algum dos componentes do sistema 
+hidráulico, havendo um pequeno ou nenhum atraso nessa percepção. 
+O Manual previa que, mesmo com respostas não convencionais nos comandos após 
+a falha hidráulica, o piloto conseguiria manter o controle e deveria acionar imediatamente o 
+interruptor de corte hidráulico para OFF.  
+Caso o interruptor estivesse inoperante (por falha elétrica ou mecânica), os comandos 
+voltariam ao normal após o esgotamento dos acumuladores. Se os comandos 
+permanecessem anormais, o piloto deveria reduzir o tempo de voo e realizar um pouso 
+corrido contra o vento, sem realizar o voo pairado.  
+Nesse caso, com a aeronave em voo e com velocidade à frente, as forças máximas 
+exigidas nos comandos poderiam chegar a 15 daN (cerca de 15 kgf) lateral e 17 daN 
+longitudinal, mas seriam reduzidas ao atingir a faixa de velocidade segura. 
+Sobre os procedimentos de emergência aplicáveis, a seção 3.3 WARNING-CAUTION-
+ADVISORY PANEL AND AURAL WARNING do Flight Manual AS 350 B2 (Manual de Voo 
+AS 350 B2) previa o seguinte (Figura 13):
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+26 de 35 
+ 
+Figura 13 – Procedimentos relativos ao acionamento da buzina.  
+Fonte: Manual de Voo. 
+Assim, se após o baixamento do coletivo e a redução da velocidade a luz HYD 
+estivesse acesa, a pane era no sistema hidráulico. Por outro lado, se o baixamento do 
+coletivo silenciasse a buzina, a pane era uma queda da RPM do rotor principal. 
+Sobre o acendimento da luz vermelha HYD na condição Hover In Ground Effect (HIEG 
+– pairado no efeito solo), o Manual do helicóptero trazia as seguintes orientações (Figura 
+14). 
+ 
+Figura 14 – Ações previstas em caso de acionamento da luz HYD. 
+Fonte: Manual de Voo. 
+Assim, considerando que a luz HYD tivesse sido acionada com a aeronave em voo 
+pairado dentro do efeito solo (HIGE), o Manual de Voo previa que, durante a ocorrência de 
+uma falha do sistema hidráulico nessa condição, o piloto deveria pousar normalmente, 
+travar o coletivo e realizar o cheque de corte do motor. 
+1.19. Informações adicionais. 
+Em 03JUL2019, a Airbus Helicopters divulgou a Safety Information Notice nº 3297-S-
+001, que tratava da “guinada inesperada para a esquerda” (rotor principal girando no sentido 
+horário), comumente chamada de Loss of Tail Rotor Effectiveness (LTE – perda de eficácia 
+do rotor de cauda). 
+Em tradução livre, o documento informava que a guinada inesperada (unexpected 
+yaw) é uma característica de voo à qual todos os helicópteros de rotor único são suscetíveis 
+em baixa velocidade, geralmente relacionada à direção e intensidade do vento relativa ao 
+helicóptero.  
+                                                          
+1 Disponível em https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/3297-s-00-rev-0-en.pdf. Acesso em 
+24SET2025.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+27 de 35 
+O fenômeno não está associado a qualquer falha mecânica, mas sim à incapacidade 
+momentânea do rotor de cauda de compensar o torque do rotor principal, resultando em 
+uma guinada rápida.  
+Nesses casos, o uso do pedal do leme, em primeira instância, pode não ser suficiente 
+para diminuir a guinada imediatamente, levando o piloto a fazer uso inadequado do pedal 
+para corrigir a situação, por suspeitar que ele seja ineficaz quando, na verdade, a 
+capacidade de empuxo do rotor de cauda disponível permanece inalterada. 
+A explicação para a guinada inesperada pode ser encontrada em um diagrama/curva 
+que registra a posição do pedal de acordo com a proa do helicóptero (enquanto 
+compensado e em voo pairado) em relação à direção do vento. Essa curva existe para cada 
+combinação de peso, altitude, temperatura e velocidade do vento. 
+Um exemplo é fornecido na Figura 15 a seguir. O azimute crítico, bem conhecido, que 
+fornece a menor margem de pedal, corresponde nessa figura a cerca de +90° de direção 
+(vento vindo do lado esquerdo em relação ao helicóptero). 
+ 
+Figura 15 – Posição dos pedais em função da proa do helicóptero em relação à direção 
+do vento. 
+Fonte: Safety Information Notice nº 3297-S-00 da Airbus Helicopters. 
+A curva azul corresponde às condições de compensação de voo pairado. A partir daí, 
+quando o pedal direito é adicionado (ou seja, a posição do pedal se move acima da curva 
+azul), o helicóptero guina para a direita, e quando o pedal esquerdo é adicionado, ele guina 
+para a esquerda (a posição do pedal se move abaixo da curva). 
+Na presença de vento de proa (área verde na Figura 15), o helicóptero mantém-se 
+estável em guinada. Se uma rajada alterar a direção do helicóptero, de 0° para -10°, por 
+exemplo, a posição do pedal passa a estar acima da curva (a direção foi ajustada para -10°
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+28 de 35 
+com a posição do pedal que existia em 0°). O helicóptero então guina para a direita até 
+cruzar a curva de compensação, o que ocorre na direção inicial de 0°. Assim, afastado da 
+posição de compensação, ele retorna a ela. 
+A área vermelha da Figura 15 representa uma área de instabilidade de guinada. 
+Quando o helicóptero é deslocado de sua posição de compensação, ele se afasta ainda 
+mais até encontrar uma condição estável de vento de proa. Essa instabilidade com vento 
+de cauda é bem conhecida por pilotos de helicóptero, que sabem que a guinada deve ser 
+controlada com muito cuidado quando o vento se aproxima por trás (vento de cauda). 
+A principal característica da recuperação de uma guinada inesperada para a esquerda 
+é a grande amplitude de acionamento do pedal direito. A recuperação pode não ser 
+imediata, mas ocorrerá se o piloto persistir em manter o pedal direito. Em alguns casos, o 
+piloto centralizou o pedal direito antes de acioná-lo novamente. Isso não ajuda e apenas 
+atrasa a recuperação da guinada. Se a desaceleração da guinada não for suficiente, é 
+necessário adicionar mais pedal direito, atingindo o batente final, se necessário. 
+A Safety Information Notice comentava que a guinada inesperada também poderia 
+ocorrer nas situações em que a performance estivesse limitada. 
+Em voo pairado, cerca de 10% da potência total é gasta no rotor de cauda. Aplicar o 
+pedal direito totalmente pode mais que triplicar o consumo de energia do rotor de cauda.  
+Quando o helicóptero tem potência limitada (limite de torque do motor ou MGB), é 
+possível que a deflexão total do pedal não possa ser alcançada enquanto o helicóptero 
+estiver dentro das limitações de desempenho.  
+Se a potência estiver disponível, aplicar o pedal direito totalmente significa um torque 
+excessivo, resultando apenas em ações de manutenção, ao invés de perda de controle e 
+possível acidente.  
+A Safety Information Notice descrevia, ao final, as seguintes ações para prevenir e se 
+contrapor a uma guinada inesperada para a esquerda: 
+- Tome cuidado especial quando o vento vier do lado direito ou do quadrante frontal 
+direito. Não voe desnecessariamente nessas condições; 
+- Prefira, sempre que possível, manobras de guinada para a direita, especialmente 
+em condições de performance limitada. É mais fácil monitorar a demanda de torque 
+no início da manobra do que ao responder a uma guinada abrupta e imprevista; 
+- Para realizar uma manobra de guinada, aplique uma baixa taxa angular de giro e 
+monitore-a atentamente. A aceleração da guinada será mais óbvia do que durante 
+uma manobra agressiva; e 
+- Se ocorrer uma guinada inesperada, reaja imediatamente e com grande amplitude 
+de atuação do pedal. Esteja pronto para usar pedal a fundo, se necessário. Não se 
+limite ao que você considera suficiente, pois sua sensação pode estar errada. 
+Nunca coloque o pedal de volta em neutro antes que a guinada seja interrompida. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de uma Operação Especial de Aviação de Segurança Pública, conduzida 
+conforme os requisitos do RBAC 90, na qual havia dois pilotos, dois operadores aerotáticos 
+e um passageiro a bordo.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+29 de 35 
+Conforme observado nos METAR de SBMT e SBSP, as condições meteorológicas na 
+TMA-SP estavam degradas, especialmente em relação à visibilidade horizontal. 
+Dessa forma, com poucos minutos de voo, a tripulação decidiu abortar a missão e 
+retornar à sede. Não obstante, tendo em vista que o acidente ocorreu em frente ao hangar 
+do SAT, a poucos segundos do pouso, verificou-se que essa circunstância não teve 
+participação na ocorrência em estudo. 
+O regresso, aproximação para o SBMT e táxi foram realizados sem anormalidades. 
+No entanto, durante a tentativa de pouso no spot mais próximo ao hangar, ocorreu um 
+breve afundamento da aeronave, seguido de um rápido ganho de altura, acompanhado de 
+uma guinada à esquerda e, após girar, cerca de 270°, o helicóptero colidiu contra o solo. 
+Considerando o relato do SIC, que era o Pilot Flying, de que o alarme sonoro contínuo 
+de falha hidráulica teria soado e de que ele percebeu um enrijecimento dos comandos, a 
+investigação explorou a hipótese de que uma falha da aeronave ou de seus sistemas 
+poderia ter ocorrido. 
+No entanto, os exames e testes executados mostraram que: 
+- a Box PN 704A47720100 apresentou valores considerados dentro da normalidade; 
+- o Printed Circuit PN 350A67614403 funcionava normalmente; 
+- durante o teste do Warning-Caution Advisory Panel, todas as luzes se acenderam, 
+inclusive a que indicava falha no sistema hidráulico; 
+- o sistema de combustível estava corretamente instalado, com selos preservados e 
+sem obstruções;  
+- o sistema de lubrificação apresentava plugs magnéticos limpos, tubulações e 
+mangueiras em boas condições e indicador de pré-bloqueio não ativado; 
+- os conectores elétricos do motor estavam corretamente instalados e os módulos 1 
+a 5 do grupo motopropulsor estavam em boas condições, com rotação livre e sem 
+pontos duros; 
+- o motor não apresentava danos aparentes nos montantes e conexões com a MGB 
+e transmissão traseira, exceto por leve deformação no flector; 
+- a análise do espectro sonoro nos vídeos que registraram o acidente indicava que, 
+durante a ocorrência, não houve anormalidade de NR que pudesse indicar uma 
+falha do grupo motopropulsor; 
+- as pás e a cabeça do rotor principal foram destruídas no impacto, indicando que o 
+motor desenvolvia potência no momento do acidente; 
+- o sistema dos controles de voo dos comandos cíclico, coletivo e dos pedais 
+estavam conectados e sem danos; 
+- componentes tais como motor, MGB, TRDS, TGB e TRH estavam devidamente 
+acoplados e apresentavam apenas danos leves causados pelo impacto; 
+- o sistema hidráulico e suas conexões estavam íntegros e não foram observados 
+vazamentos; 
+- o teste funcional indicou fluxo normal de fluido hidráulico, acionamento da luz HYD 
+conforme 
+especificações, 
+alertas 
+funcionando 
+corretamente 
+e 
+os 
+servocontroladores responderam adequadamente aos comandos do cíclico, 
+coletivo e pedais; e
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+30 de 35 
+- o comando dos pedais se moveu livremente após o acionamento do sistema 
+hidráulico, ativando os servocontroles e movimentando as hastes de ajuste de 
+passo do rotor de cauda. 
+Dessa forma, a Comissão de Investigação SIPAER concluiu que não havia indícios 
+de falhas na aeronave ou em seus sistemas que corroborassem os relatos sobre uma pane 
+que tivesse iniciado a cadeia de eventos que resultou neste acidente. 
+Conforme constado no curso da investigação, no momento do pouso, o peso da 
+aeronave era de 2.291 kg, cerca de 40 kg acima do peso máximo de decolagem. Nessa 
+condição, é possível que, mesmo em pairado dentro do efeito solo, houvesse pouca 
+potência disponível para manobrar. 
+De acordo com a Safety Information Notice da Airbus Helicopters, em voo pairado, 
+cerca de 10% da potência total é utilizada pelo rotor de cauda, valor que pode triplicar 
+durante uma aplicação total do pedal direito. 
+No contexto da ocorrência em análise, a potência adicional necessária para girar o 
+helicóptero durante o posicionamento para o pouso poderia resultar em uma queda de RPM 
+do rotor principal. Tal evento explicaria o breve afundamento da aeronave ocorrido durante 
+essa manobra. 
+Ainda de acordo com a Safety Notice, essa queda de RPM aumentaria ainda mais a 
+necessidade de antitorque, ao mesmo tempo que prejudicaria a capacidade de empuxo do 
+rotor de cauda. 
+Assim, essa possível sequência de eventos explicaria não só o afundamento 
+observado durante o giro para posicionamento do helicóptero para pouso, comandado por 
+meio da aplicação do pedal direito, mas também a guinada à esquerda que se seguiu e o 
+acionamento da buzina (HORN), que também ocorria em caso de perda de NR. 
+Assim sendo, é possível que a inadequação dos trabalhos de preparação para o voo 
+tenha resultado em uma tentativa de pouso com excesso de peso, o que poderia 
+desencadear a sequência de eventos que resultaram neste acidente. 
+O que se observou após o início da guinada à esquerda percebida pelo PF, quando o 
+helicóptero estava prestes a pousar, foi que ocorreu uma subida abrupta que, conforme 
+relatado, foi comandada por ele.  
+Essa subida certamente aconteceu solicitando mais potência por meio da aplicação 
+do comando coletivo, o que inviabilizava o controle da guinada à esquerda, que, 
+aparentemente, já solicitava potência significativamente elevada, e também pode ter 
+resultado em acionamento da buzina (HORN), devido à nova queda de NR. 
+Essa dinâmica também explicaria a razão das divergências nos relatos dos ocupantes 
+da aeronave quanto ao momento exato em que ocorreu o toque contínuo da buzina, uma 
+vez que isso pode ter ocorrido mais de uma vez. 
+Conforme previa o Manual de Voo do helicóptero, caso ocorresse o acendimento da 
+luz vermelha HYD na condição HIGE, o piloto deveria pousar normalmente, travar o coletivo 
+e realizar o cheque de corte do motor. 
+Considerando o relato do PF de que estaria tentando realizar o procedimento de 
+emergência relativo à perda do sistema hidráulico, que, segundo ele, previa um pouso 
+corrido à frente, verificou-se uma inadequada avaliação da real situação vivenciada e da 
+ação adequada para fazer frente a ela, o que contribuiu para a sequência de eventos que 
+resultou neste acidente. 
+Analisando a dinâmica da ocorrência, verificou-se que uma inadequação no uso dos 
+comandos de voo da aeronave pode ter iniciado e, conforme observado, agravado as
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+31 de 35 
+consequências das limitações inerentes ao excesso de peso associado às características 
+peculiares de helicópteros de rotor único em baixa velocidade ou em voo pairado. 
+Os relatos de que teria ocorrido um breve conflito de cabine durante a perda de 
+controle, no qual o PIC perguntou ao SIC algumas vezes o que ele estava fazendo e propôs 
+o pouso imediato, sugerem que ele tinha uma compreensão mais adequada das ações 
+recomendadas para interromper a cadeia de eventos que resultou neste acidente. 
+Dessa forma, é possível que uma ineficiência no aproveitamento dos recursos 
+humanos disponíveis para operação da aeronave, devido à confusão na comunicação e/ou 
+pouca assertividade na interação entre os pilotos, tenha inviabilizado a adoção da ação 
+recomendada no Manual de Voo da aeronave. 
+Conforme verificou-se no curso da investigação, na data deste acidente, a UAP ainda 
+não dispunha de um MOP, de MGSO, de SOP e de Programa de Treinamento. Assim, é 
+possível que a ausência de processos sistematizados que visassem ao aprimoramento de 
+conhecimentos, habilidades e atitudes, particularmente no que concerne aos 
+procedimentos operacionais padrão e a treinamentos de solo e de voo regulares, tenha 
+resultado em um desempenho inadequado e rendimento insuficiente no contexto de 
+operação quando a tripulação foi exposta a uma situação de maior exigência. 
+A ausência desses documentos indicou um baixo nível de formalização na UAP, o que 
+prejudicou o desempenho das funções dos indivíduos envolvidos nesta ocorrência, na 
+medida em que os procedimentos e as regras que deveriam direcionar o comportamento 
+não estavam explicitamente definidos. 
+Considerando que os prazos para a implantação dos manuais e programas requeridos 
+pelo RBAC 90 (MOP, MGSO, SOP e Programa de Treinamento) definidos nas disposições 
+transitórias desse regulamento já haviam expirado, verificou-se uma ineficiência na gestão 
+de processos, particularmente no que concerne ao delineamento e formalização de 
+procedimentos organizacionais importantes à manutenção da segurança operacional, o que 
+afetou negativamente o desempenho operacional da tripulação durante o gerenciamento 
+das circunstâncias vivenciadas. 
+Essas constatações levaram a Comissão de Investigação SIPAER a concluir que não 
+foram planejadas nem implementadas as ações para disponibilização de manuais, 
+programas de formação e aperfeiçoamento na UAP, assim como aquelas destinadas a 
+desenvolver uma cultura de segurança sólida, o que caracterizava a inadequação no 
+planejamento realizado pela organização, em seu nível gerencial, no tocante à alocação de 
+sistemas de apoio para o desenvolvimento das atividades operacionais.  
+Tal inadequação afetava a preparação das tripulações para o enfrentamento de 
+situações corriqueiras ou adversas e contribuiu para um desempenho inadequado diante 
+das circunstâncias do voo em que se deu esta ocorrência. 
+Nesse cenário, o julgamento inadequado diante de uma condição inesperada refletiu 
+dificuldades para perceber e analisar a situação vivenciada, comprometendo a escolha de 
+uma alternativa de ação que interrompesse a cadeia de eventos que resultou neste 
+acidente. 
+Conforme se levantou no curso da investigação, a buzina (HORN) também poderia 
+soar em caso de queda de rotação do rotor principal. No entanto, o seu acionamento 
+associado a uma falha hidráulica também ocasionaria o acendimento da luz HYD.  
+Contudo, nenhum dos tripulantes a bordo relatou ter observado o acendimento de 
+qualquer luz no Warning-Caution Advisory Panel e não foi detectada qualquer anormalidade 
+no sistema hidráulico durante os exames e testes realizados.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+32 de 35 
+Dessa forma, verificou-se que o SIC apresentou prejuízos em sua capacidade de 
+reconhecer, organizar e compreender os estímulos recebidos durante o posicionamento do 
+helicóptero para pouso e experimentou uma redução da consciência situacional, o que o 
+levou a se fixar (visão de túnel) em uma possível falha que, de fato, não estava ocorrendo 
+e a tentar executar uma manobra (pouso corrido) que não era a mais recomendada para 
+as condições existentes no início da sequência de eventos que culminaram neste acidente. 
+Por fim, o fato de a UAP não possuir um sistema de manuais implementado e nem de 
+um SMS formalmente implantado ou um funcionário encarregado de gerir os assuntos 
+relacionados à segurança operacional, apesar de todos esses instrumentos serem 
+requeridos pelo RBAC 90, indicou a ausência de uma cultura de segurança efetiva, o que 
+se refletiu negativamente no desempenho operacional das tripulações e contribuiu para a 
+ocorrência aeronáutica objeto desta investigação. 
+3. CONCLUSÕES. 
+3.1. Fatos.  
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações de HMNT vigentes; 
+c) considerando os requisitos do RBAC 90, Emenda 00, os pilotos não estavam 
+qualificados para o tipo de voo proposto; 
+d) os pilotos possuíam experiência no tipo de voo; 
+e) a aeronave estava com o CVA válido; 
+f) a aeronave estava acima de seu Peso Máximo de Decolagem e o Centro de 
+Gravidade excedia o limite dianteiro; 
+g) as escriturações das cadernetas de célula e motor estavam atualizadas; 
+h) as condições meteorológicas estavam degradas, especialmente em relação à 
+visibilidade horizontal; 
+i) durante o posicionamento do helicóptero para pouso no spot do hangar da Polícia 
+Civil, ocorreu uma breve perda de altura; 
+j) após o afundamento, houve súbito ganho de altura, acompanhado de guinada à 
+esquerda; 
+k) depois de completar cerca de 270° de giro, a aeronave colidiu com o terreno em 
+atitude picada; 
+l) os exames, testes e pesquisas conduzidos não revelaram qualquer anormalidade no 
+sistema hidráulico, grupo motopropulsor ou sistema de alarmes da aeronave; 
+m) a UAP não possuía um sistema de manuais estabelecido; 
+n) na época do acidente, não havia um GSO formalmente designado e atuante, nem 
+um SMS implantado; 
+o) a aeronave teve danos substanciais; e 
+p) todos os ocupantes saíram ilesos. 
+3.2. Fatores contribuintes. 
+- Aplicação dos comandos – contribuiu. 
+Analisando a dinâmica da ocorrência, verificou-se que uma inadequação no uso dos 
+comandos de voo da aeronave agravou as consequências das limitações inerentes ao
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+33 de 35 
+excesso de peso associado às características peculiares de helicópteros de rotor único em 
+baixa velocidade ou em voo pairado. 
+- Capacitação e treinamento – indeterminado. 
+É possível que a ausência de processos sistematizados que visassem ao 
+aprimoramento de conhecimentos, habilidades e atitudes, particularmente no que concerne 
+aos procedimentos operacionais padrão e a treinamentos de solo e de voo regulares, tenha 
+resultado em um desempenho inadequado e rendimento insuficiente no contexto de 
+operação quando a tripulação foi exposta a uma situação de maior exigência como a que 
+se observou neste acidente.  
+- Coordenação de cabine – indeterminado. 
+É possível que uma ineficiência no aproveitamento dos recursos humanos disponíveis 
+para operação da aeronave, devido à confusão na comunicação e/ou pouca assertividade 
+na interação entre os pilotos, tenha inviabilizado a adoção da ação recomendada no Manual 
+da aeronave para a situação vivenciada. 
+- Cultura organizacional – contribuiu. 
+O fato de a UAP não possuir um sistema de manuais implementado e nem de um 
+SMS formalmente implantado ou um funcionário encarregado de gerir os assuntos 
+relacionados à segurança operacional, apesar de todos esses instrumentos serem 
+requeridos pelo RBAC 90, indicou a ausência de uma cultura de segurança efetiva, o que 
+refletiu negativamente no desempenho operacional das tripulações e contribuiu para a 
+ocorrência aeronáutica objeto desta investigação. 
+- Julgamento de pilotagem – contribuiu. 
+O Manual de Voo do helicóptero previa que, caso ocorresse o acendimento da luz 
+vermelha HYD na condição HIGE, o piloto deveria pousar normalmente, travar o coletivo e 
+realizar o cheque de corte do motor. 
+Assim, considerando o relato do PF de que estaria tentando realizar o procedimento 
+de emergência relativo à perda do sistema hidráulico, verificou-se uma inadequada 
+avaliação da real situação vivenciada e da ação adequada para fazer frente a ela, o que 
+contribuiu para a sequência de eventos que resultou neste acidente. 
+- Percepção – contribuiu. 
+Verificou-se que o SIC apresentou prejuízos em sua capacidade de reconhecer, 
+organizar e compreender os estímulos recebidos durante o posicionamento do helicóptero 
+para pouso e experimentou uma redução da consciência situacional, o que o levou a se 
+fixar (visão de túnel) em uma possível falha que, de fato, não estava ocorrendo e a tentar 
+executar uma manobra (pouso corrido) que não era a mais recomendada para as condições 
+existentes no início da sequência de eventos que culminaram neste acidente. 
+- Planejamento de voo – indeterminado. 
+É possível que a inadequação dos trabalhos de preparação para o voo tenha resultado 
+em uma tentativa de pouso com excesso de peso, o que pode ter desencadeado a 
+sequência de eventos que resultaram neste acidente. 
+- Planejamento gerencial – contribuiu. 
+A constatação de que a UAP não dispunha de MOP, MGSO, SOP e Programa de 
+Treinamento, embora os prazos definidos nas disposições transitórias do RBAC 90 já 
+houvessem expirado, caracterizou a inadequação no planejamento realizado pela 
+organização, em seu nível gerencial, no tocante à alocação de sistemas de apoio para o 
+desenvolvimento das atividades operacionais.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+34 de 35 
+Tal inadequação afetou a preparação das tripulações para o enfrentamento de 
+situações corriqueiras ou adversas e contribuiu para um desempenho inadequado diante 
+das circunstâncias vivenciadas no voo em que ocorreu este acidente. 
+- Processo Decisório – contribuiu. 
+O julgamento inadequado diante de uma condição inesperada refletiu dificuldades 
+para perceber e analisar a situação vivenciada, comprometendo a escolha de uma 
+alternativa de ação que interrompesse a cadeia de eventos que resultou neste acidente. 
+- Processos organizacionais – contribuiu. 
+Considerando que os prazos para a implantação dos manuais e programas requeridos 
+pelo RBAC 90 definidos nas disposições transitórias daquele regulamento já haviam 
+expirado, verificou-se uma ineficiência na gestão de processos, particularmente no que 
+concerne ao delineamento e formalização de procedimentos organizacionais importantes à 
+manutenção da segurança operacional que afetou negativamente o desempenho 
+operacional da tripulação durante o gerenciamento das circunstâncias vivenciadas neste 
+acidente. 
+- Sistemas de apoio – contribuiu. 
+A ausência de sistemas de apoio, tais como MOP, MGSO, SOP indicou um baixo nível 
+de formalização na UAP, o que prejudicou o desempenho das funções dos indivíduos 
+envolvidos nesta ocorrência, na medida em que os procedimentos e as regras que deveriam 
+direcionar o comportamento não estavam explicitamente definidos. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+Recomendações emitidas no ato da publicação deste relatório. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-106/CENIPA/2022 - 01                                             Emitida em: 29/12/2025 
+Atuar junto ao Serviço Aerotático (SAT) do Departamento de Operações Policiais 
+Estratégicas (DOPE) da Polícia Civil do Estado de São Paulo, no sentido de que aquela 
+UAP demonstre que desenvolveu e implantou o sistema de manuais previsto no RBAC 90, 
+a fim de propiciar a adequação aos requisitos estabelecidos para Operações Especiais de 
+Aviação Pública. 
+A-106/CENIPA/2022 - 02                                            Emitida em: 29/12/2025 
+Atuar junto ao Serviço Aerotático (SAT) do Departamento de Operações Policiais 
+Estratégicas (DOPE) da Polícia Civil do Estado de São Paulo, no sentido de que aquela 
+UAP demonstre que desenvolveu, implantou e mantém um Sistema de Gerenciamento da 
+Segurança Operacional (SMS), em conformidade com a Subparte K do RBAC 90 vigente.
+
+A-106/CENIPA/2022 
+ 
+PR-SMV 
+20SET2022 
+ 
+35 de 35 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar.  
+Em 29 de dezembro de 2025.

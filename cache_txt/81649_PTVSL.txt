@@ -1,0 +1,416 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+21MAI2023 
+- 
+11:10 (UTC) 
+ 
+SERIPA I 
+ 
+A-087/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[LOC-G] PERDA DE CONTROLE NO SOLO 
+[RE] EXCURSÃO DE PISTA 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+AERÓDROMO MONTE DAS 
+OLIVEIRAS (SD8H) 
+ 
+CURURUPU 
+ 
+MA 
+ 
+01°51’38”S 
+044°52’05”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-VSL 
+ 
+NEIVA 
+ 
+EMB-810D 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+ELO SERVIÇOS DE TÁXI AEREO LTDA. 
+ 
+TPX 
+ 
+TÁXI-AÉREO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+4 
+4 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+5 
+5 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+2 de 8 
+1.1. Histórico do voo 
+A aeronave pretendia decolar do Aeródromo Monte das Oliveiras (SD8H), Cururupu, 
+MA, com destino ao Aeródromo Marechal Cunha Machado (SBSL), São Luís, MA, por volta 
+das 11h10min (UTC), a fim de realizar um voo de transporte de pessoal, com um piloto e 
+quatro passageiros a bordo. 
+Durante a corrida de decolagem, a aeronave saiu dos limites da pista pela cabeceira 
+oposta. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Registro do PT-VSL após a parada total. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+de Avião (PCM). As habilitações de Avião Monomotor Terrestre (MNTE), de Avião 
+Multimotores Terrestres (MLTE) e de Voo por Instrumentos – Avião (IFRA), bem como o 
+seu Certificado Médico Aeronáutico (CMA) estavam vigentes. 
+A sua Caderneta Individual de Voo (CIV) digital registrava um total de 886 horas e 39 
+minutos de voo, não havendo registro do modelo de aeronave desta ocorrência. O último 
+voo lançado ocorreu em 30NOV2021. 
+Todavia, conforme Relatório de Registro Individual de Horas de Voo – Mensal, 
+fornecido pelo operador, foram registradas 49 horas e 57 minutos no modelo e marca da 
+aeronave, sendo identificadas também operações anteriores em SD8H com o PT-VSL. 
+A empresa possuía um Programa de Treinamento Operacional (PTO) que estabelecia 
+uma estrutura de treinamentos voltados à segurança operacional. 
+De acordo com os registros, o PIC cumpriu satisfatoriamente os treinamentos 
+previstos no PTO, sendo verificado que o piloto atendia aos requisitos regulamentares, 
+estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-VSL era um EMB-810D, de Serial Number (SN – número de série) 
+810855, foi fabricada pela Indústria Aeronáutica Neiva, em 1996, e estava inscrita na 
+Categoria de Registro de Serviço de Transporte Aéreo Público Não Regular – Táxi Aéreo 
+(TPX).
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+3 de 8 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido, e as cadernetas de célula, motores e hélices estavam com as escriturações 
+atualizadas. 
+A última inspeção da aeronave, do tipo “500 horas” e revalidação do CVA, foi 
+concluída em 02DEZ2022, pela Organização de Manutenção (OM) CMA – Centro Oeste 
+Manutenção de Aeronave Ltda., sediada em Anápolis, GO, quando possuía 5.125 horas e 
+27 minutos. Na ocasião do acidente, a aeronave estava com 5.219 horas e 30 minutos 
+totais. 
+1.4. Exames, testes e pesquisas 
+Nada a relatar. 
+1.5. Informações meteorológicas 
+Não havia informações meteorológicas disponíveis no aeródromo da ocorrência nem 
+nos arredores. De acordo com o PIC, havia chovido em SD8H momentos antes do pouso 
+naquele local, no entanto, as condições meteorológicas haviam melhorado no horário da 
+decolagem, estando propícias à realização do voo, com visibilidade acima de 10 km, 
+ausência de teto significativo e vento calmo. 
+1.6. Informações operacionais 
+Tratava-se de um voo de transporte de passageiro conduzido conforme o 
+Regulamento Brasileiro da Aviação Civil (RBAC) n° 135, Emenda 13, que estabelecia os 
+requisitos das operações de transporte aéreo público com aviões com configuração máxima 
+certificada de assentos para passageiros de até 19 assentos e capacidade máxima de 
+carga paga de até 3.400 kg (7.500 lb), ou helicópteros. 
+De acordo com o PIC, no dia do acidente, a aeronave havia partido do Aeródromo de 
+Bacabal (SNBI), MA, para buscar passageiros em SD8H, a fim de transportá-los para SBSL. 
+Segundo seu relato, após o embarque dos passageiros em SD8H, foram efetuados 
+os procedimentos normais de acordo com o manual da aeronave. Durante a corrida de 
+decolagem, o avião acelerou, no entanto, não obteve sustentação para realizar a rotação, 
+e ao verificar que não conseguiria decolar, ele realizou a abortiva, porém perdeu o controle 
+e ultrapassou o limite da cabeceira oposta da pista. 
+O PIC relatou que não houve qualquer indício de problema técnico na aeronave e que 
+os parâmetros dos motores estavam normais durante a tentativa de decolagem. 
+ 
+Figura 2 – Trajetória percorrida pela aeronave até a excursão de pista. 
+Fonte: adaptado de Google Earth.
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+4 de 8 
+O aeródromo SD8H era privado, com pista de grama, a qual possuía dimensões de 
+800 m de comprimento por 18 m de largura, cabeceiras 09 e 27, e sua altitude era de 125 
+ft.  
+Foi relatado que, no momento da decolagem, a pista estava excessivamente molhada 
+devido à precipitação anterior. 
+O manual da aeronave apresentava o gráfico de desempenho de decolagem somente 
+para pistas pavimentadas, niveladas e secas. Considerando os dados informados pelo PIC, 
+de temperatura (26°C), peso de decolagem (2.101 kg), vento (calmo) e altitude da pista 
+(125 ft), chegou-se ao resultado de, aproximadamente, 480 m para corrida no solo e 585 m 
+para distância total de decolagem. 
+ 
+Figura 3 – Cálculo de decolagem em pista pavimentada e seca.  
+Fonte: adaptado do Manual de Operação da aeronave EMB 810 D. 
+Apesar de não haver no manual da aeronave o gráfico para desempenho nas 
+condições em que se encontrava a pista, a seção 4-31 da publicação advertia que o 
+desempenho mostrado no gráfico de decolagem em pista pavimentada seria reduzido por 
+declinação da pista, componente de vento de cauda, pista com superfície mole, molhada, 
+áspera ou de grama. 
+Além disso, o Pilot’s Handbook of Aeronautical Knowledge (PHAK), capítulo 11, da 
+Federation Aviation Administration (FAA) advertia que pistas não pavimentadas ofereciam 
+maior resistência ao rolamento e que qualquer superfície que não fosse dura e lisa 
+aumentaria a necessidade de distância de corrida no solo durante a decolagem. 
+Segundo a publicação, a água na pista atuava como um contaminante que reduzia 
+drasticamente o atrito entre os pneus e a superfície, prejudicando tanto a aceleração quanto 
+a capacidade de frenagem, podendo causar hidroplanagem. 
+Para estimar a distância de decolagem necessária nas condições reais da pista 
+(grama molhada), aplicou-se o fator de correção estabelecido pela FAA no Advisory Circular 
+(AC) 91-79A, que recomendava multiplicar a distância de decolagem por 1,3 para pistas de 
+grama molhada e nivelada.
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+5 de 8 
+ 
+Figura 4 – Tabela 1-4 com o fator de correção para pista de grama molhada. 
+Fonte: AC 91-79A da FAA. 
+Aplicando esse fator aos 585 m de distância total calculados para pista pavimentada, 
+obteve-se 761 m. Adicionando a margem de segurança mínima de 15% recomendada pela 
+FAA, a distância total de decolagem necessária seria de aproximadamente 875 m. Cabe 
+ressaltar que, se a pista de grama estivesse seca (fator 1,2), a distância necessária seria 
+de 807 m, sendo que a pista possuía 800m de comprimento. 
+No momento da decolagem, a aeronave possuía 250 litros de gasolina de aviação e 
+considerando os dados fornecidos de passageiros e carga, ela estava com 2.101 kg, dentro 
+do limite do Peso Máximo de Decolagem (PMD), que era de 2.155 kg. No entanto, o cálculo 
+de balanceamento demonstrou que o Centro de Gravidade (CG) estava posicionado a 
+2,451% da Corda Média Aerodinâmica (CMA), enquanto os limites operacionais 
+estabelecidos eram: 
+- limite à frente: 2,083 % da CMA; e 
+- limite traseiro: 2,403 % da CMA. 
+ 
+Figura 5 – Cálculo de peso e balanceamento no momento do acidente.
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+6 de 8 
+ 
+Figura 6 – Representação gráfica do ponto estimado do CG da aeronave antes do 
+acidente.  
+Fonte: adaptado do Manual Operacional (EMB-810D). 
+O Chapter 10 – Weight and Balance do Pilot’s Handbook of Aeronautical Knowledge 
+da FAA dizia que uma aeronave com o CG além do limite traseiro apresenta instabilidade 
+longitudinal extrema, perdendo a capacidade natural de retornar ao voo nivelado após uma 
+perturbação ou turbulência. Os comandos de arfagem tornam-se excessivamente sensíveis 
+e leves, o que facilita manobras bruscas involuntárias. Além disso, essa condição favorece 
+a rotação precoce na decolagem. 
+1.7. Informações adicionais 
+A empresa possuía um Sistema de Gestão de Segurança Operacional (SMS), 
+detalhado em seu respectivo Manual de Gerenciamento de Segurança Operacional 
+(MGSO). Esse sistema era fundamentado em quatro componentes principais: Política e 
+Objetivos de Segurança Operacional, Gerenciamento de Riscos, Garantia da Segurança e 
+Promoção da Segurança. 
+O sistema de gerenciamento integrado da empresa abrangia processos definidos, 
+desde o reporte de informações, por meio de um sistema voluntário, confidencial e não 
+punitivo e a vigilância contínua do desempenho da segurança. 
+Adicionalmente, os manuais estabeleciam procedimentos formais para a gestão de 
+riscos, que incluíam a identificação de perigos e a avaliação e mitigação para mantê-los em 
+um nível aceitável. O programa de promoção da segurança previa treinamento em 
+Segurança Operacional e Fatores Humanos para toda a equipe, além de manter um Plano 
+de Resposta a Emergências (PRE) com responsabilidades definidas.
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+7 de 8 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE, MLTE e 
+IFRA, bem como seu CMA, vigentes. Havia realizado os treinamentos previstos no PTO da 
+empresa e atendia os requisitos regulamentares, estando qualificado para a realização do 
+voo. 
+O PIC relatou que havia chovido anteriormente à operação, no entanto, no horário da 
+decolagem de SD8H, as condições meteorológicas estavam acima das mínimas para a 
+realização do voo. 
+Não houve qualquer indício de problema técnico na aeronave que possa ter 
+contribuído com a ocorrência. 
+A pista do aeródromo do acidente era de grama e, segundo o PIC, estava 
+excessivamente molhada devido à precipitação anterior. O manual da aeronave, embora 
+possuísse gráfico de desempenho somente para pistas pavimentadas, advertia que as 
+condições de pista de grama molhada diminuiriam o desempenho de decolagem. 
+Corroborando essa informação, o PHAK da FAA explicava que superfícies não 
+pavimentadas aumentavam a resistência ao rolamento e que a presença de água atuava 
+como contaminante, reduzindo o atrito necessário para a aceleração e a eficácia da 
+frenagem. 
+Embora a aeronave apresentasse desempenho suficiente para a distância total de 
+decolagem de 585 m em pista pavimentada, seca e plana, as características da pista de 
+SD8H se enquadravam nas condições advertidas tanto no manual da aeronave quanto na 
+publicação da FAA, as quais indicavam a necessidade de uma distância de decolagem 
+maior, impactando negativamente o desempenho da aeronave na operação. 
+Para estimar a distância de decolagem necessária nas condições reais da pista 
+(grama molhada), aplicou-se o fator de correção de 1,3 estabelecido pela FAA na AC 91-
+79A, acrescido da margem de segurança de 15%, resultando em uma distância total 
+necessária de aproximadamente 875 m. Considerando que a pista disponível possuía 
+apenas 800 m de comprimento, verificou-se que ela era insuficiente para uma decolagem 
+segura naquelas condições.  
+Portanto, a decisão de decolar com a superfície excessivamente molhada devido à 
+chuva anterior evidenciou um julgamento inadequado do piloto, comprometendo o 
+desempenho da aeronave tanto na tentativa de decolagem quanto na subsequente 
+abortiva. 
+Mesmo que a grama estivesse seca, seriam necessários 807 m para a decolagem. 
+Sendo assim, houve uma inadequação na preparação para o voo, tendo em vista que não 
+foram levadas em consideração as características físicas do aeródromo de operação. 
+A ausência de rotação, em vez de uma rotação precoce, consequência esperada com 
+um CG além do limite traseiro, permitiu inferir que essa condição não interferiu no acidente. 
+No entanto, caso a aeronave tivesse conseguido decolar, o CG fora do limite poderia ter 
+gerado consequências adversas durante o voo. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o piloto estava com o CMA vigente;  
+b) o piloto estava com as habilitações MNTE, MLTE e IFRA vigentes;  
+c) o PIC estava qualificado para a realização do voo;
+
+A-087/CENIPA/2023 
+ 
+PT-VSL 
+21MAI2023 
+ 
+8 de 8 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava abaixo do PMD, porém o seu CG estava além do limite traseiro; 
+f) as escriturações das cadernetas de célula, motores e hélices estavam atualizadas; 
+g) foi relatado que as condições meteorológicas estavam acima das mínimas para a 
+realização do voo; 
+h) a pista do aeródromo era de grama, e segundo relatos, estava molhada devido à 
+chuva anterior à operação; 
+i) o manual da aeronave advertia que pista não pavimentadas e molhadas diminuíam 
+o desempenho de decolagem; 
+j) com base na publicação AC 91-79A da FAA, a pista de SD8H era insuficiente para 
+uma decolagem segura nas condições da operação; 
+k) durante a corrida de decolagem, a aeronave não atingiu a sustentação para rotação; 
+l) o piloto abortou a decolagem, porém ultrapassou o limite longitudinal da pista; 
+m) a aeronave teve danos substanciais; e 
+n) o PIC e os passageiros saíram ilesos. 
+3.2 Fatores Contribuintes 
+- Julgamento de pilotagem – contribuiu; e 
+- Planejamento de voo – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-087/CENIPA/2023 – 01     
+ 
+ 
+                               Emitida em: 17/09/2026 
+Divulgar os ensinamentos obtidos na presente investigação às empresas aéreas que 
+realizam transporte aéreo público segundo os requisitos do RBAC 135, a fim de que sejam 
+utilizados internamente durante os eventos de promoção da segurança operacional, 
+contribuindo para a elevação da consciência situacional dos pilotos que operam em pistas 
+não pavimentadas. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 17 de setembro de 2026.

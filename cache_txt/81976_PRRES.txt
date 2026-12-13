@@ -1,0 +1,1571 @@
+FORM RF 0225 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-125/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-RES 
+MODELO: 
+AW119MKII 
+DATA: 
+05SET2023
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+2 de 40 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+3 de 40 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-RES, modelo 
+AW119MKII, ocorrido em 05SET2023, tipificado como “[SCF-NP] Falha ou mau 
+funcionamento de sistema / componente”. 
+Este acidente ocorreu durante uma situação de calamidade pública que ocorreu por 
+ocasião de enchentes no Estado do Rio Grande do Sul. 
+Durante o voo, ao realizar o procedimento de içamento de uma vítima e de um dos 
+operadores aerotáticos, o cabo de aço do guincho utilizado rompeu-se, ocasionando a 
+queda de ambos. 
+A aeronave não teve danos em sua estrutura. 
+Os dois pilotos e dois dos operadores aerotáticos saíram ilesos. Um dos operadores 
+aerotáticos sofreu lesões graves. A vítima sofreu lesões fatais. 
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) – Canadá, Estado de projeto e de fabricação do motor. 
+Houve a designação de Representante Acreditado da Agenzia Nazionale per la 
+Sicurezza del Volo (ANSV) – Itália, Estado de projeto e de fabricação da aeronave.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+4 de 40 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 6 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 6 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 6 
+1.5.2. Formação. ................................................................................................................ 6 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 7 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 7 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 7 
+1.6. Informações acerca da aeronave. ................................................................................. 8 
+1.7. Informações meteorológicas. ...................................................................................... 12 
+1.8. Auxílios à navegação. ................................................................................................. 12 
+1.9. Comunicações. ............................................................................................................ 12 
+1.10. Informações acerca do aeródromo. ........................................................................... 12 
+1.11. Gravadores de voo. ................................................................................................... 12 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 12 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 13 
+1.13.1. Aspectos médicos. ................................................................................................ 13 
+1.13.2. Informações ergonômicas..................................................................................... 13 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 13 
+1.14. Informações acerca de fogo. ..................................................................................... 13 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 14 
+1.16. Exames, testes e pesquisas. ..................................................................................... 14 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 24 
+1.18. Informações operacionais. ........................................................................................ 24 
+1.19. Informações adicionais. ............................................................................................. 27 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 35 
+3.1. Fatos. .......................................................................................................................... 38 
+3.2. Fatores contribuintes. .................................................................................................. 38
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+5 de 40 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    AW119MKII 
+Operador: 
+Matrícula: PR-RES 
+Batalhão de Aviação da Brigada 
+Militar (BAvBM) 
+Fabricante:  Agusta 
+Ocorrência 
+Data/hora: 05SET2023 – 13:20 (UTC) 
+Tipo(s):  
+Local:  Área rural 
+[SCF-NP] Falha ou mau 
+funcionamento de sistema / 
+componente   
+Lat. 29°27’05”S 
+Long. 051°53’50”W 
+Município - UF: Lajeado – RS 
+1.1. Histórico do voo. 
+A aeronave decolou de área de pouso eventual no município de Teutônia, RS, com 
+destino à área de pouso eventual no município de Lajeado, RS, por volta das 13h10min 
+Universal Time Coordinated (UTC – horário universal coordenado), a fim de realizar um voo 
+policial de resgate, com dois pilotos e três operadores aerotáticos a bordo. 
+Tratava-se de um resgate à vítima por ocasião de enchentes no Rio Grande do Sul. 
+Durante o procedimento de içamento de uma vítima e de um dos tripulantes, o cabo 
+de aço do guincho utilizado rompeu-se, ocasionando a queda de ambos. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+1 
+Graves 
+1 
+- 
+- 
+Leves 
+- 
+- 
+- 
+Ilesos 
+4 
+- 
+- 
+1.3. Danos à aeronave. 
+Não houve danos à aeronave. 
+ 
+Figura 1 – Vista do PR-RES após a ocorrência. 
+Houve o rompimento do cabo de aço do guincho utilizado pela aeronave.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+6 de 40 
+ 
+Figura 2 – Vista do Cable Assembly e da Hook Assembly, com destaque para o ponto do 
+cabo de aço que se rompeu. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+1.635:26 
+931:58 
+Totais, nos últimos 30 dias 
+12:00 
+00:30 
+Totais, nas últimas 24 horas 
+00:00 
+00:00 
+Neste modelo de aeronave 
+607:54 
+247:18 
+Neste modelo, nos últimos 30 dias 
+04:05 
+00:30 
+Neste modelo, nas últimas 24 horas 
+00:00 
+00:00 
+Obs.: os dados relativos às horas voadas foram obtidos por meio dos registros da 
+Caderneta Individual de Voo (CIV) digital dos pilotos. 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Helicóptero (PPH) no Centro de Formação Aeropolicial (CFAer), no município de Capão da 
+Canoa, RS, em 2012. 
+O piloto Second in Command (SIC – segundo em comando) realizou o curso de PPH 
+no CFAer, no município de Capão da Canoa, RS, em 2012. 
+O operador aerotático 1 realizou o Curso de Operador Aerotático (COA) no CFAer, no 
+município de Capão da Canoa, RS, em 2011. Chegou ao BAvBM em 2019, quando 
+ingressou no quadro de tripulantes da aeronave modelo AW119MKII. 
+O operador aerotático 2 realizou o COA no CFAer, no município de Capão da Canoa, 
+RS, em 2009. Chegou ao BAvBM em 2010 e ingressou no quadro de tripulantes da 
+aeronave modelo AW119MKII em 2014. 
+O operador aerotático 3 realizou o COA no CFAer, no município de Capão da Canoa, 
+RS, em 2019. Chegou ao BAvBM em 2019, quando ingressou no quadro de tripulantes da 
+aeronave modelo AW119MKII.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+7 de 40 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a licença de Piloto Comercial – Helicóptero (PCH) e estava com a 
+habilitação de Helicóptero Monomotor a Turbina (HMNT) vigente. 
+O SIC possuía a licença de PCH e estava com a habilitação de HMNT vigente. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV digital indicaram que o PIC operava a aeronave AW119MKII 
+desde setembro de 2016. Neles constavam que os últimos voos ocorreram em 31JUL2023 
+e 01SET2023. Na primeira data foi realizado um pouso e, na segunda, dois pousos. 
+Os registros da CIV digital indicaram que o SIC operava a aeronave AW119MKII 
+desde janeiro de 2017. Neles constavam que os últimos voos ocorreram em 31JUL2023 e 
+01SET2023. Na primeira data foi realizado um pouso e, na segunda, dois pousos. 
+Dessa forma, a Comissão de Investigação SIPAER considerou que o PIC e o SIC 
+atendiam aos critérios estabelecidos na seção 61.21, Emenda nº 14, Subparte A, do 
+Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, referente à experiência recente, em 
+razão dos voos realizados nos últimos noventa dias, mas não registrados em caderneta. 
+Os pilotos realizaram o último treinamento previsto no Programa de Treinamento da 
+Unidade Aérea Pública (UAP) em 29NOV2022. 
+Após a checagem das evidências, foi verificado que os pilotos atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. 
+O RBAC 90, Emenda nº 01, na seção 90.31, Requisitos para exercício da função de 
+operador aerotático, trazia o seguinte: 
+[...] 
+a) São requisitos mínimos para exercício da função de operador aerotático: 
+(1) ser agente público, segundo a UAP; 
+(2) ter concluído o treinamento de operador aerotático, segundo a subparte N deste 
+Regulamento; e 
+(3) ser detentor de autorização médica que certifique sua aptidão psicofísica para 
+exercício da referida função. 
+(b) Para operações aéreas de carga externa viva (rapel, guincho, puçá, fast rope ou 
+McGuire), o operador aerotático e o operador aerotático de segurança (lançador) 
+deverão: 
+(1) cumprir com os requisitos previstos no parágrafo (a) desta seção; e 
+(2) cumprir com o programa de treinamento referente ao tipo de operação que irá 
+realizar, a critério da UAP. 
+[...] 
+Os operadores aerotáticos 2 e 3 receberam o último treinamento em 2021, e o último 
+treinamento do operador aerotático 1 ocorreu em 2019. 
+Após a checagem das evidências, foi verificado que os operadores aerotáticos 
+atendiam aos requisitos regulamentares estabelecidos na seção 90.31 do RBAC 90, 
+Emenda nº 01, para exercício da função de operador aerotático. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes. 
+Os operadores aerotáticos eram detentores de autorizações médicas que certificavam 
+sua aptidão psicofísica para o exercício da referida função.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+8 de 40 
+1.6. Informações acerca da aeronave. 
+A aeronave, um “Koala” de Serial Number (SN – número de série) 14828, foi fabricada 
+pela Agusta, em 2014, e estava inscrita na Categoria de Registro de Aeronave de 
+Administração Direta Estadual (ADE). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+As cadernetas de célula e motor não estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, foi realizada em 13JUN2023 pela 
+Organização de Manutenção (OM) AEROMOT, em Porto Alegre, RS, estando com 42 horas 
+e 40 minutos voados após a inspeção. 
+External Hoist Assembly – Conjunto de Guincho Externo: 
+A aeronave possuía um guincho externo, que oferecia a capacidade de elevação 
+mecânica para operações de resgate externas, permitindo que pessoas ou cargas fossem 
+içadas ou abaixadas enquanto a aeronave permanecia em voo pairado.  
+O sistema era montado externamente, no lado direito da fuselagem, e consistia dos 
+seguintes componentes: 
+- um conjunto de motor elétrico e guincho; 
+- uma estrutura de montagem; 
+- uma proteção para o esqui direito; 
+- um sistema eletrônico de monitoramento do comprimento do cabo através de dois 
+visores: um na cabine de comando e outro no painel do operador aerotático do 
+guincho; 
+- um sistema de intercomunicação de rádio que permitia a comunicação entre 
+membros da tripulação e a carga externa humana; 
+- componentes elétricos, fiação e hardware relacionado; 
+- um cinto de segurança para o operador aerotático do guincho; e 
+- um cortador de cabos manual (localizado no suporte dianteiro da cabine direita), 
+fornecido para uso emergencial. 
+A unidade de guincho continha 50 m úteis (164 ft) de cabo de içamento. A elevação e 
+a descida da carga eram controladas por meio de um botão do tipo knob (roda) situado no 
+controle remoto do operador (pendant control), proporcionando velocidades variáveis do 
+cabo sob comando, ou pelos pilotos, através do interruptor de controle do guincho no 
+manche cíclico, a uma velocidade fixa do cabo (Figuras 3 e 4).  
+ 
+Figura 3 – Controle remoto do operador, com destaque para o visor de monitoramento do 
+comprimento do cabo e para o botão de controle de elevação e descida de carga.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+9 de 40 
+ 
+Figura 4 – Manche cíclico dos pilotos, com destaque para o interruptor de corte do cabo 
+do guincho e para o interruptor de controle do guincho. 
+O modo de operação de controle de velocidade fixa permitia uma velocidade do cabo 
+de 30 m/min (100 ft/min) em toda a faixa utilizável do cabo, com desaceleração e parada 
+automáticas nas extremidades do cabo.  
+A velocidade máxima do cabo, quando operada pelo botão giratório, era de 43 m/min 
+(140 ft/min) ao elevar uma carga máxima permitida de 204 kg (450 lbs) e de 64 m/min (210 
+ft/min) ao abaixar uma carga de 204 kg (450 lbs). 
+O sistema de guincho era equipado com um sistema de proteção contra falhas no 
+cabo que interrompia a elevação caso o cabo não estivesse devidamente acondicionado 
+no tambor.  
+O sistema de proteção ativaria a mensagem de alerta "HOIST CABL LKD" (CABO DO 
+GUINCHO TRAVADO) na Electronic Display Unit (EDU – unidade de exibição eletrônica) 
+1. 
+O sistema de içamento também era equipado com um mecanismo de proteção contra 
+superaquecimento do seu motor, que ativava um aviso de mau funcionamento nos visores 
+de monitoramento do comprimento do cabo. 
+No momento do acidente, a aeronave estava equipada com o conjunto de guincho 
+externo de Part Number (PN – número da peça) BL-29700-24 (Leonardo PN 109-0900-62-
+205) e SN 162. 
+O cabo de aço instalado no guincho era o de PN BL-12606-1. A sua instalação no 
+conjunto de guincho externo de SN 162 ocorreu no dia 10OUT2018, ocasião em que 
+substituiu por completo o cabo de aço anteriormente instalado, conforme constava no 
+formulário SEGVOO 003 nº “GSP 44263/18, “Certificado de Liberação Autorizada/Etiqueta 
+de Aprovação de Aeronavegabilidade” (Figura 5).
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+10 de 40 
+ 
+Figura 5 – Foto do formulário SEGVOO 003 nº “GSP 44263/18, com destaque para as 
+informações referentes ao conjunto de guincho externo, ao novo cabo de aço e à data 
+em que ocorreu o serviço. 
+No dia da ocorrência, por solicitação do operador, a aeronave passou por um serviço 
+de troca do seu conjunto de guincho externo. Removeu-se o guincho externo de SN 148 da 
+aeronave PR-RES. Na sequência, o conjunto de guincho externo SN 162 foi removido da 
+aeronave PR-POS e instalado na aeronave PR-RES. 
+Conforme registros da caderneta de célula da aeronave PR-POS, na Ordem de 
+Serviço (OS) 000253-POA-23-P-00, as seguintes atividades de manutenção relacionadas 
+ao conjunto de guincho externo SN 162 foram realizadas no período de 31JUL2023 até 
+05SET2023: 
+- Inspeção de 50 horas (Figura 6); 
+- Inspeção de 50 horas/60 dias (Figura 6); 
+- Inspeções Diárias/Semanais (Figura 6); e 
+- Inspeção de 200 ciclos/3 meses (Figura 7). 
+ 
+Figura 6 – Foto da OS 000253-POA-23-P-00 na caderneta de célula da aeronave PR-
+POS, com destaque para as inspeções do conjunto de guincho externo.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+11 de 40 
+ 
+Figura 7 – Foto da OS 000253-POA-23-P-00 na caderneta de célula da aeronave PR-
+POS, com destaque para as inspeções do conjunto de guincho externo. 
+A OS 000063-POA-23-P-00 trazia as seguintes atividades de manutenção 
+relacionadas ao conjunto de guincho externo SN 162 realizadas no período de 10FEV2023 
+até 06ABR2023: 
+- Inspeção de 200 horas (Figura 8); 
+- Inspeção de 400 horas/12 meses (Figura 8); e 
+- Inspeção de 400 ciclos/6 meses (Figura 9). 
+ 
+Figura 8 – Foto da OS 000063-POA-23-P-00 na caderneta de célula da aeronave PR-
+POS, com destaque para as inspeções do conjunto de guincho externo. 
+ 
+Figura 9 – Foto da OS 000063-POA-23-P-00 na caderneta de célula da aeronave PR-
+POS, com destaque para as inspeções do conjunto de guincho externo.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+12 de 40 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) do Aeródromo Campo Nossa Senhora de Fátima (SBCO), Canoas, RS, 
+distante 55 NM do local do acidente, traziam as seguintes informações: 
+METAR SBCO 051300Z 24007KT 9999 BKN020 14/11 Q1025= 
+METAR SBCO 051400Z 26007KT 9999 BKN025 15/12 Q1025= 
+Verificou-se que, entre as 13h00min (UTC) e as 14h00min (UTC), em SBCO, a 
+visibilidade estava acima de 10 km, o teto entre 2.000 ft e 2.500 ft, com vento de 7 kt de 
+intensidade, temperatura entre 14ºC e 15ºC e ponto de orvalho entre 11ºC e 12ºC. 
+A imagem do espectro infravermelho realçada para o dia 05SET2023 às 13h20min 
+(UTC) mostrava a ausência de formações meteorológicas significativas no horário e local 
+da ocorrência (Figura 10). 
+ 
+Figura 10 – Imagem do espectro infravermelho do dia 05SET2023, às 13h20min (UTC). 
+Fonte: Rede de Meteorologia do Comando da Aeronáutica (REDEMET) 
+(https://www.redemet.aer.mil.br/). 
+Foi reportado pela tripulação que, na hora da ocorrência, a região operava sob Visual 
+Meteorological Conditions (VMC – condições meteorológicas visuais). 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+1.12. Informações acerca do impacto e dos destroços. 
+Por ocasião da realização da ação inicial de investigação, constatou-se que uma parte 
+do cabo de aço estava emaranhada no tambor do guincho (Figura 11).
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+13 de 40 
+ 
+ 
+Figura 11 – Vista do tambor do guincho externo mostrando a parte do cabo de aço que 
+estava emaranhada. 
+Além disso, o alarme Hoist Cable Locked (Cabo do Guincho Travado) estava aceso 
+na EDU 1 da aeronave (Figura 12). 
+ 
+Figura 12 – Foto da EDU 1 da aeronave, com ênfase para o alarme HOIST CABLE LKD 
+aceso no painel. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Nada a relatar. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Tratava-se de um resgate à vítima das enchentes ocorridas no Estado do Rio Grande 
+do Sul, que declarou estado de calamidade pública. 
+Diante de uma situação catastrófica de comoção nacional, havia um sentimento de 
+urgência devido às condições de emergência. 
+1.14. Informações acerca de fogo. 
+Não houve fogo.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+14 de 40 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar. 
+1.16. Exames, testes e pesquisas. 
+A Comissão de Investigação SIPAER encaminhou o cabo de aço e o gancho de 
+içamento da aeronave para que fossem analisados pelo Departamento de Ciência e 
+Tecnologia Aeroespacial (DCTA). 
+ 
+Figura 13 – Cabo de aço e gancho que foram enviados para análise. 
+As Figuras 14 e 15 mostram a extremidade do cabo de aço que estava rompida. É 
+possível observar que houve ruptura total do cabo a cerca de 2,0 cm do ponto terminal do 
+gancho. 
+ 
+Figura 14 – Gancho e local de ruptura do cabo. Nota-se que houve ruptura total do cabo 
+a cerca de 2 cm do terminal do gancho.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+15 de 40 
+ 
+Figura 15 – Extremidade do cabo rompida. 
+Na análise visual realizada ao longo do comprimento do cabo, foram observadas 17 
+distorções, tais como dobras e torções, entre 5,50 m e 24,50 m de distância a partir da 
+extremidade superior do cabo (extremidade que é fixada no tambor). O comprimento total 
+do cabo era de cerca de 51,60 m. A Figura 16 apresenta imagens de algumas dessas 
+distorções.  
+ 
+Figura 16 – Fotografias mostrando algumas distorções encontradas ao longo do cabo, 
+tais como dobras e torções.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+16 de 40 
+A análise por estereoscopia feita na região de fratura dos fios que formavam o cabo 
+revelou a presença de marcas de amassamento. Essas deformações coincidiam com o 
+diâmetro dos fios, o que sugeriu que foram provocadas por uma tensão compressiva agindo 
+transversalmente ao cabo, comprimindo os fios uns contra os outros (Figuras 17 e 18). 
+ 
+Figura 17 – Região da fratura do cabo (extremidade presa ao terminal do gancho). 
+ 
+Figura 18 – Feixes do cabo mostrando evidências de amassamento. 
+Nas Figuras 19 e 20, é possível observar que as deformações provocaram redução 
+da seção transversal (seção resistente) dos fios, o que resultou em uma fratura final 
+decorrente de sobrecarga por tração da seção remanescente, uma vez que os fios deixaram 
+de ser capazes de suportar a tensão de tração aplicada longitudinalmente ao cabo pela 
+carga içada.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+17 de 40 
+ 
+Figura 19 – Feixes de fios do cabo fraturado mostrando evidências de amassamento. 
+Observa-se que as deformações provocaram redução da seção transversal (seção 
+resistente) dos fios. 
+ 
+Figura 20 – Superfície de fratura representativa de fios com amassamento. 
+A Figura 21 mostra a superfície de fratura de alguns fios que não apresentam 
+amassamentos, a qual revela aspectos típicos de fratura decorrente de sobrecarga por 
+tração.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+18 de 40 
+ 
+Figura 21 – Superfície de fratura dos fios do feixe central da alma do cabo. Observam-se 
+aspectos típicos de fratura por sobrecarga por tração. 
+Foram encontradas evidências de corrosão e desgaste na gaiola, nos roletes e nas 
+pistas superior e inferior de um dos rolamentos do gancho, conforme mostrado nas Figuras 
+22 e 23.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+19 de 40 
+ 
+Figura 22 – Evidências de corrosão e desgaste na gaiola, que aloca os roletes, nos 
+próprios roletes, nas pistas superior e inferior e nos roletes de um dos rolamentos do 
+gancho.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+20 de 40 
+  
+Figura 23 – Evidências de corrosão e desgaste nas pistas superior e inferior do 
+rolamento de roletes mostrado na Figura 22. 
+A análise por Microscopia Eletrônica de Varredura (MEV) corroborou o que foi 
+observado na análise por estereoscopia. Nas Figuras 24 e 25, é possível observar com 
+maiores detalhes as regiões dos fios com amassamento e a fratura final da seção 
+remanescente com aspectos típicos de fratura decorrente de sobrecarga por tração. 
+ 
+Figura 24 – Superfície de fratura representativa de um fio com amassamento.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+21 de 40 
+Observa-se que as deformações provocaram redução da seção resistente do fio, 
+resultando numa fratura final por sobrecarga por tração, uma vez que o fio deixou de ser 
+capaz de suportar a tensão de tração aplicada longitudinalmente ao cabo pela carga içada. 
+ 
+Figura 25 – Detalhe de regiões da superfície dos fios que sofreram deformações por 
+amassamento provocadas pela compressão dos fios uns contra os outros. 
+A Figura 26 mostra a superfície de fratura de um fio que não apresenta 
+amassamentos, a qual revela aspectos típicos de fratura decorrente de sobrecarga por 
+tração.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+22 de 40 
+ 
+Figura 26 – Superfície de fratura representativa dos fios que sofreram fratura por 
+sobrecarga por tração. 
+A análise metalográfica realizada nas seções transversais (Figura 27) e longitudinais 
+(Figura 28) de alguns fios revelou evidências de deformação por amassamento. 
+Na seção transversal dos fios do feixe central da alma do cabo, foi observada a 
+presença de campos de deformação associados às regiões de contato entre os fios.  
+Esse aspecto da deformação sugere que houve compressão dos fios uns contra os 
+outros, indicando uma hipótese de torção do fio.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+23 de 40 
+ 
+Figura 27 – Fotomicrografia da seção transversal de um fio com evidências de 
+deformação por amassamento. Ataque: reagente Marble. 
+ 
+Figura 28 – Fotomicrografia da seção longitudinal de um fio com evidências de 
+deformação por amassamento. Ataque: reagente Marble.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+24 de 40 
+Os resultados das análises são compatíveis com o episódio de torção do cabo. A 
+torção do cabo pode ter provocado tensões compressivas agindo transversalmente ao 
+cabo, no sentido de comprimir os feixes do cabo uns contra os outros.  
+Essa tensão compressiva teria provocado deformações por amassamento nos fios 
+que compõem o cabo, reduzindo suas seções resistentes e, consequentemente, a seção 
+do cabo e sua capacidade de suportar a carga içada, resultando em uma fratura final 
+decorrente da sobrecarga por tração das seções remanescentes dos fios. 
+Não foram observados indícios de fadiga ou corrosão no cabo. Identificaram-se 
+indícios de corrosão e desgaste no rolamento de roletes, o que pode ter contribuído para a 
+torção do cabo. Foram observadas distorções ao longo do comprimento do cabo, tais como 
+dobras e torções. 
+1.17. Informações organizacionais e de gerenciamento. 
+O operador da aeronave atendia aos requisitos estabelecidos pelo RBAC 90, Emenda 
+nº 01 – “Requisitos para Operações Especiais de Aviação Pública”, em vigor na época da 
+ocorrência. 
+Os tripulantes e a aeronave PR-RES faziam parte da UAP denominada BAvBM, que 
+dispunha de uma estrutura administrativa e operacional no Aeródromo Salgado Filho 
+(SBPA), Porto Alegre, RS. Esse local era a sua base de operações aéreas para missões 
+de voo policial. 
+Na época do acidente, o BAvBM possuía duas aeronaves modelo AW119MKII: o PR-
+RES e o PR-POS. Durante o período da operação, os tripulantes cumpriam funções 
+administrativas, porém estavam constantemente de sobreaviso para o caso de um eventual 
+acionamento de missão aérea. 
+À época do acidente, a organização possuía um Manual de Gerenciamento da 
+Segurança Operacional (MGSO) devidamente aceito pela Agência Nacional de Aviação 
+Civil (ANAC). Possuía também um Manual de Operações (MOP) aprovado para uso. 
+Porém, não foram apresentados, no transcurso da investigação, manuais da organização 
+que definissem Standard Operational Procedures (SOP – procedimentos operacionais 
+padrão) relativos aos voos de içamento com o conjunto de guincho externo. 
+O Programa de Treinamento Operacional (PTO) do BAvBM, de 17MAR2022, vigente 
+à época da ocorrência, trazia informações relacionadas a treinamentos para pilotos. 
+Outro documento referente ao curso de operador aerotático do CFAer, do ano de 
+2019, trazia um conteúdo programático com o objetivo de proporcionar conhecimento 
+teórico e prático para o desempenho das funções de operador aerotático em operações de 
+resgate em altura utilizando-se das diversas técnicas e equipamentos disponíveis. 
+1.18. Informações operacionais. 
+No dia da ocorrência, por solicitação do operador da aeronave, o helicóptero passou 
+por um serviço de troca do seu conjunto de guincho externo. Removeu-se o guincho externo 
+de SN 148 da aeronave PR-RES. Na sequência, o conjunto de guincho externo SN 162 foi 
+removido da aeronave PR-POS e instalado na aeronave PR-RES. 
+O término do serviço se deu por volta das 11h30min (UTC) e a aeronave foi 
+disponibilizada para operação, conforme registrado no Log Card do guincho externo de SN 
+162 (Figura 29).
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+25 de 40 
+ 
+Figura 29 – Foto de uma página do Log Card do guincho externo de SN 162. 
+A primeira decolagem do dia partiu de SBPA por volta das 11h05min (UTC), com 
+destino ao Anfiteatro Pôr do Sol, em Porto Alegre, RS, e o pouso ocorreu às 11h11min 
+(UTC). A aeronave, então, decolou novamente, por volta das 11h50min (UTC), e pousou 
+em uma área de pouso eventual em Teutônia, RS, às 12h15min (UTC). 
+A terceira decolagem do dia ocorreu a partir da área de pouso eventual em Teutônia, 
+RS, por volta das 13h10min (UTC), sob VMC. Após a decolagem, a aeronave prosseguiu 
+na proa do município de Lajeado, RS, a fim de realizar uma missão de resgate aéreo de 
+vítimas de enchentes que estavam ocorrendo na região (Figura 30). 
+ 
+Figura 30 – Rota da aeronave desde a decolagem de Teutônia, RS, até o pouso em 
+Lajeado, RS. 
+De acordo com o relato da tripulação, durante o voo, iniciou-se uma busca por 
+sobreviventes na região. Em determinado momento, avistou-se uma vítima das enchentes 
+em cima de um telhado em uma construção que estava parcialmente coberta por água da 
+enchente. A tripulação então decidiu por realizar o seu resgate pelo método de içamento 
+aéreo, iniciando com a aeronave pairando sobre a vítima, em uma altura de, 
+aproximadamente, 30 m em relação ao nível das águas da enchente. 
+O procedimento de içamento teve início com um dos operadores aerotáticos, que 
+estava localizado na lateral direita da fuselagem da aeronave e que fazia uso de um colete 
+salva-vidas do tipo “cesto”, prendendo o gancho de içamento da aeronave em seu colete. 
+Na outra extremidade do gancho, havia um cabo de aço que se conectava ao tambor do 
+sistema de guincho da aeronave.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+26 de 40 
+Outro operador aerotático, que também estava na lateral direita da fuselagem da 
+aeronave, atuou no controle remoto do motor do guincho, fazendo com que o cabo de aço 
+e o tripulante preso a ele descesse até a altura em que estava a vítima. Após chegar no 
+mesmo local que a vítima, o operador aerotático prendeu-se a ela e solicitou ao restante da 
+tripulação que iniciasse o recolhimento do cabo. 
+Em determinado momento da subida, estando a cerca de 4 m de distância da 
+aeronave, ocorreu um travamento do cabo de aço, deixando o operador aerotático e a 
+vítima suspensos no ar por alguns segundos. Nesse momento, a mensagem CABO DO 
+GUINCHO TRAVADO apareceu no EDU1, na cabine dos pilotos. Imediatamente após o 
+travamento, o cabo de aço começou a girar no sentido horário. Momentos após o início do 
+giro do cabo, ocorreu o seu rompimento, resultando na queda do tripulante e da vítima que 
+estavam sendo içados de uma altura de, aproximadamente, 26 m sobre a enchente (Figura 
+31). 
+ 
+Figura 31 – Dinâmica do içamento no momento do acidente, de acordo com o relato da 
+tripulação. 
+No momento do acidente, o peso básico operacional da aeronave era de 1.920 kg e 
+ela estava abastecida com 380 kg de Querosene de Aviação (QAV-1). Acrescidos o peso 
+da tripulação, de 399 kg, e o da pessoa que estava sendo resgatada, que era de cerca de 
+80 kg, obteve-se um peso total no momento do acidente de, aproximadamente, 2.779 kg. 
+O Peso Máximo de Decolagem (PMD) da aeronave era de 2.850 kg. 
+A aeronave operava dentro dos limites de peso e balanceamento especificados pelo 
+fabricante.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+27 de 40 
+1.19. Informações adicionais. 
+A Seção 2 do Suplemento 3 da revisão nº 14 do Agusta AW119MKII Rotorcraft Flight 
+Manual (RFM – manual de voo de helicóptero), de 05AGO2020, que tratava sobre os 
+procedimentos normais para operação do guincho externo, estabelecia verificações de 
+condição geral do sistema de guincho, que deveriam ser realizadas pela tripulação durante 
+o cheque “pré-voo”, por ocasião do primeiro voo do dia. 
+[...] 
+ÁREA N°2 (Fuselagem – Lado direito) 
+Guincho: Condição, segurança, vazamentos de óleo e fiação conectada. 
+Proteção contra impactos: Inspecionar quanto à condição e danos. 
+Carenagem do guincho: Fixada. 
+Suporte do guincho: Condição e segurança. 
+Gancho: Verificar condição, segurança e liberdade de rotação no cabo. 
+Amortecedor de borracha do gancho: Inspecionar quanto a amassados. 
+ÁREA N°7 (Interior da cabine) 
+Interruptor de CORTE DE CABO (no manche cíclico do piloto): DESLIGADO, 
+proteção fechada. 
+Disjuntor de ALIMENTAÇÃO DO GUINCHO: Ligado. 
+Para as verificações a seguir, conecte a alimentação elétrica CC: 
+Interruptor do GUINCHO: LIGADO. 
+EDU1: Mensagem de aviso GUINCHO LIGADO exibida. 
+Indicador de desenrolamento do cabo do guincho (tanto no controle piloto quanto 
+no controle remoto): Verifique se a leitura do teste integrado é "88,8". 
+Operação do guincho: Verifique desenrolando e enrolando aproximadamente três 
+(3) metros de cabo. 
+Terminal de cabo: Condição e segurança. 
+Enrolar o cabo: Verifique se o guincho para automaticamente quando o cabo estiver 
+totalmente enrolado. 
+Operador do guincho: 
+Controle remoto do guincho: Verificar a instalação correta e condição. 
+Cortador de cabos manual: Verificar a presença e a condição (travessa dianteira 
+direita da cabine). 
+Cinto de segurança e luvas: Verificar a presença e a condição. 
+Transceptor portátil Radio-ICS e caixa de interface: Verificar a presença e a 
+condição do transceptor portátil. Verificar se o transceptor portátil e a caixa de 
+interface estão configurados na mesma frequência. 
+Interruptor do guincho: DESLIGADO. Verificar se a mensagem de aviso "Guincho 
+ligado" desaparece no EDU 1. 
+Desconectar a alimentação elétrica CC (grifo nosso). 
+Na mesma seção, no cheque “Verificação dos Sistemas”, o RFM estabelecia que as 
+verificações de funcionamento do sistema de guincho deveriam ser realizadas pela 
+tripulação durante o cheque “pré-voo”, antes de todos os voos. Para tanto, deveriam ser 
+realizados ciclos de abaixamento e recolhimento do cabo com o uso tanto do controle 
+remoto do operador aerotático quanto do manche cíclico dos pilotos, de modo a verificar o 
+seu correto funcionamento do ciclo, bem como dos alarmes de indicação do sistema de 
+guincho no EUD1.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+28 de 40 
+[...] 
+Interruptor do guincho: LIGADO. 
+EDU1: Mensagem de aviso GUINCHO LIGADO exibida. 
+Interruptor de Corte de Cabo (no manche cíclico do piloto): LIGADO (proteção 
+levantada). 
+EDU1: Mensagem de aviso GUINCHO CORTADO ARMADO exibida. 
+Interruptor de Corte de Cabo: DESLIGADO (proteção fechada). Verifique se a 
+mensagem de aviso GUINCHO CORTADO ARMADO desaparece. 
+Interruptor de controle do guincho (no manche cíclico do piloto): ABAIXAR. 
+Gancho do guincho: Verifique o abaixamento. 
+Visor de desenrolamento do cabo: Verifique a contagem do metro. 
+Interruptor de controle do guincho: LEVANTAR. 
+Gancho de içamento: Verifique o levantamento. 
+Operador do guincho: 
+Roda de polegar do guincho (no controle remoto): Gire para ABAIXAR e para 
+LEVANTAR. 
+Gancho do guincho: Verifique se está baixando ou subindo de acordo com a seleção 
+da roda de polegar. 
+Interruptor de controle do guincho (no manche cíclico do piloto): ABAIXAR ou 
+LEVANTAR, verificando se ele anula a seleção da roda de polegar. 
+Roda de polegar do guincho (no controle pendente): Posição Desligada. 
+Interruptor do guincho: DESLIGADO. Verifique se a mensagem de aviso GUINCHO 
+LIGADO desaparece no EDU1 (grifo nosso). 
+A seção 3 do Suplemento 3 do RFM, que tratava sobre os procedimentos de 
+emergência e de mau funcionamento, estabelecia os seguintes procedimentos sobre falha 
+no cabo. 
+[...] 
+FALHA DO CABO 
+A instalação externa do guincho é provida de um sistema de proteção contra 
+emaranhamento de cabos, que impede a operação com um cabo emaranhado. 
+Quando ocorre um emaranhamento de cabo no tambor do guincho, o acionamento 
+do sistema de proteção contra emaranhamento de cabos interrompe o circuito 
+elétrico do motor do guincho. 
+INDICAÇÕES 
+EDU1: Exibição da mensagem de cuidado com o “CABO DO GUINCHO 
+TRAVADO”.  
+Interruptor de controle do guincho (piloto) e roda de ajuste do guincho (operador): 
+Inoperantes. 
+CUIDADO – Se, por qualquer motivo, o guincho parar durante a operação de subida 
+ou descida, não tente soltá-lo acionando o controlador. A operação contínua pode 
+causar falha total do cabo. Pouse o mais rápido possível (grifo nosso). 
+[...] 
+O Air Vehicle Maintenance Planning Information Set (AMPI – conjunto de informações 
+para planejamento de manutenção de aeronaves) trazia, no seu capítulo 4, Airworthiness 
+Limitations (Limitações de Aeronavegabilidade), uma tabela contendo informações de 
+Airworthiness Limitations Schedule (Cronograma de Limitações de Aeronavegabilidade), 
+em que previa, para o item Cabo, de PN BL-12606-1, um tempo de vida limite de 1.500 
+içamentos ou 4 anos, o que ocorresse primeiro.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+29 de 40 
+Um içamento era definido como o desenrolamento e o recolhimento do cabo com uma 
+carga presa ao gancho, independentemente do comprimento do cabo que seria 
+desenrolado/recolhido.  
+O desenrolamento/recolhimento do cabo sem carga no gancho não seria considerado 
+um “içamento”. Qualquer operação em que uma carga fosse somente desenrolada ou 
+somente recolhida, deveria ser considerada um içamento. 
+Ainda no capítulo 4 do manual, na parte de Certification Maintenance Requirements 
+(CMR – requisitos de manutenção de certificação), havia serviços periódicos que deveriam 
+ser realizados no conjunto de guincho PN 109-0900-62-205 (Tabela 1). 
+Item 
+Serviço 
+Periodicidade 
+Conjunto 
+de 
+Guincho 
+Inspeção visual do conjunto do amortecedor do 
+gancho para verificar o estado e possíveis danos e 
+para garantir que o gancho e o conjunto do 
+amortecedor estejam corretamente encaixados 
+quando o sistema não estiver em uso. Verificar a 
+liberdade de rotação dos rolamentos. 
+Diariamente 
+Conjunto 
+de 
+Guincho 
+Inspeção visual geral de todo o comprimento do 
+cabo para verificar danos e condição. Certifique-se 
+de que o pino de retenção do cabo esteja instalado 
+corretamente. 
+O mais breve possível: 
+- após o último uso do dia; 
+- a cada 50 horas de voo; e 
+- semanalmente. 
+Conjunto 
+de 
+Guincho 
+Verificação operacional do circuito de proteção 
+contra emaranhados de cabos e dos interruptores 
+de limite intermediários de subida/descida e de 
+entrada/saída total. 
+O mais breve possível: 
+- após o último uso do dia; 
+- a cada 50 horas de voo; e 
+- semanalmente. 
+Tabela 1 – Serviços periódicos no conjunto de guincho PN 109-0900-62-205. 
+Fonte: AMPI da aeronave AW119MKII. 
+O AMPI trazia, na seção “Inspeções programadas/não programadas”, as inspeções 
+que deveriam ser realizadas em determinados intervalos de tempo (Tabela 2). 
+Item 
+Serviço 
+Intervalo de inspeção 
+Indicador de nível de óleo 
+Examinar quanto à condição 
+50 horas de voo/60 dias 
+Guincho externo suporte, 
+escoras, acessórios e área 
+circundante da fuselagem 
+Examinar quanto à condição, 
+danos e segurança 
+50 horas de voo/60 dias 
+Conjunto do guincho 
+Inspecionar quanto a vazamentos 
+50 horas de voo/60 dias 
+Conexões elétricas do 
+cortador de motor e cabo 
+Verifique as condições e a 
+segurança 
+50 horas de voo/60 dias 
+Conjunto de amortecedor 
+Verifique o estado e danos 
+Certifique-se de que o gancho e o 
+conjunto do amortecedor estejam 
+corretamente encaixados quando o 
+sistema não estiver em uso 
+50 horas de voo/60 dias 
+Rolamentos 
+Verifique a liberdade de rotação 
+50 horas de voo/60 dias 
+Rolamento giratório do gancho 
+Verifique se o funcionamento é 
+suave e sem travamentos 
+50 horas de voo/60 dias
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+30 de 40 
+Pino cortador de cabo 
+Faça uma inspeção visual geral. 
+Certifique-se de que esteja 
+instalado corretamente 
+50 horas de voo/60 dias 
+Guincho externo 
+Certifique-se de que a mensagem 
+"CABO DO GUINCHO TRAVADO" 
+não esteja presente ao ligar o 
+guincho 
+50 horas de voo/60 dias 
+Parafuso de fixação que 
+prende o cabo de aço na 
+flange do tambor 
+Examinar a segurança 
+50 horas de voo/60 dias 
+Cortador de cabos manual e 
+operador de guincho arnês 
+Realizar inspeção detalhada para 
+verificar o estado 
+400 horas de voo/12 
+meses 
+Ponto de fixação do operador 
+do guincho à estrutura de 
+fixação da aeronave 
+Examinar quanto ao estado, 
+corrosão e segurança 
+400 horas de voo/12 
+meses 
+Interruptores de controle 
+remoto e pilotos manche 
+cíclico para cima/para baixo, 
+controlador eletrônico de 
+velocidade variável e 
+interruptor mestre do guincho 
+Realizar teste de operação 
+EIP – 200 FH 
+PIP – 200 FH – PH B 
+Conjunto do amortecedor do 
+gancho 
+Meça o conjunto do amortecedor 
+do gancho com o gancho 
+totalmente encaixado 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Extremidade da esfera 
+prensada do cabo 
+Realizar inspeção visual geral para 
+verificar a integridade da fixação 
+(conjunto do amortecedor 
+deslizante para cima necessário) 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Eixo-guia do cabo 
+Limpe, examine o estado e 
+lubrifique 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Parafuso de fixação do 
+cortador de cabos 
+Faça uma inspeção visual e 
+certifique-se de que o parafuso de 
+fixação do cortador de cabos 
+esteja instalado corretamente 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Conjunto de guincho com 
+interruptores intermediários de 
+subida/descida e de 
+entrada/saída total 
+Realizar teste de operação 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Comprimento total do cabo 
+Verifique a operação quanto a 
+danos e condições 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Tambor do cabo de içamento 
+Inspecionar e limpar 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+31 de 40 
+Comprimento total do cabo 
+Lave com água limpa e seque 
+usando um pano limpo, resistente 
+e sem fiapos 
+O mais breve possível: 
+- após o último uso do 
+dia/toda semana desde 
+o último uso 
+Seguidor do guia de nível, eixo 
+do guia de nível e eixo guia do 
+cabo 
+Limpe, examine quanto a desgaste 
+e corrosão e lubrifique 
+A cada 200 ciclos do 
+guincho/3 meses 
+Rolo de pressão 
+Examine quanto a desgaste e 
+defeitos 
+A cada 400 ciclos do 
+guincho/6 meses 
+Rolo tensão 
+Examine quanto a desgaste e 
+defeitos 
+A cada 400 ciclos do 
+guincho/6 meses 
+Conjunto de ângulo de frota 
+Limpe, examine quanto a 
+desgaste, corrosão e defeitos 
+A cada 400 ciclos do 
+guincho/6 meses 
+Roda de Genebra 
+Examine quanto a desgaste, 
+corrosão e defeitos 
+A cada 400 ciclos do 
+guincho/6 meses 
+Gancho 
+Examine e lave com água limpa. 
+Seque com um pano limpo, 
+resistente e sem fiapos 
+Após o último uso do 
+dia, se o gancho tiver 
+sido imerso em água 
+Todos os subconjuntos de 
+gancho 
+Desmonte e examine quanto a 
+defeitos e corrosão. Lubrifique 
+novamente o(s) rolamento(s) 
+conforme necessário 
+Após o último uso do 
+dia, se o gancho tiver 
+sido imerso em água 
+Tabela 2 – Inspeções Programadas/não programadas no conjunto de guincho PN 109-
+0900-62-205. 
+Fonte: AMPI da aeronave AW119MKII. 
+O RBAC 90 estabelecia os seguintes requisitos para operação de helicóptero com 
+carga externa: 
+90.373 Requisitos gerais 
+(a) O requisito inicial para a realização de operação aérea de helicóptero com carga 
+externa é que o controle do risco inerente à operação, incluindo a proteção das 
+aeronaves, tripulação, pessoas com função a bordo, passageiros e terceiros, esteja 
+dentro do NADSO. 
+(b) São requisitos para operação aérea de helicóptero com carga externa: 
+(1) estar sob VMC; 
+(2) que a tripulação e outras pessoas com função a bordo sejam treinadas para este 
+tipo de operação; 
+(3) que somente os envolvidos na operação estejam a bordo; 
+... 
+(c) Os procedimentos operacionais para transporte de carga externa deverão ser 
+estabelecidos nos SOP e no MOP da UAP e devem conter: 
+(1) procedimentos normais, anormais e de emergências; 
+(2) as limitações de peso, balanceamento e características físicas e aerodinâmicas 
+da carga externa transportada; 
+(3) uso adequado do EPI; 
+(4) procedimentos para comunicação entre a tripulação (e outras pessoas com 
+função a bordo) e os envolvidos no solo (rádio ou sinais manuais); 
+(5) definição dos sinais manuais padronizados para manobras no solo e/ou em voo, 
+conforme definido pela UAP;
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+32 de 40 
+(6) cuidados especiais para transporte de artigos perigosos, se aplicável; e 
+(7) outros definidos pela UAP. 
+O RBAC 90 ainda estabelecia, na seção 90.379, condições suplementares para 
+operações de carga externa viva: 
+90.379 Condições suplementares para operações de carga externa viva – McGuire, 
+guincho, rapel ou puçá: 
+(a) Para os efeitos desta subparte, considera-se operação de helicóptero com carga 
+externa viva aquela onde pessoas e/ou animais estarão presos externamente à 
+aeronave por cordas ou cabos fixados ao helicóptero. 
+(b) São requisitos para operação aérea de helicóptero com carga externa viva: 
+(1) cumprir com os requisitos para a referida operação no período diurno, nos termos 
+desta subparte; 
+(2) que a tripulação, outras pessoas com função a bordo e o profissional envolvido 
+estejam treinados para este tipo de operação; 
+(3) que a operação seja previamente coordenada e autorizada pelo piloto em 
+comando; 
+(4) caso realizado no período noturno, cumprir com os requisitos previstos na seção 
+90.377 deste Regulamento; 
+(5) utilizar de operadores aerotáticos, suporte médico ou aerotático de segurança 
+aptos, segundo a seção 90.387 deste Regulamento; 
+(6) utilizar corda ou cabo alijável pela tripulação ou outras pessoas com função a 
+bordo; 
+(7) que o risco de alijamento inadvertido da carga viva seja mitigado dentro da matriz 
+de risco da segurança operacional; 
+(8) que o operador aerotático de segurança permaneça a bordo durante toda a 
+operação; 
+(9) que o operador aerotático de segurança mantenha comunicação rádio com o 
+piloto em comando; 
+(10) operar em área de manobra segura; 
+(11) que a corda utilizada no rapel tenha comprimento adicional no solo durante a 
+operação ou que se disponha de procedimentos de segurança para evitar a queda 
+do rapelista; 
+(12) que a pessoa que será içada esteja adequadamente fixada ao sistema de 
+segurança ou cinto de segurança antes de ser liberada ao cabo/corda; 
+(13) realizar briefing com o passageiro sempre que possível, salvo os enfermos, 
+inconscientes ou incapazes; 
+(14) mitigar riscos relacionados ao impacto com linhas de pipa, se aplicável; 
+(15) manter comunicação rádio entre o piloto em comando e o operador aerotático, 
+conforme aplicável; e 
+(16) outros procedimentos a critério da UAP. 
+(c) Para operações de rapel, McGuire, guincho e puçá a tripulação operacional 
+deverá dispor de pelo menos um operador aerotático de segurança a bordo do 
+helicóptero que deverá: 
+(1) encaminhar o profissional qualificado de maneira segura para início do rapel, 
+conforme estabelecido nos SOP da UAP; 
+(2) cumprir com os SOP definidos pela UAP; 
+(3) observar o uso correto dos EPI e equipamentos de segurança antes do início da 
+descida; 
+(4) fornecer instruções de segurança aos operadores aerotáticos, operadores de 
+suporte médico ou aos candidatos a essas funções, quando em treinamento;
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+33 de 40 
+(5) manter comunicação rádio com o piloto em comando; 
+(6) estabelecer a ordem de desembarque da aeronave no rapel, de forma a mitigar 
+variações elevadas do CG da aeronave; e 
+(7) observar outros procedimentos a critério da UAP. 
+O RBAC 90 também estabelecia requisitos mínimos de treinamento especial para 
+operações com carga externa, conforme a seção 90.387: 
+90.387 Treinamento especial para operação aérea de helicóptero com carga 
+externa 
+(a) Esta seção estabelece os requisitos mínimos de treinamento para tripulação e 
+outras pessoas com função a bordo que irão realizar operação aérea de helicóptero 
+com carga externa. 
+(b) O programa de treinamento especial para operação aérea de transporte de carga 
+externa não estará sujeito às aprovações da ANAC; no entanto, deverá ser 
+aprovado pelo gestor da UAP. 
+(c) A UAP deverá manter os registros dos treinamentos de carga externa de cada 
+tripulante e de cada pessoa com função a bordo por um período de, no mínimo, 5 
+(cinco) anos. 
+(d) O instrutor designado para ministrar os treinamentos estabelecidos neste 
+Regulamento é o responsável por registrar, em formulário próprio, que o aluno 
+alcançou a proficiência mínima requerida no programa de treinamento para a 
+realização da operação real. 
+(e) O programa de treinamento deverá estar compatível com o AFM e suplementos. 
+(f) O treinamento especial de carga externa deverá ser realizado de forma 
+progressiva, observados os graus de dificuldade para atingir a proficiência requerida 
+à manobra ou exercício pretendido. 
+(g) Antes do treinamento especial fast rope, McGuire, puçá, guincho e rapel, o 
+instrutor da UAP deverá realizar um briefing com todo o pessoal envolvido para 
+garantir que os parâmetros de segurança tenham sido cumpridos e que foram 
+devidamente recepcionados e aderidos por todo o pessoal envolvido na operação. 
+(h) O instrutor deverá interromper o treinamento especial de McGuire, puçá, fast 
+rope e rapel sempre que observado que algum requisito de segurança definido pela 
+UAP esteja comprometido. 
+(i) O operador aerotático de segurança ou profissional responsável pelo treinamento 
+McGuire, fast rope, puçá, guincho e rapel deverá observar sinais de fadiga dos 
+alunos que possam comprometer a proficiência para executar a referida operação. 
+Em caso de dúvidas, o referido aluno deverá ser impedido de realizar a referida 
+operação. 
+(j) A UAP deverá definir a carga horária para o treinamento especial de carga 
+externa e a periodicidade do referido treinamento, observado o ambiente 
+operacional da UAP, as competências necessárias ao profissional e o nível de 
+tolerabilidade do risco à segurança operacional. 
+(k) O treinamento especial de carga externa para o piloto em comando e para o 
+piloto segundo em comando será composto das seguintes etapas: 
+(1) currículo de solo, segundo o parágrafo (l) desta seção; 
+(2) currículo de voo, segundo o parágrafo (m) desta seção; e 
+(3) avaliação teórica e prática da UAP, segundo o parágrafo (n) desta seção. 
+(l) O currículo de solo do treinamento especial de carga externa será constituído, no 
+mínimo, dos seguintes componentes curriculares: 
+(1) verificações prévias às operações, incluindo a avaliação da área de voo; 
+(2) método adequado de engate e desengate da carga externa; 
+(3) desempenho da aeronave, sob as condições e limitações aprovadas;
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+34 de 40 
+(4) procedimentos de peso e balanceamento; 
+(5) AFM na combinação aeronave-carga; 
+(6) disposições dos SOP e MOP; 
+(7) equipamentos especiais para engate da carga; 
+(8) amarração da carga; 
+(9) inspeção, vistoria e certificação de todo o equipamento utilizado; 
+(10) característica da carga e cuidados especiais; 
+(11) características do ambiente da operação e o efeito da altitude densidade; 
+(12) atribuições e responsabilidades da tripulação e de cada pessoa envolvida no 
+cenário de operação; 
+(13) procedimentos de comunicação normal, anormal, de emergência e em caso de 
+falha na comunicação rádio; 
+(14) gerenciamento de risco e manutenção do referido nível de tolerabilidade; 
+(15) cuidados especiais, procedimentos normais, anormais e de emergência para 
+operação com carga externa viva – rapel, McGuire, guincho, fast rope ou puçá, 
+conforme aplicável; 
+(16) sinais manuais padronizados para manobras no solo e/ou voo pairado, 
+conforme definido pela UAP; 
+(17) técnicas de pilotagem, incluindo a avaliação de controlabilidade da carga 
+versus velocidade; 
+(18) limitações de velocidade, de ângulo de inclinação em curva (banking turn), etc., 
+conforme aplicável; 
+(19) técnicas para evitar e/ou neutralizar grandes amplitudes dos movimentos 
+oscilatórios da carga externa transportada; 
+(20) cuidados especiais para transporte de macas e artigos perigosos, conforme 
+aplicável; e 
+(21) outros assuntos a critério da UAP. 
+(m) O currículo de voo do treinamento para operações com carga externa para piloto 
+em comando e para piloto segundo em comando deverá ser composto pelas 
+instruções práticas de: 
+(1) decolagem, aproximação e pouso com carga externa; 
+(2) controle direcional no voo pairado, inclusive em situações de ausência da 
+referência visual vertical; 
+(3) aceleração a partir de um voo pairado; 
+(4) execução de manobras com carga externa, desde o engate à posição de soltura; 
+(5) CRM; 
+(6) procedimentos de engate e desengate da carga; 
+(7) procedimentos normais e de emergência nas operações com carga externa; 
+(8) procedimentos para evitar e/ou anular grandes amplitudes dos movimentos 
+oscilatórios da carga externa transportada; 
+(9) descida em rapel, guincho, McGuire, fast rope e/ou puçá, conforme aplicável; 
+(10) operação com guincho e suas limitações, se aplicável; e 
+(11) outros procedimentos a critério da UAP. 
+(n) As avaliações teórica e prática do piloto em comando e piloto segundo em 
+comando para operações de carga externa deverão ser realizadas conforme 
+definidas pela UAP e deverão incluir, no mínimo: 
+(1) limitações da aeronave;
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+35 de 40 
+(2) cálculo de desempenho IGE e OGE; 
+(3) decolagem e pouso com a carga externa acoplada; 
+(4) controle direcional no voo pairado com carga externa acoplada, inclusive com 
+ausência de referência visual vertical; 
+(5) aceleração a partir do voo pairado com carga externa; 
+(6) utilização adequada do dispositivo de elevação da carga, se aplicável; 
+(7) manobrabilidade com carga externa (short-line e/ou long-line, conforme 
+aplicável); 
+(8) desengate e soltura da carga externa; 
+(9) procedimentos de emergência com carga externa; 
+(10) CRM; 
+(11) procedimentos normais e de emergência para operação de rapel, guincho, 
+McGuire, fast rope e/ou puçá, conforme aplicável; 
+(12) procedimentos de içamento da carga, conforme aplicável; e 
+(13) outros assuntos ou procedimentos a critério da UAP. 
+(o) O treinamento especial de rapel, McGuire, guincho, fast rope e puçá aos 
+operadores aerotáticos, de suporte médico e demais envolvidos deverá ser 
+realizado de forma progressiva, observadas as seguintes considerações: 
+(1) abordar os conhecimentos teóricos descritos no parágrafo (l) desta seção; 
+(2) os riscos associados ao referido treinamento devem estar dentro do NADSO da 
+UAP; 
+(3) todos os envolvidos deverão utilizar os EPI adequados; 
+(4) os treinamentos deverão ser iniciados em solo, avançando para a realização de 
+descidas mais baixas, para reduzir o risco de lesões, e em seguida para exercícios 
+em altura maiores; 
+(5) realizar treinamento de descida fast rope e rapel em plataforma fixa até que o 
+profissional atinja a proficiência requerida para o treinamento em voo; 
+(6) os equipamentos e armamentos deverão ser adicionados ao aluno de forma 
+gradual durante o treinamento, observado o limite máximo, bem como deve-se 
+observar se o aluno possui a proficiência técnica requerida para manter uma razão 
+de descida em fast rope segura; 
+(7) o local de desembarque do fast rope deverá ser incrementado de forma gradual 
+e a critério e segurança da UAP; e 
+(8) outros exercícios práticos a critério da UAP devem ser realizados para 
+manutenção da segurança operacional. 
+Levantou-se que o processo de avaliação e gerenciamento de risco das operações 
+era estipulado pelo MGSO da UAP. Além disso, as tripulações eram capacitadas para 
+aplicar o conceito de gerenciamento de risco desde o curso de formação no CFAer. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo a partir de área de pouso eventual no município de Teutônia, 
+RS, com destino à área de pouso eventual no município de Lajeado, RS, sob VMC, 
+operando segundo os requisitos estabelecidos no RBAC 90. 
+Ressalta-se que o voo da ocorrência era com a finalidade de resgatar uma vítima por 
+ocasião de enchentes ocorridas no Estado do Rio Grande do Sul, que levaram à declaração 
+de calamidade pública.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+36 de 40 
+A missão ocorria em uma situação de emergência e havia o entendimento de que a 
+demora poderia acarretar perdas de vidas. Assim, é possível que os envolvidos estivessem 
+motivados e empenhados no cumprimento do dever, levando à priorização da tarefa em 
+detrimento da observação de um requisito de segurança (tempo de vida limite previsto no 
+AMPI da aeronave). 
+As condições meteorológicas estavam acima das mínimas para a realização da 
+operação sob as regras do tipo de voo proposto. 
+Durante o procedimento de içamento de uma vítima e de um dos tripulantes, o cabo 
+do guincho rompeu-se, ocasionando a queda de ambos. 
+Por ocasião da realização da ação inicial de investigação, constatou-se que uma parte 
+do cabo de aço estava emaranhada no tambor do guincho externo. Além disso, o alarme 
+CABO DO GUINCHO TRAVADO estava aceso na EDU1 da aeronave. 
+No dia da ocorrência, por solicitação do operador, a aeronave passou por um serviço 
+de troca do seu conjunto de guincho externo. Removeu-se o guincho externo de SN 148 da 
+aeronave PR-RES. Na sequência, o conjunto de guincho externo SN 162 foi removido da 
+aeronave PR-POS e instalado na aeronave PR-RES. No momento do acidente, a aeronave 
+estava equipada com o conjunto de guincho externo de PN BL-29700-24 (Leonardo PN 
+109-0900-62-205) e SN 162. 
+Após a análise dos registros de manutenção da aeronave PR-POS, verificou-se que 
+houve uma inadequação nas atividades de manutenção previstas no AMPI da aeronave, 
+referentes ao conjunto de guincho externo SN 162. 
+O cabo de aço instalado no guincho era o de PN BL-12606-1. Sua instalação no 
+conjunto de guincho externo SN 162 ocorreu no dia 10OUT2018, ocasião em que substituiu 
+por completo o cabo de aço anteriormente instalado, conforme constava no formulário 
+SEGVOO 003 nº GPS 44263/18. O AMPI da aeronave previa, para o item “Cabo”, de PN 
+BL-12606-1, um tempo de vida limite de 1.500 içamentos ou 4 anos, o que ocorresse 
+primeiro. 
+O controle de manutenção do cabo de aço era feito pela OM Aeromot com base nas 
+informações de uso fornecidas pelo BAvBM e baseado no histórico de operações da 
+Brigada Militar. Assim, não realizavam o controle do cabo de aço por ciclos, e sim por tempo 
+calendário. Dessa forma, constatou-se que o cabo de aço utilizado no momento do acidente 
+já havia ultrapassado o tempo de vida limite previsto no AMPI da aeronave. 
+O controle da vida útil do cabo de aço, realizado com base no tempo calendário e sem 
+acompanhamento dos ciclos de içamento, não impediu sua utilização após o limite 
+estabelecido no programa de manutenção. Essa condição reduziu a efetividade da barreira 
+destinada à retirada do componente de serviço e permitiu a permanência de um cabo com 
+pontos de fragilidade na operação. 
+O uso do cabo de aço nas operações de içamento além do seu tempo de vida limite 
+pode ter contribuído para o surgimento de pontos de fragilidade em sua estrutura, como 
+pôde ser verificado nas distorções presentes ao longo do seu comprimento. 
+A Comissão de Investigação SIPAER encaminhou o cabo de aço e o gancho de 
+içamento da aeronave para que fossem analisados em laboratório. Os resultados das 
+análises são compatíveis com episódio de torção do cabo. Essa torção pode ter provocado 
+tensões compressivas agindo transversalmente ao cabo, no sentido de comprimir os feixes 
+uns contra os outros.  
+Essa tensão compressiva teria provocado deformações por amassamento nos fios 
+que compõem o cabo, reduzindo suas seções resistentes e, consequentemente, reduzindo
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+37 de 40 
+a seção do cabo e sua capacidade de suportar a carga içada, resultando em uma fratura 
+final por sobrecarga por tração das seções remanescentes dos fios. 
+Não foram observados indícios de fadiga ou corrosão no cabo. Identificaram-se 
+indícios de corrosão e desgaste no rolamento de roletes, o que pode ter contribuído para a 
+torção do cabo. 
+De acordo com os relatos dos membros da tripulação, no dia do acidente, enquanto 
+ocorria o içamento do operador aerotático e da vítima, em determinado momento da subida, 
+ocorreu o travamento do cabo de aço, deixando o operador aerotático e a vítima suspensos 
+no ar por alguns segundos.  
+Nesse momento, a mensagem CABO DO GUINCHO TRAVADO teria aparecido no 
+EDU1, na cabine dos pilotos. Imediatamente após o travamento, o cabo de aço teria 
+começado a girar. Momentos após o início do giro do cabo, ocorreu o seu rompimento, 
+resultando na queda do tripulante e da vítima que estavam sendo içados sobre as águas 
+da enchente. 
+Da análise das condições do gancho da aeronave, observou-se que, apesar de 
+possuir um mecanismo que garantia livre giro em torno do seu próprio eixo, não foi possível 
+definir com precisão há quanto tempo ele estava sendo operado com corrosão e desgaste 
+no rolamento de roletes. 
+A partir dessa condição observada no gancho e do fato de ter-se constatado que, em 
+algum momento, houve torção no cabo de aço, levantou-se a possibilidade de ter havido, 
+em ocasiões anteriores ao voo, momentos em que o mecanismo de giro livre do gancho 
+teria falhado, resultando em um travamento, contribuindo para que houvesse torções no 
+cabo de aço. 
+Além disso, a presença de corrosão e desgaste no rolamento dos roletes, bem como 
+o estado geral do cabo de aço, que apresentava distorções ao longo de todo o seu 
+comprimento (como dobras e torções), indicou falhas nos serviços de manutenção 
+realizados na aeronave, no que tange à verificação do livre giro do gancho sobre o próprio 
+eixo e à conferência de um bom estado geral do cabo de aço. 
+A operação do guincho externo com um cabo de aço além do seu tempo de vida limite 
+evidenciou inadequação no planejamento realizado pelo operador da aeronave, em seu 
+nível gerencial, sobretudo no tocante à alocação de recursos materiais para o 
+desenvolvimento das atividades operacionais. 
+Segundo relatos, antes dos voos realizados nas aeronaves de modelo AW119MKII, 
+as tripulações cumpriam o previsto no cheque “pré-voo” conforme o RFM da aeronave, 
+incluindo os itens de verificação do conjunto de guincho externo, como o estado geral do 
+cabo e do gancho, bem como sua livre rotação. No dia da ocorrência, esses itens também 
+teriam sido verificados pela tripulação. 
+Contudo, as discrepâncias encontradas ao longo do cabo de aço, bem como no 
+rolamento de roletes, sugerem a hipótese de ter havido falhas, por parte da tripulação, em 
+avaliar adequadamente o estado geral do cabo, deixando de notar o surgimento dos pontos 
+de fragilidade ao longo de sua estrutura, em especial no ponto onde houve o seu 
+rompimento. 
+Também pode ter havido falhas em verificar, antes do voo de resgate aéreo, o 
+mecanismo de livre giro do gancho, o que teria contribuído para a ocorrência de eventuais 
+torções do cabo durante o voo de içamento aéreo. 
+Com relação ao processo de avaliação e gerenciamento de risco das operações, 
+verificou-se que ele constava no MGSO da UAP. Nesse sentido, as tripulações eram
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+38 de 40 
+capacitadas para aplicar o conceito de Gerenciamento de Risco desde o curso de formação 
+no CFAer. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações de HMNT vigentes; 
+c) os pilotos estavam qualificados e possuíam experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula e motor não estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo;  
+h) durante o procedimento de içamento de uma vítima e de um dos tripulantes, o cabo 
+de aço do guincho utilizado rompeu-se, ocasionando a queda de ambos; 
+i) no dia da ocorrência, por solicitação do operador, a aeronave passou por um serviço 
+de troca do seu conjunto de guincho externo; 
+j) o conjunto do guincho externo de SN 148 da aeronave PR-RES foi removido; 
+k) o conjunto de guincho externo SN 162 foi removido da aeronave PR-POS e instalado 
+na aeronave PR-RES; 
+l) o cabo de aço utilizado no momento do acidente já havia ultrapassado o tempo de 
+vida limite previsto no AMPI da aeronave; 
+m) os resultados das análises são compatíveis com episódio de torção do cabo; 
+n) observaram-se indícios de corrosão e desgaste no rolamento de roletes; 
+o) o cabo apresentava distorções ao longo do seu comprimento, tais como dobras e 
+torções; 
+p) a aeronave não teve danos;  
+q) os dois pilotos e os dois operadores aerotáticos saíram ilesos; 
+r) um dos operadores aerotáticos sofreu lesões graves; e 
+s) a vítima sofreu lesões fatais. 
+3.2. Fatores contribuintes. 
+- Manutenção da aeronave – contribuiu. 
+A presença de corrosão e desgaste no rolamento dos roletes, bem como o estado 
+geral do cabo de aço, que apresentava distorções ao longo de todo o seu comprimento 
+(como dobras e torções), e o não cumprimento do AMPI referente ao controle do tempo 
+limite de vida do cabo de içamento, indicou falhas nos serviços de manutenção realizados 
+na aeronave, as quais contribuíram para a ocorrência em tela. 
+- Motivação – indeterminado. 
+A missão ocorria em contexto de calamidade pública e havia o entendimento de que 
+a demora poderia acarretar perdas de vidas. Assim, é possível que os envolvidos 
+estivessem motivados e empenhados no cumprimento do dever, levando à priorização da 
+tarefa em detrimento da observação de um requisito de segurança (tempo de vida limite 
+previsto no AMPI da aeronave).
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+39 de 40 
+- Processos organizacionais – contribuiu. 
+O controle da vida útil do cabo de aço, realizado com base no tempo calendário e sem 
+acompanhamento dos ciclos de içamento, não impediu sua utilização após o limite 
+estabelecido no programa de manutenção. Essa condição reduziu a efetividade da barreira 
+destinada à retirada do componente de serviço e permitiu a permanência de um cabo com 
+pontos de fragilidade na operação. 
+- Outro – Procedimentos normais para operação do guincho externo – 
+indeterminado. 
+As deformações encontradas no cabo de aço e as discrepâncias no rolamento de 
+roletes do gancho sugeriram a hipótese de ter havido falhas, por parte da tripulação, em 
+avaliar adequadamente o estado geral do cabo, deixando de notar eventuais pontos de 
+deformação ao longo de sua estrutura, em especial no ponto onde houve o seu rompimento. 
+Ademais, é possível que tenha havido falhas em identificar o mecanismo de livre giro 
+do gancho, o que teria contribuído para ocorrência de eventuais torções do cabo durante 
+voos de içamento aéreo anteriores ao do acidente. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-125/CENIPA/2023 – 01                                            Emitida em: 09/12/2026 
+Atuar junto à OM AEROMOT, a fim de que sejam revisados os processos de manutenção 
+da aeronave de modelo AW119MKII, em especial os relacionados ao external hoist 
+assembly, de modo a garantir o cumprimento integral do estipulado nos manuais do 
+fabricante da aeronave, em especial no que tange à verificação do mecanismo de livre giro 
+do gancho sobre o próprio eixo, à conferência do bom estado geral do cabo de aço e ao 
+controle do limite de vida do cabo de aço. 
+A-125/CENIPA/2023 – 02                                           Emitida em: 09/12/2026 
+Atuar junto à UAP da Brigada Militar do Rio Grande do Sul, a fim de revisar os processos e 
+manuais de treinamento dos tripulantes, em especial dos operadores aerotáticos, no que 
+diz respeito à operação do external hoist assembly, de modo a garantir que todos cumpram 
+integralmente o estipulado nos manuais do fabricante da aeronave, no que tange às 
+atribuições da tripulação para operar esse tipo de equipamento. 
+A-125/CENIPA/2023 – 03                                            Emitida em: 09/12/2026 
+Divulgar os ensinamentos obtidos nesta investigação às Unidades Aéreas Públicas com o 
+objetivo de serem utilizados durante os eventos internos de promoção da segurança 
+operacional, reforçando a importância do cumprimento dos requisitos estabelecidos no 
+RBAC 90.
+
+A-125/CENIPA/2023 
+ 
+PR-RES 
+05SET2023 
+ 
+40 de 40 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 9 de dezembro de 2026.

@@ -1,0 +1,1673 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-039/CENIPA/2023 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-VSJ 
+MODELO: 
+DA62 
+DATA: 
+28FEV2023
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+2 de 47 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+3 de 47 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente com a aeronave PR-VSJ, modelo 
+DA62, ocorrido em 28FEV2023, tipificado como “[SCF-PP] Falha ou mau funcionamento do 
+motor”. 
+Após a decolagem, o motor direito apresentou mau funcionamento, levando o piloto a 
+cortá-lo intencionalmente. Apesar de direcionar a aeronave para o aeródromo alternativo 
+mais próximo, o piloto realizou um pouso forçado em uma área de mata, dentro de zona 
+urbana. 
+A aeronave teve danos substanciais. 
+O piloto sofreu lesões leves e o passageiro sofreu lesões fatais. 
+Houve a designação de Representante Acreditado do Transportation Safety Board 
+(TSB) – Canadá, Estado de fabricação da aeronave.  
+Houve a designação de Representante Acreditado do Federal Office for Transport 
+(VERSA) – Áustria, Estado de projeto da aeronave.  
+Houve a designação de Representante Acreditado do German Federal Bureau of 
+Aircraft Accident Investigation (BFU) – Alemanha, Estado de fabricação dos governadores 
+das hélices.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+4 de 47 
+ÍNDICE 
+1.1. Histórico do voo. ............................................................................................................ 7 
+1.2. Lesões às pessoas. ....................................................................................................... 7 
+1.3. Danos à aeronave. ........................................................................................................ 7 
+1.4. Outros danos. ................................................................................................................ 8 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 8 
+1.5.1. Experiência de voo dos tripulantes. .......................................................................... 8 
+1.5.2. Formação. ................................................................................................................ 8 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 8 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 9 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 9 
+1.6. Informações acerca da aeronave. ................................................................................. 9 
+1.7. Informações meteorológicas. ...................................................................................... 20 
+1.8. Auxílios à navegação. ................................................................................................. 20 
+1.9. Comunicações. ............................................................................................................ 20 
+1.10. Informações acerca do aeródromo. ........................................................................... 21 
+1.11. Gravadores de voo. ................................................................................................... 21 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 21 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 23 
+1.13.1. Aspectos médicos. ................................................................................................ 23 
+1.13.2. Informações ergonômicas..................................................................................... 23 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 23 
+1.14. Informações acerca de fogo. ..................................................................................... 23 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 23 
+1.16. Exames, testes e pesquisas. ..................................................................................... 23 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 32 
+1.18. Informações operacionais. ........................................................................................ 32 
+1.19. Informações adicionais. ............................................................................................. 40 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 40 
+3.1. Fatos. .......................................................................................................................... 44 
+3.2. Fatores contribuintes. .................................................................................................. 45
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+5 de 47 
+ 
+GLOSSÁRIO DE TERMOS TÉCNICOS E ABREVIATURAS 
+ADS-B 
+Automatic Dependent Surveillance Broadcast – vigilância 
+dependente automática – transmissão 
+AFM 
+Airplane Flight Manual – manual de voo da aeronave 
+ANAC 
+Agência Nacional de Aviação Civil 
+ANP 
+Agência Nacional do Petróleo, Gás Natural e Biocombustíveis 
+APP-AN 
+Controle de Aproximação de Anápolis 
+BFU 
+German Federal Bureau of Aircraft Accident Investigation – 
+Alemanha 
+CIV 
+Caderneta Individual de Voo 
+CMA 
+Certificado Médico Aeronáutico 
+CVA 
+Certificado de Verificação de Aeronavegabilidade 
+CVR 
+Cockpit Voice Recorder – gravador de voz da cabine 
+DDP 
+Diferença de Potencial 
+ECU 
+Engine Control Unit – unidade de controle do motor 
+EECU 
+Electronic Engine Control Unit – unidade de controle eletrônico do 
+motor 
+FADEC 
+Full Authority Digital Electronic Control – controle eletrônico digital 
+de autoridade total 
+FCM 
+Fault Code Memory – memória de códigos de falha 
+FDR 
+Flight Data Recorder – gravador de dados de voo 
+GmbH 
+Gesellschaft mit beschrankter Haftung – sociedade com 
+responsabilidade limitada 
+IFRA 
+Habilitação de Voo por Instrumentos – Avião 
+INVA 
+Habilitação de Instrutor de Voo – Avião 
+LABDATA 
+Laboratório de Leitura e Análise de Dados de Gravadores de Voo  
+LH 
+Left Hand – motor esquerdo 
+METAR 
+Meteorological Aerodrome Report – reporte meteorológico de 
+aeródromo 
+MLTE 
+Habilitação de classe Avião Multimotor Terrestre 
+M.M. 
+Maintenance Manual – manual de manutenção 
+MSB 
+Mandatory Service Bulletin – boletim mandatório de serviço  
+OM 
+Organização de Manutenção 
+OS 
+Ordem de Serviço 
+PCM 
+Licença de Piloto Comercial – Avião 
+PIC 
+Pilot in Command – piloto em comando 
+PMD 
+Peso Máximo de Decolagem  
+PPR 
+Licença de Piloto Privado – Avião
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+6 de 47 
+QAV-1 
+Querosene de Aviação 
+RBAC 
+Regulamento Brasileiro da Aviação Civil 
+RH 
+Right Hand – motor direito 
+SACI 
+Sistema Integrado de Informações da Aviação Civil 
+SB 
+Service Bulletin – boletim de serviço 
+SBBR 
+Designativo de localidade – Aeródromo Presidente Juscelino 
+Kubitschek, Brasília, DF 
+SBGO 
+Designativo de localidade – Aeródromo Santa Genoveva, Goiânia, 
+GO 
+SBNV 
+Designativo de localidade – Aeródromo Nacional de Aviação, 
+Goiânia, GO 
+SD 
+Secure Digital – digital seguro  
+SI 
+Service Instruction – instrução de serviço 
+TO 
+Takeoff – decolagem 
+TPP 
+Categoria de registro de aeronave de Serviço Aéreo Privado 
+TSB 
+Transportation Safety Board 
+TWR-GO 
+Torre de Controle de Goiânia 
+UTC 
+Universal Time Coordinated – tempo universal coordenado 
+VERSA 
+Federal Office for Transport – Áustria 
+VFR 
+Visual Flight Rules – regras de voo visual 
+Vyse 
+Velocidade de melhor razão de subida em condição monomotora
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+7 de 47 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    DA62 
+Operador: 
+Matrícula: PR-VSJ 
+Particular 
+Fabricante:  Diamond Aircraft 
+Ocorrência 
+Data/hora: 28FEV2023 – 19:40 (UTC) 
+Tipo(s):  
+Local:  Bairro Santa Genoveva 
+[SCF-PP] Falha ou mau 
+funcionamento do motor   
+Lat. 16°37’58”S 
+Long. 049°14’36”W 
+Município - UF: Goiânia – GO 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Nacional de Aviação (SBNV), Goiânia, GO, às 
+19h35min (UTC), com destino ao Aeródromo Presidente Juscelino Kubitschek (SBBR), 
+Brasília, DF, a fim de efetuar voo privado, com um piloto e um passageiro a bordo. 
+Após a decolagem da pista 14, ocorreu o mau funcionamento do motor direito. O piloto 
+realizou o corte intencional do motor afetado e decidiu direcionar para o aeródromo 
+alternativo mais próximo, Santa Genoveva (SBGO), Goiânia, GO, porém acabou realizando 
+pouso forçado em região de mata, dentro de área urbana, cerca de 1,0 NM da cabeceira. 
+ 
+Figura 1 – Vista da aeronave após a parada total.  
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+1 
+- 
+Graves 
+- 
+- 
+- 
+Leves 
+1 
+- 
+- 
+Ilesos 
+- 
+- 
+- 
+1.3. Danos à aeronave. 
+A aeronave teve danos substanciais em toda a sua estrutura. 
+Um dos motores foi separado de seu berço durante o impacto. Houve a separação da 
+seção traseira e dianteira do cockpit (Figura 2).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+8 de 47 
+ 
+Figura 2 – Vista dos danos na aeronave e da separação da cauda e do cockpit. 
+1.4. Outros danos. 
+Não houve.  
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes. 
+Horas Voadas 
+Discriminação 
+PIC 
+Totais 
+207:40 
+Totais, nos últimos 30 dias 
+08:29 
+Totais, nas últimas 24 horas 
+00:40 
+Neste tipo de aeronave 
+46:19 
+Neste tipo, nos últimos 30 dias 
+08:29 
+Neste tipo, nas últimas 24 horas 
+00:40 
+Obs.: os dados relativos às horas voadas foram obtidos por meio de declaração do 
+piloto e dos registros da Caderneta Individual de Voo (CIV) Digital disponíveis no Sistema 
+Integrado de Informações da Aviação Civil (SACI) da Agência Nacional de Aviação Civil 
+(ANAC). 
+1.5.2. Formação. 
+O Pilot in Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube de Lavras, MG, em 2020. 
+O passageiro, que também era piloto, mas sem função a bordo, estava sentado na 
+cadeira da direita da cabine de pilotagem. Ele realizou o curso de PPR em Pará de Minas, 
+MG, em 2014. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+De acordo com os dados colhidos, o PIC possuía a licença de Piloto Comercial – Avião 
+(PCM) e estava com as habilitações de Avião Multimotor Terrestre (MLTE) e Voo por 
+Instrumentos – Avião (IFRA) vigentes. 
+O piloto sentado na cadeira da direita, denominado passageiro neste Relatório, 
+possuía a licença PCM e estava com as habilitações MLTE e Instrutor de Voo – Avião 
+(INVA) vigentes. À época, segundo entrevista, ele estava sentado na cadeira da direita
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+9 de 47 
+apenas para acompanhar, como passageiro, o translado da aeronave e não exercia função 
+a bordo. 
+Ele possuía, aproximadamente, 400 horas totais de voo, sendo 30 horas em 
+aeronaves multimotoras e não possuía registro de voos no modelo DA62. As horas 
+multimotoras foram realizadas nas aeronaves PA-34 (Seneca), BE58 (Baron), PA-30 (Twin 
+Comanche) e C90GTI. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os registros da CIV Digital do PIC indicaram que o primeiro voo registrado no modelo 
+DA62 datava de 01ABR2022 e que ele operava o modelo com maior frequência desde 
+dezembro de 2022 (três meses antes do acidente). 
+Todas as horas registradas, aproximadamente 207 horas, eram em aeronaves 
+“classe1” (monomotor e multimotor). Dessas, 60 horas eram em classe multimotor, sendo 
+46 horas especificamente no modelo da aeronave acidentada. 
+Ele voou, dentre outros, os seguintes modelos de aeronaves multimotoras: BE58 
+(Baron) e EMB-810D (Seneca). 
+Em outubro de 2021, ele iniciou seu período de instrução em aeronaves multimotoras, 
+recebendo sua habilitação MLTE em março de 2022. Seu curso prático foi realizado em 
+aeronave modelo BE58 e seu exame de proficiência em modelo EMB-810D. 
+A habilitação MLTE permitia ao piloto conduzir o modelo DA62, não sendo necessário 
+endosso para sua operação. 
+O PIC estava qualificado e possuía aproximadamente 46 horas no modelo DA62. 
+1.5.5. Validade da inspeção de saúde. 
+O PIC estava com o Certificado Médico Aeronáutico (CMA) em vigor. 
+1.6. Informações acerca da aeronave. 
+A aeronave PR-VSJ, modelo DA62, Serial Number (SN – número de série) 62.041, foi 
+fabricada pela Diamond Aircraft na Áustria em 2017. 
+Era uma aeronave bimotora de asa baixa e com Peso Máximo de Decolagem (PMD) 
+de 2.300 kg. 
+Possuía, aproximadamente, 850 horas totais de voo e estava inscrita na Categoria de 
+Registro Serviços Aéreos Privados (TPP). 
+A aeronave estava com o Certificado de Verificação de Aeronavegabilidade (CVA) 
+válido e as escriturações das cadernetas de célula, motores e hélices estavam atualizadas. 
+A última inspeção mais abrangente da aeronave, do tipo “100 horas” e verificação para 
+a revalidação do CVA, foi realizada em 20NOV2022 pela Organização de Manutenção (OM) 
+SKY Manutenção Ltda., em Goiânia, GO, estando com 30 horas e 24 minutos voados após 
+a inspeção. 
+A última inspeção da aeronave, específica para o motor, do tipo “300 horas de motor”, 
+foi concluída em 28FEV2023, dia da ocorrência, pela mesma OM, em Goiânia, GO, estando 
+com menos de uma hora voada após a inspeção. 
+Durante a entrega da aeronave para início da inspeção, em 13FEV2023, foram 
+relatados pelo piloto alguns itens não conformes, tais como: cartas do G1000 (sistema de 
+aviônicos) não atualizadas, RPM do motor esquerdo no arco vermelho em algumas 
+                                                          
+1 quando usada em referência à certificação de aeronaves, significa um grupo geral de aeronaves possuindo 
+características similares de propulsão, voo ou pouso. Fonte: ANAC.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+10 de 47 
+decolagens, o “Avionicos Master” (Electric Master) não desligava e ECU FAIL em 99% dos 
+voos – Right Hand (RH – motor direito), conforme extrato da Ordem de Serviço (OS) n° 
+SKY012-23, Figura 3. 
+ 
+Figura 3 – Extrato da OS n° SKY012-23, com os itens não conformes reportados pelo 
+piloto na entrega da aeronave, antes da inspeção. 
+Na mesma OS estava relatado no campo “outros itens não conformes reportados pelo 
+mecânico”, que o Left Hand (LH – motor esquerdo) estava com excesso de rotação. 
+Com relação ao serviço no motor esquerdo (LH), acerca da RPM trabalhando no arco 
+vermelho, foram levantadas as seguintes informações: 
+- no dia 13FEV2023, foi aberta a OS n° SKY012-23, que detalhava na página 6 a 
+verificação da RPM do motor esquerdo no arco vermelho durante o run-up 
+(expressão em inglês para teste de motor no solo), na qual foi identificada a 
+discrepância; e  
+- na referida OS foi registrada, no campo “Serviço Realizado: Final”, a aplicação do 
+Mandatory Service Bulletin (MSB – boletim mandatório de serviço) 62-002 REV06, 
+conforme Maintenance Manual (M.M. – manual de manutenção), WIZARD 
+E4.08.09 REV13, em conjunto com AUSTRO ENGINE M.M., DOC. E4.08.04, 
+REV31, ATA 16-10-00, sendo a aeronave considerada aprovada para retorno ao 
+serviço no dia 27FEV2022 (Figura 4).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+11 de 47 
+ 
+Figura 4 – Extrato da OS n° SKY012-23-06 (motor esquerdo atingindo arco vermelho na 
+decolagem). 
+Com relação ao item “Avionicos Master” (Electric Master) não desligar, foram 
+levantadas as informações comentadas a seguir: 
+- no dia 13FEV2023, na mesma OS, página 7, foi realizada pesquisa de pane elétrica 
+nos “Avionicos Master” (Electric Master). Nela foi registrada a inoperância do relay 
+de contato, o qual foi removido e instalado outro igual, sendo considerada aprovada 
+para retorno ao serviço no dia 17FEV2023 (Figura 5).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+12 de 47 
+ 
+Figura 5 – Extrato da OS n° SKY012-23, página 7 (pesquisa de pane elétrica no 
+“Avionicos Master”). 
+Foi realizado o cheque das cablagens dos dois motores (Engine Harness LH – RH 
+check), de acordo com o AUSTRO ENGINE M.M., DOC. E4.08.04, REV31, ATA 71-50-00 
+Electrical Harness (cablagem elétrica) e ATA 76-00-00 Engine Control System (Sistema de 
+Controle do Motor), assim como a aplicação do MSB E4-026/1 Inspection of Engine 
+Harness LH/RH, sendo os motores direito (RH) e esquerdo (LH) considerados aprovados 
+para retorno ao serviço nos dias 20FEV2022 e 23FEV2023, respectivamente. 
+Os motores eram fabricados pela Austro Engine GmbH, modelo AE 330 E4P-C, com 
+os seguintes SN: o motor direito (RH) – E4P-C-00071 e o motor esquerdo (LH) – E4P-C-
+00070. 
+Foi identificado que para realizar a aplicação do MSB-E4-003/27 que tratava sobre 
+versões de software e hardware dos motores séries E4 (Software and Hardware versions 
+of the E4 Engine Series), havia uma tabela que identificava quais software e hardware 
+eram previstos para o motor modelo E4P-C, conforme tabela 1 do MSB E4-003/27. 
+As páginas 13 e 32 da OS n° SKY012-23, que tratavam da aplicação do MSB-E4-
+003/27 (motores esquerdo e direito, respectivamente), apresentavam a versão instalada de 
+software para o motor modelo E4-C e não E4P-C, conforme Figuras 6 e 7.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+13 de 47 
+ 
+Figura 6 – Tabela com as versões válidas de software e hardware, disponível no MSB 
+E4-003/27. Em destaque contínuo, a linha correspondente ao modelo E4P-C e em 
+tracejado, a linha correspondente ao documentado como instalado em ambos os 
+motores, conforme OS n° SKY012-23, páginas 13 e 32.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+14 de 47 
+ 
+Figura 7 – Extrato da OS n° SKY012-23, páginas 13 e 32, que tratavam da aplicação do 
+MSB E4-003/27 nos motores esquerdo e direito, respectivamente. 
+No dia 28FEV2023, dia da entrega da aeronave pós-inspeção, houve a abertura de 
+um serviço proposto em função de a RPM do motor LH estar novamente no arco vermelho, 
+durante teste de solo. 
+Na OS n° SKY015-23, foi registrada, no campo das anotações, a inversão dos 
+governadores de hélice, sendo considerada aprovada para retorno ao serviço no mesmo 
+dia, após teste em solo e em voo de experiência (Figura 8).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+15 de 47 
+ 
+Figura 8 – Extrato da OS, na qual foram registradas a identificação da RPM do motor LH 
+no arco vermelho em teste de solo e a inversão dos governadores de hélice. 
+Grupo Motopropulsor 
+A aeronave era equipada com dois motores Austro Engine AE 330, modelo E4P-C, 
+que foram desenvolvidos pela própria empresa, em parceria com a Diamond/Mercedes 
+Benz. Eram formados por quatro cilindros em linha, de injeção direta, e por dois 
+turbocompressores, que geravam 180 cavalos de potência cada.  
+No Brasil, o DA62 era certificado para a utilização apenas com Querosene de Aviação 
+(QAV-1), porém, em diversos outros países, a aeronave poderia ser abastecida com Diesel 
+(S-10) mediante autorização da Autoridade de Aviação Civil e alteração de software 
+disponibilizado pela fábrica.  
+A aeronave possuía um sistema de controle do tipo Full Authority Digital Electronic 
+Control (FADEC – controle eletrônico digital de autoridade total). O componente 
+responsável por esse controle era a Electronic Engine Control Unit (EECU – unidade de 
+controle eletrônico do motor), que permitia, entre outros detalhes, que toda a operação dos 
+motores fosse feita por um único manete, sem a necessidade de controle de mistura e de 
+passo de hélice, comum em outras aeronaves da categoria. Ou seja, realizava não só o 
+monitoramento, mas também o controle contínuo do desempenho, temperatura dos 
+cilindros, do óleo, bem como da injeção e da mistura do combustível.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+16 de 47 
+EECU 
+Segundo o Maintenance Manual E4 Series Doc. E4.08.04 (Manual de Manutenção do 
+motor), a EECU era uma unidade de controle eletrônico do motor, a qual era utilizada para 
+controlar seus atuadores (bicos injetores, quantidade de combustível, dentre outros) de 
+acordo com as informações dos diversos sensores. 
+Cada EECU possuía duas Fault Code Memory (FCM – memória de códigos de falha): 
+uma para cada Engine Control Unit (ECU – unidade de controle do motor), chamados de 
+ECU A e ECU B, cada um contendo uma memória não volátil, que se alternavam em 
+gravação. 
+Um voter era integrado à EECU, que escolhia uma das ECU para controlar o motor. 
+Dentre os critérios adotados pelo voter, estava a ECU com menor quantidade de horas de 
+funcionamento ou, em caso de falha, aquela que apresentasse melhor capacidade para 
+controlar o motor. 
+O termo “circuito voter” era usado para descrever um sistema em que vários sensores 
+monitoravam um processo e depois “votavam” no resultado. 
+Esse sistema trabalhava recebendo informações de diversos sensores específicos do 
+ECU A, ECU B e sensores compartilhados (shared sensors), que alimentavam o relé matriz 
+(relay matrix), que executava o monitoramento e controle contínuo e enviava a informação 
+aos atuadores, tais como bicos injetores do motor, atuador do governador de hélice, bomba 
+de combustível A/B, lâmpada CAUTION A/B, entre outros, conforme Figura 9. 
+ 
+Figura 9 – Diagrama de sensores e atuadores da EECU.  
+Fonte: Cap. 6 – EECU Functions do Manual do Operador do motor E4P – Operation 
+Manual E4P Doc. E4.01.02. 
+No cockpit da aeronave, em cada manete de potência, havia dois sensores (A e B). 
+As indicações de motor e anunciadores utilizavam um sistema integrado de aviônicos, 
+Garmin G1000NXi, por meio de duas telas no painel da aeronave. Havia ainda um 
+interruptor de três vias (3 way cockpit switch), para cada EECU (LH e RH), que controlava 
+as ECU A, ECU B e a posição AUTO, que habilitava o voter, conforme mostra a Figura 10.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+17 de 47 
+ 
+Figura 10 – Diagrama do EECU.  
+Fonte: Cap. 6 – EECU Functions do Manual do Operador do motor E4P – Operation 
+Manual E4P Doc. E4.01.02. 
+Especificamente, em relação ao atuador do governador de hélice, o manual do motor 
+E4P explicava que o ponto de ajuste desejado de velocidade da hélice era calculado 
+dependendo da posição do sensor da alavanca de potência e que a velocidade instantânea 
+do motor era usada para calcular o desvio da velocidade real da hélice, em relação ao ponto 
+de ajuste. Dessa forma, o desvio era convertido numa relação de saída para o atuador a 
+partir do ponto de ajuste. 
+O ponto de ajuste da velocidade da hélice era acionado por um motor elétrico (atuador 
+– governador elétrico) no sistema regulador. O governador controlava a velocidade da 
+hélice através do ajuste do ângulo de inclinação das suas pás. Se o ponto de ajuste fosse 
+atingido, o atuador era desativado. 
+Em resumo, o torque exigido do motor era determinado com base na posição da 
+alavanca de potência e na rotação do motor. Com base no torque solicitado, calculava-se 
+a quantidade de injeção necessária (massa de combustível) e, por sua vez, essa 
+quantidade influenciava o cálculo da pressão de reforço necessária (massa de ar). 
+ 
+Figura 11 – Diagrama da EECU com o Governador.  
+Fonte: Cap. 6 – EECU Functions do Manual do Operador do motor E4P – Operation 
+Manual E4P Doc. E4.01.02. 
+O manual descrevia como era o monitoramento de falhas e como funcionava a FCM. 
+As falhas relatadas eram armazenadas na FCM através de códigos, sendo possível 
+armazenar até 20 falhas que, dependendo das informações, poderiam levar a uma
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+18 de 47 
+mudança de ECU (A por B e vice-versa), ativar aviso da ECU (ECU A ou B CAUTION) ou 
+causar uma função substituta, por exemplo, um valor substituto, através do voter. 
+Sobre a mudança de ECU, o manual dizia que um reporte de falha poderia levar a 
+uma mudança automática (para isso teria que estar na posição AUTO no cockpit). A lógica 
+interna (voter) poderia selecionar e ativar a ECU contrária, assim como o piloto poderia 
+sobrepor/anular a decisão da EECU (selecionando ECU A ou B). Afirmava ainda que ao 
+mudar a ECU, a magnitude de mudança de potência poderia ser de até 10% e que o 
+diagnóstico da falha poderia ser consultado através da ferramenta de diagnóstico chamada 
+AE 300 Wizard. 
+ECU-Self Test 
+Previsto para ser realizado no cheque antes da decolagem, consistia em emular o 
+teste de aceleração manual realizado pelo piloto de uma aeronave com controle 
+convencional, visto que o DA62, através da EECU, permitia a operação por um único 
+manete de controle (potência). 
+Esse procedimento realizava o teste de hélice através da ação de pressionar o botão 
+Self Test, que só era executado condicionado a alguns critérios, tais como: aeronave no 
+solo, velocidade da hélice abaixo de 1.150 RPM, manete em mínimo (menor do que 5% de 
+potência), sem erros pendentes, botão Self Test ativo durante todo o período do teste e 
+temperatura da gearbox acima de 35°C, conforme mostra a Figura 12. 
+ 
+Figura 12 – Extrato com os critérios para realização e razões de abortiva do teste.  
+Fonte: Cap. 7 – Additional Information item 7.1 Propeller Self Test (automatic Run-Up 
+Test) do Manual do Operador E4P – Operation Manual E4P E4.01.02.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+19 de 47 
+A abortiva ocorreria imediatamente, com a velocidade da hélice sendo reduzida para 
+mínimo nas seguintes situações: se o botão fosse liberado durante a realização do teste, 
+se o sensor de peso nas rodas fosse liberado por mais de 1 segundo, se o manete de 
+potência fosse movimentado acima de 5% ou se fosse detectado um erro pela EECU. 
+O manual de manutenção do motor E4 (Maintenance Manual Doc. E4.08.04, item 92-
+00 Additional Information) detalhava o procedimento de teste de hélice, dividindo-o em sete 
+estados atuais (current state), para que, caso houvesse alguma falha, ela fosse 
+armazenada em códigos na FCM para ajudar a diagnosticar a interrupção. Para a versão 
+do software superior a VC33_x_06_21, os states eram:  
+1) State,0” = todos os critérios para iniciar o teste foram atingidos; 
+2) State,2” = aumento da velocidade de rotação da hélice para 1.850 RPM; 
+3) State,3” = aumento do passo da hélice até a rotação cair cerca de 70 RPM; 
+4) State,4” = decréscimo do passo da hélice até a rotação aumentar para 1.820 RPM; 
+5) State,5” = contagem dos ciclos alcançados (< 3 segundos); 
+6) State,6” = decréscimo da RPM da hélice para mínimo, retornando o controle para 
+a ECU; e 
+7) State,7” = teste finalizado. 
+O teste era realizado uma vez para cada ECU (A e B) e para cada motor, conforme 
+tempos previstos entre os estados atuais, conforme Figura 13. 
+ 
+Figura 13 – Extrato com o detalhamento do diagrama do teste de hélice. 
+Fonte: Maintenance Manual Doc. E4.08.04, item 92-00 Additional Information. 
+O manual de manutenção trazia a informação de diagnose do ECU-Self Test através 
+da degravação dos dados e visualização de cada teste de hélice (propeller self test), através 
+do AE300 Wizard (ferramenta para a leitura dos dados da EECU).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+20 de 47 
+O mesmo documento disponibilizou, conforme Figura 14, em seu lado esquerdo, a 
+visualização de um teste que obteve sucesso e orientava que os demais deveriam ser 
+semelhantes. No lado direito, outro teste, mas com presença de falha no teste de aumento 
+do ângulo e na diminuição do ângulo de pá nos testes para a ECU ativo (A) e o passivo (B). 
+ 
+Figura 14 – Extrato com a visualização de um exemplo do teste de hélice para a ECU 
+ativa (A) e a passiva (B). Lado esquerdo – teste com sucesso; Lado direito – teste com 
+falhas.  
+Fonte: E4 Series Maintenance Manual Doc. E4.08.04, item 92-00 Additional Information. 
+1.7. Informações meteorológicas. 
+Os Meteorological Aerodrome Reports (METAR – reporte meteorológico de 
+aeródromo) para SBGO, distante cerca de 1 NM à leste do local do acidente, traziam as 
+seguintes informações: 
+METAR SBGO 281900Z 34006KT 9999 SCT045 32/17 Q1016= 
+METAR SBGO 282000Z 07004KT 9999 SCT045 32/17 Q1015= 
+Segundo a mensagem mais próxima do horário da ocorrência (METAR), para as 
+20h00min (UTC), verificou-se que as condições estavam acima das mínimas para a 
+realização do tipo de voo proposto. 
+As condições indicavam vento com direção 070° e intensidade de 4 kt (calmo), nuvens 
+esparsas a 4.500 ft, visibilidade maior que 10 km e sem constituição de teto, temperatura 
+de 32° C e pressão 1.015 hPa.  
+A Comissão de Investigação concluiu que as condições meteorológicas eram 
+propícias à realização do voo. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Não houve qualquer anormalidade técnica de equipamentos de comunicação durante 
+o voo.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+21 de 47 
+De acordo com as gravações do Controle de Aproximação de Anápolis (APP-AN), 
+verificou-se que o PIC realizou contato bilateral com aquele Controle imediatamente após 
+a decolagem, declarando emergência, informando estar em condição monomotora e com 
+a intenção de prosseguir para aproximação em SBGO. 
+O APP-AN ficou ciente da intenção, pediu que o PR-VSJ realizasse contato na 
+frequência da Torre de Controle de Goiânia (TWR-GO). Ao realizar contato com a TWR-
+GO, foi informado pelo PR-VSJ que se encontrava “um minuto fora” (um minuto para o 
+pouso em SBGO), mas que estava muito baixo. 
+A TWR-GO recebeu o contato do PR-VSJ, que, sem prestar maiores informações, não 
+respondeu mais nenhum chamado. 
+1.10. Informações acerca do aeródromo. 
+A ocorrência foi fora de aeródromo. 
+1.11. Gravadores de voo. 
+Não requeridos e não instalados. 
+A aeronave era equipada com o Garmin G1000NXi, sistema integrado de aviônicos. 
+Esse sistema agregava toda a instrumentação de voo, motores, posição, navegação, 
+comunicação e informações de identificação para o piloto por meio de duas telas no painel 
+da aeronave. 
+Cada tela possuía dois slots de dados que utilizavam cartões Secure Digital (SD – 
+digital seguro), localizados na parte superior direita de cada painel do visor. Os cartões SD 
+eram usados para atualizações de software do sistema e banco de dados de aviação. Além 
+disso, os planos de voo poderiam ser importados ou exportados do cartão SD e toda 
+informação de voo poderia ser gravada, desde que habilitada tal função. 
+Os cartões SD foram removidos e enviados ao Laboratório de Leitura e Análise de 
+Dados de Gravadores de Voo (LABDATA) do CENIPA para extração e validação dos seus 
+dados. No entanto, a memória dos cartões não contemplava o voo da ocorrência, sendo a 
+última gravação datada de 17FEV2023 e os registros anteriores não contemplavam 
+informações de motor. 
+A aeronave também era equipada com um Transponder modo C, capaz de transmitir 
+dados por meio do sistema chamado Automatic Dependent Surveillance Broadcast (ADS-
+B – vigilância dependente automática – transmissão), o qual permitiu a obtenção da 
+gravação real do perfil de voo da aeronave. Esses dados foram obtidos a partir de 
+receptores independentes, disponíveis na rede mundial de computadores. 
+As EECU dos motores possuíam a capacidade de gravação de diversos parâmetros 
+relativos aos sensores e atuadores, o que permitiu a coleta de informações de seu 
+funcionamento desde o acionamento dos motores até o desligamento após a colisão contra 
+o solo. 
+1.12. Informações acerca do impacto e dos destroços. 
+O impacto ocorreu contra uma estrutura robusta no solo (entulho de concreto e peças 
+de metal), fora de aeródromo, em área de mata, permanecendo em um local alagado de 
+uma propriedade particular, a cerca de 1.500 m da cabeceira 14, a sudoeste de SBGO. 
+A Figura 15 permite visualizar a trajetória realizada (verde) e a trajetória estimada para 
+a saída visual conforme plano de voo (amarelo tracejado).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+22 de 47 
+ 
+Figura 15 – Trajetória e perfil lateral de voo realizados pela aeronave, conforme os dados 
+do ADS-B.  
+Fonte: adaptado do Google Earth. 
+As três setas vermelhas indicam, no perfil lateral, a maior altitude atingida (2.850 ft), a 
+primeira estabilização (nivelamento da aeronave) e o início da descida até o contato com o 
+solo. 
+O pouso foi realizado com baixas velocidade e razão de descida. A distribuição dos 
+destroços foi do tipo linear, tendo a aeronave percorrido aproximadamente 25 m no terreno, 
+mantendo o rumo 045°, com asa direita ligeiramente mais baixa. 
+O local era um terreno alagadiço, próximo a um ribeirão, com relevo 
+predominantemente irregular, coberto por vegetações rasteiras, arbustos esparsos e 
+árvores relativamente pequenas. 
+A asa esquerda colidiu contra árvores e a aeronave contra uma irregularidade maior 
+no solo, girando, longitudinalmente, no sentido anti-horário, percorrendo cerca de 10 m até 
+a sua parada total, no sentido oposto (Figura 16). 
+ 
+Figura 16 – Croqui do impacto e destroços.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+23 de 47 
+Os comandos dos flapes foram encontrados na posição de decolagem (takeoff) e o 
+dos trens de pouso na posição baixado. Os trens principais foram seccionados no impacto.  
+O compensador do profundor encontrava-se na posição de decolagem (TO) e o 
+compensador do leme foi encontrado atuado totalmente para a esquerda. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Não houve evidência de que ponderações de ordem fisiológica ou de incapacitação 
+tenham afetado o desempenho do piloto. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Os ocupantes eram irmãos. 
+O passageiro também era piloto, mas não possuía função a bordo, nem voava o 
+modelo de aeronave em questão. 
+O PIC foi descrito como sendo tranquilo, dedicado e respeitoso. 
+Segundo relatos, a aeronave ficava sediada na cidade de Brasília, DF, e estava em 
+Goiânia, GO, para manutenção na empresa SKY Manutenção Ltda. O PIC, o passageiro e 
+o proprietário da empresa de manutenção eram conhecidos de longa data e possuíam um 
+relacionamento saudável. 
+Não houve relatos de influências externas ou motivação de força maior, como pressa 
+ou compromissos pré-agendados para retirada da aeronave da OM. 
+O PIC e o passageiro da aeronave deslocaram-se de Brasília para Goiânia no dia da 
+ocorrência por meio de transporte terrestre. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Após a parada total da aeronave, o PIC (posição dianteira esquerda) realizou o 
+desligamento das Engine Masters (interruptor máster do motor) e da Electric Master da 
+aeronave (interrompendo totalmente o sistema elétrico), saindo do cockpit pelo lado 
+esquerdo, por meios próprios.  
+O passageiro permaneceu na posição dianteira direita, por estar preso às ferragens. 
+Esteve consciente até seu resgate, com lesão grave na perna direita. 
+A TWR-GO havia realizado contato com os bombeiros, que chegaram poucos minutos 
+após a queda da aeronave, realizando a extração e conduzindo ambos os ocupantes para 
+o hospital local. 
+1.16. Exames, testes e pesquisas. 
+Com a finalidade de identificar possíveis anormalidades, foram realizados exames, 
+testes e pesquisas no combustível, nas EECU e nos governadores de hélice de ambos os 
+motores. 
+A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) emitiu relatório 
+de ensaio das amostras coletadas, confirmando que o tipo de combustível utilizado era 
+QAV-1. Não foram encontradas anormalidades de características gerais.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+24 de 47 
+Não foi possível identificar as condições anteriores das cablagens externas das 
+EECU, devido aos danos causados após a ocorrência. Porém, ambas as unidades de 
+controle foram removidas com sucesso e analisadas na sede da Austro Engine, 
+desenvolvedora do motor e fabricante da aeronave junto à Diamond Aircraft, na cidade de 
+Wiener Neustadt, Áustria, por membros da Comissão de Investigação SIPAER e 
+representantes da empresa. Por meio do software AE 300 Wizard, foram identificados, 
+inicialmente, o hardware e o software instalados em ambas as EECU, conforme Figuras 17 
+e 18.  
+ 
+Figura 17 – Dados de informação do motor esquerdo após extração dos dados da EECU 
+esquerda. 
+ 
+Figura 18 – Dados de informação do motor direito após extração dos dados da EECU 
+direita.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+25 de 47 
+Foi identificado que a versão de software instalada era a VC33_2P_07_25 em ambas 
+as EECU e que apenas nas informações dos canais A e B da EECU RH (do motor direito) 
+havia mensagens de erros, armazenadas no FCM através de códigos.  
+Em ambas as ECU (A e B), o código “1E02” (Data logger failure) encontrava-se como 
+ATIVO e não havia qualquer mensagem relevante para acendimento da CAUTION LAMP 
+(luz de aviso de cuidado), não sendo possível que o PIC fosse alertado dessa situação, 
+conforme Figura 19. 
+ 
+Figura 19 – Extrato da tabela de códigos do FCM.  
+Fonte: Cap. 6 – EECU Functions do Manual do Operador do motor E4P – Operation 
+Manual E4P Doc. E4.01.02. 
+Conforme o Maintenance Manual (manual de manutenção) Doc. E4.08.09 REV13, 
+item 8.2.6.2 Displaying Fault Details, o código 1E02 (Data logger failure) possuía o tipo de 
+código SIG, que indicava que “nenhuma sequência de saída válida da última sessão foi 
+encontrada”. Isso significava que o registrador de dados não teve sucesso ao tentar 
+encontrar o final (“lead out”) dos dados registrados no voo anterior durante a fase de 
+inicialização atual. 
+Isso geralmente acontecia quando o motor era desligado (por exemplo, via “Electric 
+Master” = OFF) sem tempo suficiente para passar por sua fase pós-execução (afterrun 
+phase), onde as tarefas rotineiras (como escrever o “lead-in” ou “lead-out”) estariam sendo 
+executadas. Segundo o manual, isso não era uma falha grave, apenas uma informação 
+para explicar que uma certa parte do registrador de dados (data logger) podia não estar em 
+sequência ou com alguns dados faltando. 
+A ECU-B indicava algumas mensagens inativas: 600 (External CAN bus failure – falha 
+da barra CAN externa), 1D04 (Internal CAN receive message failure – falha de recebimento 
+da mensagem CAN interna), 1D05 (Internal CAN transmit message failure – falha de 
+transmissão da mensagem CAN interna) e 1D13 (ECU switchover due to internal CAN 
+message timeout – comutação da ECU devido ao tempo limite da mensagem CAN interna). 
+Todas as mensagens eram relevantes para o acendimento da CAUTION LAMP (luz de 
+aviso de cuidado) e o piloto seria notificado da situação, sendo a ocorrência uma situação 
+restaurável (non-latched caution), conforme dados da Figura 20.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+26 de 47 
+ 
+Figura 20 – Extrato da tabela de códigos do FCM que indicavam CAUTION LAMP, 
+restaurável.  
+Fonte: Cap. 6 – EECU Functions do Manual do Operador do motor E4P – Operation 
+Manual E4P E4.01.02. 
+Os dados fornecidos pelas EECU permitiram analisar os parâmetros operacionais da 
+aeronave, desde o táxi até a decolagem. Esses dados incluíram a realização do teste 
+automático (ECU-Self Test) em ambos os motores, um dos itens previstos no checklist pré-
+decolagem, além de monitorar todo o perfil de voo, desde a decolagem até a colisão com 
+o terreno. 
+A EECU do motor esquerdo possuía a ECU-A ativa, enquanto a do motor direito 
+operava com a ECU-B ativa, tendo ambas registrado seus dados conforme previsto. A 
+EECU direita estava 541 segundos à frente da esquerda. O primeiro ECU-Self Test de cada 
+motor foi realizado de forma simultânea (direito e esquerdo ao mesmo tempo). 
+As informações constantes na Figura 21 mostram a aeronave parada em solo e o 
+fragmento contendo a realização do ECU-Self Test do motor esquerdo (LH). Foram 
+selecionados os dados de status do motor, potência disponível (load), temperatura da caixa 
+de transmissão, rotação da hélice e posição do manete de potência. 
+ 
+Figura 21 – Visualização do ECU-Self Test do motor esquerdo após extração dos dados 
+da EECU esquerda, através do AE300 Wizard.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+27 de 47 
+A ECU-A era a ativa e a ECU-B era a passiva. Percebe-se que houve apenas um 
+único teste, conforme esperado, e que não havia indícios de falha, permanecendo com o 
+motor acionado e o manete de potência em idle após o teste (cerca de 700 RPM e 3% de 
+load). 
+As informações constantes na Figura 22 mostram o mesmo fragmento, contendo a 
+realização do ECU-Self Test do motor direito (RH). Os mesmos dados foram selecionados. 
+ 
+Figura 22 – Visualização do ECU-Self Test do motor direito após extração dos dados da 
+EECU direita, através do AE300 Wizard. 
+A ECU-B era a ativa e a ECU-A era a passiva. Percebe-se no primeiro teste que a 
+ECU-B apresentou falha, identificada como ponto (1). Segundo relato do piloto, a luz R ECU 
+B FAIL – luz caution acendeu (circulado em vermelho). O ponto identificado como (2), 
+mostra o cheque da ECU-A (passiva), que obteve sucesso (circulado em verde). 
+A seguir, houve mudança manual do VOTER para ECU-A (3), com aumento do load, 
+sem atuação no manete. Em seguida, há o retorno manual do VOTER para auto (4), 
+seguido de aceleração do manete direito até 48% de potência (load), redução para 10% e 
+novamente aceleração para 95%, seguido de redução para idle. 
+Em (6), há o segundo teste, sendo que o da ECU-B não inicia, aparecendo a 
+mensagem R ECU B FAIL (segundo o piloto) e o teste da ECU-A obtém sucesso, apesar 
+de diminuir sua amplitude de queda e ganho de RPM (dentro dos parâmetros). 
+A seguir (7), é percebido que houve uma atuação manual no circuito elétrico (disjuntor) 
+da ECU-B (RH ECU B), que perdeu simultaneamente as informações (lead-out) e, cerca de 
+10 segundos após, houve o retorno do canal B (lead-in), sem que houvesse corte do motor. 
+Em (8), a ECU-A assume o funcionamento do motor até o retorno do canal B. 
+Após a atuação no circuit breaker, não houve outro ECU-Self Test, tendo a aeronave 
+prosseguido no táxi e na decolagem. 
+As informações constantes na Figura 23 mostram a continuação da fase terrestre da 
+gravação até o início da fase aérea, seguido do período em voo bimotor e um segundo 
+período em voo monomotor, até sua parada total, seguido da desenergização dos sistemas. 
+Em rosa, os dados do motor esquerdo, e em azul, do motor direito. Foram selecionados os
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+28 de 47 
+dados de status do motor, potência disponível (load), rotação da hélice e posição do manete 
+de potência. 
+ 
+Figura 23 – Visualização da fase de decolagem até a parada total da aeronave obtidos 
+por meio da combinação dos dados das EECU, por meio do AE300 Wizard. 
+O ponto (1) indica a aeronave após os cheques, imóvel, com motores em idle.  
+O ponto (2) mostra a atuação conjunta nos manetes de potência, retomando o táxi, 
+até seu posicionamento para a decolagem.  
+A área A identifica a rotação do motor esquerdo e o status da ECU-B do motor direito, 
+com indicação de falhas. 
+A área B identifica a rotação do motor direito e apresenta uma falta de sincronia entre 
+a rotação dos motores, sendo a do motor direito mais elevada, mesmo com os manetes em 
+posições equivalentes (2).  
+Na corrida de decolagem, verificou-se que, desde a primeira aceleração, a rotação do 
+motor direito permaneceu superior ao limite de 2.300 RPM (C) e do motor esquerdo dentro 
+do limite. Durante a corrida, ambos os motores foram reduzidos pelo PIC por um breve 
+período, de 100% de power lever para cerca de 60%. Quando ainda no solo, foram 
+novamente acelerados, sendo o manete esquerdo para 95% e o direito para 85% (ficaram 
+defasados no decorrer da corrida de decolagem). 
+Todas as atuações de redução dos manetes são indicadas pelos pontos (D). 
+Após a saída do solo, o manete esquerdo foi acelerado para 100%, permanecendo 
+até o contato com o solo, enquanto o direito foi acelerado até 95% inicialmente, sendo 
+reduzido, quando em voo, em quatro oportunidades (D), chegando até a posição idle 
+(mínimo), para somente nessa posição haver redução da rotação da hélice direita.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+29 de 47 
+O manete direito permaneceu cerca de 20 segundos em idle e a rotação em cerca de 
+1.700 RPM, quando foi acelerado para 50% (E), levando a rotação novamente a patamares 
+superiores ao limite (2.300 RPM). Após 10 segundos, foi realizado o corte do motor direito, 
+não podendo ser confirmado se as pás das hélices embandeiraram (posição de menos 
+arrasto) e, 170 segundos depois, o motor esquerdo desligou, quando realizou o contato 
+com o solo. 
+Além das análises realizadas por meio do acesso aos dados das EECU dos motores, 
+os governadores instalados, direito (16G186-F/G) e esquerdo (15G553-F/G), foram 
+removidos e submetidos à avaliação técnica na sede da MT-PROPELLER GmbH, 
+desenvolvedor e fabricante dos governadores, na cidade de Straubing-Wallmuehle, 
+Alemanha. 
+A avaliação e os testes de funcionamento foram acompanhados e validados por 
+integrantes da Comissão de Investigação SIPAER, por um Representante Acreditado do 
+Estado de fabricação dos governadores das hélices (BFU) e por membros da empresa 
+fabricante do componente. 
+Os valores de RPM para os governadores eram baseados em diferentes parâmetros 
+da RPM da hélice, pois existia um mecanismo de redução. 
+Foram realizadas avaliações externas e testes funcionais das unidades. Não foi 
+identificada qualquer discrepância no governador esquerdo. 
+O governador direito passou na maioria dos testes, exceto os seguintes parâmetros: 
+- TESTE DE MÁXIMA RPM 
+Apresentava como parâmetro requerido de rotação do governador, a faixa entre 2.680 
++ 20 RPM a 75°+- 3°C. 
+No teste realizado em bancada, com o óleo interno a 60°C, o governador apresentou 
+2.735 RPM, equivalente a 2.347 RPM na hélice. A 75°C, 2.698 RPM, equivalente a 2.307 
+RPM, ambas superiores ao parâmetro.  
+- TESTE DE CONTROLE DE RPM COM O MOTOR ELÉTRICO 
+O teste consistia em simular a diminuição e o aumento da rotação, cuja resposta 
+deveria ser o embandeiramento e o desembandeiramento da hélice através do controle 
+elétrico do governador.  
+Durante o teste, com o comandamento elétrico do governador para embandeirar a 
+hélice, ocorreu um travamento, que impedia seu embandeiramento simulado. Foi 
+necessário que fosse repetido por mais duas vezes até que houvesse queda da rotação. 
+Depois disso, o teste foi realizado a contento. 
+Devido ao travamento, foi realizada a abertura do controle elétrico do governador 
+direito. Ficou constatado que o parafuso de ajuste de alta RPM, de coloração prata e 
+internamente sextavado, havia sido movimentado (rotacionado) e que estava com a pintura 
+de segurança, de cor azul (linha de fé do parafuso), desgastada e desalinhada, conforme 
+Figura 24.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+30 de 47 
+ 
+Figura 24 – Governador direito (16G186-F/G) e caixa do controle elétrico aberta. Em 
+destaque, o parafuso de ajuste de alta RPM, com marcas de desalinhamento. 
+Em (1) apresenta-se o governador direito instalado na bancada de testes, cujo detalhe 
+mostra a localização do parafuso de alta RPM. Em (2) mostra-se a caixa do controle elétrico 
+do governador após sua abertura. 
+No detalhe (2), o parafuso de ajuste de alta RPM apresenta marcas de 
+desalinhamento da pintura de segurança na cor azul (linha de fé do parafuso), destacadas 
+em amarelo tracejado. São destacadas, ainda, duas marcações de referência, em tracejado 
+vermelho, sendo uma a sequência inicial do parafuso e a outra a aplicação da Service Letter 
+(SL – carta de serviço) 71 R3 Setting of MIN and MAX RPM stop at governors P-853-16 / 
+P-877-16 – Configuração de parada MIN e MAX RPM dos governadores P-853-16 / P-877-
+16. 
+A SL emitida pelo fabricante (MT-Propeller), em julho de 2020, visava realizar ajustes 
+finos de RPM que, aliados à instalação do software mais recente, faria a correção no caso 
+de aviso de travamento do governador ou indicação de tempo limite do autoteste da hélice. 
+Esse documento, além de conduzir os ajustes para a configuração de MIN e MAX 
+RPM dos governadores, afirmava que o aviso de bloqueio do governador ou a indicação de 
+tempo limite do autoteste da hélice eram causados por um sinal errado da combinação do 
+governador (elétrico) e software, conforme Figura 25. 
+ 
+Figura 25 – Extrato da SL 71 R3 Setting of MIN and MAX RPM stop at governors P-853-
+16 / P-877-16 – Configuração de parada MIN e MAX RPM dos governadores P-853-16 / 
+P-877-16.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+31 de 47 
+A Figura 26 é um extrato do mesmo documento, que especifica como realizar o ajuste 
+de máxima RPM no governador. 
+ 
+Figura 26 – Extrato da SL 71 R3 para ajuste de configuração de máxima RPM. 
+A SL iniciava as orientações, identificando o parafuso de máxima RPM, especificando 
+que esse era da cor dourada, sextavado e contrabalançado por uma contraporca, localizado 
+abaixo da tampa plástica e acima do motor elétrico de mudança de passo. 
+Para o procedimento de ajuste, deveria ser realizada uma referência no parafuso e no 
+regulador, utilizando uma caneta. Para aumento de +20 RPM, era preciso girar o parafuso 
+sentido anti-horário em aproximadamente 30°. 
+As ferramentas T-719 e T-720 deveriam ser utilizadas para ajustar corretamente a 
+rotação do governador e prevenir o seu travamento. A ferramenta T-720, ou similar, era 
+necessária para afrouxar a contraporca e, após realizar o ajuste, era necessário apertá-la 
+novamente. A Service Instruction (SI – instrução de serviço) 54 também deveria ser 
+consultada.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+32 de 47 
+Utilizando um transferidor ou medidor de ângulo, deveria ser marcada no regulador a 
+posição final do parafuso para verificar sua rotação em 30° sentido anti-horário. Dessa 
+forma, o ajuste de RPM estaria concluído. 
+Nas imagens, é possível verificar as linhas de fé dos parafusos, ferramentas, assim 
+como todo o procedimento. 
+A Figura 27 mostra a conexão interna entre o controle elétrico do governador 16G186-
+F/G e seu motor elétrico de mudança de passo, apresentando sinais de desgaste por 
+contato do parafuso de máxima RPM com o componente, que dentre outras, poderia causar 
+informação errada à lógica do sistema, que trabalhava por diferença de potencial 2(DDP). 
+Havia presença de material viscoso, não previsto, no ponto de contato dos 
+componentes. 
+ 
+Figura 27 – Conexão interna entre o controle elétrico do governador 16G186-F/G e seu 
+motor elétrico de mudança de passo com sinais de desgaste. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+Tratava-se de um voo de translado, com plano de voo visual, com transição para 
+instrumento, entre SBNV e SBBR, com um piloto e um passageiro a bordo. A aeronave era 
+operada segundo os requisitos estabelecidos no Regulamento Brasileiro da Aviação Civil 
+(RBAC) nº 91, que dispunha sobre os Requisitos Gerais de Operação para Aeronaves Civis. 
+No dia anterior à ocorrência, 27FEV2023, foi relatado que o piloto entrou em contato 
+com a OM, questionando quando a aeronave estaria pronta, sendo informado que seria 
+liberada no dia seguinte. 
+O piloto e o passageiro da aeronave deslocaram-se de Brasília para Goiânia no dia 
+da ocorrência via transporte terrestre. De acordo com entrevistas, ao chegarem na OM, a 
+aeronave ainda não estava com todos os serviços finalizados. 
+Após o almoço, o mecânico informou ao PIC que a aeronave estava pronta para o voo 
+de experiência. Ele relatou que havia realizado a inversão dos governadores (trocando o 
+direito pelo esquerdo e vice-versa) e que o motor esquerdo havia sido limitado a 97% de 
+potência disponível, para evitar que a rotação da hélice excedesse o parâmetro máximo, 
+conforme mencionado pelo PIC. Além disso, o mecânico confirmou que todos os cheques 
+                                                          
+2 Denominada de tensão elétrica (V) e corresponde ao trabalho feito para deslocar cargas elétricas entre 
+dois pontos, quando imersa em um campo elétrico.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+33 de 47 
+em solo haviam sido concluídos e que a aeronave estava liberada para o voo de 
+experiência. 
+Durante a execução do primeiro voo de experiência, foi identificado que as telas do 
+Garmin G1000NXi não estavam sincronizadas, mas em decisão conjunta com o mecânico, 
+o voo continuaria a ser realizado para verificação dos demais itens, visto que não era 
+impeditivo para o voo. 
+O voo foi realizado até a cidade de Trindade, GO, retornando, posteriormente, ao 
+aeródromo de origem (SBNV). No retorno, foi executado um toque e arremetida, seguido 
+de um pouso final. Após o corte dos motores, o interruptor da Electric Master foi reiniciado, 
+resultando na sincronização adequada do sistema G1000. 
+Ficou decidido que seria realizado um segundo voo para teste (cerca de 10 minutos), 
+o qual ocorreu sem a necessidade de novos ajustes. A aeronave foi aceita pelo PIC, que 
+realizou o recebimento. 
+Para a terceira etapa do dia, que culminou na ocorrência, os ocupantes concluíram os 
+procedimentos burocráticos de recebimento da aeronave, embarcaram e acionaram os 
+motores. A aeronave estava dentro dos limites de peso e balanceamento especificados pelo 
+fabricante. 
+Durante o táxi, foi realizado o ECU-Self Test, conforme previsto no checklist. No 
+entanto, no decorrer do teste, acendeu a lâmpada CAUTION com a mensagem R ECU B 
+FAIL, uma ocorrência que, segundo relatos, era frequente antes da manutenção. 
+O piloto realizou a reinicialização da EECU direita, alternando a configuração de 
+AUTO para a ECU oposta e, em seguida, retornando para AUTO. Após essa ação, 
+executou um novo ECU-Self Test, cujo resultado foi considerado satisfatório, conforme 
+relatado pelo próprio PIC. 
+Em seguida, o piloto alinhou a aeronave para a decolagem na pista 14 de SBNV. Ao 
+acelerar os manetes à potência máxima, o PIC limitou o motor direito a 97% de potência, 
+com o objetivo de equilibrar a carga entre os dois motores, e deu início ao procedimento de 
+decolagem. 
+Próximo de atingir a velocidade de rotação, a RPM do motor direito disparou. O piloto 
+reduziu os manetes à metade do curso e, em seguida, acelerou novamente na tentativa de 
+controlar a rotação, mas optou por prosseguir com a decolagem.  
+Uma vez em voo, manteve o manete do motor esquerdo em potência máxima 
+enquanto reduzia novamente o manete do motor direito, na tentativa de diminuir a RPM. 
+Conforme relatado em entrevista, a aeronave não atingiu velocidade suficiente para o 
+recolhimento dos flapes de decolagem e os trens de pouso permaneceram estendidos. 
+Em razão da baixa altitude e da presença de elevações à direita, o piloto visualizou 
+SBGO e direcionou a aeronave para lá. 
+Nesse momento, o PIC decidiu cortar o motor direito, declarou emergência na 
+frequência e coordenou o pouso em SBGO. Ao perceber que estava baixo, mas ainda 
+distante do aeródromo, identificou uma área livre à frente e optou por realizar um pouso 
+forçado nesse local. 
+Durante o pouso forçado, a aeronave chocou-se contra uma estrutura robusta no solo 
+(havia no terreno entulho de concreto e peças de metal) permanecendo em um local 
+alagado. 
+Os ocupantes da aeronave sofreram ferimentos e foram encaminhados ao hospital de 
+referência, contudo, horas depois da ocorrência, o passageiro veio a óbito.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+34 de 47 
+ANTES DA DECOLAGEM 
+O extrato do Operation Manual E4 (Cap. 4 – Operating Instrutions), item 4.1.4, trazia 
+as seguintes informações a respeito do cheque antes da decolagem (Figura 28). 
+ 
+Figura 28 – Before Take-off Check. 
+Fonte: Manual do Operador E4P – Operation Manual E4P E4.01.02. 
+Observa-se que nos cheques antes da decolagem, com os manetes em idle, havia o 
+ECU-Self Test (teste da ECU), que deveria ser realizado para os dois motores, sendo que 
+o último item do cheque especificava que deveria ser realizado com manete em potência 
+máxima por 10 segundos, checando potência, RPM e fluxo de combustível, retornando 
+após os manetes para “idle”, concluindo o cheque. 
+Havia, ainda, uma nota que dizia que o interruptor da ECU deveria permanecer na 
+posição AUTO durante todo o procedimento do teste. Caso a ECU-A ou B fosse 
+selecionada, o procedimento seria abortado e uma indicação de erro ocorreria, fazendo 
+com que a ECU CAUTION LAMP acendesse. 
+O procedimento de reset do acendimento da lâmpada ECU CAUTION era previsto no 
+Manual de Operação da aeronave, conforme Figura 29, desde que não fosse uma condição 
+permanente. Automaticamente, haveria mudança da ECU ativa para a passiva, por 
+exemplo, de ECU A para ECU B, se o interruptor de três vias (3 way cockpit switch – Voter 
+switch) estivesse na posição AUTO. 
+Era possível também realizar o reset caso houvesse a falha da ECU passiva, 
+selecionando o interruptor de três vias na ECU que reportou a falha, aguardando até 6 
+segundos. Caso não fosse redefinido, deveria ser novamente selecionada a posição AUTO 
+e executadas outras ações de acordo com os manuais da aeronave. Se o aviso fosse 
+redefinido, também deveria ser selecionada a posição AUTO, mas informado à 
+Organização de Manutenção.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+35 de 47 
+ 
+Figura 29 – Reiniciando o ECU caution em operação. 
+Fonte: Cap. 6 – System Description, item 6.6.3.2 – Resetting ECU caution in operation do 
+Operation Manual E4P E4.01.02). 
+PROCEDIMENTOS DE EMERGÊNCIA 
+1 – ACENDIMENTO DA LUZ R ECU B FAIL 
+O Airplane Flight Manual (AFM – manual de voo da aeronave) especificava no Cap. 2 
+– Operating Limitations, item 2.6.2 WARNING, CAUTION AND ADVISORY ALERTS ON 
+THE G1000, que o acendimento da luz L/R ECU B FAIL indicava uma falha detectada no 
+ECU B do motor correspondente. O manual também descrevia que, em caso de falhas 
+menores, era possível realizar um procedimento de redefinição ou que o acendimento da 
+luz poderia ocorrer durante o teste do sistema FADEC (EECU), como parte do checklist de 
+antes da decolagem (Figura 30). 
+ 
+Figura 30 – Acendimento da luz L/R ECU B FAIL. 
+Fonte: AFM. 
+Para a condição de acendimento da luz L/R ECU B FAIL no solo, o procedimento de 
+redefinição de falhas poderia ser executado, segundo descrito nos itens do checklist. No 
+entanto, caso a condição de falha na ECU B persistisse após a execução do procedimento, 
+a preparação do voo deveria ser interrompida, conforme Figura 31.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+36 de 47 
+ 
+Figura 31 – Procedimento de acendimento da luz L/R ECU B FAIL. 
+Fonte: AFM. 
+O AFM também trazia notas que destacavam que a mensagem ECU FAIL CAUTION 
+podia ter múltiplas causas, incluindo problemas internos, falhas em sensores que forneciam 
+dados ao sistema e desempenho insuficiente dos sistemas de ar, combustível ou elétrico. 
+Além disso, as notas orientavam a consultar a seção 3.7.2, intitulada ENGINE 
+TROUBLESHOOTING (Solução de Problemas do Motor), se fossem observados outros 
+problemas no motor além do alerta de falha do ECU (Figura 32). 
+   
+Figura 32 – Nota do procedimento de acendimento da luz L/R ECU B FAIL. 
+Fonte: AFM. 
+2 – INDICAÇÕES DE MOTOR FORA DA FAIXA VERDE NO G1000 
+Para condição de operação fora da faixa verde nos instrumentos relacionados com o 
+motor, especificamente alta RPM, o AFM orientava que deveria ser realizada a redução do 
+motor afetado para manutenção das indicações dentro da faixa verde e, caso o problema
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+37 de 47 
+não fosse resolvido, outra referência era indicada (3.13.3 – Defective propeller RPM 
+regulating system), como falha do sistema de regulação de RPM, além de padronizar o 
+pouso no aeródromo mais próximo, conforme Figura 33. 
+ 
+Figura 33 – Procedimento para indicações de motor fora da faixa verde (RPM). 
+Fonte: AFM. 
+Entre as notas de aviso e cuidado do item 3.13.3, havia orientação para mover o 
+manete de potência de forma lenta e gradual, a fim de evitar sobrevelocidade e mudanças 
+bruscas na rotação da hélice. O manual destacava que as pás de hélice de madeira 
+provocavam alterações de RPM mais rápidas em comparação com as de metal. 
+Além disso, o procedimento descrevia as ações necessárias para a troca da ECU ativa 
+em caso de falha, incluindo a verificação de alertas no sistema Garmin G1000 e a 
+alternância do interruptor de seleção (VOTER switch) entre as ECU A e B (Figura 34).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+38 de 47 
+ 
+Figura 34 – Procedimento para falha do sistema de regulação de RPM. 
+Fonte: AFM. 
+3 – OPERAÇÃO MONOMOTOR 
+Acrescidos os pesos dos ocupantes, bagagens e combustível (aproximadamente 280 
+litros de querosene de aviação), obteve-se um peso de decolagem de 2.100 kg. 
+Para a condição de operação monomotora, as velocidades mínimas necessárias para 
+manter o controle da aeronave eram determinadas com base na posição dos flapes. Já as 
+velocidades ideais para alcançar a melhor razão de subida eram calculadas considerando 
+o peso da aeronave, conforme Figura 35.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+39 de 47 
+ 
+Figura 35 – Velocidades em emergências. 
+Fonte: Cap. 3 – Emergency Procedures, item 3.1.2 CERTAIN AIRSPEEDS IN 
+EMERGENCIES, AFM. 
+Para a obtenção da razão de subida, o AFM especificava algumas condições que 
+deveriam ser observadas para que fosse alcançado o desempenho esperado, tal como: 
+motor remanescente com 95% de load, motor desligado embandeirado e seguro, flapes na 
+posição 0° (UP), trem de pouso recolhido, velocidade Vyse (velocidade de melhor razão de 
+subida em condição monomotora) para o peso específico e derrapagem de uma “bola” para 
+fora e máximo 5° de inclinação (Figura 36). 
+Uma nota ainda informava que o motor esquerdo era considerado o motor crítico. 
+ 
+Figura 36 – Condições para o desempenho de subida monomotora. 
+Fonte: AFM. 
+Com os dados de altitude de pressão (cerca de 3.000 ft) e temperatura local (32°C) 
+foi possível estimar o desempenho de subida através de interpolação de dados, obtendo 
+192 ft/min de razão de subida (positiva) para 2.100 kg, caso respeitadas as condições 
+específicas, tais como flapes UP e trem de pouso recolhido (Figura 37).
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+40 de 47 
+ 
+Figura 37 – Tabela de desempenho de subida monomotora para 2.100 kg. 
+Fonte: AFM. 
+1.19. Informações adicionais. 
+O Pilot’s Handbook of Aeronautical Knowledge (Guia de Conhecimento Aeronáutico 
+para Pilotos) da Federal Aviation Administration (FAA-H-8083-25A), versão 2023, Chapter 
+07: Aircraft Systems – Electrical System, registrava que: 
+Fusíveis ou disjuntores são usados no sistema elétrico para protegerem circuitos e 
+equipamentos de sobrecarga elétrica (...); 
+Os disjuntores possuem a mesma função de um fusível, porém podem ser 
+manualmente reiniciados ao invés de serem substituídos, caso uma condição de 
+sobrecarga ocorra no sistema elétrico (tradução livre). 
+Na data de ocorrência, estava em vigor a Instrução Suplementar (IS) 61-006, Revisão 
+M, que estabelecia os procedimentos para o lançamento de endossos nos registros de voos 
+de pilotos. Na tabela de endosso disponível para consulta3 da referida IS, atualizada em 
+maio de 2022, não constava esse modelo de aeronave como requerente de endosso 
+específico. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+A gravação real do perfil de voo da aeronave foi obtida a partir de receptores 
+independentes, disponíveis na rede mundial de computadores, que tiveram acesso aos 
+dados disponibilizados pelo transponder da aeronave PR-VSJ, que era capaz de transmitir 
+dados por meio do sistema chamado ADS-B. 
+Sua principal fonte era um grande número de receptores ADS-B baseados em terra, 
+que coletavam dados de qualquer aeronave em sua área local equipada com um 
+transponder ADS-B e enviavam esses dados para a Internet em tempo real. 
+                                                          
+3 
+Disponível 
+em: 
+https://www.gov.br/anac/pt-br/assuntos/regulados/profissionais-da-aviacao-civil/processo-de-
+licencas-e-habilitacoes/arquivos/tabela-de-endossos.pdf/view
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+41 de 47 
+Os transponders baseados em aeronaves utilizam o GPS e outras entradas de dados 
+de voo para transmitir sinais contendo registro, posição, altitude, velocidade e outros dados 
+de voo da aeronave. 
+Esses dados foram úteis, eficazes e pertinentes para a investigação. 
+2. ANÁLISE. 
+Tratava-se de um voo de translado, entre SBNV e SBBR, após finalização de 
+manutenção programada e correção de itens não conformes, em que houve 
+sobrevelocidade de rotação da hélice do motor direito, seguido de pouso forçado em área 
+de mata. 
+A aeronave havia finalizado uma manutenção programada, ocasião na qual foram 
+corrigidos itens não conformes. Antes da ocorrência, o PIC realizou dois voos de 
+experiência, tendo o acidente ocorrido na terceira etapa de voo pós-manutenção. 
+Nas ordens de serviço apresentadas, todos os itens não conformes estavam 
+registrados como sanados. Foi detectado que, no registro de aplicação do SB que tratava 
+sobre versões de software e hardware dos motores séries E4, estava registrada a 
+instalação de uma versão diferente da prevista para a aeronave, a qual operava motor E4P-
+C, e não E4-C.  
+No decorrer da investigação, foi constatado que as versões instaladas eram válidas e 
+correspondiam, de fato, à correta para o motor E4P-C e que apenas os registros na ordem 
+de serviço estavam errados. 
+Foi identificada, ainda, a inversão dos governadores, conforme relatado pelo piloto, 
+informado pelo mecânico e documentado na OS. Essa inversão foi confirmada pela 
+mudança no comportamento da falha previamente observada, em que a RPM do motor 
+esquerdo operava no arco vermelho e, após a inversão, o motor direito passou a apresentar 
+o problema. 
+Verificou-se que houve ação de manutenção não documentada em OS no controle 
+elétrico do governador 16G186-F/G (inicialmente instalado no lado esquerdo e que, na 
+ocorrência, estava instalado no lado direito). Possivelmente, esse procedimento teve como 
+objetivo a aplicação de procedimentos semelhantes àqueles descritos na SL 71 R3, que 
+previa a realização de ajustes finos de RPM e correção no caso de aviso de travamento do 
+governador ou indicação de tempo limite do autoteste da hélice. Durante a investigação, 
+ficou constatado que essas condições estavam ocorrendo.  
+No decorrer da análise do controle elétrico do governador, foi possível identificar que 
+o parafuso instalado de ajuste de alta RPM apresentava coloração prata, ao invés da cor 
+dourada prevista, e que a pintura de segurança azul estava desgastada e desalinhada. 
+Essas características indicaram uma possível substituição do parafuso, embora não 
+confirmada pela OM e nem pelo fabricante. Esse estado do governador indicou uma 
+intervenção imprópria no componente e divergente do padrão previsto pelo fabricante. 
+A hipótese de troca foi reforçada pela coloração prata do parafuso e pelo desgaste 
+observado na conexão de alta RPM com o motor elétrico de mudança de passo. Essa 
+substituição possivelmente ocorreu durante a instalação após a troca do componente, uma 
+vez que os ajustes previstos exigiam alta precisão, com movimentação mínima do parafuso, 
+geralmente limitada a 1/12 de volta.  
+Ademais, em que pese não terem sido comparadas as características físicas e 
+condutivas, ou mesmo dielétricas, entre os parafusos de coloração prata e dourada, 
+também é possível que o parafuso de coloração prata não apresentasse o comportamento 
+esperado pelo fabricante e resultasse no funcionamento anormal do governador.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+42 de 47 
+O desgaste e a presença de material estranho e viscoso (não identificado) no ponto 
+de contato dos componentes poderiam causar uma informação errada à lógica do sistema 
+devido ao contato elétrico impróprio que operava por diferença de potencial. 
+Não foi identificada a limitação de 97% de potência disponível no motor esquerdo, 
+supostamente realizada pela manutenção, conforme relatado pelo piloto, com o objetivo de 
+evitar que a rotação da hélice excedesse o parâmetro máximo. Caso essa ação tenha sido 
+efetivamente realizada, ela não foi documentada. Além disso, os dados da EECU 
+analisados indicaram que não havia limitação de potência nos motores. 
+A documentação incorreta ou a ausência de registro das ações de manutenção 
+evidenciou uma supervisão inadequada por parte da gerência da OM em relação às 
+atividades técnicas e operacionais. Isso refletiu ineficiência na gestão dos processos de 
+acompanhamento e supervisão, bem como falhas na comunicação técnica e no registro 
+documental dos serviços executados, levantando a possibilidade de que a checagem final 
+do serviço, prevista nos procedimentos, pode não ter sido realizada. 
+Apesar de ter sido realizado o cheque das cablagens dos dois motores, como 
+registrado na OS, e terem sido considerados aprovadas para retorno ao serviço, não foi 
+possível identificar as condições anteriores das cablagens externas das EECU, devido aos 
+danos causados a elas durante a ocorrência. Porém, a análise dos dados disponibilizados 
+pela gravação da memória das unidades de controle eletrônico dos motores revelou 
+diversos indícios de que havia falha na EECU direita, principalmente em seu canal B (ECU-
+B). 
+Esses dados permitiram diagnosticar, por meio dos códigos armazenados no FCM, 
+que havia interrupção da sequência de teste da hélice relacionado à ECU direita, em seu 
+canal B, por não cumprimento de pelo menos um dos sete estados atuais (current state) ou 
+indicação de tempo limite do autoteste da hélice, previstos para o cheque completo do 
+sistema. 
+Revelou-se, ainda, que mesmo antes da decolagem, o piloto identificou, em várias 
+ocasiões, falhas durante o teste do sistema, observando parâmetros não conformes e o 
+retorno da mesma pane observada antes da manutenção da aeronave (R ECU B FAIL). 
+Apesar dessas inconsistências, o PIC não abortou o voo, conforme os procedimentos 
+anormais estabelecidos para o acendimento da luz L/R ECU B FAIL, que recomendavam o 
+cancelamento do voo em tais situações. 
+Adicionalmente, o PIC realizou uma reinicialização não prevista em manual, atuando 
+no circuito elétrico da ECU-B, desarmando e armando novamente o disjuntor “RH ECU B”, 
+caracterizado pela manutenção do funcionamento do motor e assunção da ECU-A até o 
+retorno do canal B, com a perda momentânea de sinal B (cerca de 10 segundos), gravação 
+do lead-out (quando não há tempo suficiente para passar por sua fase pós-execução, 
+quando espera-se que seja registrado os dados na memória) e súbito retorno do canal B, 
+quando ocorre a gravação do lead-in. 
+Ao reinicializar o sistema, atuando no disjuntor da ECU-B, o PIC não realizou outro 
+ECU-Self Test para checar se o sistema operava adequadamente, prosseguindo o táxi para 
+a decolagem. 
+Foi identificado, também, que o item 5 do checklist antes da decolagem não foi 
+executado corretamente antes do voo da ocorrência. Esse item previa levar a potência a 
+100% por 10 segundos, verificando potência, RPM e fluxo de combustível em ambos os 
+motores, e após, retornar os manetes para a posição “idle”. No entanto, a potência foi 
+reduzida para aproximadamente 60% de load, e, durante todo o procedimento, a rotação 
+da hélice direita permaneceu acima do limite permitido. Essa execução inadequada 
+evidenciou falhas na avaliação do piloto quando a aeronave ainda estava em solo.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+43 de 47 
+Durante a corrida de decolagem, antes da saída do solo, houve ainda duas atuações 
+de redução do manete direito, indicando que o PIC já havia identificado alguma não 
+conformidade relacionada ao motor direito, porém ele prosseguiu com a decolagem.  
+Conforme os dados do sistema ADS-B, única fonte disponível de informações de 
+altimetria, velocidade e localização gravada, a aeronave atingiu 2.850 ft de altitude, 
+aproximadamente 150 ft acima da elevação do aeródromo de decolagem, com uma 
+velocidade de 113 kt. 
+Considerando o peso calculado, a altitude pressão e a temperatura durante a 
+ocorrência, a aeronave teria condições de obter até 192 ft/min de razão de subida (positiva), 
+desde que algumas condições fossem observadas, tais como motor remanescente com 
+95% de load, motor “em pane” desligado, embandeirado e seguro, flapes na posição 0° 
+(UP), trem de pouso recolhido, velocidade Vyse para o peso acima de 1.999 kg (89 kt), 
+derrapagem de uma “bola” para fora e máximo de 5° de inclinação. 
+As informações obtidas em entrevistas e também visualizadas durante a ação inicial 
+permitiram identificar que a aeronave permaneceu com os trens de pouso na posição 
+baixado e com os flapes na posição de decolagem (takeoff) desde sua saída do solo até o 
+momento do pouso forçado. 
+As manutenções de velocidade, apesar de disponibilizadas pelo ADS-B e de, 
+aparentemente, estarem sempre acima da velocidade ideal para a manutenção monomotor, 
+não foram estritamente consideradas para a análise devido a diversos fatores que poderiam 
+interferir na correta medição de tal grandeza. 
+A execução do voo, apesar das não conformidades detectadas ainda em solo e 
+durante a corrida de decolagem, refletiu uma postura inadequada por parte do PIC, bem 
+como a inobservância com operações e procedimentos. 
+Houve uma avaliação inadequada por parte do piloto, que, em várias ocasiões, 
+identificou não conformidades relacionadas à ECU direita e a parâmetros fora dos limites 
+normais enquanto ainda estava em solo. Apesar dessas anomalias, o piloto não abortou o 
+voo, optando por prosseguir com a decolagem. Essa decisão contribuiu diretamente para o 
+desfecho da ocorrência. 
+Além disso, a manutenção da configuração de decolagem da aeronave (com o trem 
+de pouso baixado e os flapes na posição de decolagem) resultou em um aumento 
+significativo do arrasto aerodinâmico. Esse fator influenciou diretamente o não atingimento 
+dos parâmetros de desempenho esperados para a operação na situação de voo 
+monomotor. Essas condições demonstraram um inadequado julgamento de pilotagem. 
+A continuidade da execução do voo, mesmo com indicativos de falha durante cheques 
+no solo e na corrida de decolagem, demonstrou prejuízos na capacidade de reconhecer e 
+compreender os estímulos afetos à operação, que por consequência levaram a uma 
+redução da consciência situacional e percepção atrasada dos informes da aeronave. 
+O corte do motor direito ocorreu 80 segundos após a saída do solo, tendo a aeronave 
+voado cerca de 170 segundos em condição monomotora, até o contato com o solo.  
+O fato de o PIC não ter recolhido o trem de pouso e mantido os flapes na posição de 
+decolagem não permitiu determinar se a hélice do motor direito estava de fato 
+embandeirada, conforme esperado. No entanto, foi possível observar que a rotação do 
+motor direito permaneceu acima do limite permitido após o último avanço do manete direito 
+para 100% de load, antes do corte do motor. Esse comportamento, combinado com o 
+grande arrasto aerodinâmico, comprometeu o desempenho da aeronave em condições de 
+voo monomotor, sugerindo a hipótese de que o governador não tenha embandeirado a 
+hélice. Essa hipótese foi corroborada durante testes em bancada do governador 16G186-
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+44 de 47 
+F/G, que, em duas ocasiões, não conseguiu embandeirar a hélice por meio de seu controle 
+elétrico. 
+Apesar de o PIC atender aos requisitos mínimos regulamentares vigentes à época da 
+ocorrência para o modelo específico, a falha crítica e os erros operacionais observados 
+durante o evento – como o disparo da rotação da hélice durante a decolagem e o não 
+recolhimento do trem de pouso e dos flapes – podem estar relacionados à pouca 
+experiência do piloto na atividade aérea naquele contexto operacional específico 
+(aproximadamente 200 horas de voo totais, sendo cerca de 46 horas no modelo da 
+aeronave). Outro fator relevante pode ser a inexistência de requisitos regulamentares que 
+exigissem um endosso específico para operação do modelo em questão ou mesmo 
+treinamento específico. 
+O processo de treinamento previamente recebido pelo PIC pode ter sido insuficiente, 
+não lhe tendo sido atribuída a plenitude dos conhecimentos e demais condições técnicas 
+necessárias para o desempenho da atividade de PIC do modelo DA62, em especial os 
+treinamentos de emergências, considerando a clara diferença de operação e lógica dos 
+sistemas para as demais aeronaves da classe. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com as habilitações MLTE e IFRA vigentes; 
+c) o PIC estava qualificado e possuía aproximadamente 46 horas no modelo DA62; 
+d) a aeronave estava com o CVA válido; 
+e) a aeronave estava dentro dos limites de peso e balanceamento; 
+f) as escriturações das cadernetas de célula, motores e hélices estavam atualizadas; 
+g) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+h) durante a entrega da aeronave para o início da inspeção de 300 horas de motor, foi 
+relatado pelo PIC que a RPM do motor esquerdo ficava no arco vermelho em 
+algumas decolagens; 
+i) segundo o piloto, em 99% dos voos, a aeronave apresentou acendimento da 
+lâmpada ECU FAIL no motor direito, mas que, ao reiniciar a EECU, ela apagava; 
+j) nas ordens de serviços apresentadas, todos os itens não conformes estavam 
+registrados como sanados; 
+k) houve ação de manutenção no controle elétrico do governador SN 16G186-F/G; 
+l) a seção do governador SN 16G186-F/G, onde era realizado o ajuste de máxima 
+RPM, foi encontrada divergente do padrão previsto pelo fabricante; 
+m) algumas ações de manutenção não foram documentadas como serviço realizado em 
+OS; 
+n) no dia da ocorrência, os governadores foram invertidos de lado; 
+o) o voo da ocorrência foi o terceiro do dia; 
+p) o PIC identificou uma falha no ECU-Self Test antes da decolagem; 
+q) houve o acendimento da luz “R ECU B FAIL”; 
+r) o PIC atuou no disjuntor “RH ECU B”;
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+45 de 47 
+s) durante a decolagem, houve sobrevelocidade de rotação da hélice do motor direito; 
+t) a aeronave permaneceu com os trens de pouso na posição baixado e com os flapes 
+na posição de decolagem (takeoff) desde a sua saída do solo até o pouso forçado; 
+u) o PIC decidiu alternar o pouso para SBGO devido à condição de emergência; 
+v) houve o corte do motor direito; 
+w) o PIC decidiu realizar o pouso forçado em área livre à frente, devido à baixa altura e 
+distância da alternativa; 
+x) durante o teste em bancada, por duas vezes, o governador 16G186-F/G não 
+conseguiu embandeirar a hélice através do seu controle elétrico; 
+y) a aeronave teve danos substanciais; e 
+z) o PIC sofreu lesões leves e o passageiro sofreu lesões fatais. 
+3.2. Fatores contribuintes. 
+- Atitude – contribuiu. 
+A execução do voo, apesar das não conformidades detectadas ainda em solo e 
+durante a corrida de decolagem, refletiu uma postura inadequada por parte do PIC, bem 
+como a inobservância com operações e procedimentos. 
+- Julgamento de pilotagem – contribuiu. 
+O piloto identificou diversas não conformidades na ECU direita e parâmetros fora dos 
+limites normais ainda em solo, porém prosseguiu com a decolagem sem abortar o voo, 
+decisão que contribuiu diretamente para o desfecho da ocorrência. 
+Adicionalmente, a manutenção da configuração de decolagem (trem de pouso baixado 
+e flapes estendidos) gerou aumento significativo do arrasto aerodinâmico, comprometendo 
+o desempenho da aeronave em condições de voo monomotor, o que demonstrou um 
+inadequado julgamento de pilotagem. 
+- Instrução – indeterminado. 
+O processo de treinamento previamente recebido pelo PIC pode ter sido insuficiente, 
+não lhe tendo sido atribuída a plenitude dos conhecimentos e demais condições técnicas 
+necessárias para o desempenho da atividade de PIC do modelo DA62, em especial os 
+treinamentos de emergências, considerando a clara diferença de operação e lógica dos 
+sistemas para as demais aeronaves da classe. 
+- Manutenção da aeronave – contribuiu. 
+Identificou-se que os serviços executados na aeronave, particularmente os ajustes 
+realizados no controle elétrico do governador (SN 16G186-F/G), foram realizados de forma 
+inadequada. A análise do estado interno do componente revelou evidências de intervenção 
+técnica inadequada, resultando em configuração divergente dos padrões estabelecidos 
+pelo fabricante. 
+- Percepção – contribuiu. 
+A execução do voo, mesmo com indicativos de falhas, demonstrou prejuízos na 
+capacidade de reconhecer e compreender os estímulos afetos à operação, que por 
+consequência levaram a uma redução da consciência situacional e percepção atrasada dos 
+estímulos apresentados. 
+- Pouca experiência do piloto – indeterminado. 
+Apesar de o piloto atender aos requisitos mínimos regulamentares, a falha crítica e os 
+erros operacionais apresentados diante da circunstância vivenciada de disparo de rotação
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+46 de 47 
+de hélice na decolagem, podem ser decorrentes da pouca experiência do piloto na atividade 
+aérea à época do ocorrido (cerca de 200 horas de voo, sendo aproximadamente 46 horas 
+no modelo de aeronave). 
+- Processo decisório – contribuiu. 
+A continuidade da execução do voo, mesmo com indicativos de falha durante cheques 
+no solo e na corrida de decolagem, demonstrou dificuldades na análise e escolha de 
+alternativas para tomada de decisão mais adequada à segurança de voo mediante tal 
+situação. 
+- Supervisão gerencial – indeterminado. 
+A documentação incorreta ou a ausência de registro das ações de manutenção pode 
+evidenciar uma supervisão inadequada por parte da gerência da OM em relação às 
+atividades técnicas e operacionais. Além disso, levanta a possibilidade de que a checagem 
+final do serviço, prevista nos procedimentos, possa não ter sido realizada. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-039/CENIPA/2023 – 01                                          Emitida em: 17/09/2026 
+Divulgar os ensinamentos colhidos nesta investigação nos eventos de promoção da 
+segurança operacional direcionados à aviação geral, com foco na operação monomotora 
+de aviões bimotores, falha de um motor após a decolagem, certificação e performance de 
+aviões bimotores. 
+A-039/CENIPA/2023 – 02                                           Emitida em: 17/09/2026 
+Divulgar os ensinamentos colhidos nesta investigação às Organizações de Manutenção 
+certificadas no modelo DA62, a fim de alertar sobre as consequências de ações de 
+manutenção em desacordo com os programas de manutenção do fabricante. 
+A-039/CENIPA/2023 – 03                                           Emitida em: 17/09/2026 
+Avaliar a pertinência de requerer treinamento específico e endosso na CIV para operar 
+modelos DA62, tendo em vista sua complexidade e suas características diferentes, 
+principalmente no que se refere à grande diferença tecnológica em relação às demais 
+aeronaves da classe MLTE. 
+A-039/CENIPA/2023 – 04                                           Emitida em: 17/09/2026 
+Atuar junto à Organização de Manutenção (OM) SKY Manutenção Ltda, COM 202209-
+03/ANAC, a fim de verificar se a OM executa as ações de manutenção em conformidade 
+com os requisitos em vigor, especificamente no que se refere aos procedimentos 
+relacionados à manutenção das aeronaves modelo DA 62.
+
+A-039/CENIPA/2023 
+ 
+PR-VSJ 
+28FEV2023 
+ 
+47 de 47 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 17 de setembro de 2026.

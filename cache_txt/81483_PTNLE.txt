@@ -1,0 +1,499 @@
+FORM RFS 0325 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA - HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+18ABR2023 
+- 
+18:30 (UTC) 
+ 
+SERIPA VII 
+ 
+A-063/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+FORA DE AERÓDROMO 
+ 
+MANUEL BRANCO 
+ 
+AC 
+ 
+09°03’39”S 
+069°35’31”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-NLE 
+ 
+INDÚSTRIA AERONÁUTICA NEIVA 
+ 
+EMB-711C 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+PARTICULAR 
+ 
+TPP 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+1 
+- 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+3 
+3 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+4 
+3 
+1 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+2 de 12 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo de Manuel Urbano (SIMB), AC, para o Aeródromo 
+de Santa Rosa do Purus (SSRA), AC, por volta das 18h30min Universal Time Coordinated 
+(UTC – horário universal coordenado), transportando carga e pessoal, com um piloto e três 
+passageiros a bordo.  
+Após cerca de vinte minutos de voo, houve perda de potência do motor. O piloto 
+realizou pouso forçado em uma fazenda no município de Manoel Urbano, AC. A aeronave 
+teve danos substanciais. O piloto teve lesões leves e os passageiros saíram ilesos. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de projeto/fabricação do motor. 
+ 
+Figura 1 – Vista lateral da aeronave no local da ocorrência. 
+ 
+Figura 2 – Vista frontal da aeronave no local da ocorrência.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+3 de 12 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía as licenças de Piloto Privado 
+(PPR), emitida em 01JUN1973, e de Piloto Comercial – Avião (PCM), emitida em 
+04FEV1976. Detinha habilitações de Avião Monomotor Terrestre (MNTE) e Avião 
+Multimotor Terrestre (MLTE), ambas com validade expirada em setembro de 2020. 
+Seu Certificado Médico Aeronáutico (CMA) tinha vigência até 08NOV2019 e possuía 
+a observação de uso obrigatório de lentes corretoras e óculos reserva. 
+Não foi possível acessar a Caderneta Individual de Voo (CIV) física do piloto. Segundo 
+informações fornecidas pelo próprio piloto, este possuía um total de 40.000 horas de voo, 
+sendo 2.000 horas no modelo EMB-711C, além de 10.000 horas de voo por instrumentos 
+(IFR). 
+Declarou ter voado 8 horas nos últimos 30 dias e 35 horas nos últimos 90 dias, com 
+experiência prévia na rota e pousos anteriores no local. Também informou já ter operado 
+aeronaves dos modelos Carajá, Islander, Baron e Seneca. Contudo, não foi possível 
+confirmar toda essa experiência de voo por meio da CIV digital, que não continha registros 
+recentes. 
+Na CIV digital, constavam apenas 7 horas e 30 minutos de voo no tipo Seneca, não 
+sendo possível confirmar a totalidade da experiência de voo declarada pelo piloto. 
+O Regulamento Brasileiro da Aviação Civil (RBAC) nº 61, Emenda nº 13, que tratava 
+das licenças, habilitações e certificados para pilotos, vigente à época da ocorrência, em sua 
+seção 61.31, determinava que todo titular de uma licença de piloto ou Certificado de Piloto 
+Aerodesportivo (CPA) deveria registrar na sua CIV digital as atividades de voo realizadas 
+em aeronaves e em Flight Simulation Training Device (FSTD) qualificados e aprovados pela 
+ANAC. 
+Ainda, o mesmo documento, em sua seção 61.17, determinava que:  
+61.17 Vigência das licenças de piloto e CPA 
+(a) A licença de piloto e o CPA são permanentes, com exceção da licença de aluno 
+piloto, que perde sua validade quando o aluno piloto se desvincula da instituição de 
+ensino de aviação civil na qual estava matriculado ou depois de decorridos 24 (vinte 
+e quatro) meses da data de sua concessão. As prerrogativas que são conferidas a 
+seu titular somente poderão ser exercidas quando atendidos os seguintes 
+requisitos: 
+(1) estar com o CMA válido e adequado à licença/certificado de que é titular; 
+(2) estar com as habilitações correspondentes válidas; e 
+(3) possuir experiência recente correspondente à licença ou ao certificado, conforme 
+previsto na seção 61.21 deste Regulamento. 
+Após a checagem das evidências, foi verificado que o piloto não atendia aos requisitos 
+regulamentares, estando, portanto, não qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave, modelo EMB-711C, de Serial Number (SN – número de série) 711134, 
+fabricada pela Indústria Aeronáutica Neiva, em 1977, estava inscrita na Categoria de 
+Registro de Serviços Aéreos Privados (TPP). 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido até 
+28FEV2024, tendo sido emitido após inspeção de “100 horas” realizada pela empresa Tiarte 
+Comércio e Manutenção de Aeronaves Ltda., em 04FEV2023.  
+As cadernetas de célula, motor e hélice encontravam-se com escriturações 
+desatualizadas à época. A parte 1 das cadernetas de célula, motor e hélice tiveram seus
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+4 de 12 
+últimos lançamentos mensais de controle de horas voadas em janeiro de 2017, contrariando 
+assim o que determinava a Instrução Suplementar (IS) 43.9-003B de 28FEV2020 que 
+tratava sobre preenchimento de caderneta de célula, motor e hélice de aeronaves. 
+5.6.2 a atualização da Parte I das cadernetas de célula, motor e hélice, 
+obrigatoriamente, deverá ser feita até o quinto dia do mês subsequente, sempre que 
+houver alteração dos tempos de funcionamento citados nos parágrafos 4.4 e 4.5 
+desta IS. Desta forma, caso uma aeronave, motor ou hélice opere, após um período 
+inativo maior que um mês, deverá ser citada essa inatividade numa única linha no 
+campo Controle Mensal das Partes 1 das respectivas cadernetas. 
+A aeronave era equipada com um motor Lycoming IO-360-C1C, SN L-16245-51A, 
+com Time Since New (TSN – tempo desde novo) de 5.793 horas e 55 minutos e Time Since 
+Overhaul (TSO – tempo entre revisões gerais) de 10 horas registradas na última inspeção. 
+A hélice instalada era Hartzell HC-C2YK-1BF, SN CH-14503, com TSN de 2.677 horas e 
+35 minutos e TSO de 10 horas. 
+Os registros indicavam o cumprimento de inspeções periódicas de “50, 90 e 100 
+horas”, inspeções especiais, revisões e atendimentos a Diretrizes de Aeronavegabilidade, 
+incluindo serviços de partículas magnéticas na hélice e revisões gerais de componentes 
+como válvulas distribuidoras de combustível e injetora. 
+1.4. Exames, testes e pesquisas 
+A inspeção externa do motor não evidenciou danos severos decorrentes do impacto 
+do pouso forçado, sendo observado que o motor apresentava aspecto de coloração 
+aparentemente normal, compatível com funcionamento em temperaturas de operação 
+(Figuras 3 e 4). 
+ 
+Figura 3 – Vista lateral esquerda do motor.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+5 de 12 
+ 
+Figura 4 – Vista lateral direita do motor. 
+Foram realizados exames nos sistemas de ignição, lubrificação, combustível e 
+admissão de ar. Os magnetos direito e esquerdo foram removidos e testados em bancada, 
+apresentando funcionamento normal, apesar de um deles não possuir a plaqueta de 
+identificação. As velas de ignição superiores e inferiores apresentavam aspecto compatível 
+com uso normal. 
+Os filtros foram inspecionados, não sendo identificada contaminação por limalha 
+metálica. O interior do cárter também não apresentou partículas metálicas ou indícios de 
+falha mecânica interna. A bomba de óleo apresentou integridade visual compatível com 
+operação normal. 
+Os bicos injetores encontravam-se desobstruídos. O distribuidor de combustível foi 
+desmontado e inspecionado, não sendo observadas anormalidades aparentes em seus 
+componentes internos. 
+Durante os exames do sistema de admissão, foi constatado que a porta do ar 
+alternativo se encontrava fora de sua posição normal de repouso, apresentando folga 
+excessiva no conjunto do eixo e evidências de desgaste nos componentes de articulação. 
+Observou-se, ainda, que a porta do ar alternativo poderia movimentar-se livremente no 
+interior do adaptador, inclusive posicionando-se na entrada do venturi da servo-injeção. 
+As Figuras 5 e 6 mostram que a peça trabalhou fora da posição correta. Nessas 
+imagens, podem ser observados o desgaste anormal, a ruptura da solda na alavanca de 
+comando da porta e evidências do trabalho do conjunto de acionamento fora da posição 
+correta.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+6 de 12 
+ 
+Figura 5 – Danos observados no adaptador e no eixo da porta do ar alternativo, 
+causados por trabalho fora da posição correta. 
+ 
+Figura 6 – Evidências de trabalho da porta do ar alternativo e do eixo fora da posição 
+correta. Na imagem destacada, é possível observar a porta do ar alternativo solta, 
+posicionada na entrada do venturi da servo-injetora. 
+As Figuras 7 a 9 foram realizadas em outra aeronave do mesmo modelo que a 
+acidentada, para fins de comparação e para mostrar como deveria se encontrar a porta do 
+ar alternativo caso estivesse em bom estado.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+7 de 12 
+ 
+Figura 7 – Vista geral do adaptador do ar alternativo instalado em outra aeronave do 
+mesmo modelo. 
+ 
+Figura 8 – Porta do ar alternativo de outra aeronave na posição fechada. 
+ 
+Figura 9 – Porta do ar alternativo de outra aeronave na posição aberta.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+8 de 12 
+Os cilindros e os pistões apresentavam características de que o motor estava 
+operando com mistura pobre. O principal indício é a coloração esbranquiçada observada 
+nas câmaras de combustão e nas cabeças dos pistões (Figura 10). 
+ 
+Figura 10 – Vista geral dos pistões do motor, com destaque para a coloração branca. 
+Nessas condições, a maior disponibilidade relativa de oxigênio favorece uma 
+combustão mais completa do combustível e reduz a formação e o acúmulo de depósitos de 
+carbono escuros. Dependendo da razão de mistura, a operação empobrecida também pode 
+estar associada à elevação da temperatura de combustão, favorecendo a oxidação de 
+depósitos de carbono já existentes nas superfícies dos pistões e das câmaras de 
+combustão e, consequentemente, contribuindo para o aspecto observado. 
+A corrosão na sede da válvula de escape do cilindro n° 3 (Figura 11), foi atribuída ao 
+intervalo de tempo decorrido entre a ocorrência e a análise do motor. 
+ 
+Figura 11 – Vistas do teste de vazamento executado no cilindro n° 3, nas quais se 
+observa corrosão na sede da válvula de escape.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+9 de 12 
+A sede da válvula de escape pode ser observada na imagem inferior direita, 
+correspondendo ao anel metálico localizado ao redor do orifício central do cabeçote, 
+superfície sobre a qual a válvula se apoia quando fechada para garantir a vedação da 
+câmara de combustão.  
+Nota-se, nessa região, a presença de corrosão e irregularidades superficiais, 
+compatíveis com exposição prolongada aos gases quentes de escape e, posteriormente, à 
+ação do tempo entre a ocorrência e a realização dos exames. Esse comprometimento da 
+sede é coerente com o vazamento identificado durante o teste realizado no cilindro 3, uma 
+vez que a degradação da superfície de assentamento prejudica a vedação adequada da 
+válvula. 
+Nota-se também que as cabeças das válvulas de escape de todos os cilindros 
+apresentavam cor avermelhada, típica de superaquecimento decorrente de operação com 
+mistura pobre. 
+ 
+Figura 12 – À esquerda, evidências de corrosão na região da face de uma das válvulas 
+de escape; à direita, evidência de superaquecimento. 
+Os eixos de comando de válvulas, manivelas e bielas foram examinados e não 
+apresentaram desgaste anormal, perda de material ou discrepâncias relevantes. As 
+semicarcaças do motor possuíam aspecto compatível com funcionamento normal. 
+Não foi possível realizar ensaio da bomba de combustível, pois o componente havia 
+sido removido antes do envio do motor ao laboratório. 
+1.5. Informações meteorológicas 
+Não havia Meteorological Aerodrome Report (METAR – reporte meteorológico de 
+aeródromo) disponível para a hora em que ocorreu este acidente. 
+Foi reportado pelo PIC que, na hora da ocorrência, o aeródromo operava sob Visual 
+Flight Rules (VFR – regras de voo visual). 
+1.6. Informações operacionais 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis.  
+A aeronave decolou do Aeródromo de Manuel Urbano (SIMB), AC, para o Aeródromo 
+de Santa Rosa do Purus (SSRA), AC, transportando carga e pessoal, com um piloto e três 
+passageiros a bordo. 
+Após cerca de vinte minutos de voo, houve perda de potência do motor. O piloto 
+realizou pouso forçado em uma fazenda no município de Manoel Urbano, AC. 
+O PIC relatou que a aeronave decolou com aproximadamente 120 litros de 
+combustível. Entretanto, como o abastecimento foi realizado por meio de tambores
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+10 de 12 
+metálicos, não foi possível aferir com precisão a quantidade abastecida no dia da 
+ocorrência. 
+Após o acidente, as asas ficaram danificadas e todo o combustível escoou até a 
+chegada da equipe de Ação Inicial, que não pode retirar amostras, pois não havia 
+combustível residual. 
+O PIC não soube informar o peso no momento da decolagem nem o dos três 
+passageiros a bordo. 
+Embora a aeronave estivesse ocupada por quatro pessoas, havia apenas dois bancos 
+instalados, os quais não possuíam cintos de segurança nem suspensórios, o que poderia 
+impactar diretamente as condições de sobrevivência dos ocupantes no pouso forçado 
+(Figuras 13 e 14). 
+ 
+Figura 13 – Interior da aeronave, com dois bancos instalados. 
+ 
+ 
+Figura 14 – Interior da aeronave, com dois bancos instalados.
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+11 de 12 
+1.7. Informações adicionais 
+Nada a relatar. 
+2. ANÁLISE 
+O piloto possuía a licença de PCM e estava com as habilitações de MNTE e MLTE, 
+bem como seu CMA fora da vigência. Desta forma, foi possível concluir que o piloto não 
+estava qualificado para o voo, demonstrando uma postura inadequada em relação aos 
+requisitos estabelecidos no RBAC 61. 
+As escriturações das cadernetas de célula, motor e hélice estavam desatualizadas, 
+contrariando o que determinava a IS 43.9-003B, sobre a obrigatoriedade do preenchimento 
+das mesmas. 
+Além disso, o piloto não soube informar o peso no momento da decolagem nem o dos 
+três passageiros a bordo, não sendo possível determinar se a aeronave estava operando 
+dentro dos limites de peso e balanceamento. 
+Soma-se, ainda, o fato de que, embora houvesse quatro pessoas a bordo, havia 
+apenas dois bancos instalados, os quais não possuíam cintos de segurança nem 
+suspensórios. 
+Todos esses fatos demonstraram uma postura inadequada do PIC, refletindo 
+inobservância de procedimentos relacionados à atividade aérea, configurando-se como 
+condição latente que pode impactar a segurança de voo. 
+As condições meteorológicas estavam acima das mínimas exigidas para voo visual, 
+não contribuindo para o ocorrido. 
+O motor apresentava-se relativamente íntegro, sem apresentar danos severos 
+decorrentes do pouso forçado da aeronave. 
+Durante os exames do sistema de admissão, foi constatado que a porta do ar 
+alternativo se encontrava fora de sua posição normal de repouso, apresentando folga 
+excessiva no conjunto do eixo e evidências de desgaste nos componentes de articulação. 
+A principal constatação relacionada ao mau funcionamento e à perda acentuada de 
+potência do motor foi o desprendimento da porta de entrada do ar alternativo. Ela foi 
+localizada obstruindo parcialmente a passagem do ar que flui pelo venturi da servo-injetora 
+e alimenta o motor. Essa evidência permitiu inferir que houve uma inadequação dos 
+serviços, preventivos ou corretivos, realizados na aeronave, o que contribuiu com o 
+acidente. 
+Diante desse cenário, os exames realizados permitiram concluir que a perda de 
+potência esteve diretamente associada ao mau funcionamento da porta de ar alternativo, a 
+qual comprometeu a alimentação de ar da servo-injetora e foi determinante para o pouso 
+forçado.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o PIC estava com o CMA fora do período de vigência; 
+b) o PIC estava com a habilitação de aeronave MNTE fora do período de vigência; 
+c) o PIC não estava qualificado para a realização do voo; 
+d) a aeronave estava com o CVA válido; 
+e) as escriturações das cadernetas de célula, motor e hélice estavam desatualizadas;
+
+A-063/CENIPA/2023 
+ 
+PT-NLE 
+18ABR2023 
+ 
+12 de 12 
+f) as condições meteorológicas estavam acima das mínimas para a realização do voo; 
+g) o PIC não soube informar o peso no momento da decolagem, tampouco o peso dos 
+três passageiros a bordo; 
+h) não foi possível comprovar se a aeronave operava dentro dos limites de peso e 
+balanceamento; 
+i) embora a aeronave estivesse ocupada por quatro pessoas, havia somente dois bancos 
+instalados, sem cintos de segurança ou suspensórios;  
+j) o motor não apresentou evidências de falhas internas significativas durante os exames 
+laboratoriais, não tendo sido encontradas limalhas nos filtros ou no cárter; 
+k) foi constatado desgaste e posicionamento inadequado da porta do ar alternativo, que 
+apresentava sinais de operação prolongada fora da posição correta, restringindo 
+parcialmente a entrada de ar para a servo-injetora; 
+l) a aeronave teve danos substanciais; e 
+m) o PIC sofreu lesões leves e os passageiros saíram ilesos. 
+3.2 Fatores Contribuintes 
+- Atitude – indeterminado; e 
+- Manutenção de aeronaves – contribuiu. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e que em 
+nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas unicamente em 
+proveito da segurança de voo. Estas devem ser tratadas conforme estabelecido na NSCA 3-13 
+“Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo Estado 
+Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-063/CENIPA/2023 - 01  
+ 
+ 
+ 
+                    Emitida em: 16/11/2026 
+Divulgar os ensinamentos obtidos na presente investigação às Organizações de 
+Manutenção certificadas no modelo EMB-711, a fim de que revisem e aprimorem os 
+procedimentos de inspeção preventiva e corretiva aplicados ao sistema de admissão de ar 
+do motor, assegurando a verificação rigorosa das folgas no conjunto do eixo, do estado de 
+desgaste dos componentes de articulação e da correta fixação da porta do ar alternativo, 
+em estrita conformidade com os manuais do fabricante. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 16 de novembro de 2026.

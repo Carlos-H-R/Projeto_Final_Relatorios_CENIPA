@@ -1,0 +1,1571 @@
+FORMRF 0224 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+RELATÓRIO FINAL 
+A-135/CENIPA/2022 
+ 
+ 
+OCORRÊNCIA: 
+ACIDENTE 
+AERONAVE: 
+PR-AIY 
+MODELO: 
+A330-243 
+DATA: 
+28NOV2022
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+2 de 33 
+ 
+ 
+ 
+ 
+ADVERTÊNCIA 
+ 
+Em consonância com a Lei nº 7.565, de 19 de dezembro de 1986, Artigo 86, compete ao 
+Sistema de Investigação e Prevenção de Acidentes Aeronáuticos (SIPAER): planejar, orientar, 
+coordenar, controlar e executar as atividades de investigação e de prevenção de acidentes 
+aeronáuticos. 
+A elaboração deste Relatório Final, lastreada na Convenção sobre Aviação Civil 
+Internacional, foi conduzida com base em fatores contribuintes e hipóteses levantadas, sendo um 
+documento técnico que reflete o resultado obtido pelo SIPAER em relação às circunstâncias que 
+contribuíram ou que podem ter contribuído para desencadear esta ocorrência. 
+Não é foco da Investigação SIPAER quantificar o grau de contribuição dos fatores 
+contribuintes, incluindo as variáveis que condicionam o desempenho humano, sejam elas individuais, 
+psicossociais ou organizacionais, e que possam ter interagido, propiciando o cenário favorável ao 
+acidente. 
+O objetivo único deste trabalho é recomendar o estudo e o estabelecimento de providências 
+de caráter preventivo, cuja decisão quanto à pertinência e ao seu acatamento será de 
+responsabilidade exclusiva do Presidente, Diretor, Chefe ou correspondente ao nível mais alto na 
+hierarquia da organização para a qual são dirigidos. 
+Este Relatório Final foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao 
+Departamento de Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta 
+investigação sejam utilizadas como fonte de dados e informações, objetivando a identificação de 
+perigos e avaliação de riscos, conforme disposto no Programa Brasileiro para a Segurança 
+Operacional da Aviação Civil (PSO-BR). 
+Este relatório não recorre a quaisquer procedimentos de prova para apuração de 
+responsabilidade no âmbito administrativo, civil ou criminal; estando em conformidade com o 
+Appendix 2 do Anexo 13 “Protection of Accident and Incident Investigation Records” da Convenção 
+de Chicago de 1944, recepcionada pelo ordenamento jurídico brasileiro por meio do Decreto n º 
+21.713, de 27 de agosto de 1946. 
+Outrossim, deve-se salientar a importância de se resguardarem as pessoas responsáveis 
+pelo fornecimento de informações relativas à ocorrência de um acidente aeronáutico, tendo em vista 
+que toda colaboração decorre da voluntariedade e é baseada no princípio da confiança. Por essa 
+razão, a utilização deste Relatório para fins punitivos, em relação aos seus colaboradores, além de 
+macular o princípio da "não autoincriminação" deduzido do "direito ao silêncio", albergado pela 
+Constituição Federal, pode desencadear o esvaziamento das contribuições voluntárias, fonte de 
+informação imprescindível para o SIPAER.  
+Consequentemente, o seu uso para qualquer outro propósito, que não o de prevenção de 
+futuros acidentes aeronáuticos, poderá induzir a interpretações e a conclusões errôneas.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+3 de 33 
+SINOPSE 
+O presente Relatório Final refere-se ao acidente envolvendo a aeronave PR-AIY, 
+modelo A330-243, ocorrido em 28NOV2022, tipificado como “[TURB] – Turbulência”. 
+Durante a fase de cruzeiro, a aeronave ingressou em uma área de turbulência. Um 
+passageiro foi deslocado de seu assento e sofreu lesão grave, enquanto outros três 
+passageiros sofreram lesões leves. Os demais ocupantes saíram ilesos. 
+A aeronave não teve danos. 
+Houve a designação de Representante Acreditado do Bureau d'Enquêtes et 
+d'Analyses pour la Sécurité de l'Aviation Civile (BEA), da França, Estado de fabricação da 
+aeronave.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+4 de 33 
+ÍNDICE 
+1. INFORMAÇÕES FACTUAIS. ......................................................................................... 5 
+1.1. Histórico do voo. ............................................................................................................ 5 
+1.2. Lesões às pessoas. ....................................................................................................... 5 
+1.3. Danos à aeronave. ........................................................................................................ 5 
+1.4. Outros danos. ................................................................................................................ 5 
+1.5. Informações acerca do pessoal envolvido. .................................................................... 5 
+1.5.1. Experiência de voo dos tripulantes ........................................................................... 5 
+1.5.2. Formação. ................................................................................................................ 5 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. ........................ 6 
+1.5.4. Qualificação e experiência no tipo de voo. ............................................................... 6 
+1.5.5. Validade da inspeção de saúde. .............................................................................. 6 
+1.6. Informações acerca da aeronave. ................................................................................. 6 
+1.6.1. Sistema de radar meteorológico (WXR). .................................................................. 6 
+1.7. Informações meteorológicas. ........................................................................................ 8 
+1.8. Auxílios à navegação. ................................................................................................. 11 
+1.9. Comunicações. ............................................................................................................ 11 
+1.10. Informações acerca do aeródromo. ........................................................................... 12 
+1.11. Gravadores de voo. ................................................................................................... 12 
+1.12. Informações acerca do impacto e dos destroços. ..................................................... 12 
+1.13. Informações médicas, ergonômicas e psicológicas. ................................................. 12 
+1.13.1. Aspectos médicos. ................................................................................................ 12 
+1.13.2. Informações ergonômicas..................................................................................... 13 
+1.13.3. Aspectos Psicológicos. ......................................................................................... 13 
+1.14. Informações acerca de fogo. ..................................................................................... 13 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. ................... 13 
+1.16. Exames, testes e pesquisas. ..................................................................................... 14 
+1.17. Informações organizacionais e de gerenciamento. ................................................... 14 
+1.18. Informações operacionais. ........................................................................................ 14 
+1.19. Informações adicionais. ............................................................................................. 18 
+1.19.1. Princípio de funcionamento do radar. ................................................................... 20 
+1.19.2. Diferenças entre as imagens de satélite e do radar de bordo............................... 22 
+1.19.3. Procedimentos operacionais estabelecidos pela empresa de transporte aéreo 
+regular. 23 
+1.19.4. Velocidade recomendada para penetração em turbulência. ................................. 28 
+1.20. Utilização ou efetivação de outras técnicas de investigação. .................................... 28 
+2. ANÁLISE. ..................................................................................................................... 28 
+3. CONCLUSÕES. ............................................................................................................ 31 
+3.1. Fatos. .......................................................................................................................... 31 
+3.2. Fatores contribuintes. .................................................................................................. 32 
+4. RECOMENDAÇÕES DE SEGURANÇA ...................................................................... 32 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. .......................................... 33
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+5 de 33 
+ 
+1. INFORMAÇÕES FACTUAIS. 
+ 
+Aeronave 
+Modelo:    A330-243 
+Operador: 
+Matrícula: PR-AIY 
+Azul Linhas Aéreas Brasileiras S.A. 
+Fabricante:  Airbus S.A.S. 
+Ocorrência 
+Data/hora: 28NOV2022 – 15:47 (UTC) 
+Tipo(s):  
+Local:  Espaço aéreo da FIR Amazônica 
+[TURB] Turbulência 
+Lat. 03°02’18”S 
+Long. 060°02’57”W 
+Município - UF: Não aplicável 
+1.1. Histórico do voo. 
+A aeronave decolou do Aeródromo Internacional Viracopos (SBKP), Campinas, SP, 
+com destino ao Aeródromo Internacional de Orlando (KMCO), FL, EUA, a fim de realizar 
+um voo comercial de transporte aéreo público regular, com 14 tripulantes e 197 passageiros 
+a bordo. 
+Durante a fase de cruzeiro no Flight Level (FL – nível de voo) 380, a 215 NM da vertical 
+da cidade de Manaus, AM, a aeronave ingressou em uma área de turbulência, ocasião em 
+que um passageiro foi deslocado de seu assento e sofreu fratura no punho direito e em 
+uma vértebra lombar. Outros três passageiros sofreram lesões leves. Os demais 
+passageiros e tripulantes permaneceram ilesos. 
+1.2. Lesões às pessoas. 
+Lesões 
+Tripulantes 
+Passageiros 
+Terceiros 
+Fatais 
+- 
+- 
+- 
+Graves 
+- 
+1 
+- 
+Leves 
+- 
+3 
+- 
+Ilesos 
+14 
+193 
+- 
+1.3. Danos à aeronave. 
+Não houve. 
+1.4. Outros danos. 
+Não houve. 
+1.5. Informações acerca do pessoal envolvido. 
+1.5.1. Experiência de voo dos tripulantes 
+Horas Voadas 
+Discriminação 
+PIC 
+SIC 
+Totais 
+9.857:30 
+3.564:55 
+Totais, nos últimos 30 dias 
+32:05 
+47:45 
+Totais, nas últimas 24 horas 
+01:25 
+01:25 
+Neste tipo de aeronave 
+2.767:05 
+857:30 
+Neste tipo, nos últimos 30 dias 
+32:05 
+47:45 
+Neste tipo, nas últimas 24 horas 
+01:25 
+01:25 
+Obs.: os dados relativos às horas voadas foram obtidos por meio de informações da 
+empresa aérea operadora da aeronave. 
+1.5.2. Formação. 
+O Pilot In Command (PIC – piloto em comando) realizou o curso de Piloto Privado – 
+Avião (PPR) no Aeroclube de Bauru, SP, em 1985.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+6 de 33 
+O Second In Command (SIC – segundo em comando) realizou o curso de PPR no 
+Aeroclube de São José do Rio Preto, SP, em 2016. 
+1.5.3. Categorias das licenças e validade dos certificados e habilitações. 
+O PIC possuía a Licença de Piloto de Linha Aérea – Avião (PLA) e estava com as 
+habilitações de aeronave tipo A330/350 (que incluía o modelo A330-243) e de Voo por 
+Instrumentos – Avião (IFRA) vigentes. 
+O SIC possuía a Licença de Piloto Comercial – Avião (PCM) e estava com as 
+habilitações de aeronave tipo A330/350 e IFRA vigentes. 
+1.5.4. Qualificação e experiência no tipo de voo. 
+Os pilotos estavam qualificados e possuíam experiência no tipo de voo. 
+1.5.5. Validade da inspeção de saúde. 
+Os pilotos estavam com os Certificados Médicos Aeronáuticos (CMA) vigentes. 
+1.6. Informações acerca da aeronave. 
+A aeronave, Serial Number (SN – número de série) 365, foi fabricada pela Airbus 
+S.A.S., em 2000, e estava inscrita na categoria de registro de aeronave de Transporte 
+Aéreo Público Regular (TPR). 
+A aeronave possuía um total de 27.345 horas e 15 minutos de voo no momento da 
+ocorrência. 
+O Certificado de Verificação de Aeronavegabilidade (CVA) estava válido e os registros 
+técnicos de manutenção estavam atualizados. 
+1.6.1. Sistema de radar meteorológico (WXR). 
+A aeronave estava equipada com o radar meteorológico Honeywell RDR-4000, um 
+sistema Doppler de banda X totalmente automatizado, integrado ao Predictive Windshear 
+System (PWS – sistema preditivo de cisalhamento do vento). O equipamento tinha a 
+finalidade de detectar, processar e apresentar graficamente distúrbios atmosféricos na área 
+varrida pela antena, incluindo precipitação, turbulência associada e fenômenos convectivos 
+de microescala, de modo a apoiar a tripulação técnica na prevenção da entrada em 
+condições meteorológicas adversas. 
+As informações processadas pelo RDR-4000 contribuíam de modo significativo para 
+a construção da consciência situacional da tripulação técnica, uma vez que, por meio da 
+codificação apresentada no Navigation Display (ND – display de navegação) e das funções 
+automáticas de varredura, o sistema possibilitava a identificação de áreas de atividade 
+convectiva significativa, a antecipação de rotas de desvio com base na estrutura das 
+formações meteorológicas, o reconhecimento de turbulência associada à precipitação 
+dentro do seu alcance de detecção e o fornecimento de alertas preditivos de cisalhamento 
+do vento durante fases críticas do voo, como a decolagem e a aproximação. 
+De acordo com o Technical White Paper RDR-4000 3D Weather Radar Systems, o 
+sistema executava as seguintes funções principais: detecção de precipitação, detecção de 
+turbulência, varredura e gerenciamento automatizado, mapeamento de terreno e PWS. 
+O radar meteorológico possuía os seguintes modos de operação:
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+7 de 33 
+Modo 
+Descrição 
+OFF 
+Radar inativo, sem transmissão. 
+WX 
+Exibição exclusiva dos ecos de precipitação. 
+WX/T 
+Apresentação combinada de precipitação e turbulência úmida detectada 
+(magenta). 
+MAP 
+Exibição de relevo e retornos de solo, sem informações meteorológicas. 
+TILT (manual) Permite ajuste vertical da antena para otimização da varredura. 
+Tabela 1 – Modos de operação do radar meteorológico. 
+Fonte: Honeywell. 
+A apresentação dos ecos do radar meteorológico no Navigation Display (Figura 1) 
+seguia o padrão descrito na Tabela 2. 
+ 
+Cor 
+Intensidade 
+Interpretação Operacional 
+Preto 
+ 
+Ausência de precipitação. 
+Verde 
+Leve 
+Precipitação fraca. 
+Amarelo 
+Moderada 
+Atividade convectiva moderada; possível 
+turbulência. 
+Vermelho 
+Forte 
+Precipitação intensa; risco elevado. 
+Magenta 
+Muito forte 
+Indicativo de granizo ou alta turbulência. 
+Magenta sólido 
+ 
+Turbulência úmida detectada em área precipitante 
+(WX/T). 
+Ciano/Azul-claro 
+ 
+Retorno de solo ou interferência (ground clutter). 
+Tabela 2 – Cores, intensidades e interpretações operacionais dos ecos do radar 
+meteorológico. 
+Fonte: Honeywell. 
+ 
+Figura 1 – Exemplo de exibição dos ecos do radar meteorológico no Navigation Display. 
+Fonte: Honeywell.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+8 de 33 
+1.7. Informações meteorológicas. 
+A análise da imagem de satélite da Região Norte do Brasil evidenciou um ambiente 
+de elevada instabilidade atmosférica, caracterizado pela presença disseminada de núcleos 
+convectivos profundos sobre a Amazônia. 
+As áreas realçadas por cores mais intensas indicaram topos de nuvens muito frios, 
+compatíveis com Cumulonimbus (CB) bem desenvolvidos, sugerindo que essas formações 
+atingiam níveis elevados da troposfera, possivelmente próximos ou acima da tropopausa 
+tropical.  
+Parte desses núcleos apresentava organização espacial e significativa extensão 
+horizontal, característica típica de sistemas convectivos de mesoescala, com múltiplas 
+células embebidas e intensa atividade convectiva, em um padrão coerente com a 
+convecção tropical da região, favorecida pelo elevado teor de umidade em baixos e médios 
+níveis, pelo aquecimento diurno e pela convergência associada à circulação atmosférica 
+regional. 
+ 
+Figura 2 – Imagem satélite das 15h50min (UTC) do dia 28NOV2022, com destaque para 
+o local da ocorrência. 
+Fonte: REDEMET. 
+As áreas adjacentes aos núcleos mais intensos, representadas por tons de cinza, 
+indicaram nebulosidade menos profunda, possivelmente composta por nuvens médias e 
+altas associadas ao escoamento em altos níveis proveniente das células convectivas. 
+Sob o ponto de vista operacional, esse conjunto de formações configurava um 
+ambiente meteorológico adverso, com potencial para turbulência moderada a severa em 
+altitude, fortes correntes verticais, intensa atividade elétrica e condições favoráveis à 
+formação de gelo em níveis elevados, além de demandar desvios laterais das rotas 
+planejadas, especialmente nos níveis típicos de cruzeiro. 
+No perfil da aerovia UM417, no trecho compreendido entre o Aeródromo Campo de 
+Provas Brigadeiro Veloso (SBCC), Guarantã do Norte, MT, e o Aeródromo de Ponta Pelada
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+9 de 33 
+(SBMN), Manaus, AM, observou-se a atuação de um sistema convectivo de elevada 
+intensidade ao longo do eixo da rota e em suas proximidades. 
+A imagem de satélite indicou um extenso aglomerado convectivo com núcleos bem 
+definidos e topos muito frios, compatíveis com CB profundamente desenvolvidos, 
+apresentando significativa extensão horizontal e organização interna, o que sugeria um 
+estágio avançado de maturação convectiva. 
+Essa configuração indicava a presença de fortes correntes ascendentes e 
+descendentes, bem como intensa atividade convectiva em altos níveis. As áreas periféricas, 
+em tons amarelados e azulados mais claros, representavam regiões de convecção menos 
+intensa, porém ainda associadas à instabilidade atmosférica relevante e à ocorrência de 
+precipitação. 
+Nesse contexto, o cenário meteorológico ao longo do trecho entre SBCC e SBMN 
+caracterizou-se como particularmente desafiador à navegação aérea, com elevado 
+potencial para turbulência moderada a severa, sobretudo nas proximidades dos núcleos 
+convectivos mais intensos. 
+Adicionalmente, a predominância de gelo em altos níveis, associada aos topos 
+elevados das nuvens, poderia reduzir a eficiência de detecção do radar meteorológico de 
+bordo em determinados setores, mascarando parcialmente a severidade real do sistema e 
+dificultando a avaliação tática por parte da tripulação, o que reforçava a necessidade de 
+desvios laterais expressivos e de monitoramento contínuo das condições meteorológicas 
+ao longo da rota. 
+A análise das Significant Meteorological Informations (SIGMET – informações 
+meteorológicas significativas) emitidas para a Flight Information Region (FIR – região de 
+informação de voo) Amazônica corroborou o cenário observado por satélite, evidenciando 
+a presença generalizada de trovoadas embutidas em praticamente toda a área de 
+responsabilidade, caracterizando um ambiente convectivo intenso, profundo e persistente. 
+As mensagens publicadas ao longo do dia 28 e nas primeiras horas do dia 29 
+indicaram, de modo recorrente, a ocorrência ou previsão de embedded thunderstorms em 
+múltiplos setores, com células convectivas apresentando topos que alcançavam o FL480, 
+característica típica de tempestades com elevado desenvolvimento vertical. Em todos os 
+avisos, o movimento das formações foi reportado como estacionário e a tendência, de 
+maneira uniforme, como sem mudança, indicando estabilidade do padrão atmosférico e 
+ausência de deslocamento significativo dos sistemas convectivos. 
+Nos horários próximos à ocorrência, os SIGMET 13, 14, 15, 16 e 17 ampliaram o 
+cenário descrito pela série inicial, indicando a persistência e expansão das áreas de 
+trovoadas embutidas sobre praticamente toda a porção central da FIR. 
+As mensagens abrangiam regiões que se estendiam do Norte do Amazonas até áreas 
+de 11°S no setor Sul da FIR, incluindo também áreas do Noroeste do Pará, Leste do 
+Amazonas e proximidades do Amapá. Os polígonos descritos demonstravam que as 
+tempestades mantinham grande espessura vertical e permaneciam organizadas em 
+clusters de significativa extensão horizontal, reforçando o caráter generalizado da 
+instabilidade atmosférica. 
+SIGMET 13 
+Período: 281530-281930 UTC 
+Indicou trovoadas embutidas sobre uma ampla porção do Centro-Oeste da 
+Amazônia, incluindo áreas entre 10°S-0°S e 66°W-54°W. 
+Topo: FL480 
+Movimento: Estacionário 
+Tendência: Sem mudança
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+10 de 33 
+SIGMET 14 
+Período: 281530-281930 UTC 
+Abrangeu extensa área do extremo Norte do Brasil até o Centro-Leste da Amazônia, 
+com trovoadas embutidas previstas em uma área poligonal complexa que se 
+estendia desde 3°S/53°W até 11°S/42°W. 
+Topo: FL480 
+Movimento: Estacionário 
+Tendência: Sem mudança 
+SIGMET 15 
+Período: 281635-281930 UTC 
+Relatou trovoadas embutidas previstas em área extensa e irregular, atravessando 
+setores desde 10°S/55°W até 2°N/41°W e, posteriormente, retornando para 
+10°S/54°W. 
+Topo: FL480 
+Movimento: Estacionário 
+Tendência: Sem mudança 
+SIGMET 16 
+Período: 281708-281930 UTC 
+Indicou uma grande área com trovoadas embutidas estendendo-se do Noroeste do 
+Amazonas até a divisa com o Pará e o Amapá, partindo de 3°N/65°W até 5°N/60°W 
+e, em seguida, descendo para a região de 6°S/53°W. 
+Topo: FL480 
+Movimento: Estacionário 
+Tendência: Sem mudança 
+SIGMET 17 
+Período: 281708-281930 UTC 
+Abrangeu trovoadas embutidas previstas no Sudoeste amazônico até a parte central 
+da FIR, desde cerca de 11°S/65°W até 10°S/55°W. 
+Topo: FL480 
+Movimento: Estacionário 
+Tendência: Sem mudança 
+Entre 11h30min (UTC) e 15h30min (UTC), os SIGMET iniciais delimitaram áreas 
+adjacentes de trovoadas embutidas distribuídas desde o Noroeste do Amazonas até o litoral 
+do Amapá e o Norte do Pará, abrangendo setores extensos e caracterizando 
+conglomerados convectivos com forte desenvolvimento vertical, embutidos em amplas 
+camadas de nebulosidade, o que dificultava a detecção visual por parte dos pilotos. 
+No intervalo entre 15h30min (UTC) e 19h30min (UTC), os SIGMET subsequentes 
+ampliaram esse cenário, indicando a persistência e a expansão das áreas de trovoadas 
+embutidas sobre praticamente toda a porção central da FIR, desde o Norte do Amazonas 
+até áreas próximas a 11°S no setor Sul, incluindo o Noroeste do Pará, o Leste do Amazonas 
+e regiões adjacentes ao Amapá. As áreas descritas nesses avisos demonstraram que as 
+tempestades mantinham grande espessura vertical e organização em aglomerados de 
+significativa extensão horizontal, reforçando o caráter generalizado da instabilidade 
+atmosférica. 
+A avaliação da Significant Weather Chart (SIGWX – carta meteorológica significativa), 
+com foco no corredor entre SBCC e SBMN, evidenciou convecção embutida distribuída em 
+extensa camada de nebulosidade estratiforme, configuração compatível com ambiente de 
+instabilidade profunda e de difícil detecção tática.  
+As células convectivas não se apresentavam de forma isolada, mas ocultas na massa 
+de nuvens, condição que reduzia tanto a capacidade de identificação visual quanto a 
+eficácia do radar meteorológico de bordo. Esse cenário foi consistente com a sequência de 
+SIGMET emitidos para a FIR Amazônica, que reportaram continuamente a ocorrência de 
+tempestades embutidas com topos elevados e comportamento estacionário justamente 
+sobre o setor que compreendia os pontos SBCC e SBMN, evidenciando tratar-se de um 
+sistema convectivo amplo, persistente e pouco deslocável.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+11 de 33 
+ 
+Figura 3 – Carta SIGWX com validade até 18h00min (UTC) do dia 28NOV2022, com 
+destaque para o local da ocorrência. 
+Fonte: REDEMET. 
+No trecho específico entre esses aeródromos, a carta SIGWX já indicava a presença 
+de nuvens do tipo Towering Cumulus (TCU – cumulus encastelados) e células de CB 
+associadas à evolução convectiva em múltiplos níveis, posteriormente confirmada pelos 
+SIGMET. 
+Esse conjunto de condições caracterizou um cenário de risco para operações em rota, 
+com potencial para turbulência moderada a severa, correntes ascendentes intensas, 
+formação de gelo em altitude e variações abruptas de vento associadas ao cisalhamento. 
+Ademais, o padrão de nebulosidade sugeria bases relativamente baixas e topos 
+significativamente elevados, favorecendo a ocorrência de tempestades pouco perceptíveis 
+à distância, o que dificultava a antecipação de desvios pelos pilotos, especialmente em 
+voos conduzidos sob regras de voo por instrumentos. 
+Em síntese, a integração das informações da carta SIGWX, das imagens de satélite e 
+dos SIGMET emitidos sucessivamente demonstrou que o setor entre SBCC e SBMN 
+encontrava-se sob a influência de um amplo sistema de trovoadas embutidas, persistente 
+e de significativa intensidade vertical. 
+Tal condição representava risco operacional que demandava planejamento 
+meteorológico detalhado, coordenação contínua com os órgãos de controle e emprego 
+criterioso dos sensores meteorológicos de bordo, a fim de mitigar a exposição à turbulência 
+associada. 
+1.8. Auxílios à navegação. 
+Nada a relatar. 
+1.9. Comunicações. 
+Nada a relatar.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+12 de 33 
+1.10. Informações acerca do aeródromo. 
+A ocorrência se deu fora de aeródromo. 
+1.11. Gravadores de voo. 
+A aeronave estava equipada com um Cockpit Voice Recorder (CVR – gravador de voz 
+da cabine), Part Number (PN – número da peça) 1605-01-00, SN 1138, fabricado pela 
+Universal Avionics, e um Flight Data Recorder (FDR – gravador de dados de voo) digital 
+FA2100 FDR L3, modelo 2100- 2/4043, PN 7598-4043-00, SN 000585479. 
+Ambos os gravadores foram encaminhados ao Laboratório de Leitura e Análise de 
+Dados de Gravadores de Voo (LABDATA) do Centro de Investigação e Prevenção de 
+Acidentes Aeronáuticos (CENIPA), onde foi realizado o download dos dados com sucesso. 
+Os equipamentos apresentaram funcionamento normal durante toda a operação. Os 
+dados do FDR analisados pela Comissão de Investigação SIPAER continham informações 
+relevantes sobre os parâmetros de voo registrados no momento do evento, contribuindo 
+para a caracterização das condições operacionais enfrentadas pela aeronave. Contudo, 
+constatou-se que os dados do CVR haviam sido sobregravados. 
+Com a finalidade de facilitar a compreensão do contexto operacional da ocorrência, 
+os trechos relevantes dos dados de voo gravados pelo FDR encontram-se descritos no item 
+1.18. Informações operacionais, por estarem diretamente ligados aos parâmetros de 
+operação da aeronave e por auxiliarem no entendimento da dinâmica do acidente. 
+1.12. Informações acerca do impacto e dos destroços. 
+Nada a relatar. 
+1.13. Informações médicas, ergonômicas e psicológicas. 
+1.13.1. Aspectos médicos. 
+Em razão da acentuada variação da aceleração vertical registrada no momento do 
+evento, quatro passageiros que se encontravam sem os cintos de segurança afivelados 
+foram arremessados de seus assentos, resultando em lesões de diferentes gravidades. 
+O passageiro que ocupava o assento 25D sofreu trauma no punho e no cotovelo 
+direitos, com suspeita de fratura. Os demais passageiros lesionados, localizados nos 
+assentos 26G, 28D e 35C, apresentaram contusões leves que não demandaram 
+atendimento especializado. 
+A Tabela 3 e a Figura 4 apresentam a localização dos passageiros lesionados, as 
+lesões identificadas logo após a ocorrência e outras informações relevantes. 
+ 
+ 
+Assento Lesões Reportadas 
+Observações 
+25D 
+Suspeita de fratura no 
+punho e contusão no 
+cotovelo direito 
+Lesão de maior gravidade registrada no evento. O passageiro 
+foi projetado para cima, colidiu com o braço da própria 
+poltrona, caiu no corredor e lesionou o punho. 
+35C 
+Contusão em região 
+inguinal e perineal 
+A lesão ocorreu quando o passageiro foi arremessado e 
+retornou ao assento. Após avaliação por comissário, 
+identificou-se pequena fissura superficial na região inguinal e 
+perineal, sem necessidade de intervenção médica.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+13 de 33 
+Assento Lesões Reportadas 
+Observações 
+26G 
+Contusão na cabeça 
+O passageiro impactou a cabeça contra o teto, provocando o 
+desencaixe parcial do painel superior, o qual, segundo ele, 
+funcionou 
+como 
+amortecimento. 
+Não 
+houve 
+lesões 
+significativas relatadas. 
+28D 
+Contusão na cabeça 
+O passageiro bateu a cabeça durante o evento e recebeu gelo 
+e medicação para enjoo e tontura. 
+Tabela 3 – Passageiros lesionados, lesões reportadas logo após o evento e observações 
+adicionais. 
+Com relação ao passageiro de maior gravidade, constatou-se na entrevista pós-
+acidente que ele havia afivelado o cinto de segurança no início do voo, mas o retirou durante 
+o almoço. Após terminar a refeição, não o afivelou novamente e colocou fones de ouvido 
+para assistir a um filme, motivo pelo qual não percebeu o anúncio emitido pela tripulação 
+para que os passageiros permanecessem em seus assentos com os cintos afivelados. 
+Durante a turbulência, o passageiro foi projetado para cima, colidiu com o braço da 
+própria poltrona, caiu no corredor e lesionou o punho. Os demais passageiros lesionados 
+encontravam-se dormindo ou utilizando fones de ouvido, circunstâncias que impediram que 
+percebessem o aviso luminoso e sonoro para afivelar os cintos. 
+Cerca de um minuto após o término da turbulência, o aviso luminoso de cintos foi 
+desligado. Com a aeronave estabilizada, os comissários de bordo solicitaram auxílio médico 
+entre os passageiros, sendo prestado atendimento pelo médico ortopedista presente a 
+bordo, o qual realizou imobilização provisória. 
+O voo prosseguiu normalmente até o destino final, onde foi providenciado o 
+encaminhamento do passageiro com lesões mais graves para avaliação e tratamento em 
+unidade hospitalar.  
+De acordo com o laudo médico emitido pelo hospital, no mesmo dia da ocorrência, o 
+paciente apresentava quadro traumático com lesões na coluna lombar e no membro 
+superior. Foram identificadas fratura de punho e fratura por compressão da vértebra lombar 
+L2, caracterizada pelo colapso parcial do corpo vertebral, além de dor intensa na região 
+lombar associada às lesões descritas. As condições observadas eram compatíveis com 
+lesões ortopédicas de relevância, exigindo imobilização adequada e manejo analgésico 
+direcionado. 
+A entrevista realizada com os tripulantes, após a ocorrência, indicou baixo risco de 
+fadiga no momento do evento, sem indícios de privação de sono. 
+1.13.2. Informações ergonômicas. 
+Nada a relatar. 
+1.13.3. Aspectos Psicológicos. 
+Não houve evidência de que questões de ordem psicológica tenham afetado o 
+desempenho dos tripulantes. 
+1.14. Informações acerca de fogo. 
+Não houve fogo. 
+1.15. Informações acerca de sobrevivência e/ou de abandono da aeronave. 
+Nada a relatar.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+14 de 33 
+ 
+1.16. Exames, testes e pesquisas. 
+No dia posterior ao evento, os componentes do sistema de radar meteorológico 
+localizados tanto na cabine de comando quanto na seção do nariz foram submetidos a 
+testes em solo, não sendo observada qualquer discrepância em seu funcionamento. 
+1.17. Informações organizacionais e de gerenciamento. 
+Nada a relatar. 
+1.18. Informações operacionais. 
+Tratava-se de um voo conduzido sob os requisitos do Regulamento Brasileiro da 
+Aviação Civil (RBAC) n° 121, Emenda n° 14 – Operações de transporte aéreo público com 
+aviões com configuração máxima certificada superior a 19 assentos ou capacidade máxima 
+de carga paga acima de 3.400 kg, entre SBKP e KMCO, com 14 tripulantes e 197 
+passageiros a bordo. 
+A análise operacional de todo o voo, desde o acionamento até o corte dos motores, 
+não identificou descumprimento, por parte dos tripulantes técnicos, de procedimentos da 
+empresa ou do fabricante, tampouco dos requisitos da Agência Nacional de Aviação Civil 
+(ANAC) e do Departamento de Controle do Espaço Aéreo (DECEA). 
+A aeronave encontrava-se dentro dos limites de peso e balanceamento e não foram 
+identificadas condições técnicas preexistentes que pudessem ter contribuído para o evento. 
+Conforme as evidências apuradas, todos os procedimentos operacionais foram 
+executados em conformidade com o estabelecido. Desde o briefing de segurança pré-voo 
+até os anúncios realizados em voo, a tripulação de cabine enfatizou sistematicamente a 
+importância de manter os cintos de segurança afivelados enquanto os passageiros 
+permanecessem sentados. 
+Segundo a tripulação técnica, o radar meteorológico operava normalmente, 
+apresentando de maneira fidedigna as formações circunvizinhas em condições de voo 
+visual. Os testes de funcionamento realizados no equipamento confirmaram desempenho 
+adequado. 
+De acordo com os dados obtidos a partir do FDR, no momento da ocorrência, o radar 
+estava configurado no modo WX/T, destinado à detecção de cortante de vento e 
+turbulência, e o alcance e a inclinação da antena estavam ajustados conforme os 
+parâmetros estabelecidos pela empresa e pelo fabricante. 
+Na etapa em que ocorreu o encontro com a turbulência, o PIC atuava como Pilot Flying 
+(PF – piloto que opera) e o SIC como Pilot Monitoring (PM – piloto que monitora). 
+Durante a fase de cruzeiro no FL380, dentro da FIR Amazônica, após cerca de 2 horas 
+e 45 minutos de voo, a aeronave encontrou formações meteorológicas pesadas, compostas 
+por nuvens Cumulonimbus e Cumulus Congestus, representadas no radar de bordo pela 
+cor magenta. 
+Em razão disso, os pilotos estabilizaram a aeronave na velocidade recomendada para 
+penetração em turbulência (Mach 0,80) e coordenaram com o Area Control Center (ACC – 
+centro de controle de área) Amazônico um desvio lateral à direita. O desvio teve início sobre 
+a aerovia UM417, a 215 NM da vertical da cidade de Manaus, AM, e atingiu separação 
+máxima de 10 NM da trajetória inicial (Figura 4).
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+15 de 33 
+ 
+Figura 4 – Trajetória da aeronave registrada pelo FDR. Em destaque, o ponto em que 
+ocorreu a aceleração vertical máxima (G máximo). 
+Fonte: FDR/Google Earth. 
+De acordo com as entrevistas realizadas pela Comissão de Investigação SIPAER, no 
+retorno ao perfil da aerovia, os pilotos identificaram que a aeronave atravessaria uma área 
+com possível atividade convectiva – indicada pelas cores verde e amarela no radar – e 
+acionaram o aviso luminoso "Apertem os Cintos". 
+Na sequência, a tripulação de cabine alertou os passageiros, por meio do PA1, para 
+retornarem aos assentos e afivelarem os cintos em razão da proximidade de uma área de 
+instabilidade atmosférica. Cerca de 40 segundos depois, a aeronave ingressou 
+abruptamente em uma região de turbulência severa e de curta duração, registrando picos 
+de aceleração vertical de +1,78 G e -0,35 G. 
+A trajetória da aeronave, apresentada na Figura 5, sobreposta à imagem de satélite 
+disponibilizada pela Rede de Meteorologia do Comando da Aeronáutica (REDEMET), 
+mostrou-se compatível com os procedimentos operacionais previstos. 
+                                                          
+1 O termo Passenger Address (frequentemente abreviado como PA) refere-se ao sistema de comunicação a bordo usado 
+pela tripulação para fazer anúncios aos passageiros. Esse sistema permite que pilotos e comissários se comuniquem 
+com os passageiros, fornecendo informações importantes, como instruções de segurança, atualizações sobre o voo, 
+condições meteorológicas e avisos de turbulência. O PA é parte crucial do equipamento de comunicação de uma 
+aeronave, garantindo que todos os passageiros recebam mensagens claras e oportunas diretamente da tripulação.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+16 de 33 
+ 
+Figura 5 – Trajetória da aeronave registrada pelo FDR sobreposta à imagem satélite do 
+local da ocorrência. Em destaque, o ponto em que ocorreu a aceleração vertical máxima. 
+Fonte: FDR/REDEMET. 
+Na sequência dos eventos relacionados ao encontro com a turbulência, dois segundos 
+após o pico de fator de carga, o Auto Pilot (AP – piloto automático) desacoplou, sendo 
+registrada a indicação "AP OFF Involuntary", caracterizando desligamento involuntário do 
+sistema. O desligamento do AP indicou que as perturbações atmosféricas ultrapassaram 
+os limites operacionais do sistema automático, resultando em sua desconexão como 
+medida de proteção prevista no projeto da aeronave. 
+O AP permaneceu desligado por aproximadamente 45 segundos, sendo reengajado 
+pelo PF logo após a passagem pela fase mais crítica da turbulência. Nesse período, houve 
+intensa variação da aceleração vertical (Figura 6). 
+ 
+Figura 6 – Perfil da aceleração vertical (G) e estado do piloto automático durante o encontro com turbulência 
+em voo de cruzeiro. 
+Fonte: FDR. 
+De acordo com o FDR, a turbulência teve duração aproximada de 55 segundos, com 
+pico concentrado em um período de aproximadamente seis segundos.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+17 de 33 
+ 
+Figura 7 – Dinâmica de variação da aceleração vertical (G) durante o encontro com a 
+turbulência. 
+Fonte: FDR. 
+A dinâmica detalhada da variação da aceleração vertical durante o encontro com a 
+turbulência, apresentada na Figura 7, permitiu identificar três fases distintas do evento. 
+No período inicial, a aceleração vertical manteve-se predominantemente próxima ao 
+valor nominal de 1 G, com oscilações moderadas, em geral compreendidas entre 0,8 G e 
+1,2 G. As variações observadas apresentaram caráter irregular e de pequena amplitude, 
+compatíveis com a atuação de turbulência leve a moderada. Não foram identificados picos 
+abruptos ou tendências progressivas de incremento do fator de carga, indicando que a 
+aeronave permaneceu relativamente estável, sem evidências de manobras intencionais em 
+arfagem ou de esforço estrutural significativo. 
+Na sequência, observou-se acentuada intensificação das oscilações da aceleração 
+vertical, caracterizada por rápidas variações de grande amplitude. Destaca-se a ocorrência 
+de um pico positivo máximo próximo a +1,78 G, seguido, em curto intervalo de tempo, por 
+uma redução abrupta para valores significativamente inferiores a 1 G, quando foi atingido 
+o pico negativo máximo de -0,35 G. Tal sequência evidenciou a atuação de correntes 
+verticais severas, com alternância rápida entre ascendências intensas e descendências 
+pronunciadas, típicas de turbulência forte a severa. O padrão temporal indicou variação 
+atmosférica abrupta, condição particularmente crítica para ocupantes não adequadamente 
+contidos. 
+Após o período crítico, a aceleração vertical retornou gradualmente a valores mais 
+próximos de 1 G, embora ainda se observassem oscilações irregulares de menor 
+magnitude. As variações permaneceram superiores às registradas na fase inicial, indicando 
+a continuidade de um ambiente atmosférico instável, porém sem a repetição de picos 
+extremos de carga vertical. Esse comportamento sugeriu a saída da aeronave do núcleo 
+mais intenso da turbulência, com progressiva atenuação das correntes verticais severas. 
+Adicionalmente, a Figura 8 apresenta três gráficos que evidenciaram a evolução 
+temporal de outros três parâmetros aerodinâmicos durante a penetração da aeronave na 
+zona de turbulência, comprovando os efeitos de um ambiente atmosférico instável sobre o 
+voo.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+18 de 33 
+ 
+Figura 8 – Evolução temporal dos parâmetros de voo durante a turbulência. 
+Fonte: FDR. 
+O primeiro gráfico mostra variações significativas da componente de vento de proa, 
+com oscilações rápidas e mudanças abruptas de intensidade, observando-se reduções 
+acentuadas 
+seguidas 
+de 
+incrementos 
+súbitos, 
+com 
+picos 
+que 
+variaram 
+de, 
+aproximadamente, 11 kt para valores superiores a 30 kt em curtos intervalos de tempo. Tal 
+comportamento é compatível com a presença de gradientes de vento associados a células 
+turbulentas, resultando em variações instantâneas da energia aerodinâmica disponível e 
+impactando diretamente a sustentação e a velocidade indicada da aeronave. 
+O segundo gráfico apresenta variações relevantes da componente de vento de través, 
+com alternância de sinal e magnitude entre valores negativos e positivos, atingindo picos 
+elevados. Destaca-se, ao final do evento, uma mudança abrupta dessa componente, com 
+incremento de cerca de 2 kt para valores superiores a 25 kt em curto intervalo de tempo, 
+indicando variação rápida da direção do vento e exigindo correções laterais contínuas, com 
+impacto direto na estabilidade lateral e direcional da aeronave. 
+O terceiro gráfico indica oscilações extremas da razão vertical, caracterizadas por 
+transições rápidas entre intensas ascendências e descendências, com valores de subida 
+próximos a 10.000 ft/min e descidas da ordem de 5.000 ft/min em intervalos de tempo 
+reduzidos. Esse comportamento é indicativo da atuação de correntes verticais severas 
+associadas à turbulência intensa, as quais, momentaneamente, podem ter excedido a 
+capacidade de resposta dos sistemas de controle de voo, resultando em variações súbitas 
+da trajetória vertical. 
+De maneira integrada, os parâmetros estudados indicaram que a aeronave foi 
+submetida a um ambiente de forte turbulência, com impactos simultâneos na estabilidade 
+longitudinal, lateral e vertical. Tais efeitos implicaram aumento significativo das cargas 
+estruturais, degradação temporária da qualidade de voo, elevação da carga de trabalho da 
+tripulação e potencial risco aos ocupantes não adequadamente protegidos. 
+No momento da turbulência, o serviço de bordo já havia sido encerrado e não havia 
+passageiros ou tripulantes posicionados nos corredores, galleys ou banheiros. Os 
+tripulantes técnicos e de cabine estavam com cintos afivelados e não sofreram lesões. 
+1.19. Informações adicionais. 
+Em 2021, o National Transportation Safety Board (NTSB) divulgou um amplo estudo 
+denominado Safety Research Report: Preventing Turbulence-Related Injuries in Air Carrier
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+19 de 33 
+Operations Conducted Under Title 14 CFR Part 121, que evidenciou que os acidentes 
+relacionados à turbulência constituíram o tipo de ocorrência mais frequente envolvendo 
+empresas de transporte aéreo regular nos Estados Unidos. Segundo a pesquisa, entre 2009 
+e 2018, o NTSB identificou que esses eventos representaram mais de um terço das 
+ocorrências registradas nesse segmento, resultando majoritariamente em lesões graves 
+aos ocupantes. 
+No período analisado, o NTSB determinou as causas prováveis dos diversos eventos 
+associados à turbulência e emitiu recomendações voltadas ao aprimoramento da previsão, 
+disseminação e utilização operacional de informações meteorológicas, bem como à 
+melhoria das práticas de gerenciamento do tráfego aéreo. 
+De acordo com o estudo, embora a taxa geral de acidentes em operações de 
+transporte aéreo regular tenha apresentado tendência decrescente, a turbulência 
+permaneceu como uma das principais causas de eventos com lesões a bordo, sobretudo 
+entre tripulantes de cabine. 
+O estudo analisou 111 acidentes relacionados à turbulência registrados no NTSB e 
+concluiu que o uso do cinto de segurança foi fator crítico para a prevenção de lesões graves. 
+Entre os 123 ocupantes gravemente lesionados nos acidentes, apenas um passageiro 
+estava utilizando o cinto no momento do evento de turbulência. A Figura 9 mostra que 
+83,5% dos comissários de bordo não faziam uso do cinto de segurança quando sofreram 
+lesões. O NTSB concluiu que o uso contínuo do cinto reduz de maneira significativa o risco 
+de lesões graves para todos os ocupantes envolvidos em eventos de turbulência. 
+ 
+Figura 9 – Uso do cinto de segurança por pessoas gravemente feridas em acidentes 
+relacionados à turbulência em operações de transporte aéreo regular. 
+Fonte: NTSB. 
+Nos últimos 15 anos, foram identificados na base de dados do CENIPA três acidentes, 
+dois incidentes graves e 16 incidentes aeronáuticos causados por turbulência entre os 
+operadores do RBAC 121. 
+No que se refere à temática turbulência, o Brazilian Commercial Aviation Safety Team 
+(BCAST – grupo brasileiro de segurança operacional da aviação comercial) publicou, em 
+junho de 2024, o Boletim nº 02/2024, com o propósito de disseminar orientações de 
+segurança operacional voltadas à prevenção de acidentes e incidentes graves associados 
+a esse tipo de ocorrência, direcionadas a empresas aéreas, despachantes operacionais de 
+voo, pilotos e tripulações de cabine.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+20 de 33 
+O documento fundamentou-se em dados, regulamentações e ferramentas 
+internacionais de segurança operacional para conscientizar o público-alvo sobre a 
+relevância do tema, demonstrando que a turbulência permanece como uma das causas 
+mais frequentes de eventos com lesões a bordo, com impacto particularmente acentuado 
+sobre os tripulantes de cabine. 
+Nesse contexto, o boletim apresentou medidas operacionais, meteorológicas, 
+tecnológicas e de treinamento que as empresas aéreas brasileiras poderiam adotar para 
+reduzir o risco de encontros com turbulência, incluindo o aprimoramento do planejamento 
+meteorológico, o fortalecimento das políticas de despacho, o uso de tecnologias de 
+detecção, a qualificação das tripulações e ajustes na política de uso dos cintos. 
+O boletim reforçou ainda a necessidade de integração entre os setores operacionais, 
+enfatizando a importância da comunicação eficiente entre aeronave, Centro de Controle 
+Operacional (CCO), despachantes e equipes de Flight Operations Quality Assurance 
+(FOQA – garantia de qualidade operacional de voo), com destaque para o uso de painéis 
+de monitoramento de turbulência que permitissem o acompanhamento contínuo das 
+condições de risco. 
+As recomendações apresentadas foram respaldadas por normas e documentos 
+técnicos publicados pela ICAO, FAA, NTSB e CENIPA, consolidando a fundamentação 
+técnica do documento. 
+1.19.1. Princípio de funcionamento do radar. 
+O radar meteorológico de bordo é um sistema ativo de sensoriamento remoto que 
+opera mediante a emissão de pulsos de ondas eletromagnéticas, normalmente na banda 
+X, e a análise da energia refletida (eco) por hidrometeoros presentes na atmosfera. Sua 
+finalidade operacional é detectar áreas de precipitação e, de forma indireta, identificar 
+regiões potencialmente associadas à turbulência convectiva, subsidiando a tomada de 
+decisão dos pilotos quanto ao desvio de fenômenos meteorológicos adversos. 
+O princípio físico fundamental do radar meteorológico relaciona-se à refletividade das 
+partículas atmosféricas, que varia conforme a natureza, o tamanho e o estado físico dessas 
+partículas. Moléculas de água em estado líquido apresentam elevada capacidade de refletir 
+os pulsos de radar, enquanto partículas sólidas, como cristais de gelo e neve seca, 
+possuem refletividade significativamente menor. Desse modo, o radar é intrinsecamente 
+otimizado para a detecção de chuva, não sendo um sensor direto de turbulência, mas sim 
+de precipitação associada a estruturas convectivas que frequentemente produzem 
+turbulência severa (Figura 10). 
+ 
+Figura 10 – Refletividade dos diferentes tipos de precipitação. 
+Fonte: Airbus.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+21 de 33 
+Em tempestades convectivas, a refletividade não é distribuída de maneira homogênea 
+ao longo de sua estrutura vertical. A porção inferior da célula, situada abaixo do nível de 
+congelamento, contém predominantemente chuva intensa e constitui a região de maior 
+refletividade, retornando uma parcela significativa da energia emitida pelo radar. 
+Imediatamente acima, na camada intermediária compreendida entre o nível de 
+congelamento e a altitude correspondente a aproximadamente -40°C, coexistem cristais de 
+gelo e água super-resfriada. Nessa região, a água líquida contribui para a reflexão parcial 
+do pulso, enquanto os cristais de gelo tendem a absorver ou dispersar a energia, resultando 
+em refletividade intermediária. 
+A parte superior da tempestade, acima da isoterma de -40°C, é composta 
+essencialmente por cristais de gelo. Por apresentar baixa refletividade, essa região pode 
+não ser detectada pelo radar meteorológico, embora seja frequentemente visível a olho nu 
+através do para-brisa da aeronave.  
+Acima dessa camada, em tempestades em desenvolvimento, pode formar-se o 
+denominado domo de turbulência, caracterizado por correntes ascendentes extremamente 
+intensas e turbulência muito severa que pode se estender por vários milhares de pés acima 
+do topo visível e permanecer completamente invisível ao radar em razão da ausência de 
+água líquida. 
+O limite vertical máximo detectável pelo radar meteorológico é conhecido como topo 
+de radar, ou topo molhado, e corresponde à altitude mais elevada da tempestade onde 
+ainda existe quantidade suficiente de água líquida ou super-resfriada para produzir ecos 
+detectáveis. Esse topo separa a parte intermediária da parte superior da célula convectiva. 
+Acima dele, apesar da continuidade do desenvolvimento vertical da nuvem, a refletividade 
+torna-se insuficiente para retorno significativo do pulso de radar (Figura 11). 
+ 
+Figura 11 – Estrutura da célula convectiva (CB) e suas respectivas refletividades. 
+Fonte: Airbus. 
+Determinados fenômenos podem ainda produzir efeitos de atenuação e 
+mascaramento. O granizo molhado, por exemplo, apresenta refletividade superior à da 
+chuva intensa em razão do grande tamanho das partículas combinado com a presença de 
+água líquida em sua superfície. Nesses casos, o pulso de radar pode ser fortemente 
+refletido ou atenuado, impedindo sua penetração na célula, de modo que estruturas 
+meteorológicas localizadas atrás dessa região tornam-se ocultas na apresentação do radar. 
+Fenômeno semelhante ocorre na chamada camada de derretimento, nas proximidades do 
+nível de congelamento, onde cristais de gelo parcialmente derretidos passam a ser 
+recobertos por água, aumentando artificialmente a refletividade.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+22 de 33 
+Assim, a interpretação adequada das imagens do radar meteorológico exige o 
+entendimento de que a intensidade dos ecos está diretamente relacionada à presença de 
+água líquida e não necessariamente à extensão vertical total da tempestade ou à 
+severidade da turbulência associada. O conhecimento das limitações do sistema, aliado à 
+correta seleção de parâmetros operacionais como ângulo de elevação da antena e alcance, 
+é essencial para que a tripulação avalie corretamente o risco meteorológico e adote 
+estratégias eficazes de desvio, contribuindo para a manutenção da segurança operacional. 
+1.19.2. Diferenças entre as imagens de satélite e do radar de bordo. 
+As imagens meteorológicas obtidas por satélites e aquelas geradas pelo radar 
+meteorológico de bordo diferenciam-se fundamentalmente quanto ao método de 
+sensoriamento e ao plano de observação das formações atmosféricas, o que condiciona o 
+tipo de informação disponível e o modo como os fenômenos meteorológicos são 
+interpretados no contexto operacional. 
+Os sistemas de observação por satélite realizam a análise da atmosfera a partir de 
+uma perspectiva vertical descendente, isto é, observam as nuvens de cima para baixo. Os 
+sensores embarcados nos satélites registram a radiação emitida ou refletida pelos topos 
+das nuvens, permitindo estimar parâmetros como a temperatura do topo, a altitude 
+aproximada, a extensão horizontal e o grau de organização dos sistemas meteorológicos.  
+Em razão dessa característica, as imagens de satélite são particularmente eficazes 
+para identificar áreas de convecção ativa, avaliar o estágio de desenvolvimento das 
+tempestades e acompanhar sistemas de grande escala. Entretanto, esse tipo de imagem 
+não representa de forma direta a estrutura interna das nuvens, tampouco fornece indicação 
+precisa da intensidade da precipitação ou da distribuição vertical dos hidrometeoros nos 
+níveis mais baixos da atmosfera. 
+Por sua vez, o radar meteorológico de bordo opera por meio da emissão de pulsos 
+eletromagnéticos à frente da aeronave, realizando uma varredura volumétrica no plano 
+horizontal e oblíquo, conforme o ajuste de tilt selecionado. 
+Os ecos retornados resultam da reflexão desses pulsos por partículas 
+hidrometeorológicas, como chuva, granizo e água super-resfriada, fornecendo uma 
+representação da intensidade e da distribuição da precipitação no interior das formações 
+meteorológicas. Essa característica permite à tripulação analisar a estrutura interna das 
+células convectivas, identificar núcleos de alta refletividade, gradientes significativos e 
+possíveis áreas associadas à turbulência severa, constituindo uma ferramenta essencial 
+para a tomada de decisão tática durante o voo.  
+Em contrapartida, o radar de bordo apresenta limitações inerentes ao seu princípio de 
+funcionamento, como a baixa detecção de nuvens com pouca ou nenhuma precipitação, a 
+atenuação do sinal em áreas de chuva intensa, o sombreamento de regiões situadas atrás 
+de núcleos altamente refletivos e a dependência da correta seleção dos parâmetros 
+operacionais. 
+Desse modo, enquanto as imagens de satélite fornecem uma visão ampla, estratégica 
+e predominantemente superior das formações meteorológicas, o radar meteorológico de 
+bordo oferece uma perspectiva frontal e detalhada da estrutura interna dos sistemas ao 
+longo da rota da aeronave. 
+Essas visões são complementares e, quando analisadas de maneira integrada, 
+contribuem para o aumento da consciência situacional dos pilotos e para a mitigação dos 
+riscos associados a condições meteorológicas adversas, em consonância com os princípios 
+da segurança operacional.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+23 de 33 
+1.19.3. Procedimentos operacionais estabelecidos pela empresa de transporte aéreo 
+regular. 
+O Capítulo 2 – Procedimentos Operacionais, seções Cinto de Segurança e 
+Turbulência, do Manual de Comissários de Voo (MCMSV) trazia as seguintes informações: 
+2.23. CINTO DE SEGURANÇA 
+[Ref.: IOSA] 
+Durante o táxi, a decolagem e o pouso, ou quando determinado pelo Comandante, 
+os Comissários deverão permanecer em seus postos de trabalho, com os cintos de 
+segurança e cintos de ombro ajustados, exceto quando exercendo tarefas 
+relacionadas com a segurança do avião e de seus ocupantes. 
+Quando ocupando um assento na Cabine de Comando, o Comissário deve utilizar 
+os cintos de ombro (Shoulder Harness), os quais deverão ser ajustados: 
+• Antes do início do pushback e mantidos até a altitude de transição (ou 10.000 pés, 
+o que ocorrer primeiro) 
+• Antes do início da descida, e mantidos até o estacionamento da aeronave 
+• Durante turbulência moderada a severa 
+Os Clientes receberão, antes da decolagem, instruções sobre o uso dos cintos de 
+segurança, conforme consta no Manual de Anúncios de Bordo. Clientes com 
+crianças de colo serão orientados a colocar o cinto de segurança em si e a segurar 
+a criança de colo da melhor maneira possível. Clientes que necessitem de uma 
+extensão de cinto deverão receber um cinto extensor e serão orientados a como 
+utilizá-lo. O uso do cinto extensor é proibido em assentos de saída de emergência, 
+pois sua extensão total, somada ao comprimento do cinto do assento, pode 
+atrapalhar uma evacuação por esta saída. Caso o Cliente sentado neste assento 
+solicite o cinto extensor, o Comissário deverá informá-lo sobre essa restrição. 
+Deverá providenciar outro assento para acomodá-lo, fornecendo a ele o cinto 
+extensor necessário para manter sua segurança durante todo o voo. 
+Os avisos de “Atar Cintos” serão acesos antes do início do movimento da aeronave 
+na superfície e permanecerão acesos durante cada decolagem e cada pouso e a 
+qualquer tempo quando considerado necessário pelo Comandante. 
+Imediatamente antes ou após ser apagado o aviso de “Atar Cintos”, os Clientes 
+devem ser avisados de que, enquanto sentados, mesmo com o aviso apagado, 
+todos devem conservar os cintos de segurança afivelados. 
+Após ligar o aviso de Sterile Cockpit ou No Device, o Comissário efetuará o anúncio 
+restringindo o uso de equipamentos eletrônicos e desligando as tomadas (se 
+aplicável), sendo aceitável que efetuem rápidas tarefas, tais como execução ou 
+término do Serviço de Bordo, otimizar a preparação da cabine para pouso ou 
+decolagem e outras atividades necessárias durante o voo. Após o aviso de atar 
+cintos ser ligado, caso algum Cliente não o obedeça, o Comandante deverá ser 
+avisado. 
+A qualquer tempo, o Comandante poderá ligar o aviso de Atar Cintos quando existir 
+previsão de turbulência, sempre em ação coordenada com o COL. 
+Se a previsão de turbulência for de tal intensidade que exista risco de danos físicos 
+às pessoas de bordo, o aviso de Atar Cintos poderá ser acompanhado de um 
+anúncio por parte do Comandante pelo sistema de P.A. 
+Com o aviso de “Atar Cintos” ligado, todos os Tripulantes e todos os Clientes 
+deverão permanecer sentados com seus cintos de segurança afivelados. O Serviço 
+de Bordo e qualquer outra atividade não relacionada com a segurança dos 
+ocupantes da aeronave serão interrompidos até que o Comandante apague o aviso. 
+Por este motivo, e para que o aviso luminoso tenha credibilidade, os Comandantes 
+deverão evitar o acendimento do sinal desnecessariamente. 
+Para o caso de turbulência moderada ou severa encontrada inadvertidamente (CAT, 
+por exemplo), a Tripulação de cabine deverá adotar medidas emergenciais, tais
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+24 de 33 
+como sentar-se nos assentos de Clientes mais próximos, visando sempre à 
+preservação de sua integridade. 
+2.23.2. Cheque de Cabine em Cruzeiro com Previsão de Turbulência 
+Quando for possível e aplicável prever que a aeronave atravessará uma área de 
+turbulência moderada ou severa e quanto tempo é estimado para ligar o sinal de 
+atar cintos, o Comandante informará ao Comissário Líder. 
+O COL (Comissário Líder) realizará o anúncio previsto, caso o Comandante não 
+tenha feito algum speech com essas informações. 
+Os Comissários verificarão se os ocupantes da aeronave atenderam às instruções 
+de atar cintos. 
+Assim que o sinal de atar cintos for ligado, os Comissários retornarão aos assentos 
+e seguirão também a instrução de afivelar cintos. 
+NOTA 
+Esse procedimento somente é aplicado em casos de possibilidade de previsão de 
+turbulência moderada ou severa. 
+... 
+2.42. TURBULÊNCIA 
+[Ref.: IOSA] 
+Turbulência é o movimento de ar que altera altitude e atitude da aeronave em voo. 
+Essas mudanças podem ser leves, quase imperceptíveis. Entretanto, uma 
+turbulência pode ser severa e causar danos físicos aos ocupantes e à aeronave. 
+Fatores como massas e frentes de ar frio ou quente, pressão atmosférica, certos 
+tipos de nuvens, correntes de jato (ventos em grande altitude), movimento do ar 
+próximo a montanhas ou edificações ou tempestades produzem turbulência. Quanto 
+à intensidade, a turbulência pode ser classificada em: 
+• Leve 
+• Moderada 
+• Severa 
+• Extrema 
+A turbulência leve ainda permite a continuação de atividades como o serviço de 
+bordo. Há movimentos leves na aeronave e não há riscos consideráveis aos 
+ocupantes. 
+Turbulências moderada e severa apresentam graus de mudança em atitude ou 
+altitude na aeronave. Na moderada, há desconforto, será muito difícil caminhar e há 
+pressão na região do corpo com o cinto afivelado. Enquanto que, na turbulência 
+severa, caminhar é praticamente impossível e pessoas e objetos soltos são 
+arremessados. 
+Rara, porém real, na turbulência extrema a aeronave é violentamente sacudida e é 
+praticamente impossível controlá-la. Pode causar danos estruturais. 
+Intensidades moderada ou severa impedem a execução do serviço de bordo e 
+atividades rotineiras. Apresentam-se como um risco considerável de lesões aos 
+ocupantes da aeronave. Para evitar tais lesões, a política de atar cintos da 
+companhia deve ser obedecida. Lembre-se de atar cintos sempre que: 
+• O sinal estiver aceso 
+• Houver turbulência moderada ou severa (assim como extrema) 
+• Estiver sentado 
+Sempre que houver a previsão de turbulência, a Tripulação Técnica entrará em 
+contato com os Comissários e poderá fornecer informações quanto à intensidade, 
+tempo de duração e cuidados adicionais. Anúncios de bordo com relação à 
+turbulência devem ser efetuados para aumentar a segurança de todos.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+25 de 33 
+Há um tipo de turbulência que não é previsível e que merece atenção. A turbulência 
+de céu claro, CAT (Clear Air Turbulence), não é detectável pelo radar meteorológico 
+da aeronave e pode surgir em diferentes altitudes e apresentar intensidades de leve 
+a extrema. Para evitar danos nesse tipo de turbulência: 
+• Esteja sempre preparado 
+• Mantenha compartimentos da galley e cabine de Clientes fechados 
+• Mantenha cintos de segurança afivelados sempre que sentado 
+• Tenha atenção com Clientes sem cintos 
+• Evite objetos soltos na cabine de Clientes e galley 
+• Tenha atenção especial a menores desacompanhados para que afivelem seus 
+cintos 
+O cumprimento da política de atar cintos é uma campanha constante. Como um 
+aspecto de segurança, é um bom hábito que deve ser praticado. Os Comissários 
+deverão verificar as condições dos Clientes e da cabine tão logo seja ultrapassada 
+a zona de turbulência e o aviso de atar cintos seja apagado. Primeiros Socorros 
+poderão ser requeridos em função da intensidade da turbulência e da não utilização 
+do cinto de segurança. 
+ 
+Algoritmo 2-1 - Algoritmo - Turbulência 
+Nesse evento, há duas dimensões a serem consideradas pelos Comissários: o sinal 
+de informação “Atar Cintos” e a percepção dos Comissários quanto à intensidade: 
+leve, moderada ou severa. 
+Em casos de atar cintos ligado e percepção de intensidade leve, estabeleça 
+comunicação com a Cabine de Comando. Um Cliente com deficiência ou 
+necessidade especial pode realmente necessitar ir ao lavatório. É preciso 
+comunicação aberta para que o Comissário possa avaliar com claro discernimento 
+como oferecer segurança para si e para os ocupantes da aeronave. Lembre-se de 
+que, nesse cenário, você não é um repressor. Seu objetivo é a segurança de todos, 
+inclusive a sua. O Código Brasileiro de Aeronáutica e a Lei do Aeronauta preveem 
+que o Comissário seja responsável pela segurança dos Clientes. Não há como 
+transferir responsabilidade. Não há nada do tipo “É por sua responsabilidade 
+levantar em turbulência”. Na dúvida, estabeleça comunicação para tomar a melhor 
+decisão. 
+O Capítulo 2 - Procedimentos Operacionais, Seções Rotinas e Conceitos 
+Operacionais Básicos e Operação em Condição de Turbulência, do Manual Geral de 
+Operações (MGO) trazia as seguintes informações: 
+B. ROTINAS E CONCEITOS OPERACIONAIS BÁSICOS 
+Aviso de “Atar Cintos” - devem ser acesos antes do início do movimento da 
+aeronave na superfície, devem permanecer acesos durante cada decolagem e cada 
+pouso e a qualquer tempo quando considerado necessário pelo Comandante.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+26 de 33 
+Na partida - o aviso de “Atar Cintos” será ligado antes do início do “briefing” de 
+decolagem, na fase final do embarque dos Clientes, e será desligado ao passar por 
+FL 100 / 10.000 ft na subida (ou ao nivelar, se o FL de cruzeiro for abaixo de FL 100 
+/ 10.000 ft). 
+*A critério do Comandante, em etapas curtas, visando o cumprimento do serviço de 
+bordo, o aviso de “Atar Cintos” poderá ser desligado quando acima da altitude de 
+transição. 
+Imediatamente antes ou após o apagamento do aviso de “Atar Cintos”, os Clientes 
+devem ser avisados de que, enquanto sentados, mesmo com o aviso apagado, 
+todos devem conservar os cintos de segurança colocados e ajustados. 
+Na chegada - o aviso de “Atar Cintos” será ligado ao passar pelo Nível de Transição 
+na descida e desligado após o corte dos motores. 
+A qualquer tempo - o Comandante poderá ligar o aviso de Atar Cintos quando existir 
+previsão de turbulência, sempre em ação coordenada com o Comissário Líder. 
+Sempre que a previsão de turbulência for de tal intensidade que exista risco de 
+danos físicos às pessoas a bordo, o aviso de Atar Cintos deverá ser acompanhado 
+de um anúncio por parte do Comandante pelo sistema de P.A.: 
+- “Tripulação, favor permanecer em seus assentos com cintos afivelados”. 
+Com o aviso de “Atar Cintos” ligado, todos os Tripulantes e todos os Clientes 
+deverão permanecer sentados com seus cintos de segurança afivelados. O Serviço 
+de Bordo e qualquer outra atividade não relacionada com a segurança dos 
+ocupantes da aeronave serão interrompidos até que o Comandante apague o aviso. 
+Por este motivo, e para que o aviso luminoso tenha credibilidade, os Comandantes 
+deverão evitar o acendimento do mesmo desnecessariamente. 
+Sempre que for possível prever que a aeronave atravessará uma área de 
+turbulência moderada ou severa, o Comandante deve informar o estimado para esta 
+condição ao Comissário Líder (COL), que, por sua vez, realizará o anúncio aos 
+Clientes. Os Comissários verificarão se os Clientes atenderam às instruções de atar 
+cintos. Assim que o sinal de atar cintos for ligado, os Comissários retornarão aos 
+seus assentos e seguirão também a instrução de afivelar cintos. 
+Para o caso de turbulência moderada ou severa encontrada inadvertidamente (CAT, 
+por exemplo), a Tripulação de cabine deverá adotar medidas emergenciais, tais 
+como sentar-se nos assentos de Clientes mais próximos, visando sempre à 
+preservação de sua integridade. 
+... 
+C.4. OPERAÇÃO EM CONDIÇÃO DE TURBULÊNCIA 
+[Ref.: FLT 3.11.40] 
+A política da Azul para utilização dos cintos de segurança está definida no Capítulo 
+6. 
+Definimos turbulência em quatro níveis e quatro tipos, os quais são: 
+• Níveis de turbulência: 
+A. Leve: condições menos graves que a turbulência moderada. Mudanças nas 
+leituras do acelerômetro menores que 0,5 g no centro de gravidade da aeronave. 
+Leve desconforto; 
+B. Moderada: condições nas quais mudanças moderadas na atitude da aeronave 
+e/ou altitude podem ocorrer, mas ela permanece em controle positivo todo o tempo. 
+Geralmente pequena variação na velocidade do ar. Mudanças nas leituras do 
+acelerômetro de 0,5 g até 1,0 g no centro de gravidade da aeronave. Dificuldade 
+para caminhar. Os ocupantes percebem a pressão dos cintos de segurança. Os 
+objetos soltos se deslocam; 
+C. Severa: condições nas quais mudanças bruscas na atitude ou altitude da 
+aeronave ocorrem; a aeronave pode ficar fora de controle por pequenos períodos. 
+Geralmente grande variação na velocidade do ar. Mudanças nas leituras do 
+acelerômetro maiores que 1,0 g no centro de gravidade da aeronave. Os ocupantes
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+27 de 33 
+sentem intensamente os cintos de segurança. Os objetos soltos são lançados. 
+Impossível caminhar; 
+D. Extrema: a aeronave é violentamente sacudida e é praticamente impossível 
+controlá-la. Pode causar danos estruturais. 
+NOTA 
+Turbulência severa e extrema devem ser reportadas no TLB para ação de 
+Manutenção. Compulsório o preenchimento do Flight Safety Report (FSR) e, se for 
+o caso, do Cabin Safety Report (CSR). 
+• Tipos de turbulência: 
+A. Convectiva: causada por instabilidade térmica e está associada ao 
+desenvolvimento de nuvens de tempestades tipo CB; 
+B. Orográfica: o fluxo natural do ar é perturbado no seu deslocamento horizontal 
+sobre obstáculos, tais como colinas, montanhas ou prédios. Em certas condições 
+de instabilidade atmosférica e de velocidade de vento, o fluxo da massa de ar 
+através de regiões montanhosas cria, a sotavento, um padrão de ondas 
+estacionárias conhecidas como Ondas de Montanha (Mountain Waves), que podem 
+causar turbulências severas. Sinais típicos para identificação destas ondas são as 
+nuvens do tipo lenticulares, rotores e nuvens com aparência de cascata. A 
+turbulência mais severa, nestas condições, será encontrada nas nuvens tipo rotor; 
+C. Céu Claro (CAT): caracteriza-se por rápidas mudanças na direção e/ou 
+velocidade do vento que ocasionam correntes cortantes (shears), geradoras de 
+turbulência, geralmente associadas a Correntes de Jato (Jet Stream) acima de 
+15.000 ft. 
+C.4.1. Penetração em Turbulência 
+Aplicar os procedimentos operacionais previstos no AOM/SOP/FCOM do avião. 
+• Considerações Gerais – o voo através de nuvens Cumulonimbus ou outras áreas 
+de turbulência forte deverá ser evitado sempre que possível, pois, além de gerar 
+desconforto aos Clientes, expõe o avião a danos causados por granizo, raio ou 
+cargas dinâmicas elevadas. 
+A difusão mútua de prognósticos de tempo presente significativo entre Pilotos e 
+ATC, bem como a observação cuidadosa das condições e evoluções 
+meteorológicas, é de extrema importância para uma boa condução do voo em áreas 
+livres de turbulência. 
+Estar atento para situações de nuvens cirrus ao longo da rota, pois poderão 
+“esconder” topos de CBs, bem como reduzir a eficiência do radar meteorológico. 
+C.4.2. Turbulência Moderada a Severa 
+• Recomendações: manter uma boa margem da stall speed e overspeed, obtida 
+geralmente voando cerca de 4.000 ft abaixo da Optimum Altitude. Inicialmente, o 
+avião deverá ser devidamente preparado, no que se refere à velocidade de 
+penetração e configuração. Evitar a extensão de flaps e/ou curvas com inclinação 
+acentuada. É recomendável o uso dos cintos de ombros (Shoulder Harness). Os 
+objetos soltos deverão ser colocados em lugares apropriados. Avisar aos 
+Comissários, salientando os cuidados na cabine de passageiros. O aviso de atar 
+cintos deve ser ligado e os Clientes instruídos a respeito, através de um anúncio. À 
+noite, se houver atividade elétrica intensa de relâmpagos, é recomendável o uso de 
+luz branca na cabine de comando; 
+• Técnicas de pilotagem: 
+A. Automatismo: os sistemas automáticos (A/P – A/T – F/D) deverão ficar acoplados 
+em áreas de turbulência. Monitorar o adequado funcionamento. Se necessário, uma 
+redução no automatismo deve ser considerada; 
+B. Voo manual: caso seja necessário, deve ser conduzido de forma suave, a fim de 
+evitar cargas adicionais às sofridas pela turbulência. Selecionar potência e manter 
+atitude, evitando variações nessas setagens, a menos que requeridas por grandes 
+variações. Variações irreais de altitude e velocidade são observadas devido ao
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+28 de 33 
+deslocamento da massa de ar (pressão). Não é recomendada a trimagem em meio 
+à turbulência, pois essa pode tornar-se incompatível; 
+C. Holding: se for necessário efetuar órbita em condição de turbulência, empregar 
+ângulos de inclinação menores e manter margem adequada da stall speed. Caso 
+encontre turbulência moderada ou acima, uma mudança de local de espera é 
+recomendada; 
+D. Uso do Radar: deve ser usado em todas as situações de turbulência, 
+principalmente à noite e em IMC (obrigatório). Monitorar o tilt da antena para 
+certificar-se de que está adequado à fase de voo, mesmo quando em ACT (Altitude 
+Compensated Tilt) (E-JET); 
+E. Perda de controle: se o Piloto entrar em uma atitude anormal de voo, deve buscar 
+a recuperação através das manobras de unusual attitude, wake turbulence e stall 
+recovery, sempre analisando o fator terreno; 
+F. RVSM: o voo em espaço aéreo RVSM poderá ficar comprometido em situações 
+de turbulência devido à perda da capacidade de manutenção da altitude. 
+Todo Piloto deve reportar condições de turbulência encontradas, particularmente 
+abaixo de 1.000 ft AGL. Também devem ser informadas condições reportadas e não 
+encontradas. 
+1.19.4. Velocidade recomendada para penetração em turbulência. 
+De acordo com o Airplane Flight Manual (AFM – manual de voo da aeronave), em 
+condições de turbulência severa durante o voo de cruzeiro, a aeronave deveria ser 
+estabilizada em Mach constante, correspondente à velocidade recomendada para 
+penetração em turbulência. 
+Com base na Figura 12, verifica-se que, para o FL380, a velocidade de Mach 0,80 
+proporcionava o equilíbrio adequado entre a proteção estrutural, a manutenção da 
+autoridade de controle e a preservação de margem suficiente para absorver variações de 
+velocidade decorrentes das rajadas. 
+ 
+Figura 12 – Velocidade recomendada para penetração em turbulência. 
+Fonte: Airbus. 
+1.20. Utilização ou efetivação de outras técnicas de investigação. 
+Não houve. 
+2. ANÁLISE. 
+Tratava-se de um voo de transporte aéreo regular de passageiros conduzido sob os 
+requisitos estabelecidos pelo RBAC 121, entre SBKP e KMCO, com 14 tripulantes e 197 
+passageiros a bordo.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+29 de 33 
+A Comissão de Investigação SIPAER não identificou evidências de que fatores 
+fisiológicos, incapacitação ou fadiga tenham afetado o desempenho dos tripulantes. A 
+entrevista realizada após a ocorrência indicou baixo risco de fadiga no momento do evento, 
+sem indícios de privação de sono. Também não foram identificados fatores psicológicos 
+relacionados aos tripulantes que pudessem ter contribuído para a ocorrência. 
+Os requisitos operacionais relativos à tripulação e à aeronave estavam de acordo com 
+a legislação aplicável. 
+Os auxílios à navegação e as comunicações com o controle de tráfego aéreo 
+funcionaram sem intercorrências. 
+A aeronave encontrava-se em fase de cruzeiro no FL380, dentro da FIR Amazônica, 
+quando a tripulação identificou formações meteorológicas significativas indicadas pelo 
+radar de bordo, incluindo ecos magenta compatíveis com nuvens Cumulonimbus e Cumulus 
+Congestus. 
+Em resposta, foi coordenado com o ACC Amazônico um desvio lateral de 
+aproximadamente 10 NM da aerovia UM417, medida compatível com os procedimentos 
+previstos para evitar áreas de instabilidade. Esse desvio inicial demonstrou que a tripulação 
+mantinha monitoramento contínuo do radar meteorológico e adotava estratégias de 
+mitigação desde os primeiros indícios de atividade convectiva relevante. 
+Após o desvio, durante o retorno à rota originalmente planejada, o radar exibiu regiões 
+com atividade convectiva variando de leve a moderada, representadas pelas cores verde e 
+amarela. Diante dessa indicação, o aviso luminoso "Apertem os Cintos" foi acionado e a 
+tripulação de cabine alertou os passageiros para retornarem aos assentos e afivelarem os 
+cintos. Entretanto, aproximadamente quarenta segundos após a ativação do aviso, a 
+aeronave ingressou de maneira abrupta em uma região de turbulência severa, 
+caracterizada por forte variação vertical e por picos de aceleração vertical de +1,78 G e -
+0,35 G. 
+O evento resultou no desacoplamento involuntário do piloto automático e em 
+oscilações significativas da aceleração vertical, típicas de correntes ascendentes e 
+descendentes associadas à convecção de alta intensidade. A análise dos parâmetros do 
+FDR revelou que as variações abruptas de carga ocorreram em um intervalo muito curto, 
+compatível com fenômeno convectivo intenso e localizado. 
+A curta antecedência entre o acionamento do aviso de cintos e o ingresso no núcleo 
+de turbulência indicou que a instabilidade apresentava desenvolvimento rápido ou se 
+encontrava parcialmente embutida, condição que pode limitar a percepção tática 
+proporcionada pelo radar meteorológico, ainda que este estivesse operando normalmente. 
+Essa característica é reconhecida como típica de áreas de convecção tropical, nas quais 
+turbulência severa pode estar presente mesmo adjacente a ecos de intensidade moderada. 
+No interior da cabine de passageiros, a súbita variação do fator de carga projetou 
+contra o teto os ocupantes que se encontravam sem os cintos afivelados, resultando em 
+uma lesão grave e três lesões leves entre os passageiros. Os tripulantes técnicos e de 
+cabine e os demais passageiros, que estavam sentados e com os cintos afivelados e 
+ajustados, permaneceram ilesos. 
+O relato do passageiro gravemente lesionado, que ocupava o assento 25D, indicou 
+que ele havia retirado o cinto durante a refeição e não o recolocou ao término. 
+Posteriormente, não percebeu o aviso luminoso nem o anúncio de cabine devido ao uso de 
+fones de ouvido. Esse comportamento individual aumentou substancialmente a exposição 
+ao risco no curto intervalo entre o aviso da tripulação e o encontro com a turbulência severa. 
+Os danos à aeronave foram restritos a componentes internos, como o deslocamento 
+parcial de um painel de teto e o tombamento de recipientes na galley, coerentes com a
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+30 de 33 
+intensidade do evento e com o impacto de passageiros projetados. Não houve danos 
+estruturais, e a aeronave manteve condições de aeronavegabilidade, prosseguindo para o 
+destino originalmente previsto. 
+A investigação não identificou falhas técnicas na aeronave, no radar meteorológico ou 
+nos sistemas de navegação e comunicação. Os tripulantes possuíam experiência 
+adequada no tipo de aeronave, estavam com as habilitações vigentes e não apresentaram 
+indícios de fadiga ou incapacitação. Do ponto de vista operacional, verificou-se que os 
+procedimentos estabelecidos pela empresa foram corretamente observados, incluindo 
+desvios, monitoramento do radar, acionamento oportuno do aviso de cintos e comunicação 
+adequada com a cabine. 
+Com base nas evidências identificadas pela Comissão de Investigação SIPAER, 
+pode-se afirmar que o elemento determinante para o desfecho da ocorrência foi a exposição 
+de passageiros sem cinto de segurança afivelado no momento das bruscas variações de 
+aceleração vertical. 
+A ausência de retenção individual, associada à natureza abrupta da turbulência 
+convectiva, constituiu o elo crítico que permitiu a materialização das lesões observadas. 
+Embora a tripulação tenha adotado medidas preventivas conservadoras compatíveis com 
+as informações disponíveis, a curta antecedência entre o aviso e o encontro com a 
+turbulência limitou a efetividade da mitigação, sobretudo para passageiros que haviam 
+momentaneamente retirado o cinto. 
+A dinâmica do evento, portanto, refletiu a combinação de três elementos principais: a 
+presença de instabilidade convectiva de evolução rápida; a limitação inerente da previsão 
+tática disponibilizada pelo radar embarcado; e a exposição de ocupantes sem cinto 
+afivelado. 
+Os dados complementares sobre acidentes relacionados à turbulência, evidenciaram 
+que eventos envolvendo turbulência continuam representando importante fonte de risco à 
+segurança operacional nas operações de transporte aéreo regular, especialmente no que 
+diz respeito à integridade física dos seus ocupantes. 
+Informações estatísticas robustas da aviação regular dos EUA, consolidadas pelo 
+NTSB no estudo Safety Research Report: Preventing Turbulence-Related Injuries in Air 
+Carrier Operations Conducted Under Title 14 CFR Part 121, demonstraram que o número 
+de lesões associadas à turbulência permanece significativo e recorrente, reforçando a 
+necessidade de ações voltadas à mitigação do risco, tanto no âmbito da prevenção de 
+encontros quanto na redução da severidade das consequências. 
+A relevância do uso contínuo do cinto de segurança ficou amplamente demonstrada 
+pelos levantamentos apresentados. Entre 123 ocupantes gravemente lesionados nos 
+eventos de turbulência analisados, apenas um estava utilizando o cinto de segurança no 
+momento do evento.  
+Adicionalmente, observou-se que 83,5% dos comissários de bordo feridos não faziam 
+uso do cinto quando sofreram as lesões. Esses achados corroboraram a conclusão já 
+estabelecida pelo NTSB, segundo a qual a manutenção do cinto afivelado durante todo o 
+período em que o ocupante permanece sentado é a medida mais eficaz para a mitigação 
+de lesões graves em operações de transporte aéreo regular. 
+Neste contexto, torna-se fundamental ampliar a conscientização dos passageiros 
+quanto à obrigatoriedade de cumprir o aviso luminoso "Apertem os Cintos" e quanto à 
+importância de manter o cinto afivelado sempre que estiverem sentados, além do 
+armazenamento adequado de objetos soltos, da permanência no assento durante períodos 
+de instabilidade e da observância rigorosa das instruções da tripulação.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+31 de 33 
+Outro aspecto relevante diz respeito às dificuldades associadas à identificação 
+antecipada de fenômenos como a convecção embutida, que pode não ser detectada 
+oportunamente pelos radares meteorológicos de bordo ou de solo, a despeito do 
+aprimoramento de procedimentos e tecnologias voltadas à previsão e detecção. Nessas 
+situações, em que o risco não é previsível ou evitável, a redução da exposição dos 
+ocupantes torna-se a ferramenta mais eficaz para mitigação de lesões. 
+À luz de tais evidências, reforça-se que a conscientização dos passageiros quanto ao 
+uso contínuo do cinto de segurança, a adoção de procedimentos operacionais 
+conservadores e a melhoria dos mecanismos de detecção e aviso constituem elementos 
+centrais para a mitigação das lesões associadas à turbulência, bem como para a redução 
+dos riscos residuais inerentes à operação de transporte aéreo regular em regiões sujeitas 
+à convecção significativa. 
+3. CONCLUSÕES. 
+3.1. Fatos. 
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações de tipo A330/A350 e IFRA vigentes; 
+c) os pilotos estavam qualificados e possuíam experiência compatível com o tipo de 
+voo realizado; 
+d) não foram identificadas evidências de fadiga, incapacitação ou fatores fisiológicos 
+que pudessem ter afetado o desempenho dos pilotos; 
+e) a aeronave estava com o CVA válido; 
+f) a aeronave encontrava-se dentro dos limites de peso e balanceamento; 
+g) os registros técnicos de manutenção estavam atualizados; 
+h) as fases de táxi, decolagem e subida transcorreram sem anormalidades; 
+i) durante o voo de cruzeiro, os pilotos coordenaram com o ACC Amazônico um desvio 
+lateral à direita, iniciado sobre a aerovia UM417, a 215 NM de Manaus, AM, atingindo 
+separação máxima de 10 NM em relação à rota planejada; 
+j) no retorno à aerovia, a tripulação identificou, no radar meteorológico, área com 
+atividade convectiva leve a moderada e acionou o aviso luminoso “Apertem os 
+Cintos”; 
+k) a tripulação de cabine alertou os passageiros, por meio do PA, para retornarem aos 
+assentos e afivelarem os cintos de segurança; 
+l) cerca de 40 segundos após o acionamento do aviso luminoso “Apertem os Cintos”; 
+a aeronave ingressou abruptamente em região de turbulência severa e de curta 
+duração; 
+m) o FDR registrou picos de aceleração vertical positiva e negativa de +1,78 G e -0,35 
+G; 
+n) quatro passageiros que estavam sem o cinto de segurança afivelado foram 
+arremessados de seus assentos e sofreram lesões de diferentes gravidades; 
+o) o passageiro ocupante do assento 25D apresentou lesões no punho e no cotovelo 
+direitos, com suspeita de fratura, sendo atendido por um ortopedista a bordo, que 
+realizou imobilização provisória; 
+p) os passageiros ocupantes dos assentos 26G, 28D e 35C sofreram contusões leves;
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+32 de 33 
+q) o radar meteorológico encontrava-se configurado para a detecção de cortante de 
+vento e turbulência, e operou normalmente, apresentando formações circunvizinhas 
+compatíveis com condições de voo visual; 
+r) testes posteriores confirmaram o desempenho adequado do radar meteorológico; 
+s) o voo prosseguiu até o destino final, onde foi providenciado atendimento médico ao 
+passageiro com lesões mais graves; 
+t) no hospital, foram diagnosticadas fratura de punho e fratura por compressão da 
+vértebra L2, além de dor lombar intensa; 
+u) a aeronave não teve danos; e 
+v) os tripulantes técnicos e de cabine, bem como os demais passageiros que estavam 
+com os cintos de segurança afivelados, permaneceram ilesos. 
+3.2. Fatores contribuintes. 
+- Condições meteorológicas adversas – contribuiu. 
+A ocorrência esteve diretamente associada a condições meteorológicas adversas 
+caracterizadas por instabilidade convectiva de rápida evolução em altitude de cruzeiro. 
+Apesar da identificação prévia de formações convectivas no radar meteorológico e da 
+execução de desvio lateral conforme os procedimentos operacionais, a aeronave ingressou 
+abruptamente em uma região de turbulência severa, típica de convecção tropical, 
+possivelmente relacionada à convecção embutida.  
+O curto intervalo entre a indicação de atividade moderada no radar e o encontro com 
+a turbulência severa revelou limitações inerentes à capacidade de detecção tática do radar 
+de bordo em cenários convectivos intensos, nos quais variações abruptas do fator de carga 
+podem ocorrer mesmo em áreas adjacentes a ecos de menor intensidade. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Proposta de uma autoridade de investigação de acidentes com base em informações 
+derivadas de uma investigação, feita com a intenção de prevenir acidentes aeronáuticos e 
+que em nenhum caso tem como objetivo criar uma presunção de culpa ou responsabilidade. 
+Em consonância com a Lei nº 7.565/1986, as recomendações são emitidas 
+unicamente em proveito da segurança de voo. Estas devem ser tratadas conforme 
+estabelecido na NSCA 3-13 “Protocolos de Investigação de Ocorrências Aeronáuticas da 
+Aviação Civil conduzidas pelo Estado Brasileiro”. 
+À Agência Nacional de Aviação Civil (ANAC), recomenda-se: 
+A-135/CENIPA/2022 – 01                                          Emitida em: 21/08/2026 
+Divulgar os ensinamentos obtidos na presente investigação às empresas que operam 
+segundo os requisitos do RBAC 121, a fim de que os mesmos sejam utilizados nos seus 
+eventos internos de promoção da segurança operacional objetivando fortalecer as ações 
+voltadas ao aprimoramento dos briefings e das campanhas de conscientização destinadas 
+aos passageiros, enfatizando a importância de manter o cinto de segurança afivelado 
+sempre que estiverem sentados, independentemente das condições meteorológicas ou da 
+indicação do aviso luminoso, bem como à revisão e, se necessário, à adequação dos 
+procedimentos de anúncios de cabine em situações de instabilidade, de modo a aumentar 
+a probabilidade de percepção das mensagens pelos passageiros, especialmente por 
+aqueles que utilizam fones de ouvido ou que estejam dormindo.
+
+A-135/CENIPA/2022 
+ 
+PR-AIY 
+28NOV2022 
+ 
+33 de 33 
+A-135/CENIPA/2022 – 02                                           Emitida em: 21/08/2026 
+Divulgar os ensinamentos obtidos na presente investigação ao BCAST, a fim de que os 
+mesmos sejam utilizados nos seus eventos internos de promoção da segurança 
+operacional objetivando fortalecer as ações voltadas ao aprimoramento dos briefings e das 
+campanhas de conscientização destinadas aos passageiros, enfatizando a importância de 
+manter 
+o 
+cinto 
+de 
+segurança 
+afivelado 
+sempre 
+que 
+estiverem 
+sentados, 
+independentemente das condições meteorológicas ou da indicação do aviso luminoso, bem 
+como à revisão e, se necessário, à adequação dos procedimentos de anúncios de cabine 
+em situações de instabilidade, de modo a aumentar a probabilidade de percepção das 
+mensagens pelos passageiros, especialmente por aqueles que utilizam fones de ouvido ou 
+que estejam dormindo. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS. 
+Nada a relatar. 
+Em 21 de agosto de 2026.

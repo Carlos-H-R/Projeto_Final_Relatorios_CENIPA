@@ -1,0 +1,494 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+01MAI2023 
+- 
+16:40 (UTC) 
+ 
+SERIPA I 
+ 
+A-073/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR    
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+PRAIA DE PANAQUATIRA 
+ 
+SÃO JOSÉ DE RIBAMAR 
+ 
+MA 
+ 
+02°30’48”S 
+044°01’28”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-NKN 
+ 
+INDÚSTRIA AERONÁUTICA NEIVA LTDA. 
+ 
+EMB-711C 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+IC EMPREENDIMENTOS E SOLUÇÕES LTDA. 
+ 
+TPP/PRI 
+ 
+PRIVADA 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+2 
+1 
+1 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+2 
+2 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+4 
+3 
+1 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando a identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+2 de 9 
+1.1. Histórico do voo 
+A aeronave decolou do Aeródromo Barreirinhas (SSRS), MA, com destino ao 
+Aeródromo Coronel Alexandre Raposo (SNOZ), Paço do Lumiar, MA, por volta das 
+16h10min (UTC), a fim de realizar um voo privado, com dois pilotos e dois passageiros a 
+bordo.  
+Segundo os relatos do piloto em comando, durante a fase de cruzeiro, a aeronave 
+apresentou perda de potência, sucedida de falha do motor. 
+Foi realizada uma amerissagem nas margens da Praia de Panaquatira, na localidade 
+de São José de Ribamar, MA. 
+Não houve a designação de Representante Acreditado. 
+ 
+Figura 1 – Vista lateral direita do PT-NKN no local do acidente, durante a baixa-mar. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) possuía a licença de Piloto Comercial 
+– Avião (PCM) e estava com as habilitações de Avião Monomotor Terrestre (MNTE), Avião 
+Multimotor Terrestre (MLTE) e Voo por Instrumentos – Avião (IFRA), assim como o seu 
+Certificado Médico Aeronáutico (CMA) vigentes. 
+O PIC obteve a licença de Piloto Privado – Avião (PPR) em novembro de 2020, a partir 
+de voos práticos realizados em uma aeronave fabricada pela Cessna Aircraft, modelo C152, 
+no Aeródromo São Joaquim da Barra (SDJO), SP. 
+Não foi possível acessar a sua Caderneta Individual de Voo (CIV) física, contudo, os 
+registros da CIV digital indicaram que o PIC possuía um total de 357 horas e 40 minutos de 
+voo em alguns modelos de aeronaves desde 2020, dentre as quais 149 horas e 2 minutos 
+no modelo EMB-711C. 
+Outros registros nessa caderneta evidenciaram que o PIC operava o PT-NKN desde 
+05MAIO2022, tendo realizado 46 voos nessa aeronave desde então. 
+A sua CIV digital apontou, ainda, a realização, no primeiro trimestre de 2023, de 26 
+horas de treinamento no Advanced Aviation Training Device (AATD – dispositivo de 
+treinamento de aviação avançado), do Centro de Instrução de Aviação Civil (CIAC) do 
+Aeroclube de Pernambuco, em Igarassu, PE.
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+3 de 9 
+Segundo essa mesma caderneta, nos 90 dias anteriores à ocorrência aeronáutica, o 
+PIC realizou 45 horas e 25 minutos totais de voo para diversos destinos. 
+Os seus últimos exames de proficiência para revalidação da habilitação de classe 
+MNTE e para obtenção da licença PCM foram realizados em uma aeronave Cessna, 
+modelo C152, em 16MAR2023. As Fichas de Avaliação de Pilotos (FAP) correspondentes 
+não apontaram quaisquer deficiências. 
+Dessa forma, o PIC atendia aos requisitos de experiência recente para o voo sob 
+Visual Flight Rules (VFR – regra de voo visual), estabelecidos na seção 61.21 do 
+Regulamento Brasileiro da Aviação Civil (RBAC) n° 61, Emenda n° 13, de 19MAR2020 e 
+em vigor na ocasião da ocorrência. 
+Na cadeira da direita havia um piloto que possuía a licença de PPR e estava com as 
+habilitações MNTE, MLTE, bem como o seu CMA vigentes. 
+Esse piloto obteve sua licença em dezembro de 2019, com voos práticos realizados 
+no CIAC do Aeroclube de Bragança Paulista, localizado no Aeródromo Estadual Arthur 
+Siqueira (SBBP), Bragança Paulista, SP, em uma aeronave modelo P56C, fabricada pela 
+Indústria Aeronáutica Neiva. 
+Não foi possível acessar a sua CIV física, contudo, a sua CIV digital registrava um 
+total de 290 horas e 50 minutos de voo em alguns modelos de aeronaves desde 2019, 
+dentre as quais 225 horas no modelo EMB-711C.  
+Conforme a sua CIV digital, o piloto sentado na direita realizou 25 horas totais de voo 
+para diversos destinos, nos 90 dias anteriores à ocorrência aeronáutica, sendo que o voo 
+da ocorrência era o seu primeiro no PT-NKN. 
+Seu último exame de proficiência para revalidação da habilitação de classe MNTE foi 
+realizado em 27OUT2021, em uma aeronave modelo P56C fabricada pela Indústria 
+Aeronáutica Neiva. A FAP correspondente não apontou quaisquer deficiências nesse voo. 
+Ainda, relatos evidenciaram que não havia relação empregatícia formalmente 
+registrada entre o PIC e o proprietário/operador da aeronave, sendo esse tripulante o 
+responsável por providenciar as ações de manutenção do PT-NKN. Esses mesmos relatos 
+apontaram que o piloto sentado na direita não conhecia o proprietário/operador e teria sido 
+convidado pelo PIC para participar desse voo em específico. 
+Após a checagem das evidências coletadas, concluiu-se que o PIC atendia aos 
+requisitos regulamentares, estando, portanto, qualificado para a realização do voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-NKN, modelo EMB-711C “Corisco”, de Serial Number (SN – número 
+de série) 711124, foi fabricada pela Indústria Aeronáutica Neiva, em 1977, e estava inscrita 
+em dupla Categoria de registro de aeronave, de Serviço Aéreo Privado e de Instrução de 
+Voo (TPP/PRI). 
+O seu Certificado de Verificação de Aeronavegabilidade (CVA) estava válido. 
+Em 12AGO2022, de acordo com a sua Certidão de Propriedade e Ônus Reais emitida 
+pela Agência Nacional de Aviação Civil (ANAC), foi inscrita a transferência de propriedade 
+da aeronave para o então proprietário/operador. 
+Não 
+foram 
+apresentadas 
+à 
+Comissão 
+de 
+Investigação 
+SIPAER, 
+pelo 
+proprietário/operador, quaisquer documentos requeridos para operar uma aeronave civil 
+brasileira.  
+A seção 91.203 do RBAC 91, Emenda nº 03, de 07JUN2021 e em vigor à época do 
+acidente, versava que:
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+4 de 9 
+(a) Exceto se de outra forma autorizado por regulamento de operação específico, 
+somente é permitido operar uma aeronave civil brasileira se ela tiver a bordo os 
+seguintes documentos:  
+(1) certificado de matrícula e certificado de aeronavegabilidade, válidos, emitidos 
+pela ANAC em nome do operador, exceto para os casos previstos nos parágrafos 
+(b), (c) e (e) desta seção;  
+[...] 
+(4) diário de bordo devidamente preenchido. No caso de aeronaves engajadas em 
+atividades de recreio ou desporto, o diário de bordo não precisa estar a bordo 
+quando for inviável o seu transporte devido às características construtivas da 
+aeronave. No entanto, ele deve ser atualizado tão logo quanto praticável;  
+(5) apólice de seguro ou certificado de seguro válido;  
+(6) licença de estação da aeronave válida ou outro documento aceitável que a 
+substitua; (Redação dada pela Resolução nº 606, de 11.02.2021)  
+(7) certificado de verificação de aeronavegabilidade (CVA) ou laudo de vistoria de 
+aeronave, conforme previsto nos parágrafos 91.327(b)(2) e 91.403(f) deste 
+Regulamento;  
+(8) documentos e manuais requeridos conforme o tipo de operação aplicável;  
+[...] 
+(11) manifesto de carga, com informações sobre o peso e o balanceamento da 
+aeronave, devidamente preenchido, sempre que houver transporte de passageiro(s) 
+e/ou carga; e  
+(12) ficha de peso e balanceamento, com a respectiva planta-baixa da configuração 
+aprovada para voo, referente à última pesagem requerida para a aeronave pela 
+seção 91.423 deste regulamento ou por regulamento específico. 
+Cabe ressaltar que, de acordo com o PIC, as escriturações da aeronave foram 
+extraviadas no acidente. Assim, não foi possível verificar se as cadernetas de célula, motor 
+e hélice, bem como o mapa de controle de componentes e o mapa de diretrizes de 
+aeronavegabilidade, estavam atualizados no momento do acidente. 
+Segundo relatos, o diário de bordo do PT-NKN havia sido extraviado por ocasião da 
+ocorrência, inviabilizando a mensuração das suas horas totais voadas, horas voadas após 
+a última inspeção mais abrangente e horas voadas após inspeções desde a última 
+verificação para revalidação do CVA, bem como as suas horas disponíveis. 
+A ausência de documentações e de informações impossibilitou, também, coletar 
+quaisquer dados factuais acerca das últimas inspeções programadas da aeronave, bem 
+como da sua última inspeção mais abrangente. 
+Não foi possível, ainda, verificar a informação de peso vazio básico da aeronave, uma 
+vez que a Ficha de Peso e Balanceamento também não foi disponibilizada.  
+Entretanto, por meio das informações reportadas pelo PIC sobre o carregamento da 
+aeronave, a quantidade de passageiros e a quantidade de combustível em seus tanques, 
+bem como por informações contidas no manual do fabricante, estimou-se que o PT-NKN 
+operava dentro dos limites de peso e balanceamento. 
+Sobre o grupo motopropulsor, o PT-NKN era equipado com um motor Lycoming, 
+modelo IO-360-C1C, SN L-16077-51A, com uma potência no eixo de 200 SHP e rotação 
+máxima de 2.700 RPM (Figura 2).
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+5 de 9 
+ 
+Figura 2 – Vista do motor do PT-NKN no local da ocorrência, com sua plaqueta de 
+identificação em destaque. 
+As ausências de documentações e de colaboração do proprietário/operador 
+impossibilitaram a coleta de dados factuais sobre as circunstâncias das últimas inspeções 
+e última revisão geral do motor da aeronave. 
+Não obstante a ausência de colaboração do proprietário/operador, o Sistema 
+Integrado de Informações da Aviação Civil (SACI) da ANAC apontou que a aeronave 
+possuía um total de 2.272 horas e 22 minutos de voo Time Since New (TSN – tempo desde 
+novo) na emissão do último CVA, datado de 05MAIO2022. 
+Adicionalmente, a Organização de Manutenção (OM) que emitiu esse último CVA 
+disponibilizou documentos contendo informações pertinentes acerca da aeronave e de seus 
+componentes. O mapa de controle de componentes, quando da emissão do último CVA, 
+assinalava o mesmo SN constante na plaqueta de identificação, indicando que se tratava 
+do mesmo motor embarcado no PT-NKN no voo do acidente. 
+As 
+diretrizes 
+assinaladas 
+como 
+cumpridas 
+no 
+mapa 
+de 
+diretrizes 
+de 
+aeronavegabilidade do último CVA estavam compatíveis com as recomendações do 
+fabricante. 
+O Formulário F-145-22 (Certificado de Verificação de Aeronavegabilidade – CVA) e a 
+Ordem de Serviço n° 043/2022, confeccionados pela OM que emitiu o último CVA, 
+apontaram que o motor do PT-NKN possuía, nessa ocasião, 306 horas e 22 minutos de 
+Time Between Overhaul (TBO – tempo entre revisões gerais). 
+Cabe destacar uma discrepância de dados registrados na Ordem de Serviço nº 
+043/2022 e no Formulário F1145-27, acerca do PN do manual do fabricante da aeronave 
+que direcionou as ações de manutenção do último CVA, assinalando duas versões distintas 
+(Figuras 3 e 4). 
+ 
+Figura 3 – Registro do manual de manutenção utilizado, PN MS-710/490. 
+Fonte: Ordem de Serviço nº 043/2022.
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+6 de 9 
+ 
+Figura 4 – Registro do manual de manutenção utilizado, PN MS-711B/639, distinto da 
+Ordem de Serviço nº 043/2022 da Figura 3. 
+Fonte: Formulário F-145-27, página 3/7. 
+Ressalta-se, ainda, que a página referente à lista de verificação do Formulário F-145-
+27 do último CVA assinalava as marcas de uma outra aeronave de mesmo modelo EMB-
+711C, o PT-NJJ. 
+ 
+Figura 5 – Extrato do Formulário F-145-27, página 4/7, com marcas de outra aeronave. 
+Sobre essas discrepâncias, o item 6.1 da Instrução Suplementar (IS) n° 91.403-001 
+Revisão D, de 06DEZ2022, que vigorava à época do acidente, versava que: 
+6.1 Informações Gerais 
+6.1.1 Emitir um Certificado de Verificação de Aeronavegabilidade significa verificar 
+documental e fisicamente que a aeronave: 
+a) Está com a sua documentação correta, conforme previsto nas seções 91.203 e 
+91.47 do RBAC n° 91; (grifo nosso) 
+[...] 
+1.4. Exames, testes e pesquisas 
+Não foi possível proceder à coleta de amostras de Aviation Gasoline (AvGas – 
+gasolina de aviação) dos tanques da aeronave, a fim de subsidiar uma análise criteriosa do 
+combustível utilizado no PT-NKN no voo da ocorrência, uma vez que a aeronave 
+permaneceu submersa em água salgada do mar e houve contaminação desse combustível.
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+7 de 9 
+ 
+Figura 6 – Vista do PT-NKN instantes após o acidente, com as semiasas e o grupo 
+motopropulsor submersos. 
+Apesar dessa condição e por meio de exames efetuados no sítio de destroços durante 
+a primeira fase de coleta de dados, foi possível evidenciar indícios característicos de AvGas 
+em ambos os tanques de combustível da aeronave. 
+Adicionalmente, mediante os relatos de falha do motor em voo, o conjunto 
+motopropulsor do PT-NKN foi formalmente requisitado pelos investigadores SIPAER. 
+Entretanto, não houve a cooperação do proprietário para que os exames técnicos 
+necessários à identificação de possíveis fatores contribuintes fossem conduzidos pela 
+Autoridade de Investigação SIPAER. 
+1.5. Informações adicionais 
+Tratava-se de um voo privado conduzido conforme RBAC 91, Emenda nº 03, que 
+estabelecia os Requisitos Gerais de Operação para Aeronaves Civis.  
+Não houve evidências de que questões de ordem médica, psicológica ou ergonômica 
+tenham afetado o desempenho do PIC durante o voo deste acidente. 
+Segundo o PIC, houve um planejamento prévio do voo da ocorrência, do qual o piloto 
+sentado na direita também participou. Conforme dados coletados, o plano de voo foi 
+apresentado após a decolagem, via fonia, ao órgão de controle de tráfego, consistindo em 
+um voo de SSRS para SNOZ, distantes 88 NM entre si, com previsão de 45 minutos de 
+duração, no FL045. De acordo com os relatos do PIC, não havia nebulosidade significativa 
+ou outras restrições à visibilidade e as condições meteorológicas eram propícias à 
+realização do voo visual. 
+O último abastecimento conhecido da aeronave ocorreu em 28ABR2023, no 
+Aeródromo Marechal Cunha Machado (SBSL), São Luís, MA, com um incremento de 123 
+litros de AvGas, conforme comprovante de abastecimento cedido pelo PIC. Segundo ele, a 
+aeronave possuía, aproximadamente, 135 litros de combustível em seus tanques antes da 
+decolagem, correspondendo a uma autonomia de 3 horas e 30 minutos de voo, conforme 
+consumo de 38 l/h previsto no manual do fabricante. 
+Segundo informações obtidas, como a aeronave voou 40 minutos até o acidente, 
+estimou-se que o PT-NKN estava com, aproximadamente, 110 litros de combustível em 
+seus tanques no momento da ocorrência.
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+8 de 9 
+O PIC reportou que as primeiras falhas ocorreram a 2.500 ft de altitude, com vibração 
+anormal, seguida de queda de pressão do óleo e, na sequência, da parada total do motor. 
+Uma tentativa de reacendimento do motor foi executada, contudo não houve sucesso, 
+culminando em uma amerissagem nas margens da Praia de Panaquatira. 
+De acordo com o PIC, foi realizado contato bilateral com o órgão de controle durante 
+a emergência, momento no qual ele informou que realizaria uma amerissagem na Praia de 
+Panaquatira, mensagem que foi recebida e cotejada pelo controle. 
+2. ANÁLISE 
+Não houve evidências de que as ações do PIC tenham contribuído para a falha 
+ocorrida em voo ou mesmo agravado a situação após a constatação da parada total do 
+motor. 
+Os relatos do PIC e os dados coletados nos destroços da aeronave corroboraram a 
+hipótese de que todos os procedimentos operacionais previstos foram realizados, 
+culminando em uma amerissagem segura nas margens da Praia de Panaquatira, em São 
+José do Ribamar, MA. 
+Não obstante o CVA válido da aeronave, não foi possível levantar quaisquer 
+informações factuais acerca da situação documental do PT-NKN no momento da 
+ocorrência, não sendo possível assegurar se as cadernetas de célula, motor e hélice 
+estavam com as escriturações atualizadas. 
+Ainda, não foi possível verificar as circunstâncias que envolveram as suas últimas 
+inspeções, desde o último CVA e a última inspeção mais abrangente da aeronave, bem 
+como as últimas inspeções e última revisão geral do motor. Adicionalmente, fundamentado 
+nos relatos de falha do motor em voo, o grupo motopropulsor foi formalmente solicitado ao 
+proprietário/operador. Entretanto, a ausência de colaboração impossibilitou a condução de 
+uma análise criteriosa desse componente. 
+Diante desse cenário, não foi possível identificar ou mesmo descartar quaisquer 
+condições que evidenciassem, mesmo que hipoteticamente, fatores que teriam culminado, 
+ou não, na falha mecânica do motor ocorrida em voo e que pudessem corroborar os relatos 
+do piloto e dos passageiros. 
+Divergências documentais foram identificadas no Formulário F-145-27 e na Ordem de 
+Serviço nº 043/2022, emitidos pela OM responsável por emitir o último CVA. Sendo assim, 
+não foi possível assegurar se o PT-NKN se encontrava documental e tecnicamente 
+aeronavegável na ocasião do voo do acidente, na medida em que a ausência de dados e 
+de informações atualizadas acerca da aeronave e de suas escriturações impossibilitou essa 
+verificação.  
+3. CONCLUSÕES 
+3.1. Fatos 
+a) o PIC estava com o CMA vigente; 
+b) o PIC estava com a sua habilitação de MNTE vigente; 
+c) O PIC estava qualificado para a realização do voo; 
+d) a aeronave estava com o CVA válido; 
+e) estimou-se que a aeronave estava dentro dos limites de peso e balanceamento; 
+f) não foi possível verificar se as escriturações das cadernetas de célula, motor e hélice 
+estavam atualizadas;
+
+A-073/CENIPA/2023 
+ 
+PT-NKN 
+01MAI2023 
+ 
+9 de 9 
+g) relatos indicaram que as condições meteorológicas estavam acima das mínimas 
+para a realização do voo;  
+h) o PIC relatou que o PT-NKN apresentou perda de potência e de falha do motor; 
+i) foi realizada uma amerissagem nas margens da Praia de Panaquatira, na localidade 
+de São José de Ribamar, MA; 
+j) não foram apresentadas quaisquer documentações requeridas para operar uma 
+aeronave civil brasileira, de acordo com o previsto no RBAC nº 91, Emenda nº 03; 
+k) de acordo com o PIC, todos os documentos e as escriturações do PT-NKN foram 
+extraviados por ocasião do acidente; 
+l) não foi possível assegurar se as escriturações e as documentações da aeronave 
+estavam atualizadas no momento do acidente; 
+m) não foi possível realizar a análise qualitativa do combustível utilizado na aeronave; 
+n) não foi possível conduzir uma análise criteriosa do motor e de seus componentes; 
+o) havia discrepâncias no Formulário F-145-22 e na Ordem de Serviço nº 043/2022, do 
+último CVA; 
+p) não foi possível assegurar se a aeronave estava aeronavegável no voo da 
+ocorrência; 
+q) a aeronave teve danos substanciais; e 
+r) o PIC e dois passageiros saíram ilesos, o piloto sentado na direita sofreu lesões 
+leves. 
+3.2 Fatores Contribuintes 
+- Manutenção da aeronave – indeterminado; e 
+- Supervisão gerencial – indeterminado. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 1 de dezembro de 2026.

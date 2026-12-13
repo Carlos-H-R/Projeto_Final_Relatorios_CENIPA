@@ -1,0 +1,405 @@
+FORM RFS 0225 
+ 
+COMANDO DA AERONÁUTICA 
+CENTRO DE INVESTIGAÇÃO E PREVENÇÃO DE 
+ACIDENTES AERONÁUTICOS 
+ 
+ 
+ 
+RELATÓRIO FINAL SIMPLIFICADO 
+1. INFORMAÇÕES FACTUAIS 
+DADOS DA OCORRÊNCIA 
+DATA – HORA 
+ 
+INVESTIGAÇÃO 
+ 
+SUMA N° 
+23ABR2023 
+- 
+11:44 (UTC) 
+ 
+SERIPA I 
+ 
+A-065/CENIPA/2023 
+ 
+CLASSIFICAÇÃO 
+ 
+TIPO(S) 
+ACIDENTE 
+ 
+[FUEL] COMBUSTÍVEL 
+[SCF-PP] FALHA OU MAU FUNCIONAMENTO DO MOTOR 
+ 
+LOCALIDADE 
+ 
+MUNICÍPIO 
+ 
+UF 
+ 
+COORDENADAS 
+RIO IRIRI 
+ 
+ALTAMIRA 
+ 
+PA 
+ 
+05°40’20”S 
+054°15’18”W 
+ 
+DADOS DA AERONAVE 
+MATRÍCULA 
+ 
+FABRICANTE 
+ 
+MODELO 
+PT-VNT 
+ 
+EMBRAER 
+ 
+EMB-810D 
+ 
+OPERADOR 
+ 
+REGISTRO 
+ 
+OPERAÇÃO 
+FALCON TÁXI AÉREO LTDA. 
+ 
+TPX 
+ 
+TÁXI-AÉREO 
+ 
+PESSOAS A BORDO / LESÕES / DANOS À AERONAVE 
+A BORDO 
+ 
+LESÕES 
+ 
+DANOS À AERONAVE 
+Ileso 
+Leve 
+Grave 
+Fatal 
+Desconhecido 
+Tripulantes 
+2 
+2 
+- 
+- 
+- 
+- 
+  
+Nenhum 
+Passageiros 
+1 
+1 
+- 
+- 
+- 
+- 
+  
+Leve 
+Total 
+3 
+3 
+- 
+- 
+- 
+- 
+X 
+Substancial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Destruída 
+Terceiros 
+- 
+- 
+- 
+- 
+- 
+- 
+  
+Desconhecido 
+ 
+ 
+ADVERTÊNCIA 
+O único objetivo das investigações realizadas pelo Sistema de Investigação e Prevenção de Acidentes 
+Aeronáuticos (SIPAER) é a prevenção de futuros acidentes aeronáuticos. De acordo com o Anexo 13 à 
+Convenção sobre Aviação Civil Internacional (Convenção de Chicago) de 1944, da qual o Brasil é país 
+signatário, não é propósito desta atividade determinar culpa ou responsabilidade. Este Relatório Final 
+Simplificado, cuja conclusão baseia-se em fatos, hipóteses ou na combinação de ambos, objetiva 
+exclusivamente a prevenção de acidentes aeronáuticos. O uso deste Relatório Final Simplificado para qualquer 
+outro propósito poderá induzir a interpretações errôneas e trazer efeitos adversos à Prevenção de Acidentes 
+Aeronáuticos. Este Relatório Final Simplificado é elaborado com base na coleta de dados, conforme previsto 
+na NSCA 3-13 (Protocolos de Investigação de Ocorrências Aeronáuticas da Aviação Civil conduzidas pelo 
+Estado Brasileiro) e foi disponibilizado à Agência Nacional de Aviação Civil (ANAC) e ao Departamento de 
+Controle do Espaço Aéreo (DECEA) para que as análises técnico-científicas desta investigação sejam 
+utilizadas como fonte de dados e informações, objetivando à identificação de perigos e avaliação de riscos, 
+conforme disposto no Programa Brasileiro para a Segurança Operacional da Aviação Civil (PSO-BR). O 
+formato do presente Relatório Final Simplificado foi adaptado considerando-se as circunstâncias do 
+acidente/incidente, em consonância com a recomendação 6.1, do Capítulo 6, do Anexo 13 à Convenção de 
+Aviação Civil Internacional.
+
+A-065/CENIPA/2023 
+ 
+PT-VNT 
+23ABR2023 
+ 
+2 de 7 
+1.1. Histórico do voo  
+A aeronave decolou do Aeródromo de Itaituba (SBIH), PA, com destino ao Aeródromo 
+Brigadeiro Lysias Rodrigues (SBPJ), Palmas, TO, por volta das 10h35min (UTC), a fim de 
+transportar pessoal, com dois pilotos e um passageiro a bordo. 
+Com cerca de uma hora e sete minutos de voo, a aeronave apresentou falha no motor 
+direito e, alguns minutos depois, houve perda de potência do motor esquerdo, sendo 
+efetuado um pouso forçado no Rio Iriri. 
+Houve a designação de Representante Acreditado do National Transportation Safety 
+Board (NTSB) – Estados Unidos, Estado de fabricação dos motores. 
+ 
+Figura 1 – Imagem da aeronave captada por terceiros após a retirada do Rio Iriri. 
+1.2. Informações acerca do pessoal envolvido 
+O Pilot in Command (PIC – piloto em comando) e o piloto Second in Command (SIC 
+– segundo em comando) possuíam a licença de Piloto Comercial – Avião (PCM). Suas 
+habilitações de Avião Multimotor Terrestre (MLTE) e Voo por Instrumentos – Avião (IFRA) 
+estavam vigentes, assim como os seus Certificados Médicos Aeronáuticos (CMA). 
+A Caderneta Individual de Voo (CIV) digital do PIC registrava 2.663 horas e 55 minutos 
+de voo, sendo o último lançamento realizado em 02AGO2022. As horas declaradas pelo 
+operador registravam um total aproximado de 32 horas e 26 minutos voados na empresa 
+desde a sua admissão em novembro de 2022. 
+Somando-se as horas registradas na CIV, com as horas declaradas pela empresa, 
+resultou-se em um total aproximado de 2.697 horas de voo, sendo 1.105 horas delas no 
+modelo da aeronave. 
+A Instrução Suplementar (IS) Nº 61-001, Rev. G, vigente à época do acidente, trazia 
+o seguinte texto com relação aos lançamentos das horas de voo na CIV digital: 
+5.1 Disposições Gerais 
+[...] 
+5.1.4 É da responsabilidade de cada piloto, ou do seu instrutor ou do preposto do 
+operador aéreo regido pelo RBAC 121 ou RBAC 135 seu empregador, manter 
+atualizada a CIV Digital, bem como a veracidade de seu conteúdo.
+
+A-065/CENIPA/2023 
+ 
+PT-VNT 
+23ABR2023 
+ 
+3 de 7 
+A CIV digital do SIC registrava um total aproximado de 554 horas de voo, estando 
+seus registros atualizados. 
+A empresa possuía um Programa de Treinamento Operacional (PTO) aceito pela 
+ANAC, o qual estabelecia diversos treinamentos relacionados à segurança operacional, 
+destacando-se emergências com falhas simuladas de equipamentos e de um motor, além 
+de incluir treinamentos periódicos em emergências gerais, Sistema de Gerenciamento de 
+Segurança Operacional (SMS), Corporate Resource Management (CRM – gerenciamento 
+de recursos da organização) e conhecimentos gerais da aeronave. 
+Ambos os pilotos cumpriram satisfatoriamente os treinamentos previstos no PTO. 
+Após a checagem das evidências, foi verificado que os pilotos atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. A Comissão de 
+Investigação SIPAER concluiu que os pilotos possuíam experiência no tipo voo. 
+1.3. Informações acerca da aeronave 
+A aeronave PT-VNT, modelo EMB-810D, de Serial Number (SN – número de série) 
+810754, foi fabricada pela EMBRAER, em 1990, e estava inscrita na Categoria de Registro 
+de Transporte Aéreo Público Não Regular – Táxi-Aéreo (TPX). A aeronave estava com o 
+Certificado de Verificação de Aeronavegabilidade (CVA) válido. 
+As cadernetas de célula, motores e hélices estavam com as escriturações atualizadas. 
+A última inspeção da aeronave, do tipo “50 horas”, foi concluída em 20ABR2023, pela 
+Organização de Manutenção (OM) SEMAER – Serrano Aeronáutica Manutenção de 
+Aeronaves, sediada em Bragança Paulista, SP, quando possuía 3.882 horas e 45 minutos. 
+Os motores que equipavam a aeronave eram da marca Continental, com o modelo 
+TSIO-360-KB de SN 320044 do lado esquerdo e o LTSIO-360-KB de SN 319049 do lado 
+direito, ambos com 200 HP de potência. 
+A última revisão geral (overhaul) dos dois motores foi concluída em 17ABR2019, pela 
+OM LOG Manutenção de Aeronaves Ltda., com sede em Cará-Cará, Ponta Grossa, PR. 
+Naquela ocasião, ambos os motores contabilizavam 3.383 horas e 30 minutos totais de 
+operação. 
+Todavia, na ocasião do acidente, não foi possível verificar quantas horas totais a 
+aeronave e os motores possuíam, pois, segundo relatos da tripulação, o Diário de Bordo 
+estava na aeronave, tendo submergido por ocasião do acidente. 
+1.4. Exames, testes e pesquisas 
+A aeronave permaneceu submersa no Rio Iriri em região inóspita por meses devido 
+às condições geográficas da região. Posteriormente, após o rebaixamento do nível do rio, 
+ela foi retirada da água por moradores locais, com a colaboração do operador da aeronave 
+à época do acidente. 
+Enquanto eram feitas deliberações logísticas sobre um possível resgate da aeronave 
+e análise dos motores no processo de investigação, houve uma mudança na propriedade 
+da aeronave, cuja alteração não foi reportada ao Sistema de Investigação e Prevenção de 
+Acidentes Aeronáuticos (SIPAER). 
+O novo proprietário/operador, então, procedeu ao resgate dos motores e os 
+encaminhou para uma OM homologada pela ANAC localizada em Goiânia, GO, onde foram 
+desmontados sem o conhecimento da Comissão de Investigação SIPAER. 
+O § 3º do art. 88-Q do Código Brasileiro de Aeronáutica (CBA) proibia a venda de 
+destroços, partes, peças, componentes e motores antes de sua liberação pela Autoridade 
+de Investigação SIPAER.
+
+A-065/CENIPA/2023 
+ 
+PT-VNT 
+23ABR2023 
+ 
+4 de 7 
+Além disso, o Art. 88-N do CBA previa que: 
+Exceto para efeito de salvar vidas, preservação da segurança das pessoas ou 
+preservação de evidências, nenhuma aeronave acidentada, seus destroços ou 
+coisas que por ela eram transportadas podem ser vasculhados ou removidos, a não 
+ser com a autorização da autoridade de investigação Sipaer, que deterá a guarda 
+dos itens de interesse para a investigação até a sua liberação nos termos desta Lei. 
+Em decorrência do prolongado período de submersão e da subsequente deterioração, 
+além do manuseio de componentes sem a autorização da Autoridade de Investigação 
+SIPAER, houve perdas de evidências, não sendo possível realizar a análise técnica dos 
+motores. 
+1.5. Informações adicionais 
+Tratava-se de um voo de translado conduzido conforme o Regulamento Brasileiro da 
+Aviação Civil (RBAC) n° 135, Emenda 12, que estabelecia os requisitos das operações de 
+transporte aéreo público com aviões com configuração máxima certificada de assentos para 
+passageiros de até 19 assentos e capacidade máxima de carga paga de até 3.400 kg (7.500 
+lb), ou helicópteros. 
+Não havia informações meteorológicas na rota e nas proximidades do local do 
+acidente. Segundo o relato do PIC, as condições eram favoráveis à realização do voo, sem 
+teto significativo e visibilidade superior a 10 km. 
+De acordo com o comprovante apresentado pela tripulação, o último abastecimento 
+conhecido da aeronave ocorreu em 23ABR2023, com 334 litros. Entretanto, não se sabe a 
+quantidade de combustível que havia nos tanques antes desse abastecimento. A 
+capacidade total dos tanques da aeronave era de 484 litros. 
+Segundo relato da tripulação, eles estavam transportando um mecânico que tinha feito 
+um trabalho de manutenção em SBIH. 
+Os pilotos relataram que a aeronave não havia apresentado anormalidades de 
+funcionamento durante a preparação para o voo do acidente, tampouco nos voos 
+anteriores. 
+Durante a rota de SBIH para SBPJ, com cerca de uma hora e sete minutos de voo, a 
+aeronave apresentou falha total do motor direito. Os pilotos relataram que realizaram os 
+procedimentos previstos em manual para reacendimento do motor, mas não obtiveram 
+sucesso. 
+A tripulação decidiu, então, realizar uma curva de 180° para retornar à SBIH, mas, 
+julgando que não seria viável o retorno devido à autonomia em voo monomotor, optaram 
+por procurar uma pista de pouso na rota. Durante a busca, localizaram uma pista na 
+margem do Rio Iriri. 
+Durante as passagens de reconhecimento para a realização do pouso de emergência, 
+a tripulação observou que a pista se encontrava demasiadamente alagada pelo rio, 
+havendo somente cerca de 50 metros livres a partir da cabeceira, mas mesmo assim 
+mantiveram a decisão de pousar nela. 
+Segundo relatos, enquanto faziam um tráfego para pouso, sentiram uma perda de 
+potência no motor esquerdo. Com dificuldades para estabilizar a aeronave, decidiram 
+efetuar um pouso forçado no rio. 
+Ainda de acordo com relatos, havia a bordo um motor de helicóptero, o qual não 
+constava no referido manifesto de carga apresentado à Comissão de Investigação SIPAER. 
+Tal fato foi confirmado pelo operador da aeronave, o qual afirmou se tratar de um motor de 
+uma aeronave AS 350 B2 Esquilo.
+
+A-065/CENIPA/2023 
+ 
+PT-VNT 
+23ABR2023 
+ 
+5 de 7 
+Devido à impossibilidade de acesso aos destroços após a ocorrência pela equipe de 
+ação inicial, não foi possível mensurar o peso dessa carga, tampouco sua posição e 
+acondicionamento. Consequentemente, não foi possível determinar se a aeronave estava 
+dentro dos limites de peso e balanceamento. 
+As Especificações Operativas (EO) da empresa permitiam o transporte de 
+passageiros, mas não havia autorização para operações de transporte de carga com a 
+aeronave EMB-810D. Dessa forma, o voo contrariava o disposto na seção 119.5, alínea (c), 
+item 2, do RBAC 119, Emenda 08, que vedava a operação em desacordo com o previsto 
+em sua EO. 
+Além disso, houve descumprimento da seção 91.203, alínea (a), item (11), do RBAC 
+91, Emenda 03, que dispunha: 
+91.203 Aeronave civil – documentos requeridos 
+(a) Exceto se de outra forma autorizado por regulamento de operação específico, 
+somente é permitido operar uma aeronave civil brasileira se ela tiver a bordo os 
+seguintes documentos: 
+(...) 
+(11) manifesto de carga, com informações sobre o peso e o balanceamento da 
+aeronave, devidamente preenchido, sempre que houver transporte de passageiro(s) 
+e/ou carga; 
+(...) 
+A empresa também possuía um SMS, detalhado em seu respectivo Manual de 
+Gerenciamento de Segurança Operacional (MGSO), em conformidade com as normas da 
+ANAC. Esse sistema abrangia desde o reporte de informações e vigilância contínua até a 
+investigação de eventos. Adicionalmente, estabelecia procedimentos para a gestão de 
+riscos, treinamento em segurança e fatores humanos para a equipe e um Plano de 
+Resposta a Emergências com responsabilidades definidas. 
+2. ANÁLISE 
+Os pilotos possuíam as licenças de PCM e estavam com as habilitações de MLTE e 
+IFRA vigentes. Os seus CMA estavam vigentes. Eles atendiam aos requisitos 
+regulamentares, estando, portanto, qualificados para a realização do voo. 
+Não havia informações meteorológicas na rota ou nas proximidades da ocorrência. 
+No entanto, de acordo com os relatos da tripulação, a Comissão de Investigação SIPAER 
+inferiu que as condições meteorológicas estavam acima das mínimas para a realização do 
+voo. 
+O último abastecimento da aeronave ocorreu no dia 23ABR2023, com 334 litros de 
+combustível. Entretanto, não houve a possibilidade de verificar a quantidade nem a 
+qualidade do combustível que havia nos tanques da aeronave antes do momento do último 
+abastecimento. 
+A tripulação relatou que, durante a rota, houve falha do motor direito. Relataram 
+também que todos os procedimentos previstos para o reacendimento desse motor foram 
+realizados sem sucesso e que, enquanto se preparavam para pousar em emergência em 
+uma pista à margem do rio, houve perda de potência do motor esquerdo, resultando em um 
+pouso forçado no Rio Iriri. 
+Levando-se em consideração os sintomas relatados, considerou-se a possibilidade de 
+o combustível estar contaminado ou o seu gerenciamento inadequado ter propiciado a falha 
+reportada em ambos os motores.
+
+A-065/CENIPA/2023 
+ 
+PT-VNT 
+23ABR2023 
+ 
+6 de 7 
+No entanto, devido à impossibilidade de se verificar a quantidade e a qualidade de 
+combustível nos tanques da aeronave, não foi possível realizar a análise do planejamento 
+operacional da tripulação, tampouco coletar evidências para comprovar essas 
+discrepâncias. 
+De acordo com relatos, havia um motor de helicóptero a bordo da aeronave, o qual 
+estava discrepante em seu manifesto de carga, contrariando o disposto nas 
+regulamentações da ANAC, além de não haver autorização nas EO para o transporte de 
+carga. Dessa forma, não foi possível estimar se o avião estava dentro dos limites de peso 
+e balanceamento. 
+Devido à aeronave ter ficado submersa no Rio Iriri por meses e à movimentação de 
+seus destroços sem o conhecimento da Comissão de Investigação SIPAER, não foi 
+possível realizar a análise técnica dos motores e de seus componentes, a fim de elucidar 
+os fatos que possam ter contribuído para as possíveis falhas dos motores. 
+Além disso, a venda da aeronave contrariou o disposto no CBA, prejudicando a 
+investigação desta ocorrência, o que impossibilitou o levantamento de possíveis fatores 
+contribuintes e a emissão de Recomendações de Segurança. 
+3. CONCLUSÕES 
+3.1. Fatos 
+a) os pilotos estavam com os CMA vigentes; 
+b) os pilotos estavam com as habilitações de aeronave MLTE e IFRA vigentes; 
+c) o PIC e o SIC estavam qualificados e possuíam experiência no tipo de voo; 
+d) a aeronave estava com o CVA válido; 
+e) não foi possível determinar se a aeronave estava dentro dos limites de peso e 
+balanceamento; 
+f) foi relatado que havia um motor de helicóptero a bordo, não declarado no manifesto 
+de carga; 
+g) de acordo com as EO do operador, a aeronave não estava autorizada a realizar 
+transporte de carga; 
+h) as escriturações das cadernetas de célula, motores e hélices estavam atualizadas; 
+i) foi relatado que as condições meteorológicas estavam acima das mínimas para a 
+realização do voo; 
+j) foi relatado que a aeronave apresentou falha no motor direito e, alguns minutos 
+depois, houve perda de potência do motor esquerdo, tendo o avião efetuado um 
+pouso no Rio Iriri; 
+k) a aeronave permaneceu submersa por meses; 
+l) a aeronave foi vendida e movimentada sem o conhecimento da Comissão de 
+Investigação SIPAER; 
+m) não foi possível realizar a análise técnica dos motores; 
+n) não foi possível analisar a quantidade e a qualidade do combustível da aeronave; 
+o) a aeronave teve danos substanciais; e 
+p) os pilotos e o passageiro saíram ilesos.
+
+A-065/CENIPA/2023 
+ 
+PT-VNT 
+23ABR2023 
+ 
+7 de 7 
+3.2 Fatores Contribuintes 
+Indeterminados. 
+4. RECOMENDAÇÕES DE SEGURANÇA 
+Não há. 
+5. AÇÕES CORRETIVAS OU PREVENTIVAS ADOTADAS 
+Nada a relatar. 
+Em 7 de outubro de 2026.
