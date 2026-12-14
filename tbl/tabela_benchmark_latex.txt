@@ -1,0 +1,11 @@
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Modelo} & \textbf{Acurácia} & \textbf{Precisão} & \textbf{Revocação} & \textbf{Macro-F1} \\
+\midrule
+KNN             & 0,890 $\pm$ 0,025 & 0,895 $\pm$ 0,024 & 0,890 $\pm$ 0,025 & 0,889 $\pm$ 0,026 \\
+Random Forest   & 0,939 $\pm$ 0,023 & 0,942 $\pm$ 0,022 & 0,938 $\pm$ 0,024 & 0,939 $\pm$ 0,024 \\
+Extra Trees     & 0,939 $\pm$ 0,024 & 0,944 $\pm$ 0,022 & 0,938 $\pm$ 0,025 & 0,939 $\pm$ 0,024 \\
+XGBoost         & 0,905 $\pm$ 0,028 & 0,909 $\pm$ 0,027 & 0,903 $\pm$ 0,029 & 0,904 $\pm$ 0,028 \\
+SVM (Baseline)  & 0,954 $\pm$ 0,016 & 0,956 $\pm$ 0,016 & 0,954 $\pm$ 0,016 & 0,954 $\pm$ 0,016 \\
+\bottomrule
+\end{tabular}

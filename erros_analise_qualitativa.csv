@@ -1,170 +1,468 @@
 arquivo,fator_atribuido,vezes_no_teste,erros_melhor_modelo,taxa_erro
-79536_PTRXI.pdf,Conformidade Regulatória (RBAC 91),4,4,1.0
-78200_PRTLZ.pdf,"Sistemas, Motor e Manutenção",3,2,0.667
-78608_PTLNG.pdf,"Sistemas, Motor e Manutenção",8,5,0.625
-67066_PTIYB.pdf,"Sistemas, Motor e Manutenção",9,5,0.556
-77636_PRSKK.pdf,Operação em Voo e Terreno,7,3,0.429
-80369_PTONJ.pdf,Operação em Voo e Terreno,11,4,0.364
-79035_PRTOS.pdf,"Sistemas, Motor e Manutenção",6,2,0.333
-80581_PTUNT.pdf,"Sistemas, Motor e Manutenção",6,2,0.333
-66645_PTUJL.pdf,"Sistemas, Motor e Manutenção",3,1,0.333
-60924_PTPAC.pdf,"Sistemas, Motor e Manutenção",10,3,0.3
-78712_PTVIZ.pdf,Operação em Voo e Terreno,11,3,0.273
-61053_PRYMO.pdf,Operação em Voo e Terreno,5,1,0.2
-78612_PTNMJ.pdf,"Sistemas, Motor e Manutenção",11,2,0.182
-79097_PTUVY.pdf,"Sistemas, Motor e Manutenção",11,2,0.182
-66522_PTAXY.pdf,"Sistemas, Motor e Manutenção",6,1,0.167
-66880_PTKGC.pdf,Operação em Voo e Terreno,7,1,0.143
-78350_PTICN.pdf,Conformidade Regulatória (RBAC 91),7,1,0.143
-79301_PTUTH.pdf,Operação em Voo e Terreno,8,1,0.125
-77271_PTFFG.pdf,"Sistemas, Motor e Manutenção",9,1,0.111
-78550_PTVUU.pdf,Operação em Voo e Terreno,9,1,0.111
-77441_PTJVL.pdf,Operação em Voo e Terreno,10,1,0.1
-78183_PRRFB.pdf,Operação em Voo e Terreno,11,1,0.091
-60689_PRJLA.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-60694_PTHUC.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
-60721_PTVYJ.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
-60728_PTVUA.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-60800_PPLMM.pdf,Operação em Voo e Terreno,7,0,0.0
-60859_PTUQJ.pdf,Operação em Voo e Terreno,7,0,0.0
-60862_PTAHE.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-60882_PRZRA.pdf,Operação em Voo e Terreno,11,0,0.0
-60892_PPJBL.pdf,Operação em Voo e Terreno,8,0,0.0
-60922_PPMBN.pdf,Operação em Voo e Terreno,9,0,0.0
-60974_PRCRF.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-61003_PRGKG.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-61051_PTVLI.pdf,Operação em Voo e Terreno,6,0,0.0
-65218_PRTAC.pdf,Operação em Voo e Terreno,10,0,0.0
-65383_PTDJH.pdf,Operação em Voo e Terreno,8,0,0.0
-65425_PTUUW.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-65469_PRMJW.pdf,Operação em Voo e Terreno,11,0,0.0
-65490_PTEFQ.pdf,Operação em Voo e Terreno,8,0,0.0
-65493_PPMMJ.pdf,Operação em Voo e Terreno,4,0,0.0
-65548_PTKEX.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-65569_PTDTW.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-65717_PRJVF.pdf,Operação em Voo e Terreno,5,0,0.0
-65815_PRDYD.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-65923_PTWEB.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-65982_PTIBL.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-66022_PRIDR.pdf,Operação em Voo e Terreno,8,0,0.0
-66049_PRUAM.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-66086_PTREI.pdf,Operação em Voo e Terreno,10,0,0.0
-66128_PRAJF.pdf,Operação em Voo e Terreno,7,0,0.0
-66131_PTWQR.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-66192_PTRFK.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-66309_PRSOM.pdf,Operação em Voo e Terreno,10,0,0.0
-66349_PRLKA.pdf,Operação em Voo e Terreno,5,0,0.0
-66451_PTWBO.pdf,Operação em Voo e Terreno,5,0,0.0
-66503_PTWFV.pdf,Operação em Voo e Terreno,10,0,0.0
-66585_PPEPB.pdf,Operação em Voo e Terreno,8,0,0.0
-66613_PRFOG.pdf,Operação em Voo e Terreno,10,0,0.0
-66616_PTMEA.pdf,Operação em Voo e Terreno,7,0,0.0
-66639_PTXTU.pdf,Operação em Voo e Terreno,7,0,0.0
-66646_PTYZM.pdf,Operação em Voo e Terreno,6,0,0.0
-66843_PTLHT.pdf,Operação em Voo e Terreno,8,0,0.0
-66953_PRMFR.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-66962_PTWBP.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
-66987_PTAOM.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-67040_PTLKX.pdf,"Sistemas, Motor e Manutenção",13,0,0.0
-67058_PRPRF.pdf,Operação em Voo e Terreno,10,0,0.0
-67137_PUMON.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-77278_PTJVM.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-77301_PTUZI.pdf,"Sistemas, Motor e Manutenção",14,0,0.0
-77304_PTURV.pdf,Operação em Voo e Terreno,10,0,0.0
-77316_PRMFP.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-77354_N154KQ.pdf,Operação em Voo e Terreno,10,0,0.0
-77424_PRMPE.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
-77439_PRXLX.pdf,Operação em Voo e Terreno,6,0,0.0
-77474_PTSNC.pdf,"Sistemas, Motor e Manutenção",3,0,0.0
-77505_PTRHM.pdf,Operação em Voo e Terreno,7,0,0.0
-77544_PTNRR.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-77653_PUFSZ.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-77660_PRSER.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-77667_PTOQX.pdf,Operação em Voo e Terreno,10,0,0.0
-77670_PTAVO.pdf,Operação em Voo e Terreno,4,0,0.0
-77675_PTWUL.pdf,Operação em Voo e Terreno,5,0,0.0
-77717_PRVEC.pdf,Operação em Voo e Terreno,4,0,0.0
-77726_PTFJS.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-77770_PRCOW.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-77786_PTUMY.pdf,Operação em Voo e Terreno,8,0,0.0
-77819_PTVOP.pdf,Operação em Voo e Terreno,6,0,0.0
-77830_PTIXC.pdf,Operação em Voo e Terreno,5,0,0.0
-77847_PTGFO.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-77852_PUJYZ.pdf,Conformidade Regulatória (RBAC 91),3,0,0.0
-77864_PTBYQ.pdf,Operação em Voo e Terreno,10,0,0.0
-77868_PRACF.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-77878_PTUCP.pdf,Operação em Voo e Terreno,8,0,0.0
-77893_PRWLL.pdf,Operação em Voo e Terreno,5,0,0.0
-77895_PRRCJ.pdf,Operação em Voo e Terreno,7,0,0.0
-77995_PTBMZ.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
-78058_PRDMC.pdf,Operação em Voo e Terreno,10,0,0.0
-78103_PTMXA.pdf,Operação em Voo e Terreno,7,0,0.0
-78147_PTWGV.pdf,"Sistemas, Motor e Manutenção",4,0,0.0
-78160_PTRON.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-78162_PRACR.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-78175_PTLJN.pdf,Conformidade Regulatória (RBAC 91),5,0,0.0
-78176_PTLJS.pdf,Operação em Voo e Terreno,8,0,0.0
-78198_PUBTO.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-78311_PTUMV.pdf,"Sistemas, Motor e Manutenção",14,0,0.0
-78314_PPJLB.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-78372_PTKIL.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-78390_PUDVD.pdf,Operação em Voo e Terreno,7,0,0.0
-78430_PTUOL.pdf,Operação em Voo e Terreno,6,0,0.0
-78432_PUBIA.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-78532_PTHPG.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-78552_PRRCS.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-78607_PTGYT.pdf,Operação em Voo e Terreno,5,0,0.0
-78619_PTUYJ.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-78695_PTKLO.pdf,Operação em Voo e Terreno,5,0,0.0
-78703_PPMMG.pdf,Operação em Voo e Terreno,9,0,0.0
-78735_PUFNA.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-78737_PRZLB.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-78743_PTNXT.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-78752_PTURD.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-78764_PUSUC.pdf,"Sistemas, Motor e Manutenção",9,0,0.0
-78765_PRRAU.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-78768_PUSRT.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-78774_PTYZF.pdf,Operação em Voo e Terreno,7,0,0.0
-78832_PTLTJ.pdf,Operação em Voo e Terreno,10,0,0.0
-79034_PTUXJ.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
-79042_PTUAA.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
-79043_PPZCG.pdf,Conformidade Regulatória (RBAC 91),10,0,0.0
-79060_PPSCS.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-79121_PRCJD.pdf,Operação em Voo e Terreno,9,0,0.0
-79124_PUJJL.pdf,Conformidade Regulatória (RBAC 91),10,0,0.0
-79128_PTUXY.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-79129_PTOST.pdf,Operação em Voo e Terreno,10,0,0.0
-79131_PTUMC.pdf,Operação em Voo e Terreno,6,0,0.0
-79179_PPWFM.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-79195_PTVFW.pdf,"Sistemas, Motor e Manutenção",3,0,0.0
-79198_PTUGA.pdf,Operação em Voo e Terreno,6,0,0.0
-79199_PTGQI.pdf,Operação em Voo e Terreno,10,0,0.0
-79206_PTAOP.pdf,Operação em Voo e Terreno,9,0,0.0
-79213_PPFLF.pdf,"Sistemas, Motor e Manutenção",11,0,0.0
-79223_PPDXR.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-79232_PRSPI.pdf,Operação em Voo e Terreno,8,0,0.0
-79317_PTOBU.pdf,"Sistemas, Motor e Manutenção",5,0,0.0
-79323_PPGJH.pdf,Operação em Voo e Terreno,8,0,0.0
-79359_PUACR.pdf,Conformidade Regulatória (RBAC 91),9,0,0.0
-79397_PTUGO.pdf,Operação em Voo e Terreno,7,0,0.0
-79414_PTIZO.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-79423_PRSOH.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-79494_PRAAT.pdf,Operação em Voo e Terreno,6,0,0.0
-79497_PRBSR.pdf,Operação em Voo e Terreno,6,0,0.0
-79565_PTNDL.pdf,Conformidade Regulatória (RBAC 91),5,0,0.0
-79599_PRMJZ.pdf,Operação em Voo e Terreno,12,0,0.0
-79619_PTRPU.pdf,Conformidade Regulatória (RBAC 91),7,0,0.0
-79798_PRTCE.pdf,Operação em Voo e Terreno,9,0,0.0
-79961_PREJR.pdf,"Sistemas, Motor e Manutenção",10,0,0.0
-80011_PTWQY.pdf,Operação em Voo e Terreno,5,0,0.0
-80073_PRZSF.pdf,"Sistemas, Motor e Manutenção",6,0,0.0
-80402_PRYRH.pdf,Operação em Voo e Terreno,10,0,0.0
-80406_PPWRS.pdf,Operação em Voo e Terreno,8,0,0.0
-80685_PRSAO.pdf,Operação em Voo e Terreno,9,0,0.0
-80797_PPGEJ.pdf,Operação em Voo e Terreno,8,0,0.0
-81263_PRCOL.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-81673_PTUVC.pdf,Operação em Voo e Terreno,5,0,0.0
-81732_PUDAY.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-82458_PTGGU.pdf,"Sistemas, Motor e Manutenção",7,0,0.0
-83193_PTBXF.pdf,"Sistemas, Motor e Manutenção",8,0,0.0
-PS-XEU_15_02_2025-PORT.PUB..pdf,Operação em Voo e Terreno,5,0,0.0
+65808_PTDJT.pdf,"Pouso, Decolagem e Pista",8,8,1.0
+81139_PPOBL.pdf,"Pouso, Decolagem e Pista",7,7,1.0
+78183_PRRFB.pdf,Conformidade Regulatória,6,6,1.0
+81426_PRCLJ.pdf,Falhas de Motor e Combustível,6,6,1.0
+84857_PPAFK.pdf,"Pouso, Decolagem e Pista",9,8,0.889
+82286_PTUMB.pdf,Julgamento e Cenário Operacional,6,5,0.833
+80797_PPGEJ.pdf,"Pouso, Decolagem e Pista",6,4,0.667
+78607_PTGYT.pdf,Julgamento e Cenário Operacional,8,5,0.625
+61051_PTVLI.pdf,"Pouso, Decolagem e Pista",10,6,0.6
+85259_PSVPB.pdf,Falhas de Motor e Combustível,5,3,0.6
+81525_PRDSC.pdf,Julgamento e Cenário Operacional,9,5,0.556
+66880_PTKGC.pdf,Falhas de Motor e Combustível,10,5,0.5
+80904_PROMX.pdf,"Pouso, Decolagem e Pista",8,4,0.5
+81395_PTUCL.pdf,"Pouso, Decolagem e Pista",8,4,0.5
+60922_PPMBN.pdf,Julgamento e Cenário Operacional,6,3,0.5
+80402_PRYRH.pdf,Julgamento e Cenário Operacional,6,3,0.5
+60882_PRZRA.pdf,Conformidade Regulatória,9,4,0.444
+81285_PRETX.pdf,Julgamento e Cenário Operacional,9,4,0.444
+79494_PRAAT.pdf,Falhas de Motor e Combustível,7,3,0.429
+60651_PTVVU.pdf,"Pouso, Decolagem e Pista",10,4,0.4
+66253_PTUSO.pdf,Conformidade Regulatória,8,3,0.375
+82873_PTWUX.pdf,Falhas de Motor e Combustível,8,3,0.375
+65980_PTHYE.pdf,Falhas de Motor e Combustível,6,2,0.333
+79961_PREJR.pdf,Conformidade Regulatória,6,2,0.333
+81261_PTSBP.pdf,"Pouso, Decolagem e Pista",6,2,0.333
+78774_PTYZF.pdf,Conformidade Regulatória,3,1,0.333
+78176_PTLJS.pdf,Julgamento e Cenário Operacional,10,3,0.3
+60981_PRFIM.pdf,"Pouso, Decolagem e Pista",7,2,0.286
+66309_PRSOM.pdf,Julgamento e Cenário Operacional,7,2,0.286
+81064_PTUOL.pdf,Conformidade Regulatória,7,2,0.286
+81286_PTURB.pdf,Falhas de Motor e Combustível,7,2,0.286
+81340_PTUNS.pdf,Julgamento e Cenário Operacional,7,2,0.286
+81531_PTNKN.pdf,Falhas de Motor e Combustível,7,2,0.286
+81649_PTVSL.pdf,"Pouso, Decolagem e Pista",7,2,0.286
+65413_PTOMW.pdf,Conformidade Regulatória,11,3,0.273
+66616_PTMEA.pdf,"Pouso, Decolagem e Pista",8,2,0.25
+78743_PTNXT.pdf,"Pouso, Decolagem e Pista",8,2,0.25
+80993_PRSMV.pdf,Falhas de Motor e Combustível,8,2,0.25
+65292_PTPJE.pdf,Julgamento e Cenário Operacional,4,1,0.25
+66049_PRUAM.pdf,Conformidade Regulatória,4,1,0.25
+81402_PTULV.pdf,Conformidade Regulatória,4,1,0.25
+61012_PTMCM.pdf,"Pouso, Decolagem e Pista",10,2,0.2
+65835_PRSTN.pdf,Julgamento e Cenário Operacional,10,2,0.2
+81679_PTCKU.pdf,"Pouso, Decolagem e Pista",10,2,0.2
+60665_PTAOU.pdf,"Pouso, Decolagem e Pista",5,1,0.2
+65982_PTIBL.pdf,Falhas de Motor e Combustível,5,1,0.2
+79035_PRTOS.pdf,"Pouso, Decolagem e Pista",5,1,0.2
+66645_PTUJL.pdf,Falhas de Motor e Combustível,6,1,0.167
+81561_PTZKZ.pdf,Conformidade Regulatória,6,1,0.167
+61003_PRGKG.pdf,"Pouso, Decolagem e Pista",7,1,0.143
+65383_PTDJH.pdf,Julgamento e Cenário Operacional,7,1,0.143
+60691_PRARS.pdf,Conformidade Regulatória,8,1,0.125
+66204_PPLJM.pdf,"Pouso, Decolagem e Pista",8,1,0.125
+77726_PTFJS.pdf,Falhas de Motor e Combustível,8,1,0.125
+80369_PTONJ.pdf,Conformidade Regulatória,8,1,0.125
+80952_PUMMM.pdf,Conformidade Regulatória,8,1,0.125
+66585_PPEPB.pdf,Falhas de Motor e Combustível,10,1,0.1
+81398_PRNVC.pdf,Julgamento e Cenário Operacional,10,1,0.1
+81753_PTJZC.pdf,Julgamento e Cenário Operacional,10,1,0.1
+82327_PUJCD_PUNOO.pdf,Julgamento e Cenário Operacional,10,1,0.1
+81548_PUEPF.pdf,Conformidade Regulatória,12,1,0.083
+60630_PRPDD.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+60634_PRINS.pdf,Conformidade Regulatória,10,0,0.0
+60653_PTKJI.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+60660_PTAQS.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+60668_PPSID.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+60669_PPCTD.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+60686_PTWFX.pdf,Julgamento e Cenário Operacional,9,0,0.0
+60689_PRJLA.pdf,Falhas de Motor e Combustível,8,0,0.0
+60692_PTUTQ.pdf,Falhas de Motor e Combustível,6,0,0.0
+60693_PPLIG.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+60694_PTHUC.pdf,Conformidade Regulatória,8,0,0.0
+60713_PTOQV.pdf,Falhas de Motor e Combustível,11,0,0.0
+60721_PTVYJ.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+60728_PTVUA.pdf,Falhas de Motor e Combustível,10,0,0.0
+60734_PTULK.pdf,Julgamento e Cenário Operacional,9,0,0.0
+60756_PTWZA.pdf,Falhas de Motor e Combustível,7,0,0.0
+60785_PTVXD.pdf,Falhas de Motor e Combustível,7,0,0.0
+60800_PPLMM.pdf,Julgamento e Cenário Operacional,7,0,0.0
+60817_PTEYU.pdf,Falhas de Motor e Combustível,6,0,0.0
+60845_PTUCU.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+60859_PTUQJ.pdf,Julgamento e Cenário Operacional,4,0,0.0
+60862_PTAHE.pdf,Falhas de Motor e Combustível,10,0,0.0
+60883_PTVCC.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+60892_PPJBL.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+60894_PPJMC.pdf,"Pouso, Decolagem e Pista",3,0,0.0
+60897_PRHCT.pdf,Julgamento e Cenário Operacional,6,0,0.0
+60924_PTPAC.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+60947_PRSRM_PRWKK.pdf,Julgamento e Cenário Operacional,7,0,0.0
+60949_PTUKT.pdf,Falhas de Motor e Combustível,9,0,0.0
+60951_PRJRJ.pdf,Conformidade Regulatória,9,0,0.0
+60956_PPSIX.pdf,Conformidade Regulatória,8,0,0.0
+60974_PRCRF.pdf,Falhas de Motor e Combustível,11,0,0.0
+60975_PTIXS.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+60980_PTCTB.pdf,Falhas de Motor e Combustível,8,0,0.0
+60983_PRGPI.pdf,Julgamento e Cenário Operacional,6,0,0.0
+60997_PTVYL.pdf,Falhas de Motor e Combustível,5,0,0.0
+61001_PTRJF.pdf,"Pouso, Decolagem e Pista",1,0,0.0
+61010_PTNYU.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+61031_PRYCB.pdf,Julgamento e Cenário Operacional,8,0,0.0
+61053_PRYMO.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+61073_PREMR.pdf,Falhas de Motor e Combustível,5,0,0.0
+61079_PTEET.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+65218_PRTAC.pdf,Julgamento e Cenário Operacional,8,0,0.0
+65237_PTJKC.pdf,Conformidade Regulatória,6,0,0.0
+65244_PTNMT.pdf,Falhas de Motor e Combustível,8,0,0.0
+65337_PTNZD.pdf,Falhas de Motor e Combustível,9,0,0.0
+65360_PRCBB.pdf,Julgamento e Cenário Operacional,3,0,0.0
+65421_PRTVE.pdf,Julgamento e Cenário Operacional,5,0,0.0
+65425_PTUUW.pdf,Falhas de Motor e Combustível,5,0,0.0
+65469_PRMJW.pdf,Julgamento e Cenário Operacional,5,0,0.0
+65471_PTYZK.pdf,Julgamento e Cenário Operacional,8,0,0.0
+65490_PTEFQ.pdf,Falhas de Motor e Combustível,8,0,0.0
+65493_PPMMJ.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+65548_PTKEX.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+65569_PTDTW.pdf,Falhas de Motor e Combustível,5,0,0.0
+65622_PPFGD.pdf,Conformidade Regulatória,6,0,0.0
+65653_PTMMP.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+65714_PRCAC.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+65716_PPGOA.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+65717_PRJVF.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+65722_PREFC.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+65743_PTZUN.pdf,Julgamento e Cenário Operacional,4,0,0.0
+65745_PRFLM.pdf,Falhas de Motor e Combustível,5,0,0.0
+65754_N1001R.pdf,Falhas de Motor e Combustível,11,0,0.0
+65771_PPGPM.pdf,"Pouso, Decolagem e Pista",3,0,0.0
+65774_PRDTA.pdf,Julgamento e Cenário Operacional,4,0,0.0
+65810_PTAQS.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+65813_PTRVM.pdf,Falhas de Motor e Combustível,7,0,0.0
+65815_PRDYD.pdf,Falhas de Motor e Combustível,10,0,0.0
+65834_PTUTV.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+65867_PTWUR.pdf,"Pouso, Decolagem e Pista",12,0,0.0
+65921_PPGCT_PUALX.pdf,"Pouso, Decolagem e Pista",12,0,0.0
+65923_PTWEB.pdf,Falhas de Motor e Combustível,5,0,0.0
+65929_PTULQ.pdf,Conformidade Regulatória,8,0,0.0
+65934_PTXXX6.pdf,Conformidade Regulatória,8,0,0.0
+66005_PTOMK.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+66022_PRIDR.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+66034_PTBHB.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+66065_PRJRL.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+66078_PRTUN.pdf,Julgamento e Cenário Operacional,10,0,0.0
+66086_PTREI.pdf,Julgamento e Cenário Operacional,10,0,0.0
+66093_PPPLE.pdf,"Pouso, Decolagem e Pista",12,0,0.0
+66128_PRAJF.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+66131_PTWQR.pdf,Falhas de Motor e Combustível,8,0,0.0
+66156_PTICU.pdf,Falhas de Motor e Combustível,7,0,0.0
+66159_PTUEA.pdf,Falhas de Motor e Combustível,9,0,0.0
+66160_PTGNM.pdf,Conformidade Regulatória,10,0,0.0
+66192_PTRFK.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+66198_PRJMP.pdf,Conformidade Regulatória,5,0,0.0
+66203_PTUTE.pdf,Falhas de Motor e Combustível,9,0,0.0
+66215_PTULF.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+66221_PRKNE.pdf,Falhas de Motor e Combustível,10,0,0.0
+66223_PRRUY.pdf,Conformidade Regulatória,10,0,0.0
+66244_PRGRS.pdf,Julgamento e Cenário Operacional,9,0,0.0
+66247_PTGUS.pdf,Conformidade Regulatória,1,0,0.0
+66332_PRNVC.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+66334_PTUUG.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+66335_PRSEP.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+66349_PRLKA.pdf,Falhas de Motor e Combustível,6,0,0.0
+66352_PTUQQ.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+66362_PTUXT.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+66451_PTWBO.pdf,Julgamento e Cenário Operacional,5,0,0.0
+66503_PTWFV.pdf,Julgamento e Cenário Operacional,7,0,0.0
+66522_PTAXY.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+66613_PRFOG.pdf,Julgamento e Cenário Operacional,9,0,0.0
+66639_PTXTU.pdf,Julgamento e Cenário Operacional,7,0,0.0
+66646_PTYZM.pdf,Julgamento e Cenário Operacional,13,0,0.0
+66800_PTWPD.pdf,Falhas de Motor e Combustível,7,0,0.0
+66843_PTLHT.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+66953_PRMFR.pdf,Falhas de Motor e Combustível,3,0,0.0
+66962_PTWBP.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+66987_PTAOM.pdf,Falhas de Motor e Combustível,4,0,0.0
+67040_PTLKX.pdf,Falhas de Motor e Combustível,4,0,0.0
+67058_PRPRF.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+67066_PTIYB.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+67137_PUMON.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+77271_PTFFG.pdf,Conformidade Regulatória,7,0,0.0
+77278_PTJVM.pdf,"Pouso, Decolagem e Pista",3,0,0.0
+77301_PTUZI.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+77304_PTURV.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+77316_PRMFP.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+77354_N154KQ.pdf,Falhas de Motor e Combustível,6,0,0.0
+77424_PRMPE.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+77439_PRXLX.pdf,Julgamento e Cenário Operacional,6,0,0.0
+77441_PTJVL.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+77474_PTSNC.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+77505_PTRHM.pdf,"Pouso, Decolagem e Pista",12,0,0.0
+77544_PTNRR.pdf,Falhas de Motor e Combustível,8,0,0.0
+77602_PTLDV.pdf,Falhas de Motor e Combustível,5,0,0.0
+77636_PRSKK.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+77649_PRJAO.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+77653_PUFSZ.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+77660_PRSER.pdf,Conformidade Regulatória,8,0,0.0
+77667_PTOQX.pdf,Falhas de Motor e Combustível,10,0,0.0
+77670_PTAVO.pdf,Julgamento e Cenário Operacional,11,0,0.0
+77675_PTWUL.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+77717_PRVEC.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+77770_PRCOW.pdf,Falhas de Motor e Combustível,6,0,0.0
+77786_PTUMY.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+77819_PTVOP.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+77830_PTIXC.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+77847_PTGFO.pdf,Falhas de Motor e Combustível,6,0,0.0
+77852_PUJYZ.pdf,Conformidade Regulatória,5,0,0.0
+77864_PTBYQ.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+77868_PRACF.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+77878_PTUCP.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+77893_PRWLL.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+77895_PRRCJ.pdf,Julgamento e Cenário Operacional,12,0,0.0
+77995_PTBMZ.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+78058_PRDMC.pdf,Julgamento e Cenário Operacional,6,0,0.0
+78103_PTMXA.pdf,Julgamento e Cenário Operacional,8,0,0.0
+78147_PTWGV.pdf,Falhas de Motor e Combustível,8,0,0.0
+78160_PTRON.pdf,Falhas de Motor e Combustível,7,0,0.0
+78162_PRACR.pdf,Conformidade Regulatória,9,0,0.0
+78175_PTLJN.pdf,Conformidade Regulatória,10,0,0.0
+78198_PUBTO.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+78200_PRTLZ.pdf,"Pouso, Decolagem e Pista",17,0,0.0
+78311_PTUMV.pdf,Falhas de Motor e Combustível,9,0,0.0
+78314_PPJLB.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+78350_PTICN.pdf,Conformidade Regulatória,7,0,0.0
+78372_PTKIL.pdf,Conformidade Regulatória,9,0,0.0
+78390_PUDVD.pdf,Conformidade Regulatória,7,0,0.0
+78430_PTUOL.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+78432_PUBIA.pdf,Conformidade Regulatória,6,0,0.0
+78532_PTHPG.pdf,Falhas de Motor e Combustível,10,0,0.0
+78550_PTVUU.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+78552_PRRCS.pdf,Falhas de Motor e Combustível,6,0,0.0
+78608_PTLNG.pdf,Conformidade Regulatória,7,0,0.0
+78612_PTNMJ.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+78619_PTUYJ.pdf,Conformidade Regulatória,5,0,0.0
+78695_PTKLO.pdf,Julgamento e Cenário Operacional,10,0,0.0
+78703_PPMMG.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+78712_PTVIZ.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+78735_PUFNA.pdf,Conformidade Regulatória,9,0,0.0
+78737_PRZLB.pdf,Conformidade Regulatória,6,0,0.0
+78752_PTURD.pdf,Conformidade Regulatória,5,0,0.0
+78764_PUSUC.pdf,"Pouso, Decolagem e Pista",15,0,0.0
+78765_PRRAU.pdf,Conformidade Regulatória,5,0,0.0
+78768_PUSRT.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+78832_PTLTJ.pdf,Julgamento e Cenário Operacional,10,0,0.0
+79034_PTUXJ.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+79042_PTUAA.pdf,Conformidade Regulatória,7,0,0.0
+79043_PPZCG.pdf,Conformidade Regulatória,8,0,0.0
+79060_PPSCS.pdf,Conformidade Regulatória,6,0,0.0
+79097_PTUVY.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+79121_PRCJD.pdf,Julgamento e Cenário Operacional,8,0,0.0
+79124_PUJJL.pdf,Conformidade Regulatória,12,0,0.0
+79128_PTUXY.pdf,"Pouso, Decolagem e Pista",12,0,0.0
+79129_PTOST.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+79131_PTUMC.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+79179_PPWFM.pdf,Conformidade Regulatória,6,0,0.0
+79195_PTVFW.pdf,Conformidade Regulatória,8,0,0.0
+79198_PTUGA.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+79199_PTGQI.pdf,"Pouso, Decolagem e Pista",3,0,0.0
+79206_PTAOP.pdf,Falhas de Motor e Combustível,5,0,0.0
+79213_PPFLF.pdf,Conformidade Regulatória,6,0,0.0
+79223_PPDXR.pdf,Falhas de Motor e Combustível,7,0,0.0
+79232_PRSPI.pdf,Julgamento e Cenário Operacional,10,0,0.0
+79301_PTUTH.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+79317_PTOBU.pdf,Conformidade Regulatória,3,0,0.0
+79323_PPGJH.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+79359_PUACR.pdf,Conformidade Regulatória,6,0,0.0
+79397_PTUGO.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+79414_PTIZO.pdf,Falhas de Motor e Combustível,6,0,0.0
+79423_PRSOH.pdf,Conformidade Regulatória,7,0,0.0
+79497_PRBSR.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+79536_PTRXI.pdf,Conformidade Regulatória,13,0,0.0
+79565_PTNDL.pdf,Conformidade Regulatória,8,0,0.0
+79599_PRMJZ.pdf,Julgamento e Cenário Operacional,5,0,0.0
+79619_PTRPU.pdf,Conformidade Regulatória,8,0,0.0
+79798_PRTCE.pdf,Falhas de Motor e Combustível,9,0,0.0
+80011_PTWQY.pdf,Falhas de Motor e Combustível,11,0,0.0
+80073_PRZSF.pdf,Conformidade Regulatória,11,0,0.0
+80406_PPWRS.pdf,Falhas de Motor e Combustível,5,0,0.0
+80581_PTUNT.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+80685_PRSAO.pdf,Julgamento e Cenário Operacional,9,0,0.0
+80800_PPZZK.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+80813_PTUFA.pdf,Conformidade Regulatória,11,0,0.0
+80816_PTILH.pdf,Falhas de Motor e Combustível,10,0,0.0
+80818_PTNSA.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+80820_PPXID.pdf,Conformidade Regulatória,11,0,0.0
+80823_PPMDS.pdf,Julgamento e Cenário Operacional,7,0,0.0
+80836_PPXDO.pdf,Conformidade Regulatória,2,0,0.0
+80838_PRJSM.pdf,Julgamento e Cenário Operacional,6,0,0.0
+80856_PTHQU.pdf,Conformidade Regulatória,8,0,0.0
+80871_PREGD.pdf,Conformidade Regulatória,7,0,0.0
+80879_PTGGQ.pdf,Falhas de Motor e Combustível,8,0,0.0
+80885_PPEIN.pdf,Conformidade Regulatória,7,0,0.0
+80899_PPJMA.pdf,Julgamento e Cenário Operacional,9,0,0.0
+80920_PUSPX.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+80931_PTZYK.pdf,Falhas de Motor e Combustível,8,0,0.0
+80940_PRPAV.pdf,Julgamento e Cenário Operacional,7,0,0.0
+80942_PUDJS.pdf,Conformidade Regulatória,5,0,0.0
+80945_PRFRS.pdf,"Pouso, Decolagem e Pista",8,0,0.0
+80954_PUJJR.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+80961_PRWGS.pdf,Falhas de Motor e Combustível,8,0,0.0
+80966_PPHLJ.pdf,Falhas de Motor e Combustível,4,0,0.0
+80971_PTMES.pdf,Falhas de Motor e Combustível,9,0,0.0
+80978_PTWQN.pdf,Falhas de Motor e Combustível,7,0,0.0
+80979_PUVLE.pdf,Conformidade Regulatória,8,0,0.0
+80980_PRGCO.pdf,Conformidade Regulatória,5,0,0.0
+80998_PRALX.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81018_PUPCM.pdf,Falhas de Motor e Combustível,7,0,0.0
+81019_PUERW.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81021_PSWZL.pdf,Conformidade Regulatória,10,0,0.0
+81042_PUEAM.pdf,Julgamento e Cenário Operacional,9,0,0.0
+81058_PRATD.pdf,Falhas de Motor e Combustível,11,0,0.0
+81066_PPPRD.pdf,Falhas de Motor e Combustível,6,0,0.0
+81069_PPBDL.pdf,Falhas de Motor e Combustível,9,0,0.0
+81079_PSUPS.pdf,"Pouso, Decolagem e Pista",3,0,0.0
+81085_PTDAB.pdf,Falhas de Motor e Combustível,6,0,0.0
+81086_PTUVS.pdf,Conformidade Regulatória,2,0,0.0
+81113_PTGEU.pdf,Conformidade Regulatória,10,0,0.0
+81114_PUNNI.pdf,Conformidade Regulatória,8,0,0.0
+81120_PTLDC.pdf,Conformidade Regulatória,6,0,0.0
+81124_PRJRS.pdf,Julgamento e Cenário Operacional,5,0,0.0
+81126_PTUFY.pdf,Conformidade Regulatória,11,0,0.0
+81130_PTUPE.pdf,Falhas de Motor e Combustível,9,0,0.0
+81135_PUBRT.pdf,Conformidade Regulatória,7,0,0.0
+81140_PUEFD.pdf,Conformidade Regulatória,7,0,0.0
+81145_PSMEK.pdf,Julgamento e Cenário Operacional,7,0,0.0
+81146_PRAIY.pdf,Julgamento e Cenário Operacional,4,0,0.0
+81153_PTWMK.pdf,Conformidade Regulatória,5,0,0.0
+81159_PTDUQ.pdf,Conformidade Regulatória,11,0,0.0
+81161_PRCMC.pdf,Conformidade Regulatória,14,0,0.0
+81162_PTWBH.pdf,Julgamento e Cenário Operacional,9,0,0.0
+81169_PUBMR.pdf,Conformidade Regulatória,7,0,0.0
+81171_PTARC.pdf,Conformidade Regulatória,7,0,0.0
+81177_PRADK.pdf,Falhas de Motor e Combustível,3,0,0.0
+81185_PPMEU.pdf,Falhas de Motor e Combustível,7,0,0.0
+81195_PTGOE.pdf,Conformidade Regulatória,5,0,0.0
+81198_PTWKW.pdf,Conformidade Regulatória,10,0,0.0
+81201_PTUAD.pdf,Conformidade Regulatória,5,0,0.0
+81205_PPIRC.pdf,Julgamento e Cenário Operacional,10,0,0.0
+81217_PRDII.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+81220_PTBKX.pdf,Julgamento e Cenário Operacional,9,0,0.0
+81221_PUARI.pdf,Conformidade Regulatória,7,0,0.0
+81239_PRYLA.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+81243_PRLGT.pdf,Conformidade Regulatória,3,0,0.0
+81244_PRIPD.pdf,Conformidade Regulatória,8,0,0.0
+81245_PSSAH.pdf,Conformidade Regulatória,6,0,0.0
+81246_PTXLS.pdf,Julgamento e Cenário Operacional,9,0,0.0
+81257_PUZZB.pdf,Conformidade Regulatória,9,0,0.0
+81263_PRCOL.pdf,Conformidade Regulatória,8,0,0.0
+81266_PTYDC.pdf,Falhas de Motor e Combustível,10,0,0.0
+81268_PUATZ.pdf,Julgamento e Cenário Operacional,12,0,0.0
+81271_PTVAG.pdf,"Pouso, Decolagem e Pista",11,0,0.0
+81275_PPBAM.pdf,Julgamento e Cenário Operacional,9,0,0.0
+81276_PTAUG.pdf,Julgamento e Cenário Operacional,5,0,0.0
+81289_PTEHC.pdf,Falhas de Motor e Combustível,9,0,0.0
+81297_PTIVY.pdf,Conformidade Regulatória,7,0,0.0
+81299_PTVVP.pdf,Conformidade Regulatória,11,0,0.0
+81302_PRFKJ.pdf,Falhas de Motor e Combustível,7,0,0.0
+81305_PRPLF.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81306_PULGD.pdf,Conformidade Regulatória,6,0,0.0
+81320_PTUDU.pdf,Conformidade Regulatória,13,0,0.0
+81322_PTUJD.pdf,Conformidade Regulatória,6,0,0.0
+81327_PTUXJ.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+81328_PRLKA.pdf,Conformidade Regulatória,8,0,0.0
+81334_PREFA.pdf,Conformidade Regulatória,13,0,0.0
+81336_PTBGZ.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81339_PUSLP.pdf,Conformidade Regulatória,8,0,0.0
+81345_PUMTI.pdf,Conformidade Regulatória,5,0,0.0
+81347_PRACM.pdf,Conformidade Regulatória,8,0,0.0
+81349_PPZEZ.pdf,Conformidade Regulatória,5,0,0.0
+81353_PRVSJ.pdf,Falhas de Motor e Combustível,9,0,0.0
+81354_PRZPA.pdf,Conformidade Regulatória,11,0,0.0
+81365_PTFLK.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81366_PSJCB.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81376_PSVAC.pdf,Falhas de Motor e Combustível,6,0,0.0
+81379_PTUTG.pdf,Falhas de Motor e Combustível,7,0,0.0
+81388_PTBII.pdf,Falhas de Motor e Combustível,9,0,0.0
+81391_PTNTP.pdf,Falhas de Motor e Combustível,10,0,0.0
+81393_PTWHJ.pdf,Falhas de Motor e Combustível,10,0,0.0
+81394_PTVQV.pdf,Falhas de Motor e Combustível,5,0,0.0
+81396_PSSCX.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+81401_PTRDD.pdf,Julgamento e Cenário Operacional,10,0,0.0
+81413_PSDFF.pdf,Conformidade Regulatória,10,0,0.0
+81424_PRJJC.pdf,Falhas de Motor e Combustível,5,0,0.0
+81456_PRCOT.pdf,Falhas de Motor e Combustível,7,0,0.0
+81476_PTUNU.pdf,Conformidade Regulatória,10,0,0.0
+81483_PTNLE.pdf,Falhas de Motor e Combustível,7,0,0.0
+81489_PTVNT.pdf,Falhas de Motor e Combustível,6,0,0.0
+81498_PTWXK.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+81522_PPDJG.pdf,Conformidade Regulatória,6,0,0.0
+81527_PSRIZ.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+81529_PTRHE.pdf,Julgamento e Cenário Operacional,11,0,0.0
+81536_PPNIK.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+81538_PTFZG.pdf,Julgamento e Cenário Operacional,10,0,0.0
+81539_PTUTV.pdf,Julgamento e Cenário Operacional,7,0,0.0
+81540_PRHRC.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81543_PUJPA.pdf,Conformidade Regulatória,8,0,0.0
+81551_PTVKG.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81560_PTHKM.pdf,Julgamento e Cenário Operacional,12,0,0.0
+81565_PSRAA.pdf,Julgamento e Cenário Operacional,5,0,0.0
+81623_PULRR.pdf,Conformidade Regulatória,14,0,0.0
+81653_PTZUM.pdf,Conformidade Regulatória,6,0,0.0
+81673_PTUVC.pdf,Falhas de Motor e Combustível,12,0,0.0
+81684_PTWMF.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81685_PPCLR.pdf,Julgamento e Cenário Operacional,10,0,0.0
+81692_PPHKX.pdf,Conformidade Regulatória,10,0,0.0
+81696_PTZMY.pdf,"Pouso, Decolagem e Pista",6,0,0.0
+81697_PTUKK.pdf,Falhas de Motor e Combustível,8,0,0.0
+81705_PTDLO.pdf,Falhas de Motor e Combustível,7,0,0.0
+81706_PTRHJ.pdf,"Pouso, Decolagem e Pista",4,0,0.0
+81707_PPEOS.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81710_PTGRA.pdf,Julgamento e Cenário Operacional,12,0,0.0
+81718_PRCTG.pdf,Conformidade Regulatória,5,0,0.0
+81724_PTAVJ.pdf,Conformidade Regulatória,2,0,0.0
+81725_PTVSJ.pdf,Julgamento e Cenário Operacional,6,0,0.0
+81727_PTKUM.pdf,Falhas de Motor e Combustível,9,0,0.0
+81732_PUDAY.pdf,Conformidade Regulatória,5,0,0.0
+81737_PTWOJ.pdf,Conformidade Regulatória,9,0,0.0
+81782_PRCDI.pdf,Falhas de Motor e Combustível,5,0,0.0
+81795_PUFFF.pdf,Julgamento e Cenário Operacional,5,0,0.0
+81797_PTCNG.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81831_PRWSA.pdf,Julgamento e Cenário Operacional,9,0,0.0
+81833_PUAPV.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81929_PSGVR.pdf,Julgamento e Cenário Operacional,7,0,0.0
+81937_PRKNM.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+81945_PPPVC.pdf,Conformidade Regulatória,7,0,0.0
+81962_PTRSI.pdf,Julgamento e Cenário Operacional,8,0,0.0
+81976_PRRES.pdf,Falhas de Motor e Combustível,11,0,0.0
+82279_PTNFA.pdf,Conformidade Regulatória,4,0,0.0
+82314_PSHSL.pdf,Julgamento e Cenário Operacional,5,0,0.0
+82455_PTUVA.pdf,Conformidade Regulatória,8,0,0.0
+82458_PTGGU.pdf,Conformidade Regulatória,4,0,0.0
+82466_PRZHQ.pdf,Julgamento e Cenário Operacional,7,0,0.0
+82492_PTJSE.pdf,Julgamento e Cenário Operacional,4,0,0.0
+82507_PTVYO.pdf,Julgamento e Cenário Operacional,11,0,0.0
+82508_PTOOB.pdf,Falhas de Motor e Combustível,5,0,0.0
+82509_PRVJO.pdf,Conformidade Regulatória,7,0,0.0
+82568_PTUED.pdf,"Pouso, Decolagem e Pista",5,0,0.0
+82805_PRMCL.pdf,"Pouso, Decolagem e Pista",7,0,0.0
+82874_PTUBM.pdf,Julgamento e Cenário Operacional,6,0,0.0
+82897_PTWJJ.pdf,"Pouso, Decolagem e Pista",10,0,0.0
+83097_PRHDB.pdf,Julgamento e Cenário Operacional,6,0,0.0
+83132_PTWKN.pdf,Julgamento e Cenário Operacional,7,0,0.0
+83143_PPZNA.pdf,Julgamento e Cenário Operacional,5,0,0.0
+83146_PTUQZ.pdf,Falhas de Motor e Combustível,9,0,0.0
+83184_PTVVH.pdf,Julgamento e Cenário Operacional,6,0,0.0
+83193_PTBXF.pdf,Conformidade Regulatória,8,0,0.0
+83220_PREGU.pdf,Conformidade Regulatória,7,0,0.0
+83248_PTUCK.pdf,Conformidade Regulatória,11,0,0.0
+83319_PTUMF.pdf,Falhas de Motor e Combustível,9,0,0.0
+83422_PRHCB.pdf,Julgamento e Cenário Operacional,6,0,0.0
+83518_PTVYP.pdf,Falhas de Motor e Combustível,7,0,0.0
+83520_PRATX.pdf,Julgamento e Cenário Operacional,6,0,0.0
+83561_PTGZP.pdf,Julgamento e Cenário Operacional,3,0,0.0
+83627_PRBUB.pdf,Julgamento e Cenário Operacional,7,0,0.0
+83639_PTPBC.pdf,Julgamento e Cenário Operacional,10,0,0.0
+83658_PUSAA.pdf,Julgamento e Cenário Operacional,5,0,0.0
+83742_PUZZC.pdf,Conformidade Regulatória,7,0,0.0
+83971_PTNKQ.pdf,Conformidade Regulatória,7,0,0.0
+84064_PPBLH.pdf,"Pouso, Decolagem e Pista",9,0,0.0
+84201_PTPEK.pdf,"Pouso, Decolagem e Pista",3,0,0.0
+84219_PTWLP.pdf,Julgamento e Cenário Operacional,9,0,0.0
+84399_PPXVG.pdf,Conformidade Regulatória,8,0,0.0
+84707_PURJM.pdf,Julgamento e Cenário Operacional,8,0,0.0
+84792_PTUVX.pdf,Conformidade Regulatória,5,0,0.0
+85145_PTJNW.pdf,Conformidade Regulatória,8,0,0.0
+85239_BRXXX2.pdf,Conformidade Regulatória,10,0,0.0
+85726_PRUEA.pdf,Julgamento e Cenário Operacional,9,0,0.0
+85981_PPLUI.pdf,Conformidade Regulatória,10,0,0.0
+86549_PSXEU.pdf,Falhas de Motor e Combustível,10,0,0.0
+PS-XEU_15_02_2025-PORT.PUB..pdf,Falhas de Motor e Combustível,9,0,0.0

@@ -1,9 +1,11 @@
-"""Etapa 3 do pipeline (Estágio 2): benchmark supervisionado, figuras e análise de erros.
+"""Etapa 3 do pipeline (Estágio 2): benchmark supervisionado, figuras, tabela LaTeX e análise de erros.
 
-Carrega o corpus clusterizado e os embeddings gerados no Estágio 1, produz gráficos
-exploratórios (distribuição dos fatores e projeção PCA) e avalia 5 classificadores
-(KNN, Random Forest, Extra Trees, XGBoost e SVM) ao longo de 30 execuções
-estratificadas com otimização de hiperparâmetros via GridSearchCV.
+Carrega o corpus clusterizado e os embeddings 768d gerados no Estágio 1, produz
+gráficos exploratórios em ``img/`` (distribuição dos fatores e projeção PCA 2D),
+avalia 5 classificadores (KNN, Random Forest, Extra Trees, XGBoost e SVM) ao longo
+de 30 execuções estratificadas com validação cruzada 5-fold (GridSearchCV) e
+exporta a tabela LaTeX completa em ``tbl/tabela_benchmark_latex.txt``, além da
+matriz de confusão normalizada e do diagnóstico de erros para análise qualitativa.
 """
 
 import warnings
@@ -32,17 +34,20 @@ warnings.filterwarnings("ignore")
 # --- CONFIGURAÇÕES ---
 ARQUIVO_CORPUS = Path("corpus_clusterizado.csv")
 ARQUIVO_EMBEDDINGS = Path("embeddings_bertimbau.npy")
-PASTA_FIGURAS = Path("figuras")
+PASTA_FIGURAS = Path("img")  # Diretório de saída para figuras (compatível com o LaTeX do TCC)
+PASTA_TABELAS = Path("tbl")  # Diretório de saída para tabelas LaTeX (\input{tbl/...})
 PASTA_FIGURAS.mkdir(exist_ok=True)
+PASTA_TABELAS.mkdir(exist_ok=True)
 
 N_RUNS = 30       # Número de execuções independentes para estimar média e desvio-padrão
 TEST_SIZE = 0.25  # Proporção reservada para teste em cada split estratificado (75% treino / 25% teste)
 
-# Mapeamento semântico dos clusters descobertos no Estágio 1 (atualize caso K ou o corpus mudem)
+# Mapeamento semântico dos 4 clusters descobertos no Estágio 1 (K=4 após PCA)
 MAPA_CLUSTERS = {
-    0: "Operação em Voo e Terreno",
-    1: "Sistemas, Motor e Manutenção",
-    2: "Conformidade Regulatória (RBAC 91)",
+    0: "Falhas de Motor e Combustível",
+    1: "Conformidade Regulatória",
+    2: "Pouso, Decolagem e Pista",
+    3: "Julgamento e Cenário Operacional",
 }
 
 
@@ -54,7 +59,7 @@ def formatar_pt(media: float, desvio: float) -> str:
 def criar_modelos_e_grades(n_classes: int, max_k_vizinhos: int, seed: int) -> dict:
     """Define os 5 classificadores do benchmark e suas grades de hiperparâmetros para GridSearchCV."""
     # Garante que n_neighbors nunca exceda o tamanho do menor fold de treino no KNN
-    ks_validos = [k for k in [3, 5, 7, 9] if k < max_k_vizinhos] or [1]
+    ks_validos = [k for k in [3, 5, 7, 9, 11] if k < max_k_vizinhos] or [1]
     eval_metric = "mlogloss" if n_classes > 2 else "logloss"
 
     return {
@@ -81,25 +86,31 @@ def criar_modelos_e_grades(n_classes: int, max_k_vizinhos: int, seed: int) -> di
         ),
         "SVM (Baseline)": (
             SVC(random_state=seed),
-            {"C": [0.5, 1.0, 5.0], "kernel": ["linear", "rbf"], "class_weight": [None, "balanced"]},
+            {"C": [0.5, 1.0, 5.0, 10.0], "kernel": ["linear", "rbf"], "class_weight": [None, "balanced"]},
         ),
     }
 
 
 def gerar_figuras_estagio1(df: pd.DataFrame, X: np.ndarray, nomes_classes: list[str]):
-    """Gera e salva os gráficos exploratórios do Estágio 1 (frequência dos clusters e PCA 2D)."""
+    """Gera e salva os gráficos exploratórios do Estágio 1 (frequência dos fatores e PCA 2D)."""
     sns.set_theme(style="whitegrid", font_scale=1.05)
 
-    # 1. Distribuição de frequência dos fatores
+    # 1. Distribuição de frequência dos fatores extraídos
     contagem = df["fator_nome"].value_counts().reindex(nomes_classes)
-    plt.figure(figsize=(8, 4.5))
-    ax = sns.barplot(x=contagem.values, y=contagem.index, palette="Blues_d")
+    plt.figure(figsize=(8.5, 4.4))
+    ax = sns.barplot(
+        x=contagem.values,
+        y=contagem.index,
+        hue=contagem.index,
+        palette="Blues_d",
+        legend=False,
+    )
     for i, v in enumerate(contagem.values):
-        ax.text(v + 0.3, i, f"{v} ({100*v/len(df):.1f}%)", va="center", fontsize=9.5)
+        ax.text(v + 1.5, i, f"{v} ({100*v/len(df):.1f}%)".replace(".", ","), va="center", fontsize=9.5)
     plt.xlabel("Número de Relatórios")
     plt.ylabel("")
-    plt.title("Distribuição dos Fatores de Risco Extraídos (Estágio 1)")
-    plt.xlim(0, contagem.max() * 1.22)
+    plt.title(f"Distribuição dos Fatores de Risco Extraídos (N = {len(df)})")
+    plt.xlim(0, contagem.max() * 1.24)
     plt.tight_layout()
     plt.savefig(PASTA_FIGURAS / "distribuicao_fatores.png", dpi=300, bbox_inches="tight")
     plt.close()
@@ -109,18 +120,18 @@ def gerar_figuras_estagio1(df: pd.DataFrame, X: np.ndarray, nomes_classes: list[
     coords = pca.fit_transform(X)
     var_exp = pca.explained_variance_ratio_ * 100
 
-    plt.figure(figsize=(7.5, 5.5))
+    plt.figure(figsize=(8.0, 5.5))
     sns.scatterplot(
         x=coords[:, 0],
         y=coords[:, 1],
         hue=df["fator_nome"],
         hue_order=nomes_classes,
         palette="tab10",
-        s=65,
-        alpha=0.85,
+        s=55,
+        alpha=0.82,
     )
-    plt.xlabel(f"Componente Principal 1 ({var_exp[0]:.1f}%)")
-    plt.ylabel(f"Componente Principal 2 ({var_exp[1]:.1f}%)")
+    plt.xlabel(f"Componente Principal 1 ({var_exp[0]:.1f}%)".replace(".", ","))
+    plt.ylabel(f"Componente Principal 2 ({var_exp[1]:.1f}%)".replace(".", ","))
     plt.title("Projeção PCA dos Embeddings BERTimbau por Cluster")
     plt.legend(title="Fator Associado", bbox_to_anchor=(1.02, 1), loc="upper left")
     plt.tight_layout()
@@ -129,7 +140,7 @@ def gerar_figuras_estagio1(df: pd.DataFrame, X: np.ndarray, nomes_classes: list[
 
 
 def main():
-    """Executa o Estágio 2: gera figuras, roda o benchmark em 30 splits e exporta resultados."""
+    """Executa o Estágio 2: gera figuras, roda o benchmark em 30 splits e exporta artefatos."""
     # 1. Carregamento dos artefatos do Estágio 1
     df = pd.read_csv(ARQUIVO_CORPUS)
     X = np.load(ARQUIVO_EMBEDDINGS)
@@ -142,15 +153,8 @@ def main():
     nomes_classes = [MAPA_CLUSTERS.get(int(c), f"Cluster C{c}") for c in classes_unicas]
     df["fator_nome"] = [nomes_classes[idx] for idx in y]
 
-    # Valida se todas as classes possuem amostras suficientes para divisão estratificada + CV
     contagens = pd.Series(y).value_counts()
-    min_por_classe = int(contagens.min())
-    print(f"Dataset carregado: {len(df)} documentos | {len(classes_unicas)} classes | menor classe: {min_por_classe} docs")
-    if min_por_classe < 5:
-        raise ValueError(
-            f"Há uma classe com apenas {min_por_classe} documentos. "
-            "Reduza K no Estágio 1 ou amplie o corpus antes de rodar o Estágio 2."
-        )
+    print(f"Dataset carregado: {len(df)} documentos | {len(classes_unicas)} classes | menor classe: {contagens.min()} docs")
 
     # 2. Gráficos exploratórios dos clusters do Estágio 1
     gerar_figuras_estagio1(df, X, nomes_classes)
@@ -164,7 +168,7 @@ def main():
 
     indices = np.arange(len(df))
 
-    # 3. Loop principal do benchmark (30 divisões estratificadas independentes)
+    # 3. Loop principal do benchmark (30 divisões estratificadas independentes + CV 5-fold)
     for run in range(N_RUNS):
         seed = 100 + run
         idx_tr, idx_te = train_test_split(
@@ -174,14 +178,14 @@ def main():
         y_tr, y_te = y[idx_tr], y[idx_te]
         aparicoes_teste[idx_te] += 1
 
-        # Ajusta o número de folds da CV interna conforme a menor classe no conjunto de treino
+        # Validação cruzada estratificada 5-fold (reduz automaticamente se alguma classe tiver < 5 amostras no treino)
         min_tr = int(pd.Series(y_tr).value_counts().min())
-        cv_splits = max(2, min(3, min_tr))
+        cv_splits = max(2, min(5, min_tr))
         cv = StratifiedKFold(n_splits=cv_splits, shuffle=True, random_state=seed)
         modelos = criar_modelos_e_grades(len(classes_unicas), int(len(y_tr) * (1 - 1 / cv_splits)), seed)
 
         for nome, (estimador, grade) in modelos.items():
-            # Busca de hiperparâmetros otimizando Macro-F1 (adequada a classes desbalanceadas)
+            # Busca de hiperparâmetros otimizando Macro-F1 (adequada a cenários multiclasse)
             gs = GridSearchCV(
                 estimador,
                 grade,
@@ -238,13 +242,24 @@ def main():
             melhor_modelo = nome
 
     pd.DataFrame(linhas_csv).to_csv("resultados_benchmark.csv", index=False)
-    Path("tabela_benchmark_latex.txt").write_text("\n".join(linhas_latex), encoding="utf-8")
+
+    # Exporta o bloco tabular completo (booktabs) pronto para \input{tbl/tabela_benchmark_latex.txt}
+    tabela_completa = "\n".join([
+        r"\begin{tabular}{lcccc}",
+        r"\toprule",
+        r"\textbf{Modelo} & \textbf{Acurácia} & \textbf{Precisão} & \textbf{Revocação} & \textbf{Macro-F1} \\",
+        r"\midrule",
+        *linhas_latex,
+        r"\bottomrule",
+        r"\end{tabular}",
+    ])
+    (PASTA_TABELAS / "tabela_benchmark_latex.txt").write_text(tabela_completa, encoding="utf-8")
 
     # 5. Matriz de confusão normalizada por linha (recall por classe) do melhor modelo
     cm = matrizes_acumuladas[melhor_modelo]
     cm_norm = cm.astype(float) / np.maximum(cm.sum(axis=1, keepdims=True), 1)
 
-    plt.figure(figsize=(6.8, 5.8))
+    plt.figure(figsize=(7.2, 6.0))
     sns.heatmap(
         cm_norm,
         annot=True,
@@ -252,21 +267,36 @@ def main():
         cmap="Blues",
         xticklabels=nomes_classes,
         yticklabels=nomes_classes,
+        vmin=0.0,
+        vmax=1.0,
     )
     plt.xlabel("Fator Predito")
     plt.ylabel("Fator Real (Estágio 1)")
     plt.title(f"Matriz de Confusão Normalizada — {melhor_modelo} (30 execuções)")
-    plt.xticks(rotation=30, ha="right")
+    plt.xticks(rotation=25, ha="right")
     plt.yticks(rotation=0)
     plt.tight_layout()
     plt.savefig(PASTA_FIGURAS / "matriz_confusao_melhor_modelo.png", dpi=300, bbox_inches="tight")
     plt.close()
 
-    # 6. Exporta relatórios ordenados pela taxa de erro para análise qualitativa no TCC
-    taxa_erro = np.divide(
-        erros_por_doc[melhor_modelo],
-        np.maximum(aparicoes_teste, 1),
-    )
+    # 6. Diagnóstico rápido das confusões no terminal para subsidiar a discussão qualitativa (Seção 4.3)
+    print(f"\nMelhor modelo: {melhor_modelo} (Macro-F1 = {melhor_f1:.3f})")
+    print("Taxa de acerto por classe (diagonal da matriz):")
+    for i, nome_c in enumerate(nomes_classes):
+        print(f"  {nome_c}: {100*cm_norm[i, i]:.1f}%")
+
+    pares_erro = []
+    for i in range(len(nomes_classes)):
+        for j in range(len(nomes_classes)):
+            if i != j and cm[i, j] > 0:
+                pares_erro.append((cm_norm[i, j], cm[i, j], nomes_classes[i], nomes_classes[j]))
+    pares_erro.sort(reverse=True)
+    print("Maiores confusões (Real -> Predito):")
+    for taxa, qtd, real_c, pred_c in pares_erro[:4]:
+        print(f"  {real_c} -> {pred_c}: {100*taxa:.1f}% ({qtd} ocorrências nas 30 execuções)")
+
+    # 7. Exporta relatórios ordenados pela taxa de erro para análise qualitativa no TCC
+    taxa_erro = np.divide(erros_por_doc[melhor_modelo], np.maximum(aparicoes_teste, 1))
     df_erros = pd.DataFrame({
         "arquivo": df["arquivo"],
         "fator_atribuido": df["fator_nome"],
@@ -276,8 +306,7 @@ def main():
     }).sort_values(by=["taxa_erro", "erros_melhor_modelo"], ascending=False)
     df_erros.to_csv("erros_analise_qualitativa.csv", index=False)
 
-    print(f"\nMelhor modelo: {melhor_modelo} (Macro-F1 = {melhor_f1:.3f})")
-    print("Gerados: resultados_benchmark.csv, tabela_benchmark_latex.txt, erros_analise_qualitativa.csv e figuras/*.png")
+    print("\nArtefatos prontos em: img/*.png, tbl/tabela_benchmark_latex.txt, resultados_benchmark.csv e erros_analise_qualitativa.csv")
 
 
 if __name__ == "__main__":
